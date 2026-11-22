@@ -1,13 +1,26 @@
 # 触觉、接触感知与交互重建 · 8
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 分组入口](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [Semantic-Geometric-Physical-Driven Robot Manipulation Skill Transfer via Skill Library and Tactile Representation](https://arxiv.org/pdf/2411.11714) | 2025 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触规划、优化与 MPC |
+| [Sensing Differently: Unifying Vision, Language, Posture and Tactile in Robotic Perception](https://doi.org/10.1109/IROS60139.2025.11247209) | 2025 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
+| [Sensor-Invariant Tactile Representation](https://arxiv.org/abs/2502.19638) | 2025 · ICLR | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
+| [Sensorimotor Control Strategies for Tactile Robotics](https://arxiv.org/abs/2501.09468) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
+| [ShadowTac: Dense Measurement of Shear and Normal Deformation of a Tactile Membrane from Colored Shadows](https://infoscience.epfl.ch/handle/20.500.14299/254682) | 2025 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
+| [Shape-Space Deformer: Unified Visuo-Tactile Representations for Robotic Manipulation of Deformable Objects](https://arxiv.org/pdf/2409.12419) | 2025 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [Shared Control for Cable Routing with Tactile Sensing](https://doi.org/10.1109/ICRA55743.2025.11127322) | 2025 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互 |
+| [Shear-based Grasp Control for Multi-fingered Underactuated Tactile Robotic Hands](https://arxiv.org/abs/2503.17501) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配、灵巧操作与手内任务 |
+| [SimShear: Sim-to-Real Shear-based Tactile Servoing](https://arxiv.org/abs/2508.20561) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
+| [SimTac: A Physics-Based Simulator for Vision-Based Tactile Sensing with Biomorphic Structures](https://arxiv.org/abs/2511.11456) | 2025 · arXiv | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、接触力学与物理可行性 |
+| [Simultaneous Extrinsic Contact and In-Hand Pose Estimation via Distributed Tactile Sensing](https://arxiv.org/abs/2512.23856) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [Simultaneous Tactile-Visual Perception for Learning Multimodal Robot Manipulation](https://arxiv.org/abs/2512.09851) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [Situated Haptic Interaction: Exploring the Role of Context in Affective Perception of Robotic Touch](https://arxiv.org/abs/2506.19179) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互 |
 | [Skin-Machine Interface with Multimodal Contact Motion Classifier](https://arxiv.org/abs/2507.19760) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [SMA-TENG Actuator with Tactile Sensing Capability](https://doi.org/10.1109/IROS60139.2025.11246367) | 2025 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [Social Gesture Recognition in spHRI: Leveraging Fabric-Based Tactile Sensing on Humanoid Robots](https://arxiv.org/pdf/2503.03234) | 2025 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
@@ -95,21 +108,125 @@
 | [Wearing a Robotic Hand to Feel 3D Force Feedback: Analysis and Virtual Reality Application of the Hand-in-Hand System](https://doi.org/10.1109/IROS60139.2025.11246130) | 2025 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、物理人机交互与触觉交互、灵巧操作与手内任务 |
 | [Whisker-Based Active Tactile Perception for Contour Reconstruction](https://arxiv.org/pdf/2507.23305) | 2025 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [Whisker-based Tactile Flight for Tiny Drones](https://arxiv.org/abs/2510.03119) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [Whole-body Multi-contact Motion Control for Humanoid Robots Based on Distributed Tactile Sensors](https://arxiv.org/abs/2505.19580) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、足式与全身多接触 |
-| [1 kHz Behavior Tree for Self-adaptable Tactile Insertion](https://doi.org/10.1109/ICRA57147.2024.10610835) | 2024 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
-| [3D Localization of Objects Buried within Granular Material Using a Distributed 3-Axis Tactile Sensor](https://qmro.qmul.ac.uk/xmlui/bitstream/123456789/99429/4/Chen%203D%20Localization%20of%20Objects%202024%20Accepted.pdf) | 2024 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [3D-ViTac: Learning Fine-Grained Manipulation with Visuo-Tactile Sensing](https://arxiv.org/abs/2410.24091) | 2024 · CoRL | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
-| [A Bayesian Framework for Active Tactile Object Recognition, Pose Estimation and Shape Transfer Learning](https://arxiv.org/abs/2409.06912) | 2024 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [A Case Study on Visual-Audio-Tactile Cross-Modal Retrieval](https://arxiv.org/pdf/2407.20709) | 2024 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [A Haptic-Based Proximity Sensing System for Buried Object in Granular Material](https://arxiv.org/abs/2411.17083) | 2024 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互 |
-| [A Large-area Tactile Sensor for Distributed Force Sensing Using Highly Sensitive Piezoresistive Sponge](https://doi.org/10.1109/ICRA57147.2024.10610739) | 2024 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互 |
-| [A Machine Learning Approach to Contact Localization in Variable Density Three-Dimensional Tactile Artificial Skin](https://arxiv.org/abs/2412.00689) | 2024 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [A Novel Bioinspired Neuromorphic Vision-based Tactile Sensor for Fast Tactile Perception](https://arxiv.org/abs/2403.10120) | 2024 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
-| [A Novel Kinesthetic Haptic Feedback Device Driven by Soft Electrohydraulic Actuators](https://arxiv.org/abs/2411.18387) | 2024 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互 |
-| [A Novel Variable Stiffness Suspension System for Improved Stability and Control of Tactile Mobile Manipulators](https://doi.org/10.1109/IROS58592.2024.10802223) | 2024 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互 |
-| [A Passively Bendable, Compliant Tactile Palm with RObotic Modular Endoskeleton Optical (ROMEO) Fingers](https://arxiv.org/pdf/2404.08227) | 2024 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 
 ## 逐条纳入证据
+
+### Semantic-Geometric-Physical-Driven Robot Manipulation Skill Transfer via Skill Library and Tactile Representation
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、接触规划、优化与 MPC。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS60139.2025.11246218) · [arXiv / arxiv](https://arxiv.org/abs/2411.11714)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile；abstract: contact, tactile, planning。
+
+### Sensing Differently: Unifying Vision, Language, Posture and Tactile in Robotic Perception
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS60139.2025.11247209)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile；abstract: contact, tactile, dataset, datasets。
+
+### Sensor-Invariant Tactile Representation
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
+- 来源记录：[ICLR / conference](https://dblp.org/rec/conf/iclr/GuptaMJ025) · [arXiv / arxiv](https://arxiv.org/abs/2502.19638)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile；abstract: tactile, dataset, tactile sensors。
+
+### Sensorimotor Control Strategies for Tactile Robotics
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2501.09468)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile；abstract: contact, tactile。
+
+### ShadowTac: Dense Measurement of Shear and Normal Deformation of a Tactile Membrane from Colored Shadows
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11128441)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile；abstract: fingertips, frictional, tactile, slip, tactile sensor, tactile sensors。
+
+### Shape-Space Deformer: Unified Visuo-Tactile Representations for Robotic Manipulation of Deformable Objects
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11127499) · [arXiv / arxiv](https://arxiv.org/abs/2409.12419)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile；abstract: force, forces。
+
+### Shared Control for Cable Routing with Tactile Sensing
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11127322)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile；abstract: contact, tactile, haptic, force, haptic feedback。
+
+### Shear-based Grasp Control for Multi-fingered Underactuated Tactile Robotic Hands
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2503.17501)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: multi fingered, robotic hands, tactile；abstract: robotic hands, fingertip, fingertips, contact, tactile, force feedback, contact force, tactile sensor, tactile sensors, force。
+
+### SimShear: Sim-to-Real Shear-based Tactile Servoing
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2508.20561)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile；abstract: contact, tactile, simulation, tactile sensor。
+
+### SimTac: A Physics-Based Simulator for Vision-Based Tactile Sensing with Biomorphic Structures
+
+- 阅读层级：**明确元数据候选**；分组：触觉、接触感知与交互重建、数据集、仿真与数据生成、接触力学与物理可行性。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2511.11456)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile, simulator；abstract: contact, tactile, slip, slip detection, simulation, simulation framework, tactile sensors。
+
+### Simultaneous Extrinsic Contact and In-Hand Pose Estimation via Distributed Tactile Sensing
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.23856)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: contact, tactile；abstract: contact, contacts, tactile, tactile sensors, force, insertion, assembly, tool use。
+
+### Simultaneous Tactile-Visual Perception for Learning Multimodal Robot Manipulation
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.09851)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile；abstract: contact, tactile, contact detection。
+
+### Situated Haptic Interaction: Exploring the Role of Context in Affective Perception of Robotic Touch
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2506.19179)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: haptic；abstract: haptic, human robot interaction, haptic feedback。
 
 ### Skin-Machine Interface with Multimodal Contact Motion Classifier
 
@@ -893,120 +1010,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: tactile；abstract: contact, tactile。
-
-### Whole-body Multi-contact Motion Control for Humanoid Robots Based on Distributed Tactile Sensors
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、足式与全身多接触。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.19580)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: contact, tactile, tactile sensors, whole body；abstract: contact, contacts, tactile, force torque, contact force, tactile sensors, force, torque, whole body。
-
-### 1 kHz Behavior Tree for Self-adaptable Tactile Insertion
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10610835)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, insertion；abstract: contact, tactile, insertion, peg in hole。
-
-### 3D Localization of Objects Buried within Granular Material Using a Distributed 3-Axis Tactile Sensor
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802276)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, tactile sensor；abstract: contact, tactile, force sensing, tactile sensor, force, forces。
-
-### 3D-ViTac: Learning Fine-Grained Manipulation with Visuo-Tactile Sensing
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/journals/corr/abs-2410-24091) · [arXiv / arxiv](https://arxiv.org/abs/2410.24091)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile；abstract: dexterous, in hand manipulation, contacts, tactile, tactile sensors。
-
-### A Bayesian Framework for Active Tactile Object Recognition, Pose Estimation and Shape Transfer Learning
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2409.06912)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile；abstract: tactile, simulation。
-
-### A Case Study on Visual-Audio-Tactile Cross-Modal Retrieval
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802105) · [arXiv / arxiv](https://arxiv.org/abs/2407.20709)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile；abstract: tactile。
-
-### A Haptic-Based Proximity Sensing System for Buried Object in Granular Material
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.17083)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: haptic；abstract: haptic, force, haptic feedback。
-
-### A Large-area Tactile Sensor for Distributed Force Sensing Using Highly Sensitive Piezoresistive Sponge
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10610739)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, force sensing, tactile sensor, force；abstract: contact, tactile, tactile sensor, tactile sensors, force, human robot interaction。
-
-### A Machine Learning Approach to Contact Localization in Variable Density Three-Dimensional Tactile Artificial Skin
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2412.00689)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: contact, tactile；abstract: contact, tactile, tactile sensors。
-
-### A Novel Bioinspired Neuromorphic Vision-based Tactile Sensor for Fast Tactile Perception
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2403.10120)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, tactile sensor；abstract: tactile, slip, tactile sensor, manipulators。
-
-### A Novel Kinesthetic Haptic Feedback Device Driven by Soft Electrohydraulic Actuators
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.18387)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: haptic, haptic feedback；abstract: haptic, force feedback, force。
-
-### A Novel Variable Stiffness Suspension System for Improved Stability and Control of Tactile Mobile Manipulators
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802223)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, manipulators；abstract: simulation, manipulators, physical human robot, human robot interaction。
-
-### A Passively Bendable, Compliant Tactile Palm with RObotic Modular Endoskeleton Optical (ROMEO) Fingers
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10611043) · [arXiv / arxiv](https://arxiv.org/abs/2404.08227)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, compliant；abstract: dexterous, robotic hand, robotic hands, human hands, contact, tactile, compliant。

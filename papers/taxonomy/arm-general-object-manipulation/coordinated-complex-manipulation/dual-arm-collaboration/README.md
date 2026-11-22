@@ -1,7 +1,7 @@
 # Dual-arm Collaboration · 双臂协作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Coordinated%20%26%20Complex%20Manipulation&specialty=Dual-arm%20Collaboration#research-workbench)
@@ -31,10 +31,10 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | ActiveUMI: Robotic Manipulation with Active Perception from Robot-Free Human Demonstrations | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.01607) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696372) | rule-assigned |
 | 2026 | Adaptive Diffusion Constrained Sampling for Bimanual Robot Manipulation | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2505.13667) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696510) | rule-assigned |
 | 2026 | BiGraspFormer: End-to-End Bimanual Grasp Transformer | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2509.19142) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696482) | rule-assigned |
-| 2026 | GSWorld: Closed-Loop Photorealistic Simulation Suite for Robot Manipulation | ICRA · Simulation | [Paper](https://doi.org/10.1109/icra57385.2026.11697084) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697084) | rule-assigned |
+| 2026 | GSWorld: Closed-Loop Photorealistic Simulation Suite for Robot Manipulation | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697084) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697084) | rule-assigned |
 | 2026 | MiniBEE: A New Form Factor for Compact Bimanual Dexterity | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2510.01603) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696911) | rule-assigned |
 | 2026 | MonoDuo: Using One Robot Arm to Learn Bimanual Policies | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2605.29298) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696275) | rule-assigned |
-| 2026 | PA-BiCoop: A Primary-Auxiliary Cooperative Framework for General Bimanual Manipulation | ICRA · Bimanual | [Paper](https://doi.org/10.1109/icra57385.2026.11697181) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697181) | rule-assigned |
+| 2026 | PA-BiCoop: A Primary-Auxiliary Cooperative Framework for General Bimanual Manipulation | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2606.28192) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697181) | rule-assigned |
 | 2026 | RoTri-Diff: A Spatial Robot–Object Triadic Interaction-Guided Diffusion Model for Bimanual Manipulation | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2603.07165) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695867) | rule-assigned |
 | 2026 | TOCALib: Optimal control library with interpolation for bimanual manipulation and obstacles avoidance | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2504.07708) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697527) | rule-assigned |
 | 2025 | MobileH2R: Learning Generalizable Human to Mobile Robot Handover Exclusively from Scalable and Diverse Synthetic Data | CVPR · Robot Hand | [Paper](https://arxiv.org/pdf/2501.04595) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01614) | rule-assigned |
@@ -74,12 +74,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Multi-Arm Payload Manipulation via Mixed Reality | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra46639.2022.9811580) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811580) | rule-assigned |
 | 2022 | TOPP-MPC-Based Dual-Arm Dynamic Collaborative Manipulation for Multi-Object Nonprehensile Transportation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra46639.2022.9812424) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812424) | rule-assigned |
 | 2022 | Learning Temporal Task Models from Human Bimanual Demonstrations | IROS · Bimanual | [Paper](https://doi.org/10.1109/IROS47612.2022.9981068) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981068) | rule-assigned |
-| 2022 | Nonlinear Model Predictive Control for Human-Robot Handover with Application to the Aerial Case | IROS · Robot Hand | [Paper](https://hal.science/hal-03716664) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981045) | rule-assigned |
+| 2022 | Nonlinear Model Predictive Control for Human-Robot Handover with Application to the Aerial Case | IROS · Robot Hand | [Paper](https://research.utwente.nl/files/313957388/Nonlinear_Model_Predictive_Control_for_Human_Robot_Handover_with_Application_to_the_Aerial_Case.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981045) | rule-assigned |
 
 ## Recent arXiv papers (174)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | Distilling World Action Models for Efficient Bimanual Manipulation via Anchored Path Matching | Jialong Liu, Junjie He, Yandu Chen, Bin Zhou et al. | [Abstract](https://arxiv.org/abs/2611.22592) · [PDF](https://arxiv.org/pdf/2611.22592) | rule-assigned |
+| 2026-11-16 | AsymEEF: Bimanual Manipulation with Asymmetric End Effectors | Xiaokang Sun, Ningyue Wang, Kunqi Xu, Guangqi Jiang et al. | [Abstract](https://arxiv.org/abs/2611.20557) · [PDF](https://arxiv.org/pdf/2611.20557) | rule-assigned |
 | 2026-11-12 | ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience | ACE-CaP Team, Changxu Wei, Yunpeng Qing, Guozheng Ma et al. | [Abstract](https://arxiv.org/abs/2611.16872) · [PDF](https://arxiv.org/pdf/2611.16872) | rule-assigned |
 | 2026-11-11 | Low-Cost Mobile Bimanual Manipulation for Long-Horizon Toilet Cleaning | Sven Schreiber, Bernard Burdiek, Lasse Huber-Saffer, Yung-Hui Li et al. | [Abstract](https://arxiv.org/abs/2611.15381) · [PDF](https://arxiv.org/pdf/2611.15381) | rule-assigned |
 | 2026-11-09 | World In-Context Learning for Agentic Robot Manipulation | Heng Fang, Zehui Guo, Yuehan Zhang, Mingyang Du et al. | [Abstract](https://arxiv.org/abs/2611.12885) · [PDF](https://arxiv.org/pdf/2611.12885) | rule-assigned |
@@ -121,7 +123,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-07 | AutoIntervene: Calibrated Intervention for Action-Chunking Imitation Learning Policies | Jinhe Tang, Weiming Zhi | [Abstract](https://arxiv.org/abs/2608.07065) · [PDF](https://arxiv.org/pdf/2608.07065) | rule-assigned |
 | 2026-08-05 | SSC: A Verifiable Structured Representation for Bimanual Manipulation Labelling | Yupu Lu, Shuang Wu, Sihan Chen, Ruihua Han et al. | [Abstract](https://arxiv.org/abs/2608.04425) · [PDF](https://arxiv.org/pdf/2608.04425) | rule-assigned |
 | 2026-08-04 | Unified Visuomotor Targets: Supervising VLAs Beyond Physical Actions | Zhenyang Feng, Unnat Jain | [Abstract](https://arxiv.org/abs/2608.03563) · [PDF](https://arxiv.org/pdf/2608.03563) | rule-assigned |
-| 2026-08-04 | Projection-Retraction MPPI: Exact Constraint-Manifold Control for Manipulators | Seulchan Lee, Leesai Park, Minhyeong Kang, Sanghyun Kim | [Abstract](https://arxiv.org/abs/2608.07573) · [PDF](https://arxiv.org/pdf/2608.07573) | rule-assigned |
+| 2026-08-04 | Projection-Retraction MPPI: Exact Command-Space Constraint-Manifold Control for Manipulators | Seulchan Lee, Leesai Park, Minhyeong Kang, Sanghyun Kim | [Abstract](https://arxiv.org/abs/2608.07573) · [PDF](https://arxiv.org/pdf/2608.07573) | rule-assigned |
 | 2026-08-04 | Bimanual Manipulation Within an 8 GB Budget: Zero-Copy Sensing and Quantized ACT on an Entry-Level Jetson | Ekansh Singh, Eva Samuel, Alessandra Reneau, Ryan Schmeelk et al. | [Abstract](https://arxiv.org/abs/2608.03938) · [PDF](https://arxiv.org/pdf/2608.03938) | rule-assigned |
 | 2026-08-03 | Biconvex Optimization for Smooth Minimum-Time Trajectories around Convex Obstacles | Peter Werner, Tobia Marcucci, Daniela Rus | [Abstract](https://arxiv.org/abs/2608.02834) · [PDF](https://arxiv.org/pdf/2608.02834) | rule-assigned |
 | 2026-07-28 | When Does Legacy Data Start to Help? Emergent Transfer in Cross-Configuration Robot Learning | Tao Wang, Hudson Hou, Yingdong Hu, Yufeng Liu et al. | [Abstract](https://arxiv.org/abs/2607.25593) · [PDF](https://arxiv.org/pdf/2607.25593) | rule-assigned |
@@ -162,7 +164,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-01-16 | Semantic-Geometric Task Representations for Bimanual Manipulation from Human Demonstrations to Robot Action Planning | Franziska Herbert, Vignesh Prasad, Han Liu, Dorothea Koert et al. | [Abstract](https://arxiv.org/abs/2601.11460) · [PDF](https://arxiv.org/pdf/2601.11460) | rule-assigned |
 | 2026-01-16 | A3D: Adaptive Affordance Assembly with Dual-Arm Manipulation | Jiaqi Liang, Yue Chen, Qize Yu, Yan Shen et al. | [Abstract](https://arxiv.org/abs/2601.11076) · [PDF](https://arxiv.org/pdf/2601.11076) | rule-assigned |
 | 2025-12-10 | One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation | Huayi Zhou, Kui Jia | [Abstract](https://arxiv.org/abs/2512.09297) · [PDF](https://arxiv.org/pdf/2512.09297) | rule-assigned |
-| 2025-11-25 | How Robot Kinematics Influence Human Performance in Virtual Robot-to-Human Handover Tasks | Róisín Keenan, Joost C. Dessing | [Abstract](https://arxiv.org/abs/2511.20299) · [PDF](https://arxiv.org/pdf/2511.20299) | rule-assigned |
 | 2025-11-22 | A Coordinated Dual-Arm Framework for Delicate Snap-Fit Assemblies | Shreyas Kumar, Barat S, Debojit Das, Yug Desai et al. | [Abstract](https://arxiv.org/abs/2511.18153) · [PDF](https://arxiv.org/pdf/2511.18153) | rule-assigned |
 | 2025-11-08 | ViTaMIn-B: A Reliable and Efficient Visuo-Tactile Bimanual Manipulation Interface | Chuanyu Li, Chaoyi Liu, Daotan Wang, Shuyu Zhang et al. | [Abstract](https://arxiv.org/abs/2511.05858) · [PDF](https://arxiv.org/pdf/2511.05858) | rule-assigned |
 | 2025-10-23 | GSWorld: Closed-Loop Photo-Realistic Simulation Suite for Robotic Manipulation | Guangqi Jiang, Haoran Chang, Ri-Zhao Qiu, Yutong Liang et al. | [Abstract](https://arxiv.org/abs/2510.20813) · [PDF](https://arxiv.org/pdf/2510.20813) | rule-assigned |
@@ -253,7 +254,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-14 | The Multi-fingered Kinematic Model for Dual-arm Manipulation | Jingyi Li | [Abstract](https://arxiv.org/abs/2401.07201) · [PDF](https://arxiv.org/pdf/2401.07201) | rule-assigned |
 | 2024-01-12 | The Hand-object Kinematic Model for Bimanual Manipulation | Jingyi Li | [Abstract](https://arxiv.org/abs/2401.06610) · [PDF](https://arxiv.org/pdf/2401.06610) | rule-assigned |
 | 2024-01-01 | GenH2R: Learning Generalizable Human-to-Robot Handover via Scalable Simulation, Demonstration, and Imitation | Zifan Wang, Junyu Chen, Ziqing Chen, Pengwei Xie et al. | [Abstract](https://arxiv.org/abs/2401.00929) · [PDF](https://arxiv.org/pdf/2401.00929) | rule-assigned |
-| 2023-11-21 | A Study of Human-Robot Handover through Human-Human Object Transfer | Charlotte Morissette, Bobak H. Baghi, Francois R. Hogan, Gregory Dudek | [Abstract](https://arxiv.org/abs/2311.13021) · [PDF](https://arxiv.org/pdf/2311.13021) | rule-assigned |
 
 ---
 

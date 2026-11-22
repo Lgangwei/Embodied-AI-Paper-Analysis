@@ -1,12 +1,12 @@
 # Calibration & Time Alignment · 标定与时间对齐
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=State%20Estimation%20%26%20Active%20Perception&specialty=Calibration%20%26%20Time%20Alignment#research-workbench)
 
-> 4 conference papers · 167 recent arXiv papers
+> 4 conference papers · 168 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | MEMROC: Multi-Eye to Mobile RObot Calibration | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2410.08805) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801771) | rule-assigned |
 | 2023 | Ego-Noise Reduction of a Mobile Robot Using Noise Spatial Covariance Matrix Learning and Minimum Variance Distortionless Response | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2303.00829) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342193) | rule-assigned |
 
-## Recent arXiv papers (167)
+## Recent arXiv papers (168)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | Reference-Twist-Based Velocity-Domain Spatiotemporal Calibration for mmWave Radar, Event Camera, and IMU | Zhenghao Zou, Yang Lyu, Xiaohu Guo, Chunhui Zhao et al. | [Abstract](https://arxiv.org/abs/2611.26083) · [PDF](https://arxiv.org/pdf/2611.26083) | rule-assigned |
+| 2026-11-15 | Physics-Grounded STL Monitoring from Image Observations | Xinpei Ni, Glen Chou, Samuel Coogan | [Abstract](https://arxiv.org/abs/2611.19688) · [PDF](https://arxiv.org/pdf/2611.19688) | rule-assigned |
+| 2026-11-14 | Continuous Lower-Limb Joint-Angle Estimation from sEMG and IMU: The Conditional Value of Cross-Activity and Cross-Subject Data under Update-Matched Controls | Jiaying Xu, Guangyuan Chen, Buyun Gao, Zhen Dong | [Abstract](https://arxiv.org/abs/2611.19238) · [PDF](https://arxiv.org/pdf/2611.19238) | rule-assigned |
 | 2026-11-09 | Galilean Robots, Aristotelian Sensors: Joint Spatiotemporal Trajectory Estimation and Extrinsic Calibration | Abhishek Goudar, Jonathan Kelly, Timothy D. Barfoot | [Abstract](https://arxiv.org/abs/2611.12526) · [PDF](https://arxiv.org/pdf/2611.12526) | rule-assigned |
 | 2026-11-08 | CrossLiDAR: Controllable Multi-Sensor LiDAR Sequence Generation | Khanh Nguyen, Thomas Walker, Hichem Telli, Carlos de la Torre-Ortiz et al. | [Abstract](https://arxiv.org/abs/2611.11131) · [PDF](https://arxiv.org/pdf/2611.11131) | rule-assigned |
 | 2026-11-06 | Polarization calibration of fisheye cameras using skylight in the wild | Shuo Wang, Shiqi Che, Dianze Dong, Wenxin Liu | [Abstract](https://arxiv.org/abs/2611.08911) · [PDF](https://arxiv.org/pdf/2611.08911) | rule-assigned |
@@ -198,8 +201,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-19 | Adaptive Tracking and Perching for Quadrotor in Dynamic Scenarios | Yuman Gao, Jialin Ji, Qianhao Wang, Rui Jin et al. | [Abstract](https://arxiv.org/abs/2312.11866) · [PDF](https://arxiv.org/pdf/2312.11866) | rule-assigned |
 | 2023-11-29 | Evaluation of a motion measurement system for PET imaging studies | Junxiang Wang, Ti Wu, Iulian I. Iordachita, Peter Kazanzides | [Abstract](https://arxiv.org/abs/2311.17863) · [PDF](https://arxiv.org/pdf/2311.17863) | rule-assigned |
 | 2023-11-29 | Calibration and evaluation of a motion measurement system for PET imaging studies | Junxiang Wang, Ti Wu, Iulian I. Iordachita, Peter Kazanzides | [Abstract](https://arxiv.org/abs/2311.18009) · [PDF](https://arxiv.org/pdf/2311.18009) | rule-assigned |
-| 2023-11-21 | Hand-Eye Calibration | Radu Horaud, Fadi Dornaika | [Abstract](https://arxiv.org/abs/2311.12655) · [PDF](https://arxiv.org/pdf/2311.12655) | rule-assigned |
-| 2023-11-20 | Robot Hand-Eye Calibration using Structure-from-Motion | Nicolas Andreff, Radu Horaud, Bernard Espiau | [Abstract](https://arxiv.org/abs/2311.11808) · [PDF](https://arxiv.org/pdf/2311.11808) | rule-assigned |
 
 ---
 

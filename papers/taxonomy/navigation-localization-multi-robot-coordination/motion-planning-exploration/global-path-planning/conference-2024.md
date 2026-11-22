@@ -1,7 +1,7 @@
 # Global Path Planning · 全局路径规划 · Conference 2024
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -34,7 +34,7 @@
 | 2024 | Thermal Voyager: A Comparative Study of RGB and Thermal Cameras for Night-Time Autonomous Navigation | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611311) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611311) | rule-assigned |
 | 2024 | Traffic Flow Learning Enhanced Large-Scale Multi-Robot Cooperative Path Planning Under Uncertainties | ICRA · Path Planning | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610592) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610592) | rule-assigned |
 | 2024 | Tree-based Representation of Locally Shortest Paths for 2D k-Shortest Non-homotopic Path Planning | ICRA · Path Planning | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610073) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610073) | rule-assigned |
-| 2024 | ViPlanner: Visual Semantic Imperative Learning for Local Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2310.00982) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610025) | rule-assigned |
+| 2024 | ViPlanner: Visual Semantic Imperative Learning for Local Navigation | ICRA · Navigation | [Paper](https://arxiv.org/abs/2310.00982) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610025) | rule-assigned |
 | 2024 | Wait, That Feels Familiar: Learning to Extrapolate Human Preferences for Preference-Aligned Path Planning | ICRA · Path Planning | [Paper](https://arxiv.org/pdf/2309.09912) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611475) | rule-assigned |
 | 2024 | Well-Connected Set and Its Application to Multi-Robot Path Planning | ICRA · Path Planning | [Paper](https://arxiv.org/pdf/2402.11766) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610741) | rule-assigned |
 | 2024 | 3D Global Path Planning for Walking Robots on Sparse Volumetric Maps | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS58592.2024.10802767) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802767) | rule-assigned |
@@ -49,7 +49,7 @@
 | 2024 | Multi-Robot Path Planning With Boolean Specification Tasks Under Motion Uncertainties | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS58592.2024.10801558) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801558) | rule-assigned |
 | 2024 | Potential Field-Based Online Path Planning for Robust Cable Routing | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS58592.2024.10801463) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801463) | rule-assigned |
 | 2024 | RaceMOP: Mapless Online Path Planning for Multi-Agent Autonomous Racing using Residual Policy Learning | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2403.07129) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801657) | rule-assigned |
-| 2024 | Reward-field Guided Motion Planner for Navigation with Limited Sensing Range | IROS · Navigation | [Paper](https://doi.org/10.5281/zenodo.14249692) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801843) | rule-assigned |
+| 2024 | Reward-field Guided Motion Planner for Navigation with Limited Sensing Range | IROS · Navigation | [Paper](https://zenodo.org/records/14249693/files/iros24motionp.pdf) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801843) | rule-assigned |
 | 2024 | Roaming with Robots: Utilizing Artificial Curiosity in Global Path Planning for Autonomous Mobile Robots | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS58592.2024.10802471) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802471) | rule-assigned |
 | 2024 | Robot Active Vision-Based Path Planning for Localization Improvement in Indoor Environments | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS58592.2024.10802041) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802041) | rule-assigned |
 | 2024 | RT-RRT: Reverse Tree Guided Real-Time Path Planning/Replanning in Unpredictable Dynamic Environments | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS58592.2024.10802722) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802722) | rule-assigned |

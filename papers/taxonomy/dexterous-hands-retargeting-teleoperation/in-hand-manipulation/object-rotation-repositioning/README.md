@@ -1,7 +1,7 @@
 # Object Rotation & Repositioning · 物体旋转与重定位
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=In-hand%20Manipulation&specialty=Object%20Rotation%20%26%20Repositioning#research-workbench)
@@ -25,8 +25,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | House Of Dextra : Cross-Embodied Co-Design for Dexterous Hands | ICLR · Dexterous | [Paper](https://arxiv.org/abs/2512.03743) · [Index](https://dblp.org/rec/conf/iclr/FayDZCLSTYW26) | rule-assigned |
-| 2026 | Flow Before Imitation: Learning Dexterous In-hand Manipulation with Dynamic Visuotactile Shortcut Policy | ICRA · Dexterous | [Paper](https://doi.org/10.1109/icra57385.2026.11696089) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696089) | rule-assigned |
-| 2026 | Soft Vortex Gripper for Dexterous Manipulation using Hand-Like Robots | ICRA · Dexterous | [Paper](https://doi.org/10.1109/icra57385.2026.11696920) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696920) | rule-assigned |
+| 2026 | Flow Before Imitation: Learning Dexterous In-hand Manipulation with Dynamic Visuotactile Shortcut Policy | ICRA · Dexterous | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696089) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696089) | rule-assigned |
+| 2026 | Soft Vortex Gripper for Dexterous Manipulation using Hand-Like Robots | ICRA · Dexterous | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696920) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696920) | rule-assigned |
 | 2026 | Suction Leap-Hand: Suction Cups on a Multi-fingered Hand Enable Embodied Dexterity and In-Hand Teleoperation | ICRA · In Hand | [Paper](https://arxiv.org/pdf/2509.20646) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695882) | rule-assigned |
 | 2025 | Composing Dextrous Grasping and In-Hand Manipulation via Scoring with a Reinforcement Learning Critic | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2505.13253) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127792) | rule-assigned |
 | 2025 | DROP: Dexterous Reorientation via Online Planning | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2409.14562) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128433) | rule-assigned |

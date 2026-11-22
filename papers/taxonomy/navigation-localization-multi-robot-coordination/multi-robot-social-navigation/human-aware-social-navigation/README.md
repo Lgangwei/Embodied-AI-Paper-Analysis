@@ -1,7 +1,7 @@
 # Human-aware & Social Navigation · 人群交互与社会规范导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Multi-robot%20%26%20Social%20Navigation&specialty=Human-aware%20%26%20Social%20Navigation#research-workbench)
@@ -26,9 +26,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2026 | COLSON: Controllable Learning-Based Social Navigation via Diffusion-Based Reinforcement Learning | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2503.13934) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696595) | rule-assigned |
 | 2026 | Crowd-FM: Learned Optimal Selection of Conditional Flow Matching-generated Trajectories for Crowd Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2602.06698) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696381) | rule-assigned |
-| 2026 | DRL-SFM: Learning Social Navigation from Costmaps and Social Forces for Mobile Robots and Intelligent Wheelchairs | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra57385.2026.11697464) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697464) | rule-assigned |
+| 2026 | DRL-SFM: Learning Social Navigation from Costmaps and Social Forces for Mobile Robots and Intelligent Wheelchairs | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697464) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697464) | rule-assigned |
 | 2026 | Empirical Prediction of Pedestrian Comfort in Mobile Robot–Pedestrian Encounters | ICRA · Mobile Robot | [Paper](https://arxiv.org/pdf/2604.13677) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697239) | rule-assigned |
-| 2026 | Human2Nav: Learning Crowd Navigation from Human Videos across Robots via Feasibility-Guided Flow Matching | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra57385.2026.11697243) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697243) | rule-assigned |
+| 2026 | Human2Nav: Learning Crowd Navigation from Human Videos across Robots via Feasibility-Guided Flow Matching | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697243) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697243) | rule-assigned |
 | 2026 | Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2510.12215) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696125) | rule-assigned |
 | 2026 | LISN: Language-Instructed Social Navigation with VLM-based Controller Modulating | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2512.09920) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695757) | rule-assigned |
 | 2026 | SPLC: Social Preference Learning for Crowd Robot Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2607.01925) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697373) | rule-assigned |

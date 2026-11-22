@@ -1,12 +1,12 @@
 # Vision-Language Navigation · 视觉语言导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation&specialty=Vision-Language%20Navigation#research-workbench)
 
-> 37 conference papers · 273 recent arXiv papers
+> 37 conference papers · 278 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -30,7 +30,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | DreamNav: A Trajectory-Based Imaginative Framework for Zero-Shot Vision-and-Language Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2509.11197) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697131) | rule-assigned |
 | 2026 | Fast-SmartWay: Panoramic-Free End-to-End Zero-Shot Vision-and-Language Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2511.00933) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696618) | rule-assigned |
 | 2026 | LaViRA: Language-Vision-Robot Actions Translation for Zero-Shot Vision Language Navigation in Continuous Environments | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2510.19655) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696861) | rule-assigned |
-| 2026 | ReThinkNav: Zero-Shot Vision-and-Language Navigation with Open-Source LLMs via Contextual Reasoning and Loop Recovery | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra57385.2026.11695809) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695809) | rule-assigned |
+| 2026 | ReThinkNav: Zero-Shot Vision-and-Language Navigation with Open-Source LLMs via Contextual Reasoning and Loop Recovery | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695809) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695809) | rule-assigned |
 | 2026 | SFCo-Nav: Efficient Zero-Shot Visual Language Navigation via Collaboration of Slow LLM and Fast Attributed Graph Alignment | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2603.01477) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697553) | rule-assigned |
 | 2026 | SINGER: An Onboard Generalist Vision-Language Navigation Policy for Drones | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2509.18610) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697135) | rule-assigned |
 | 2026 | Ventura: Adapting Image Diffusion Models for Unified Task Conditioned Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2510.01388) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696635) | rule-assigned |
@@ -62,10 +62,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Depth-Aware Vision-and-Language Navigation using Scene Query Attention Network | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra46639.2022.9811921) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811921) | rule-assigned |
 | 2022 | Weakly-Supervised Multi-Granularity Map Learning for Vision-and-Language Navigation | NeurIPS · Navigation | [Paper](https://arxiv.org/abs/2210.07506) · [Index](https://dblp.org/rec/conf/nips/ChenJLZLTG22) | rule-assigned |
 
-## Recent arXiv papers (273)
+## Recent arXiv papers (278)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation | Shiwei Wu, Yuwen Pan, Zhi Li, Yaowen Li et al. | [Abstract](https://arxiv.org/abs/2611.24077) · [PDF](https://arxiv.org/pdf/2611.24077) | rule-assigned |
+| 2026-11-18 | A Hierarchical Onboard Vision-Language-Navigation Framework for Aerial Robots in Complex Environments | Yuze Wu, Mo Zhu, Xingxing Li, Yuheng Du et al. | [Abstract](https://arxiv.org/abs/2611.23930) · [PDF](https://arxiv.org/pdf/2611.23930) | rule-assigned |
+| 2026-11-17 | Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation | Zhexuan Zhou, Yanke Sun, Yuhan Zong, Youmin Gong et al. | [Abstract](https://arxiv.org/abs/2611.22883) · [PDF](https://arxiv.org/pdf/2611.22883) | rule-assigned |
+| 2026-11-16 | Learning and Verifying Progress: Closed-Loop Agentic Planning with Progress-Enhanced Execution for Long-Horizon Vision-Language Navigation | Kangjie Zhou, Sukai Wang, Yuhan Xiao, Qinghang Liu et al. | [Abstract](https://arxiv.org/abs/2611.20676) · [PDF](https://arxiv.org/pdf/2611.20676) | rule-assigned |
+| 2026-11-14 | VLN-Flash: Parallel Action Decoding with Adaptive Execution for Vision-and-Language Navigation | Ruizhe Xie, Honghua Chen, Binglin Wang, Tong Guo et al. | [Abstract](https://arxiv.org/abs/2611.19287) · [PDF](https://arxiv.org/pdf/2611.19287) | rule-assigned |
 | 2026-11-12 | Racing the Clock: Teaching VLNs Budget-Conditioned Object Search | Maitree Meher, Siming He, S. Shankar Sastry, Jitendra Malik et al. | [Abstract](https://arxiv.org/abs/2611.17442) · [PDF](https://arxiv.org/pdf/2611.17442) | rule-assigned |
 | 2026-11-12 | ProtoVis-Nav: Prototypical Visual Imagination for Visual-Spatial Aligned UAV Navigation | Guangyuan Sui, Yunzhong Hou, Chi Harold Liu | [Abstract](https://arxiv.org/abs/2611.17330) · [PDF](https://arxiv.org/pdf/2611.17330) | rule-assigned |
 | 2026-11-07 | CPNav: Calibrated Vision-Language Navigation for Object-Goal Search in Unseen Environments | Qizhao Chen, Yuanhong Zeng, Shoh Nishino, Anushri Dixit | [Abstract](https://arxiv.org/abs/2611.10366) · [PDF](https://arxiv.org/pdf/2611.10366) | rule-assigned |

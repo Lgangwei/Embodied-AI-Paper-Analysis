@@ -1,12 +1,12 @@
 # World-model Planning · 世界模型辅助规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Model-based%20Decision%20Making&specialty=World-model%20Planning#research-workbench)
 
-> 2 conference papers · 24 recent arXiv papers
+> 2 conference papers · 28 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,16 +27,20 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | IMPASTO: Integrating Model-Based Planning with Learned Dynamics Models for Robotic Oil Painting Reproduction | ICRA · Dynamics Model | [Paper](https://arxiv.org/pdf/2603.29315) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696393) | rule-assigned |
 | 2025 | Sparse Imagination for Efficient Visual World Model Planning | ICLR · World Model | [Paper](https://arxiv.org/abs/2506.01392) · [Index](https://dblp.org/rec/journals/corr/abs-2506-01392) | rule-assigned |
 
-## Recent arXiv papers (24)
+## Recent arXiv papers (28)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | ProbeShare: Probing a Few, Sharing Across Many for Fast World-Model Planning | Zejian Kang, Xiantao Lin, Zekai Chen, Boyang Shen et al. | [Abstract](https://arxiv.org/abs/2611.24229) · [PDF](https://arxiv.org/pdf/2611.24229) | rule-assigned |
+| 2026-11-18 | GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning | Yangchen Zhao, Ali Payani, Caiwen Ding | [Abstract](https://arxiv.org/abs/2611.25134) · [PDF](https://arxiv.org/pdf/2611.25134) | rule-assigned |
+| 2026-11-17 | Manufacturing Differential Sparsity: Planner-Hardware Co-Design for Efficient World Model Planning | Wenbo Zhu, Paul Yi-Chia Chen, Yuanhan Li, Zishen Wan et al. | [Abstract](https://arxiv.org/abs/2611.22483) · [PDF](https://arxiv.org/pdf/2611.22483) | rule-assigned |
+| 2026-11-15 | SAFER: Navigating the Exploration-Exploitation Dilemma in World-Model-Based Planning for Autonomous Driving | Yansong Qu, Zilin Huang, Zihao Sheng, Sikai Chen et al. | [Abstract](https://arxiv.org/abs/2611.20107) · [PDF](https://arxiv.org/pdf/2611.20107) | rule-assigned |
 | 2026-11-12 | Learning Latent Goal Costs for Visual World-Model Planning with an Expanding Curriculum | Konstantinos Mylonas, Thrasyvoulos Spyropoulos | [Abstract](https://arxiv.org/abs/2611.17529) · [PDF](https://arxiv.org/pdf/2611.17529) | reviewed |
 | 2026-11-06 | The World Model Planning Accelerator (WMPA): Hardware-Algorithm Co-Design for Embedded AI in Robotics | Prerana Ramkumar, Suhas Suresh Bharadwaj, Fazal Hameed | [Abstract](https://arxiv.org/abs/2611.10316) · [PDF](https://arxiv.org/pdf/2611.10316) | rule-assigned |
 | 2026-11-03 | Hybrid Particle-Voxel Dynamics for Multimodal 3D World Simulation | Jimmy Wang, Yifan Chou, Kaifeng Zhang, Yixuan Wang et al. | [Abstract](https://arxiv.org/abs/2611.04492) · [PDF](https://arxiv.org/pdf/2611.04492) | rule-assigned |
 | 2026-10-29 | Surrogate Uncertainty for Black-box Visual Grounding | Hanbo Zhang, Tianrun Hu, Cedar Site Bai, Anxing Xiao et al. | [Abstract](https://arxiv.org/abs/2610.39798) · [PDF](https://arxiv.org/pdf/2610.39798) | rule-assigned |
 | 2026-10-14 | Back on Track: Deployment-time Policy Improvement via World Model Planning | Colton Crosby, Hao Wang, Mac Schwager, Somil Bansal | [Abstract](https://arxiv.org/abs/2610.19579) · [PDF](https://arxiv.org/pdf/2610.19579) | rule-assigned |
-| 2026-10-09 | PILOT: Guiding Long-Horizon World-Model Planning for Robot Manipulation with Visual Subgoals and Policy Priors | Yang Liu, Hanchen Cui, Karthik Desingh | [Abstract](https://arxiv.org/abs/2610.14335) · [PDF](https://arxiv.org/pdf/2610.14335) | rule-assigned |
+| 2026-10-09 | PILOT: Guiding Long-Horizon World-Model Planning for Robot Manipulation with Imagined Subgoals and Policy Priors | Yang Liu, Hanchen Cui, Karthik Desingh | [Abstract](https://arxiv.org/abs/2610.14335) · [PDF](https://arxiv.org/pdf/2610.14335) | rule-assigned |
 | 2026-09-28 | ATLAS: Aligned Transport of Latent Structure for Reliable World Model Planning | Ke Fang, Yupu Yao, Lu Cheng | [Abstract](https://arxiv.org/abs/2609.36333) · [PDF](https://arxiv.org/pdf/2609.36333) | rule-assigned |
 | 2026-09-21 | Beyond Visual Quality: A Study of Test-Time Planning with World Action Models | Jianhao Yuan, Yu Yuan, Benjamin Ramtoula, Lukas Vierling et al. | [Abstract](https://arxiv.org/abs/2609.24745) · [PDF](https://arxiv.org/pdf/2609.24745) | rule-assigned |
 | 2026-09-11 | Driving Context-guided Model Predictive Planning and Control for Autonomous Car Racing at the Limit and Beyond | Ayoub Raji, Federico Sacco, Nicola Musiu, Marko Bertogna | [Abstract](https://arxiv.org/abs/2609.12660) · [PDF](https://arxiv.org/pdf/2609.12660) | rule-assigned |

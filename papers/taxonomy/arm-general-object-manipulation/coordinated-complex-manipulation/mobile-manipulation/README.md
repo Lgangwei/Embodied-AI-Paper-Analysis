@@ -1,12 +1,12 @@
 # Mobile Manipulation · 移动操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Coordinated%20%26%20Complex%20Manipulation&specialty=Mobile%20Manipulation#research-workbench)
 
-> 55 conference papers · 189 recent arXiv papers
+> 55 conference papers · 193 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -30,11 +30,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | MoMaGen: Generating Demonstrations under Soft and Hard Constraints for Multi-Step Bimanual Mobile Manipulation | ICLR · Bimanual | [Paper](https://arxiv.org/abs/2510.18316) · [Index](https://dblp.org/rec/conf/iclr/LiXBYJHWGGZLWMF26) | rule-assigned |
 | 2026 | BINDER: Instantly Adaptive Mobile Manipulation with Open-Vocabulary Commands | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2511.22364) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697005) | rule-assigned |
 | 2026 | EmbodiedCoder: Parameterized Embodied Mobile Manipulation via Modern Coding Model | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2510.06207) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696691) | rule-assigned |
-| 2026 | Fully Distributed Real-Time MPC for Cooperative Mobile Manipulation via Box-iLQR and ADMM with an Object-Centric Planar Projection | ICRA · Mobile Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11695997) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695997) | rule-assigned |
+| 2026 | Fully Distributed Real-Time MPC for Cooperative Mobile Manipulation via Box-iLQR and ADMM with an Object-Centric Planar Projection | ICRA · Mobile Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695997) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695997) | rule-assigned |
 | 2026 | Rapid Adaptation of Particle Dynamics for Generalized Deformable Object Mobile Manipulation | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2603.18246) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695951) | rule-assigned |
 | 2026 | Seeing the Bigger Picture: 3D Latent Mapping for Mobile Manipulation Policy Learning | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2510.03885) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697430) | rule-assigned |
-| 2026 | SHOPPER: Practical Insights on Grasp Strategies for Mobile Manipulation in the Wild | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11697060) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697060) | rule-assigned |
-| 2026 | SM2ITH: Safe Mobile Manipulation with Interactive Human Prediction via Task-Hierarchical Bilevel Model Predictive Control | ICRA · Mobile Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11696584) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696584) | rule-assigned |
+| 2026 | SHOPPER: Practical Insights on Grasp Strategies for Mobile Manipulation in the Wild | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2504.12512) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697060) | rule-assigned |
+| 2026 | SM2ITH: Safe Mobile Manipulation with Interactive Human Prediction via Task-Hierarchical Bilevel Model Predictive Control | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2511.17798) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696584) | rule-assigned |
 | 2025 | Active Semantic Mapping with Mobile Manipulator in Horticultural Environments | ICRA · Semantic Mapping | [Paper](https://arxiv.org/pdf/2412.10515) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127547) | rule-assigned |
 | 2025 | BUMBLE: Unifying Reasoning and Acting with Vision-Language Models for Building-wide Mobile Manipulation | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2410.06237) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128444) | rule-assigned |
 | 2025 | Closed-Loop Open-Vocabulary Mobile Manipulation with GPT-4V | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2404.10220) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127975) | rule-assigned |
@@ -80,10 +80,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Symbolic Failure Detection for Grasping and Mobile Manipulation Tasks | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982223) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982223) | rule-assigned |
 | 2022 | Ω2: Optimal Hierarchical Planner for Object Search in Large Environments via Mobile Manipulation | IROS · Mobile Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981194) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981194) | rule-assigned |
 
-## Recent arXiv papers (189)
+## Recent arXiv papers (193)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation | Siyuan Zheng, Zhong Cao, Henry X. Liu | [Abstract](https://arxiv.org/abs/2611.25366) · [PDF](https://arxiv.org/pdf/2611.25366) | rule-assigned |
+| 2026-11-17 | Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi, Matin Jamshidi, Kian Khatibi, Shahriar Karimi Makhsous et al. | [Abstract](https://arxiv.org/abs/2611.22852) · [PDF](https://arxiv.org/pdf/2611.22852) | rule-assigned |
+| 2026-11-17 | Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation | Lechen Zhang, Chenyuan Chen, Muxin Zhou, Zewen He et al. | [Abstract](https://arxiv.org/abs/2611.22713) · [PDF](https://arxiv.org/pdf/2611.22713) | rule-assigned |
+| 2026-11-16 | Cooperative Mobile Manipulation using Learned Dynamical Systems | Saray Bakker, Wendelin Böhmer, Javier Alonso-Mora | [Abstract](https://arxiv.org/abs/2611.21198) · [PDF](https://arxiv.org/pdf/2611.21198) | rule-assigned |
 | 2026-11-12 | AgriSense: Vision-Language Decision Support and Robotic Intervention in a Virtual Greenhouse Copy title | Lyes Saad Saoud, Oualid Doukhi, Reza Ghorbani, Moussa Ayyash | [Abstract](https://arxiv.org/abs/2611.16752) · [PDF](https://arxiv.org/pdf/2611.16752) | rule-assigned |
 | 2026-11-09 | Benchmarking Real-World Robotic Manipulation through Stochastic Challenges | Elias Gläßer, Gülhan Şikaroğlu, Pavlo Kupyn, Marc Pollefeys et al. | [Abstract](https://arxiv.org/abs/2611.12804) · [PDF](https://arxiv.org/pdf/2611.12804) | rule-assigned |
 | 2026-11-05 | MOMASPLAT: Dynamic Novel-View Demonstration Augmentation for Mobile Manipulation | Sateesh Kumar, Arnav Balaji, Arpit Bahety, Skand Peri et al. | [Abstract](https://arxiv.org/abs/2611.08372) · [PDF](https://arxiv.org/pdf/2611.08372) | rule-assigned |

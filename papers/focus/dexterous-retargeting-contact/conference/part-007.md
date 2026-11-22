@@ -1,13 +1,14 @@
 # 会议来源 · 7
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 来源目录](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [DenseTact: Optical Tactile Sensor for Dense Shape Reconstruction](https://arxiv.org/abs/2201.01367) | 2022 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 | [Design of a Biomimetic Tactile Sensor for Material Classification](https://arxiv.org/abs/2203.15941) | 2022 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [Development and Analysis of a Biped Robot with Prismatic Compliance](https://doi.org/10.1109/icra46639.2022.9811962) | 2022 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、足式与全身多接触 |
 | [Development and Control of Robot Hand with Finger Camera for Garment Handling Tasks](https://doi.org/10.1109/IROS47612.2022.9982134) | 2022 · IROS | 明确元数据候选 | 接触、力与阻抗控制、灵巧操作与手内任务 |
@@ -82,34 +83,42 @@
 | [Zero-Shot Retargeting of Learned Quadruped Locomotion Policies Using Hybrid Kinodynamic Model Predictive Control](https://arxiv.org/pdf/2209.14123) | 2022 · IROS | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触 |
 | [3D Printable Soft Liquid Metal Sensors for Delicate Manipulation Tasks](https://arxiv.org/pdf/2509.17389) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配 |
 | [A Dual-Channel Framework for Blind Perceptual Quality Assessment in Bilateral Teleoperation](https://doi.org/10.1109/icra57385.2026.11697224) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [A Novel Paddling Propulsion Gait for a Wheel-Legged Robot on Sand Terrain](https://doi.org/10.1109/icra57385.2026.11696483) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、足式与全身多接触 |
+| [A Novel Paddling Propulsion Gait for a Wheel-Legged Robot on Sand Terrain](https://doi.org/10.1109/ICRA57385.2026.11696483) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、足式与全身多接触 |
 | [A Pin-Array Structured Climbing Robot for Stable Locomotion on Steep Rocky Terrain](https://arxiv.org/pdf/2603.16543) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
-| [A Whole-Body Control Framework for Human-like Walking with Knee Stretch on Flat-Foot Humanoids](https://doi.org/10.1109/icra57385.2026.11697145) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、足式与全身多接触 |
+| [A Whole-Body Control Framework for Human-like Walking with Knee Stretch on Flat-Foot Humanoids](https://doi.org/10.1109/ICRA57385.2026.11697145) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、足式与全身多接触 |
 | [Action-Informed Estimation and Planning: Clearing Clutter on Staircases via Quadrupedal Pedipulation](https://arxiv.org/pdf/2509.20516) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触 |
 | [Actron3D: Learning Actionable Neural Functions from Videos for Transferable Robotic Manipulation](https://arxiv.org/pdf/2510.12971) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Adaptive Curvature-Aware Routing for Stiff Cable Control via dual manipulation](https://doi.org/10.1109/icra57385.2026.11696283) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
+| [Adaptive Curvature-Aware Routing for Stiff Cable Control via dual manipulation](https://doi.org/10.1109/ICRA57385.2026.11696283) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
 | [BiGraspFormer: End-to-End Bimanual Grasp Transformer](https://arxiv.org/pdf/2509.19142) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
-| [Bio-Inspired Liquid Crystal Elastomer Suction Actuator for Intelligent Robotic Grasping](https://doi.org/10.1109/icra57385.2026.11697361) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Bio-Inspired Liquid Crystal Elastomer Suction Actuator for Intelligent Robotic Grasping](https://doi.org/10.1109/ICRA57385.2026.11697361) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
 | [Bipedal-Walking-Dynamics Model on Granular Terrains](https://arxiv.org/pdf/2604.11981) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、足式与全身多接触 |
 | [Bridging the Sim-to-Real Gap with multipanda_ros2: A Real-Time ROS 2 Framework for Multimanual Systems](https://arxiv.org/pdf/2602.02269) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成 |
 | [CLAR: Learning 3D Representations for Robotic Manipulation by Fusing Masked Reconstruction with Multi-Level Contrastive Alignment](https://arxiv.org/pdf/2507.08262) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
-| [COLA: Learning Human-Humanoid Coordination for Collaborative Object Carrying](https://doi.org/10.1109/icra57385.2026.11696713) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触 |
+| [COLA: Learning Human-Humanoid Coordination for Collaborative Object Carrying](https://arxiv.org/abs/2510.14293) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触 |
 | [Control of Humanoid Robots with Parallel Mechanisms using Differential Actuation Models](https://arxiv.org/pdf/2503.22459) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触 |
 | [Cross-Embodiment Offline Reinforcement Learning for Heterogeneous Robot Datasets](https://arxiv.org/abs/2602.18025) | 2026 · ICLR | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成 |
 | [DAM-VLA: A Dynamic Action Model-Based Vision-Language-Action Framework for Robot Manipulation](https://arxiv.org/pdf/2603.00926) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [DeepSkate: reinforcement learning of a robust controller for energy efficient quadruped skating](https://doi.org/10.1109/icra57385.2026.11696944) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
+| [DeepSkate: reinforcement learning of a robust controller for energy efficient quadruped skating](https://doi.org/10.1109/ICRA57385.2026.11696944) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
 | [Deform360: A Massive Multi-view Visuotactile Dataset for Deformable World Models](https://arxiv.org/abs/2607.05390) | 2026 · ECCV | 宽范围待审候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配、接触规划、优化与 MPC |
 | [Disturbance-Aware Adaptive Compensation in Hybrid Force-Position Locomotion Policy for Legged Robots](https://arxiv.org/pdf/2506.00472) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
 | [Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control](https://arxiv.org/abs/2512.23650) | 2026 · CVPR | 宽范围待审候选 | 重定向与示教迁移 |
-| [DRL-SFM: Learning Social Navigation from Costmaps and Social Forces for Mobile Robots and Intelligent Wheelchairs](https://doi.org/10.1109/icra57385.2026.11697464) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
+| [DRL-SFM: Learning Social Navigation from Costmaps and Social Forces for Mobile Robots and Intelligent Wheelchairs](https://doi.org/10.1109/ICRA57385.2026.11697464) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
 | [EasyMimic: A Low-Cost Framework for Robot Imitation Learning from Human Videos](https://arxiv.org/pdf/2602.11464) | 2026 · ICRA | 宽范围待审候选 | 重定向与示教迁移 |
 | [Efficient and Versatile Quadrupedal Skating: Optimal Co-design via Reinforcement Learning and Bayesian Optimization](https://arxiv.org/pdf/2603.18408) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制 |
 | [EgoMI: Learning Active Vision and Whole-Body Manipulation from Egocentric Human Demonstrations](https://arxiv.org/pdf/2511.00153) | 2026 · ICRA | 宽范围待审候选 | 重定向与示教迁移 |
 | [Embracing Bulky Objects with Humanoid Robots: Whole-Body Manipulation with Reinforcement Learning](https://arxiv.org/pdf/2509.13534) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、足式与全身多接触 |
 | [Empirical Prediction of Pedestrian Comfort in Mobile Robot–Pedestrian Encounters](https://arxiv.org/pdf/2604.13677) | 2026 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC |
-| [FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation](https://arxiv.org/abs/2608.26645) | 2026 · CVPR | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
 
 ## 逐条纳入证据
+
+### DenseTact: Optical Tactile Sensor for Dense Shape Reconstruction
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务。
+- 来源记录：[ICRA / conference](https://dblp.org/rec/journals/corr/abs-2201-01367)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: tactile, tactile sensor；abstract: in hand manipulation, contact, tactile, tactile sensor, tactile sensors。
 
 ### Design of a Biomimetic Tactile Sensor for Material Classification
 
@@ -1001,12 +1010,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：abstract: compliant, planners。
-
-### FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[CVPR / conference](https://dblp.org/rec/journals/corr/abs-2608-26645) · [arXiv / arxiv](https://arxiv.org/abs/2608.26645)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact。

@@ -1,13 +1,15 @@
 # 物理人机交互与触觉交互 · 4
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 分组入口](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [Multi-Class Human/Object Detection on Robot Manipulators using Proprioceptive Sensing](https://arxiv.org/abs/2508.02425) | 2025 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、物理人机交互与触觉交互 |
+| [Multi-Robot Assembly of Deformable Linear Objects Using Multi-Modal Perception](https://arxiv.org/abs/2506.22034) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、接触规划、优化与 MPC、物理人机交互与触觉交互 |
 | [MultiClear: Multimodal Soft Exoskeleton Glove for Transparent Object Grasping Assistance](https://arxiv.org/abs/2504.03379) | 2025 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互 |
 | [Multimodal Human-Intent Modeling for Contextual Robot-to-Human Handovers of Arbitrary Objects](https://arxiv.org/abs/2508.02982) | 2025 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、物理人机交互与触觉交互 |
 | [Musculoskeletal simulation of limb movement biomechanics in Drosophila melanogaster](https://arxiv.org/abs/2509.06426) | 2025 · arXiv | 宽范围待审候选 | 数据集、仿真与数据生成、足式与全身多接触、物理人机交互与触觉交互 |
@@ -61,7 +63,6 @@
 | [Wearable Haptics for a Marionette-inspired Teleoperation of Highly Redundant Robotic Systems](https://arxiv.org/pdf/2503.15998) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、足式与全身多接触、物理人机交互与触觉交互 |
 | [Wheelchair Maneuvering with a Single-Spherical-Wheeled Balancing Mobile Manipulator](https://arxiv.org/abs/2404.13206) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触、物理人机交互与触觉交互 |
 | [A Force-Sensitive Exoskeleton for Teleoperation: An Application in Elderly Care Robotics](https://doi.org/10.1109/ICRA48891.2023.10161175) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、物理人机交互与触觉交互 |
-| [A Study of Human-Robot Handover through Human-Human Object Transfer](https://arxiv.org/abs/2311.13021) | 2023 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互 |
 | [All Aware Robot Navigation in Human Environments Using Deep Reinforcement Learning](https://doi.org/10.1109/IROS55552.2023.10341477) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC、物理人机交互与触觉交互 |
 | [CoGrasp: 6-DoF Grasp Generation for Human-Robot Collaboration](https://arxiv.org/pdf/2210.03173) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、物理人机交互与触觉交互 |
 | [HARMONIOUS -- Human-like reactive motion control and multimodal perception for humanoid robots](https://arxiv.org/abs/2312.02711) | 2023 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、足式与全身多接触、物理人机交互与触觉交互 |
@@ -78,6 +79,24 @@
 | [Towards 6DoF Bilateral Teleoperation of an Omnidirectional Aerial Vehicle for Aerial Physical Interaction](https://arxiv.org/abs/2203.03177) | 2022 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互 |
 
 ## 逐条纳入证据
+
+### Multi-Class Human/Object Detection on Robot Manipulators using Proprioceptive Sensing
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、物理人机交互与触觉交互。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2508.02425)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: manipulators；abstract: contact, dataset, datasets, manipulator, physical human robot, human robot collaboration。
+
+### Multi-Robot Assembly of Deformable Linear Objects Using Multi-Modal Perception
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、接触规划、优化与 MPC、物理人机交互与触觉交互。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS60139.2025.11246285) · [arXiv / arxiv](https://arxiv.org/abs/2506.22034)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: assembly；abstract: contact, tactile, assembly, planning, handover。
 
 ### MultiClear: Multimodal Soft Exoskeleton Glove for Transparent Object Grasping Assistance
 
@@ -555,15 +574,6 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: force, exoskeleton；abstract: contact, wrench, force feedback, force torque, contact force, contact wrench, simulation, force, torque, exoskeleton。
-
-### A Study of Human-Robot Handover through Human-Human Object Transfer
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2311.13021)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: human robot handover, handover；abstract: tactile, handover。
 
 ### All Aware Robot Navigation in Human Environments Using Deep Reinforcement Learning
 

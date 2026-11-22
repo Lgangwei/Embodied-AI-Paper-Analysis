@@ -1,12 +1,12 @@
 # Fall Prevention & Recovery · 跌倒预防与恢复
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Coordination%20%26%20Balance&specialty=Fall%20Prevention%20%26%20Recovery#research-workbench)
 
-> 8 conference papers · 34 recent arXiv papers
+> 8 conference papers · 35 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -24,8 +24,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
-| 2026 | Iterative Learning-based Centre-of-Mass Impedance Control for Articulated-Soft Humanoid Robots | ICRA · Humanoid | [Paper](https://doi.org/10.1109/icra57385.2026.11697108) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697108) | rule-assigned |
-| 2026 | Mixture-of-Experts Policy for Smooth and Stable Multi-Posture Fall Recovery in Bipedal Robot | ICRA · Biped | [Paper](https://doi.org/10.1109/icra57385.2026.11696734) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696734) | rule-assigned |
+| 2026 | Iterative Learning-based Centre-of-Mass Impedance Control for Articulated-Soft Humanoid Robots | ICRA · Humanoid | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697108) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697108) | rule-assigned |
+| 2026 | Mixture-of-Experts Policy for Smooth and Stable Multi-Posture Fall Recovery in Bipedal Robot | ICRA · Biped | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696734) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696734) | rule-assigned |
 | 2026 | MUJICA: Multi-skill Unified Joint Integration of Control Architecture for Wheeled-Legged Robots | ICRA · Legged | [Paper](https://arxiv.org/pdf/2605.13058) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696604) | rule-assigned |
 | 2026 | Unified Humanoid Fall-Safety Policy from A Few Demonstrations | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2511.07407) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696999) | rule-assigned |
 | 2025 | FRASA: An End-to-End Reinforcement Learning Agent for Fall Recovery and Stand Up of Humanoid Robots | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2410.08655) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128664) | rule-assigned |
@@ -33,10 +33,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Efficient, Dynamic Locomotion through Step Placement with Straight Legs and Rolling Contacts | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2310.13134) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611056) | rule-assigned |
 | 2024 | HumanMimic: Learning Natural Locomotion and Transitions for Humanoid Robot via Wasserstein Adversarial Imitation | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2309.14225) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610449) | rule-assigned |
 
-## Recent arXiv papers (34)
+## Recent arXiv papers (35)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors | Lequn Fu, Yufeng Hu, Yijun Zhong, Jie Zhang et al. | [Abstract](https://arxiv.org/abs/2611.23916) · [PDF](https://arxiv.org/pdf/2611.23916) | rule-assigned |
 | 2026-10-30 | ROOF: Learning Humanoid Fall Recovery under Overhead Constraints | Yidan Lu, Jiayuan Yu, Zongrui Cai, Jingwen Sun et al. | [Abstract](https://arxiv.org/abs/2610.42097) · [PDF](https://arxiv.org/pdf/2610.42097) | rule-assigned |
 | 2026-10-21 | Test-Time Motion Steering for Perceptive Humanoid Fall Recovery | Osher Azulay, Cheng-Lin Hsieh, Stella X. Yu | [Abstract](https://arxiv.org/abs/2610.30061) · [PDF](https://arxiv.org/pdf/2610.30061) | rule-assigned |
 | 2026-10-08 | FallGown: A Soft Pneumatic Wearable Device for Fall Prevention | Megan C. Coram, Haoran Lei, Steven H. Collins, Steve B. Cousins et al. | [Abstract](https://arxiv.org/abs/2610.12706) · [PDF](https://arxiv.org/pdf/2610.12706) | rule-assigned |

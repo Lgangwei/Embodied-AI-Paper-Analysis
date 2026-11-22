@@ -887,6 +887,10 @@ def render_root_readme(catalog: dict, arxiv: dict, language: str) -> str:
     leaf_count = taxonomy["specialty_count"] + taxonomy["fallback_specialty_count"]
     arxiv_start = arxiv["window"]["start"]
     arxiv_end = arxiv["window"]["end"]
+    latest_highlights = max(
+        ROOT.glob("docs/catalog-refresh-????-??-??-highlights.md"),
+        default=ROOT / "docs/coverage-report.md",
+    ).relative_to(ROOT).as_posix()
     conference_badge = f"{conference_count:,}".replace(",", "%2C")
     arxiv_badge = f"{arxiv_count:,}".replace(",", "%2C")
     taxonomy_badge = f"9%E2%86%92{taxonomy['subcategory_count']}%E2%86%92{leaf_count}"
@@ -913,7 +917,7 @@ def render_root_readme(catalog: dict, arxiv: dict, language: str) -> str:
             "| 浏览近五年顶会层 | [顶会论文总览](papers/README.md) |",
             "| 接触方法、灵巧操作与重定向文献 | [专题完整目录](papers/focus/dexterous-retargeting-contact/README.md) · [会议来源](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv 来源](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [在线筛选](https://dld0621.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |",
             "| 跨分类重定向检索、分类依据与待审 | [关联主题](papers/topics/README.md) · [分类说明](docs/taxonomy-guide.md) · [待审清单](papers/classification-review/README.md) |",
-            "| 查看实际更新时间与完整性边界 | [更新日期与覆盖报告](docs/coverage-report.md) |",
+            f"| 查看更新内容、实际日期与完整性边界 | [最近更新重点]({latest_highlights}) · [更新日期与覆盖报告](docs/coverage-report.md) |",
             "| 使用机器可读数据 | [`papers.json`](data/papers.json) · [`arxiv_recent.json`](data/arxiv_recent.json) |",
             "",
             "## 项目解决什么问题",
@@ -1023,7 +1027,7 @@ def render_root_readme(catalog: dict, arxiv: dict, language: str) -> str:
             "| Browse the five-year conference layer | [Conference paper overview](papers/README.md) |",
             "| Contact methods, dexterous manipulation, and retargeting | [Complete focused catalog](papers/focus/dexterous-retargeting-contact/README.md) · [Conference sources](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv sources](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [Interactive view](https://dld0621.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |",
             "| Cross-topic retargeting, evidence and review | [Topic views](papers/topics/README.md) · [Classification guide](docs/taxonomy-guide.md) · [Review queue](papers/classification-review/README.md) |",
-            "| Check actual freshness and coverage boundaries | [Freshness and coverage report](docs/coverage-report.md) |",
+            f"| Check changes, actual freshness, and coverage boundaries | [Latest update highlights]({latest_highlights}) · [Freshness and coverage report](docs/coverage-report.md) |",
             "| Use machine-readable data | [`papers.json`](data/papers.json) · [`arxiv_recent.json`](data/arxiv_recent.json) |",
             "",
             "## What this project provides",

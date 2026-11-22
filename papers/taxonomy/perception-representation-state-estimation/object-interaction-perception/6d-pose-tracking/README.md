@@ -1,12 +1,12 @@
 # 6D Pose & Tracking · 六维姿态与跟踪
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Object%20%26%20Interaction%20Perception&specialty=6D%20Pose%20%26%20Tracking#research-workbench)
 
-> 38 conference papers · 200 recent arXiv papers
+> 38 conference papers · 203 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,8 +26,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2026 | Benchmarking the Effects of Object Pose Estimation and Reconstruction on Robotic Grasping Success | ICRA · Benchmark | [Paper](https://arxiv.org/pdf/2602.17101) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695812) | rule-assigned |
 | 2026 | Event-based Motion & Appearance Fusion for 6D Object Pose Tracking | ICRA · Object Pose | [Paper](https://arxiv.org/pdf/2603.08264) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695872) | rule-assigned |
-| 2026 | M-VTOP: Modular Visuo-Tactile Object Pose Estimation for High-Precision Robotic Manipulation | ICRA · Tactile | [Paper](https://doi.org/10.1109/icra57385.2026.11697428) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697428) | rule-assigned |
-| 2026 | Sym-Servo: Disambiguate Symmetric Object Pose by End-to-End Optimal Visual Servo | ICRA · Object Pose | [Paper](https://doi.org/10.1109/icra57385.2026.11696707) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696707) | rule-assigned |
+| 2026 | M-VTOP: Modular Visuo-Tactile Object Pose Estimation for High-Precision Robotic Manipulation | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697428) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697428) | rule-assigned |
+| 2026 | Sym-Servo: Disambiguate Symmetric Object Pose by End-to-End Optimal Visual Servo | ICRA · Object Pose | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696707) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696707) | rule-assigned |
 | 2026 | You Only Pose Once: A Minimalist’s Detection Transformer for Monocular RGB Category-level 9D Multi-Object Pose Estimation | ICRA · Object Pose | [Paper](https://arxiv.org/pdf/2508.14965) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695892) | rule-assigned |
 | 2025 | 6D Object Pose Tracking in Internet Videos for Robotic Manipulation | ICLR · Manipulation | [Paper](https://arxiv.org/abs/2503.10307) · [Index](https://dblp.org/rec/conf/iclr/PonimatkinCSFLP25) | rule-assigned |
 | 2025 | A Unified End-to-End Network for Category-Level and Instance-Level Object Pose Estimation from RGB Images | ICRA · Object Pose | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128247) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128247) | rule-assigned |
@@ -43,7 +43,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | RGBManip: Monocular Image-based Robotic Manipulation through Active Object Pose Estimation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2310.03478) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610690) | rule-assigned |
 | 2024 | Sim-to-real Object Pose Estimation for Random Bin Picking | ICRA · Sim To Real | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611240) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611240) | rule-assigned |
 | 2024 | ZS6D: Zero-shot 6D Object Pose Estimation using Vision Transformers | ICRA · Object Pose | [Paper](https://arxiv.org/pdf/2309.11986) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611464) | rule-assigned |
-| 2024 | NeuSurfEmb: A Complete Pipeline for Dense Correspondence-based 6D Object Pose Estimation without CAD Models | IROS · Object Pose | [Paper](https://arxiv.org/pdf/2407.12207) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801399) | rule-assigned |
+| 2024 | NeuSurfEmb: A Complete Pipeline for Dense Correspondence-based 6D Object Pose Estimation without CAD Models | IROS · Object Pose | [Paper](https://arxiv.org/abs/2407.12207) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801399) | rule-assigned |
 | 2024 | Object Pose Estimation by Camera Arm Control Based on the Next Viewpoint Estimation | IROS · Object Pose | [Paper](https://arxiv.org/pdf/2504.17424) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801633) | rule-assigned |
 | 2024 | ToolEENet: Tool Affordance 6D Pose Estimation | IROS · Affordance | [Paper](https://arxiv.org/pdf/2404.04193) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801680) | rule-assigned |
 | 2024 | Keypoint Action Tokens Enable In-Context Imitation Learning in Robotics | RSS · Imitation Learning | [Paper](https://arxiv.org/abs/2403.19578) · [Index](https://dblp.org/rec/conf/rss/PaloJ24) | rule-assigned |
@@ -63,15 +63,20 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Simultaneous Contact Location and Object Pose Estimation Using Proprioception and Tactile Feedback | IROS · Tactile | [Paper](https://arxiv.org/pdf/2206.01245) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981762) | rule-assigned |
 | 2022 | SLAM-Supported Self-Training for 6D Object Pose Estimation | IROS · Object Pose | [Paper](https://arxiv.org/pdf/2203.04424) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981145) | rule-assigned |
 
-## Recent arXiv papers (200)
+## Recent arXiv papers (203)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | Mesh-Free Keypoint Learning for Category-Level 6D Object Pose Estimation | Junghoon Seo, Hakjin Lee, Jaehoon Sim | [Abstract](https://arxiv.org/abs/2611.25513) · [PDF](https://arxiv.org/pdf/2611.25513) | rule-assigned |
+| 2026-11-18 | Object Pose: The Link between Weak Perspective, Paraperspective, and Full Perspective | Radu Horaud, Fadi Dornaika, Bart Lamiroy, Stephane Christy | [Abstract](https://arxiv.org/abs/2611.24095) · [PDF](https://arxiv.org/pdf/2611.24095) | rule-assigned |
+| 2026-11-18 | LightSEAD: Lightweight SE(3)-Aware Keypoint Detector through Selective Knowledge Distillation | Mayowa Adebambo, Alexander D. Rast, Andrew Bradley | [Abstract](https://arxiv.org/abs/2611.23661) · [PDF](https://arxiv.org/pdf/2611.23661) | rule-assigned |
+| 2026-11-14 | HospitalBench: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains | Gaytri Jena, Kapil Wanaskar, Aman Chadha, Vasu Sharma et al. | [Abstract](https://arxiv.org/abs/2611.19274) · [PDF](https://arxiv.org/pdf/2611.19274) | rule-assigned |
 | 2026-11-12 | VOKE: Visual Object Kinematics Estimator for Dexterous In-Hand Manipulation | Shengjia Zhu, Wenqiang Xu, Lin Shao | [Abstract](https://arxiv.org/abs/2611.16423) · [PDF](https://arxiv.org/pdf/2611.16423) | reviewed |
 | 2026-10-27 | Polarity--Time Interaction and Multi-Level Reliability for Event-Based Spacecraft Pose Estimation | Yonglong Zhang, Zongwu Xie, Yang Liu | [Abstract](https://arxiv.org/abs/2610.36625) · [PDF](https://arxiv.org/pdf/2610.36625) | rule-assigned |
 | 2026-10-27 | Dexterous In-Hand Object Pose Reaching with Learned Safety Filters | Ian Chuang, Hiya Shah, Vamsi Chilamkur, Iman Soltani et al. | [Abstract](https://arxiv.org/abs/2610.37652) · [PDF](https://arxiv.org/pdf/2610.37652) | rule-assigned |
 | 2026-10-20 | RoPT: Robust 6DoF Object Pose Tracking in Video | Yongqing Liang, Yuzhong Chen, Sihang Li, Junsuk Kim et al. | [Abstract](https://arxiv.org/abs/2610.28962) · [PDF](https://arxiv.org/pdf/2610.28962) | rule-assigned |
 | 2026-10-15 | Uni-PNP: Unified Prehensile and Non-prehensile Policy Learning for Generalizable Object Pose Reaching | Wenxuan Zhu, Yuze Wang, Jiangran Lyu, Jiayi Chen et al. | [Abstract](https://arxiv.org/abs/2610.21735) · [PDF](https://arxiv.org/pdf/2610.21735) | rule-assigned |
+| 2026-10-15 | CtRoFlow: Monocular Camera-to-Robot Pose Estimation via Conditioned 3D Flow Matching | Liangjing Shao, Wanhao Liu, Zhiwei Fang, Rulin Zhou et al. | [Abstract](https://arxiv.org/abs/2610.21086) · [PDF](https://arxiv.org/pdf/2610.21086) | rule-assigned |
 | 2026-10-15 | CLAD: Keypoint Matching Using Global Line Correspondences | Masaki Satoh | [Abstract](https://arxiv.org/abs/2610.21409) · [PDF](https://arxiv.org/pdf/2610.21409) | rule-assigned |
 | 2026-10-12 | IMPULSE: Push First, Then Predict in V-JEPA 2 Feature Space | Tingan Jin, Chung-Hsien Chou | [Abstract](https://arxiv.org/abs/2610.23968) · [PDF](https://arxiv.org/pdf/2610.23968) | rule-assigned |
 | 2026-10-11 | Hand2Robot: Object-Centric 4D Hand Reconstruction from Human Demonstrations for Robotics | Zetao Du, Weiqing Wang, Hanbing Zhang, Yimiao Zhou et al. | [Abstract](https://arxiv.org/abs/2610.15769) · [PDF](https://arxiv.org/pdf/2610.15769) | rule-assigned |
@@ -136,7 +141,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-01-19 | Diffusion-based Inverse Model of a Distributed Tactile Sensor for Object Pose Estimation | Ante Marić, Giammarco Caroleo, Alessandro Albini, Julius Jankowski et al. | [Abstract](https://arxiv.org/abs/2601.13250) · [PDF](https://arxiv.org/pdf/2601.13250) | rule-assigned |
 | 2025-12-31 | Hierarchical Deformation Planning and Neural Tracking for DLOs in Constrained Environments | Yunxi Tang, Tianqi Yang, Jing Huang, Xiangyu Chu et al. | [Abstract](https://arxiv.org/abs/2512.24974) · [PDF](https://arxiv.org/pdf/2512.24974) | rule-assigned |
 | 2025-12-31 | CropTrack: A Tracking with Re-Identification Framework for Precision Agriculture | Md Ahmed Al Muzaddid, Jordan A. James, William J. Beksi | [Abstract](https://arxiv.org/abs/2512.24838) · [PDF](https://arxiv.org/pdf/2512.24838) | rule-assigned |
-| 2025-12-22 | Learning Generalizable Hand-Object Tracking from Synthetic Demonstrations | Yinhuai Wang, Runyi Yu, Hok Wai Tsui, Xiaoyi Lin et al. | [Abstract](https://arxiv.org/abs/2512.19583) · [PDF](https://arxiv.org/pdf/2512.19583) | rule-assigned |
+| 2025-12-22 | Learning Generalizable Hand-Object Tracking from Synthetic Demonstrations | Runyi Yu, Xiaoyi Lin, Hok Wai Tsui, Yinhuai Wang et al. | [Abstract](https://arxiv.org/abs/2512.19583) · [PDF](https://arxiv.org/pdf/2512.19583) | rule-assigned |
 | 2025-12-16 | Decoupled Quadratic Kalman Filter for Elliptical Extended Object Tracking with Log-normal Axis Modeling | Simon Steuernagel, Marcus Baum | [Abstract](https://arxiv.org/abs/2512.14426) · [PDF](https://arxiv.org/pdf/2512.14426) | rule-assigned |
 | 2025-12-09 | SDT-6D: Fully Sparse Depth-Transformer for Staged End-to-End 6D Pose Estimation in Industrial Multi-View Bin Picking | Nico Leuze, Maximilian Hoh, Samed Doğan, Nicolas R. -Peña et al. | [Abstract](https://arxiv.org/abs/2512.08430) · [PDF](https://arxiv.org/pdf/2512.08430) | rule-assigned |
 | 2025-12-01 | Is Image-based Object Pose Estimation Ready to Support Grasping? | Eric C. Joyce, Qianwen Zhao, Nathaniel Burgdorfer, Long Wang et al. | [Abstract](https://arxiv.org/abs/2512.01856) · [PDF](https://arxiv.org/pdf/2512.01856) | rule-assigned |
@@ -265,8 +270,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-11-30 | FoundPose: Unseen Object Pose Estimation with Foundation Features | Evin Pınar Örnek, Yann Labbé, Bugra Tekin, Lingni Ma et al. | [Abstract](https://arxiv.org/abs/2311.18809) · [PDF](https://arxiv.org/pdf/2311.18809) | rule-assigned |
 | 2023-11-27 | Uncertainty Quantification of Set-Membership Estimation in Control and Perception: Revisiting the Minimum Enclosing Ellipsoid | Yukai Tang, Jean-Bernard Lasserre, Heng Yang | [Abstract](https://arxiv.org/abs/2311.15962) · [PDF](https://arxiv.org/pdf/2311.15962) | rule-assigned |
 | 2023-11-27 | MOT-DETR: 3D Single Shot Detection and Tracking with Transformers to build 3D representations for Agro-Food Robots | David Rapado-Rincon, Henk Nap, Katarina Smolenova, Eldert J. van Henten et al. | [Abstract](https://arxiv.org/abs/2311.15674) · [PDF](https://arxiv.org/pdf/2311.15674) | rule-assigned |
-| 2023-11-20 | CurriculumLoc: Enhancing Cross-Domain Geolocalization through Multi-Stage Refinement | Boni Hu, Lin Chen, Runjian Chen, Shuhui Bu et al. | [Abstract](https://arxiv.org/abs/2311.11604) · [PDF](https://arxiv.org/pdf/2311.11604) | rule-assigned |
-| 2023-11-17 | Collaborative Grid Mapping for Moving Object Tracking Evaluation | Rémy Huet, Antoine Lima, Philippe Xu, Véronique Cherfaoui et al. | [Abstract](https://arxiv.org/abs/2311.10415) · [PDF](https://arxiv.org/pdf/2311.10415) | rule-assigned |
 
 ---
 

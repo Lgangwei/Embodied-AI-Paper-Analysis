@@ -1154,5 +1154,145 @@
       "Whole-body Retargeting",
       "Dexterous Manipulation"
     ]
+  },
+  "tacpilot does touch need to be everywhere": {
+    "title": "TacPilot: Does Touch Need to Be Everywhere?",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "Imitation Learning",
+      "Behavior Cloning & Sequence Modeling"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 冻结ACT，以触觉残差修正末端与夹爪；感知刷新和动作干预由独立门控决定。 Evidence boundary: 非多指重定向。§3.2闭环接触时同步全区域刷新；局部缓存复用节省来自离线消融，不能算在线或实机提速。 https://arxiv.org/abs/2611.23804 The correction module is learned offline by behavior cloning; no DAgger-style interactive data aggregation is claimed.",
+    "related_topics": []
+  },
+  "tipdex vtla learning when to refine actions with touch for dexterous manipulation": {
+    "title": "TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "VLA & Generalist Robot Policies",
+      "Multimodal Action Grounding"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 用视觉动作一致性与时间对齐的触觉预测误差调节执行中修正，比较不同光照下的灵巧操作。 Evidence boundary: 视觉可靠性是冻结策略对光照变化的一致性代理，不是正确动作或成功概率；不修改已执行命令。 https://arxiv.org/abs/2611.25683",
+    "related_topics": []
+  },
+  "tacinno teaching vision language action models the contact dynamics beyond vision and action": {
+    "title": "TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "VLA & Generalist Robot Policies",
+      "Multimodal Action Grounding"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 将视觉和已执行动作难以解释的未来触觉变化编码为训练目标，减少触觉监督的冗余。 Evidence boundary: Tokenizer与辅助预测头仅训练使用；部署仍有触觉输入分支。FR3夹爪实验不能自动当作多指手重定向证据。 https://arxiv.org/abs/2611.26405",
+    "related_topics": []
+  },
+  "3dtouch a tactile aware vla model with 3d geometric relations for dexterous manipulation": {
+    "title": "3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "VLA & Generalist Robot Policies",
+      "Multimodal Action Grounding"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 在机器人基座系对齐RGB-D点云与五指触觉位置/力向量，以手物和物物几何关系条件化VLA动作专家。 Evidence boundary: 摘要报告UR7e与XHand五项实机任务；不据此声明跨手重定向、力学精确建模或独立复现。 https://arxiv.org/abs/2611.23961",
+    "related_topics": []
+  },
+  "cora vtla contact guided attention and queryable response memory for tactile post training": {
+    "title": "CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "VLA & Generalist Robot Policies",
+      "Multimodal Action Grounding"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 用可查询动作响应记忆与接触区域注意力监督为预训练VLA补充触觉信息。 Evidence boundary: 属于触觉策略后训练；摘要未证明人手到多指机器人重定向，仿真和实机结果需分别比较。 https://arxiv.org/abs/2611.23963",
+    "related_topics": []
+  },
+  "taptactouch shape completion from sparse tactile contacts with geometric priors": {
+    "title": "TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors",
+    "path": [
+      "Perception, Representation & State Estimation",
+      "3D Environment Perception",
+      "3D Reconstruction"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 把灵巧手稀疏接触转为3D约束，以多尺度GPIS和几何先验补全物体表面；不依赖视觉或预训练形状模型。 Evidence boundary: 任务是触觉形状重建；几何误差与接触约束不等于操作成功、接触力真值或重定向控制能力。 https://arxiv.org/abs/2611.24207",
+    "related_topics": []
+  },
+  "improving imitation policies for multi phase tasks through residual learning allocation": {
+    "title": "Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "Reinforcement Learning",
+      "Combining Imitation & Reinforcement"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections, checked 2026-11-22: 用阶段性控制器替换的完成增益分配残差RL预算，区分失败被发现的阶段与值得纠正的阶段。 Evidence boundary: 证据为仿真质点对接与双臂装配。全状态控制器用于示范与训练预算估计；执行残差仍接收task monitor给出的阶段索引。阶段起点恢复仅用于训练，held-out评测从完整reset开始；不能外推为实机多指验证或无阶段监控部署。 https://arxiv.org/abs/2611.25320",
+    "related_topics": []
+  },
+  "a 2 vla adapting vision language action policies to new tools through agentic affordance discovery": {
+    "title": "A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "Generalization & Adaptation",
+      "Few-shot & Test-time Adaptation"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 将工具功能区作为可检验的可供性假设，在重建仿真中修订，再条件化π0.5以适应未见工具。 Evidence boundary: 这里retargeting是跨工具轨迹迁移，不是灵巧手重定向；可作功能约束迁移的相邻比较。 https://arxiv.org/abs/2611.25656",
+    "related_topics": []
+  },
+  "from human videos to bimanual dexterous manipulation data confidence guided rl refinement of video priors": {
+    "title": "From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "Human Demonstrations to Dexterous Skills",
+      "Video-to-robot Demonstrations"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: PriDex按物体轨迹置信度平衡物体与双腕先验，RL生成双手操作示范，再训练视觉扩散策略。 Evidence boundary: 保留任务交互并重生成机器人动作，不直接复制人手关节；首发11/16 21:23:58UTC，即香港11/17，需作为快照边界单列。 https://arxiv.org/abs/2611.21908",
+    "related_topics": []
+  },
+  "windex metric 3d hand motion reconstruction in the wild for dexterous teleoperation and policy learning": {
+    "title": "WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning",
+    "path": [
+      "Perception, Representation & State Estimation",
+      "Human & Hand-object Perception",
+      "Body & Hand Pose"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 双目惯性采集与几何时序优化恢复米制3D手运动，提供离线与因果流式模型及WinDEX-Hand数据。 Evidence boundary: 主要贡献是手运动重建与数据流程；重投影和关节误差不等于手物接触、承重或完整任务正确。11/16首发需单列边界。 https://arxiv.org/abs/2611.21143",
+    "related_topics": []
+  },
+  "reread wrong predictions useful representations correcting frozen robot policies by re reading their own representations": {
+    "title": "ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "Imitation Learning",
+      "Behavior Cloning & Sequence Modeling"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 冻结主策略，从当前及两份历史缓存读出动作修正，适合比较不用额外视觉编码器的残差适配。 Evidence boundary: 摘要证据为RoboTwin和双臂任务，不能直接当作接触/灵巧手重定向方法。11/16首发需单列边界。 https://arxiv.org/abs/2611.20465 The correction module is learned offline by behavior cloning; no DAgger-style interactive data aggregation is claimed.",
+    "related_topics": []
+  },
+  "dexformer 2 0 towards a cross embodiment foundation policy for dexterous grasping": {
+    "title": "DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "Multifinger Grasping & Control",
+      "Cross-hand Generalization"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 统一关节接口、形态编码和时序记忆支持多种臂手组合的强化学习抓取策略。 Evidence boundary: 11/15首发、11/17修订，不能称11/16后的新发表；跨臂手抓取泛化不等于人手示范重定向。 https://arxiv.org/abs/2611.20273",
+    "related_topics": []
+  },
+  "z sight unifying vision language action and latent world modeling": {
+    "title": "$Z$-sight: Unifying Vision-Language-Action and Latent World Modeling",
+    "path": [
+      "World Models, Planning & Embodied Reasoning",
+      "World & Dynamics Modeling",
+      "Latent Dynamics"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 在VLM原生视觉token空间联合生成未来空间token与连续动作，避免像素重建与额外目标编码器。 Evidence boundary: 属于通用VLA/潜空间世界模型，不据此加入接触或灵巧手专题。 https://arxiv.org/abs/2611.24940",
+    "related_topics": []
+  },
+  "causyncvla causal latent world modeling for asynchronous robot control": {
+    "title": "CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control",
+    "path": [
+      "World Models, Planning & Embodied Reasoning",
+      "World & Dynamics Modeling",
+      "Latent Dynamics"
+    ],
+    "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 从延迟视觉和已执行状态动作历史预测当前感知记忆，配合flow warm-start修正未执行动作段。 Evidence boundary: 主要证据为LIBERO-10异步执行；非已核实的触觉或多指重定向方法。 https://arxiv.org/abs/2611.25667",
+    "related_topics": []
   }
 }

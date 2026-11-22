@@ -1,13 +1,14 @@
 # 会议来源 · 9
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 来源目录](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems](https://arxiv.org/abs/2503.06669) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [AirTouch: A Low-Cost Versatile Visuotactile Feedback System for Enhanced Robotic Teleoperation](https://doi.org/10.1109/IROS60139.2025.11247770) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [AquaMILR+: Design of an Untethered Limbless Robot for Complex Aquatic Terrain Navigation](https://arxiv.org/pdf/2409.18383) | 2025 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制 |
 | [ArtGS: 3D Gaussian Splatting for Interactive Visual-Physical Modeling and Manipulation of Articulated Objects](https://arxiv.org/abs/2507.02600) | 2025 · IROS | 宽范围待审候选 | 重定向与示教迁移 |
@@ -51,7 +52,7 @@
 | [From Cognition to Precognition: A Future-Aware Framework for Social Navigation](https://arxiv.org/pdf/2409.13244) | 2025 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC |
 | [Full-Order Sampling-Based MPC for Torque-Level Locomotion Control via Diffusion-Style Annealing](https://arxiv.org/pdf/2409.15610) | 2025 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
 | [Fully Autonomous Dual Arm Aerial Delivery Robot for Intralogistics: the euROBIN Nancy Competition Flight Dataset](https://doi.org/10.1109/IROS60139.2025.11246384) | 2025 · IROS | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成 |
-| [GazeTarget360: Towards Gaze Target Estimation in 360-Degree for Robot Perception](https://arxiv.org/pdf/2507.00253) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制 |
+| [GazeTarget360: Towards Gaze Target Estimation in 360-Degree for Robot Perception](https://vbn.aau.dk/da/publications/aea0585d-efb7-4f14-940a-3f466b40c7bd) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制 |
 | [GenTact Toolbox: A Computational Design Pipeline to Procedurally Generate Context-Driven 3D Printed Whole-Body Artificial Skins](https://arxiv.org/pdf/2412.00711) | 2025 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、足式与全身多接触、物理人机交互与触觉交互 |
 | [Geometry and Force-Informed Robotic Assembly with Small Relative Initial Deviations for Circular Electrical Connectors](https://doi.org/10.1109/ICRA55743.2025.11127385) | 2025 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
 | [H2OFlow: Grounding Human-Object Affordances with 3D Generative Models and Dense Diffused Flows](https://arxiv.org/abs/2510.21769) | 2025 · ICLR | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成 |
@@ -70,7 +71,7 @@
 | [Improbability Roller-2: A Hybrid Mobile Robot with Variable Diameter Transformable Wheels](https://doi.org/10.1109/IROS60139.2025.11246886) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、足式与全身多接触 |
 | [In the Wild Ungraspable Object Picking with Bimanual Nonprehensile Manipulation](https://arxiv.org/pdf/2409.15465) | 2025 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配 |
 | [Informed Repurposing of Quadruped Legs for New Tasks](https://doi.org/10.1109/ICRA55743.2025.11128237) | 2025 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
-| [Integrating Ergonomics and Manipulability for Upper Limb Postural Optimization in Bimanual Human-Robot Collaboration](https://arxiv.org/pdf/2511.04009) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、物理人机交互与触觉交互 |
+| [Integrating Ergonomics and Manipulability for Upper Limb Postural Optimization in Bimanual Human-Robot Collaboration](https://uwe-repository.worktribe.com/preview/15587925/li2025preprint.pdf) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、物理人机交互与触觉交互 |
 | [Integrating Model-Based Control and RL for Sim2Real Transfer of Tight Insertion Policies](https://arxiv.org/pdf/2505.11858) | 2025 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
 | [Integrating Trajectory Optimization and Reinforcement Learning for Quadrupedal Jumping with Terrain-Adaptive Landing](https://arxiv.org/pdf/2509.12776) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触 |
 | [Interactive Navigation for Legged Manipulators with Learned Arm-Pushing Controller](https://arxiv.org/pdf/2503.01474) | 2025 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
@@ -107,9 +108,17 @@
 | [OpenHOI: Open-World Hand-Object Interaction Synthesis with Multimodal Large Language Model](https://arxiv.org/abs/2505.18947) | 2025 · NeurIPS | 宽范围待审候选 | 灵巧操作与手内任务 |
 | [OpenRoboCare: A Multimodal Multi-Task Expert Demonstration Dataset for Robot Caregiving](https://arxiv.org/pdf/2511.13707) | 2025 · IROS | 宽范围待审候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、接触规划、优化与 MPC、物理人机交互与触觉交互 |
 | [Optimal Torque Distribution via Dynamic Adaptation for Quadrupedal Locomotion on Slippery Terrains](https://doi.org/10.1109/ICRA55743.2025.11128680) | 2025 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
-| [Optimizing Complex Control Systems with Differentiable Simulators: A Hybrid Approach to Reinforcement Learning and Trajectory Planning](https://hal.science/hal-05294931v1/document) | 2025 · ICRA | 宽范围待审候选 | 数据集、仿真与数据生成 |
 
 ## 逐条纳入证据
+
+### AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS60139.2025.11247088) · [arXiv / arxiv](https://arxiv.org/abs/2503.06669)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dexterous, tactile, dataset, datasets, tactile sensors, grippers。
 
 ### AirTouch: A Low-Cost Versatile Visuotactile Feedback System for Enhanced Robotic Teleoperation
 
@@ -1002,12 +1011,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: torque, locomotion；abstract: simulation, legged, locomotion。
-
-### Optimizing Complex Control Systems with Differentiable Simulators: A Hybrid Approach to Reinforcement Learning and Trajectory Planning
-
-- 阅读层级：**宽范围待审候选**；分组：数据集、仿真与数据生成。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11127746)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: planning；abstract: benchmark, simulation, torque, manipulator, trajectory optimization。

@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题 · Conference 2024
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -61,7 +61,7 @@
 | 2024 | Experience Consistency Distillation Continual Reinforcement Learning for Robotic Manipulation Tasks | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611494) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611494) | needs-review |
 | 2024 | Grasp Anything: Combining Teacher-Augmented Policy Gradient Learning with Instance Segmentation to Grasp Arbitrary Objects | ICRA · Grasp | [Paper](https://arxiv.org/pdf/2403.10187) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610700) | needs-review |
 | 2024 | Grasp Manipulation Relationship Detection based on Graph Sample and Aggregation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611627) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611627) | needs-review |
-| 2024 | Harnessing the Synergy between Pushing, Grasping, and Throwing to Enhance Object Manipulation in Cluttered Scenarios | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2402.16045) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610548) | needs-review |
+| 2024 | Harnessing the Synergy between Pushing, Grasping, and Throwing to Enhance Object Manipulation in Cluttered Scenarios | ICRA · Manipulation | [Paper](https://hdl.handle.net/11370/4792be6b-7826-4de8-990b-26be06025e98) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610548) | needs-review |
 | 2024 | HASHI: Highly Adaptable Seafood Handling Instrument for Manipulation in Industrial Settings | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2311.02277) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611022) | needs-review |
 | 2024 | Information-driven Affordance Discovery for Efficient Robotic Manipulation | ICRA · Manipulation | [Paper](https://biblio.ugent.be/publication/01J0WY66EVA64GB01V361NM8FX/file/01J14V2FMF4AH0Q22E7S47FYJ3.pdf) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611170) | needs-review |
 | 2024 | InterRep: A Visual Interaction Representation for Robotic Grasping | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610870) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610870) | needs-review |
@@ -83,10 +83,10 @@
 | 2024 | Residual-NeRF: Learning Residual NeRFs for Transparent Object Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2405.06181) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611224) | needs-review |
 | 2024 | RETOM: Leveraging Maneuverability for Reactive Tool Manipulation using Wrench-Fields | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611140) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611140) | needs-review |
 | 2024 | RoboAgent: Generalization and Efficiency in Robot Manipulation via Semantic Augmentations and Action Chunking | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2309.01918) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611293) | needs-review |
-| 2024 | Robot Trajectron: Trajectory Prediction-based Shared Control for Robot Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2402.02499) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611507) | needs-review |
+| 2024 | Robot Trajectron: Trajectory Prediction-based Shared Control for Robot Manipulation | ICRA · Manipulation | [Paper](https://lirias.kuleuven.be/retrieve/5c19cf44-b6ed-4387-9996-8e92901a39c2) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611507) | needs-review |
 | 2024 | Robust and Energy-Efficient Control for Multi-task Aerial Manipulation with Automatic Arm-switching | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610031) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610031) | needs-review |
 | 2024 | Scaling Object-centric Robotic Manipulation with Multimodal Object Identification | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611181) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611181) | needs-review |
-| 2024 | Self-supervised Learning for Joint Pushing and Grasping Policies in Highly Cluttered Environments | ICRA · Grasp | [Paper](https://arxiv.org/pdf/2203.02511) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611650) | needs-review |
+| 2024 | Self-supervised Learning for Joint Pushing and Grasping Policies in Highly Cluttered Environments | ICRA · Grasp | [Paper](https://research.rug.nl/en/publications/f920f16d-e2a7-49cf-92d5-e3f6e711bea0) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611650) | needs-review |
 | 2024 | Sim2Real Manipulation on Unknown Objects with Tactile-based Reinforcement Learning | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2403.12170) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611113) | needs-review |
 | 2024 | Stereo Image-based Visual Servoing Towards Feature-based Grasping | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611604) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611604) | needs-review |
 | 2024 | Stochastic Games for Interactive Manipulation Domains | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2403.04910) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611623) | needs-review |
@@ -114,7 +114,7 @@
 | 2024 | Interactive Learning of Physical Object Properties Through Robot Manipulation and Database of Object Measurements | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2404.07344) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802249) | needs-review |
 | 2024 | KOSMOS-E : Learning to Follow Instruction for Robotic Grasping | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS58592.2024.10802219) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802219) | needs-review |
 | 2024 | LAC-Net: Linear-Fusion Attention-Guided Convolutional Network for Accurate Robotic Grasping Under the Occlusion | IROS · Grasp | [Paper](https://arxiv.org/pdf/2408.03238) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802054) | needs-review |
-| 2024 | Learning a Pre-Grasp Manipulation Policy to Effectively Retrieve a Target in Dense Clutter | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS58592.2024.10801734) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801734) | needs-review |
+| 2024 | Learning a Pre-Grasp Manipulation Policy to Effectively Retrieve a Target in Dense Clutter | IROS · Manipulation | [Paper](https://zenodo.org/records/14587958) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801734) | needs-review |
 | 2024 | Learning Generalizable Manipulation Policy with Adapter-Based Parameter Fine-Tuning | IROS · Manipulation | [Paper](https://ora.ox.ac.uk/objects/uuid:f08f03ed-6d9b-4440-8580-3c9662c61991/files/sqv33rz87f) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801544) | needs-review |
 | 2024 | Learning to Recover from Plan Execution Errors during Robot Manipulation: A Neuro-symbolic Approach | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2405.18948) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801831) | needs-review |
 | 2024 | Loco-Manipulation with Nonimpulsive Contact-Implicit Planning in a Slithering Robot | IROS · Loco Manipulation | [Paper](https://arxiv.org/pdf/2404.08174) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802450) | needs-review |

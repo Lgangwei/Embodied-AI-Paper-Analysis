@@ -1,0 +1,91 @@
+{
+  "snapshot_date": "2026-11-22",
+  "checked_on": "2026-11-22",
+  "records": [
+    {
+      "id": "2510.00524",
+      "paper_url": "https://arxiv.org/abs/2510.00524",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-11-22",
+      "updated_on": "2026-11-15",
+      "current_title": "Two stage GNSS outlier detection for factor graph optimization based GNSS-RTK/INS/odometer fusion",
+      "current_categories": [
+        "cs.RO"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2510.00524%2C2510.10468%2C2602.16330%2C2610.00921&max_results=4",
+      "admission_evidence": [
+        {
+          "admission_track": "Simulation, Data & Evaluation",
+          "title_matches": [],
+          "abstract_matches": [
+            "simulation"
+          ],
+          "strong_abstract_matches": []
+        }
+      ],
+      "reason": "Checked the current official arXiv v2 Atom metadata by ID on 2026-11-22. The record remains in cs.RO and inside the rolling publication-date window, with no withdrawal notice in its current title/summary. Re-running scripts/sync_arxiv_recent.py classify(title, abstract) returns None: no title matches and only the weak abstract term simulation; every admission track has fewer than two distinct abstract terms and no strong abstract match. Therefore this is a current deterministic source-admission exclusion after metadata refresh, not a natural rolling-window exit or evidence of withdrawal."
+    },
+    {
+      "id": "2510.10468",
+      "paper_url": "https://arxiv.org/abs/2510.10468",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-11-22",
+      "updated_on": "2026-11-16",
+      "current_title": "Galilean Symmetry in Robotics",
+      "current_categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2510.00524%2C2510.10468%2C2602.16330%2C2610.00921&max_results=4",
+      "admission_evidence": [],
+      "reason": "Checked the current official arXiv v2 Atom metadata by ID on 2026-11-22. The record remains in cs.RO and inside the rolling publication-date window, with no withdrawal notice in its current title/summary. Re-running scripts/sync_arxiv_recent.py classify(title, abstract) returns None: no title or abstract matches in any admission track. Therefore this is a current deterministic source-admission exclusion after metadata refresh, not a natural rolling-window exit or evidence of withdrawal."
+    },
+    {
+      "id": "2602.16330",
+      "paper_url": "https://arxiv.org/abs/2602.16330",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-11-22",
+      "updated_on": "2026-11-17",
+      "current_title": "Supervised Learning Approaches for Static and Temporal Force Prediction in a Biohybrid Muscle Ring Actuator",
+      "current_categories": [
+        "cs.RO",
+        "cs.ET"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2510.00524%2C2510.10468%2C2602.16330%2C2610.00921&max_results=4",
+      "admission_evidence": [],
+      "reason": "Checked the current official arXiv v2 Atom metadata by ID on 2026-11-22. The record remains in cs.RO and inside the rolling publication-date window, with no withdrawal notice in its current title/summary. Re-running scripts/sync_arxiv_recent.py classify(title, abstract) returns None: no title or abstract matches in any admission track. Therefore this is a current deterministic source-admission exclusion after metadata refresh, not a natural rolling-window exit or evidence of withdrawal."
+    },
+    {
+      "id": "2610.00921",
+      "paper_url": "https://arxiv.org/abs/2610.00921",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-11-22",
+      "updated_on": "2026-11-14",
+      "current_title": "World-Model Gradient Refinement in CEM: An Empirical Study",
+      "current_categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2510.00524%2C2510.10468%2C2602.16330%2C2610.00921&max_results=4",
+      "admission_evidence": [],
+      "reason": "Checked the current official arXiv v2 Atom metadata by ID on 2026-11-22. The record remains in cs.RO and inside the rolling publication-date window, with no withdrawal notice in its current title/summary. Re-running scripts/sync_arxiv_recent.py classify(title, abstract) returns None: no title or abstract matches in any admission track. Therefore this is a current deterministic source-admission exclusion after metadata refresh, not a natural rolling-window exit or evidence of withdrawal."
+    }
+  ],
+  "conference_records": [
+    {
+      "title": "Towards Safer and More Efficient Construction - The Development of a Multi-Robotic System for Heavy Block Assembly",
+      "venue": "ICRA",
+      "year": 2024,
+      "official_url": "https://doi.org/10.22260/icra2024/0006",
+      "current_admission_result": null,
+      "checked_on": "2026-11-22",
+      "evidence_url": "https://api.crossref.org/works/10.22260/icra2024/0006",
+      "registered_venue": "Proceedings of the 3rd Future of Construction Workshop at the International Conference on Robotics and Automation (ICRA 2024)",
+      "reason": "Crossref identifies this as Proceedings of the 3rd Future of Construction Workshop at ICRA 2024, published by IAARC, not the main IEEE ICRA proceedings. Keep out of main-conference census under the existing main-venue scope; record a source/venue correction, not a withdrawal. The venue_matches source gate now explicitly rejects workshop(s) in the registered venue name; this is a main-venue attribution correction, not a title/abstract classification exclusion."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Visuotactile & Proprioceptive Fusion · 视觉触觉与本体感知融合
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Tactile%20%26%20Multimodal%20Perception&specialty=Visuotactile%20%26%20Proprioceptive%20Fusion#research-workbench)
@@ -24,12 +24,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
-| 2026 | Automatic Physically-Based Sim2Real for Tactile Images through Differentiable Path-Tracing Rendering * | ICRA · Sim2Real | [Paper](https://doi.org/10.1109/icra57385.2026.11697217) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697217) | rule-assigned |
+| 2026 | Automatic Physically-Based Sim2Real for Tactile Images through Differentiable Path-Tracing Rendering * | ICRA · Sim2Real | [Paper](https://hal.science/hal-05488623v1/document) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697217) | rule-assigned |
 | 2026 | MoiréTac: A Dual-Mode Visuotactile Sensor for Multidimensional Perception Using Moiré Pattern Amplification | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2509.12714) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696001) | rule-assigned |
 | 2026 | SARL: Spatially-Aware Self-Supervised Representation Learning for Visuo-Tactile Perception | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2512.01908) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696245) | rule-assigned |
 | 2026 | Tactile-Proprioceptive Sensor Fusion for Contact Wrench Estimation in Whole-Body Physical Human-Robot Interaction | ICRA · Whole Body | [Paper](https://arxiv.org/pdf/2605.28412) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696164) | rule-assigned |
 | 2026 | TEGA: A Tactile-Enhanced Grasping Assistant for Assistive Robotics via Sensor Fusion and Closed-Loop Haptic Feedback | ICRA · Grasp | [Paper](https://arxiv.org/pdf/2603.05552) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695856) | rule-assigned |
-| 2026 | Towards Versatile Opti-Acoustic Sensor Fusion and Volumetric Mapping for Safe Underwater Navigation | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra57385.2026.11696254) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696254) | rule-assigned |
+| 2026 | Towards Versatile Opti-Acoustic Sensor Fusion and Volumetric Mapping for Safe Underwater Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2603.14457) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696254) | rule-assigned |
 | 2026 | ViTac-Tracing: Visual-Tactile Imitation Learning of Deformable Object Tracing | ICRA · Imitation Learning | [Paper](https://kclpure.kcl.ac.uk/portal/en/publications/8988765e-25f9-4aad-add9-4ee50d6fdf56) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695932) | rule-assigned |
 | 2026 | ViTaS: Visual Tactile Soft Fusion Contrastive Learning for Visuomotor Learning | ICRA · Visuomotor | [Paper](https://arxiv.org/pdf/2602.11643) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697386) | rule-assigned |
 | 2025 | High-Precision Object Pose Estimation Using Visual-Tactile Information for Dynamic Interactions in Robotic Grasping | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128649) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128649) | rule-assigned |

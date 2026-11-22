@@ -1,18 +1,25 @@
 # 触觉、接触感知与交互重建 · 1
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 分组入口](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation](https://arxiv.org/abs/2611.23961) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 | [Active Tactile Exploration for Rigid Body Pose and Shape Estimation](https://arxiv.org/pdf/2510.13595) | 2026 · ICRA | 已核查 | 触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配 |
 | [AnyDexRT: Calibration-Efficient Dexterous Hand Retargeting with Few-Shot Human Guidance](https://arxiv.org/abs/2607.08341) | 2026 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建 |
 | [C2Dex: Contact-Consistent Reconstruction and Retargeting for Dexterous Manipulation from Monocular Video](https://arxiv.org/abs/2608.07045) | 2026 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务 |
 | [CARD: Contact-Anchored Retargeting for Dexterous Manipulation](https://arxiv.org/abs/2610.36539) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
+| [CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training](https://arxiv.org/abs/2611.23963) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation](https://arxiv.org/abs/2611.15981) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
+| [TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action](https://arxiv.org/abs/2611.26405) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [TacPilot: Does Touch Need to Be Everywhere?](https://arxiv.org/abs/2611.23804) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、机械臂接触操作与装配 |
+| [TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors](https://arxiv.org/abs/2611.24207) | 2026 · arXiv | 已核查 | 触觉、接触感知与交互重建 |
+| [TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation](https://arxiv.org/abs/2611.25683) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务 |
+| [TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation](https://arxiv.org/abs/2610.40349) | 2026 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real](https://arxiv.org/abs/2611.17619) | 2026 · arXiv | 已核查 | 触觉、接触感知与交互重建、数据集、仿真与数据生成 |
 | [ContactDexNet: Multi-fingered Robotic Hand Grasping in Cluttered Environments through Hand-Object Contact Semantic Mapping](https://arxiv.org/pdf/2404.08844) | 2025 · IROS | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 | [DexFlow: A Unified Approach for Dexterous Hand Pose Retargeting and Interaction](https://arxiv.org/abs/2505.01083) | 2025 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建 |
@@ -44,7 +51,7 @@
 | [A Robust Antenna Provides Tactile Feedback in a Multi-legged Robot](https://arxiv.org/abs/2603.07795) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、足式与全身多接触 |
 | [A robust single-sensing-element tactile sensor for concurrent pressure and tackiness detection with real-time signal decoupling capability](https://arxiv.org/abs/2609.36558) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [A soft and lightweight fabric-based pneumatic interface for multimodal fingertip tactile feedback](https://arxiv.org/abs/2604.01390) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [A Tactile Rubbing Gripper for Reliable Fabric Separation](https://doi.org/10.1109/icra57385.2026.11696008) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [A Tactile Rubbing Gripper for Reliable Fabric Separation](https://doi.org/10.1109/ICRA57385.2026.11696008) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [A Tendon-Driven Five-Fingered Hand with Distributed Tactile Perception for Dexterous Manipulation](https://arxiv.org/abs/2608.25547) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 | [A thin and soft optical tactile sensor for highly sensitive object perception](https://arxiv.org/abs/2602.03248) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互 |
 | [A Visuo-Tactile Data Collection System with Haptic Feedback for Coarse-to-Fine Imitation Learning](https://arxiv.org/abs/2605.08757) | 2026 · arXiv | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、接触力学与物理可行性、机械臂接触操作与装配、物理人机交互与触觉交互 |
@@ -69,7 +76,7 @@
 | [ArrayTac: A Closed-Loop Piezoelectric Tactile Platform for Continuously Tunable Rendering of Shape, Stiffness, and Friction](https://arxiv.org/abs/2603.13829) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [ART-Glove: Articulated Tactile Glove for Contact-Grounded Dexterous Interaction Capture](https://arxiv.org/abs/2606.16370) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 | [AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models](https://arxiv.org/abs/2605.07308) | 2026 · CVPR | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [Automatic Physically-Based Sim2Real for Tactile Images through Differentiable Path-Tracing Rendering *](https://doi.org/10.1109/icra57385.2026.11697217) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
+| [Automatic Physically-Based Sim2Real for Tactile Images through Differentiable Path-Tracing Rendering *](https://hal.science/hal-05488623v1/document) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [AVT-Fabric: Active Visuo-Tactile Perception via Adaptive Evidence Selection for Efficient Robotic Fabric Comparison](https://arxiv.org/abs/2609.21377) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [Balancing Marker and Markerless Modes in Vision-Based Tactile Sensors with a Translucent Skin](https://kclpure.kcl.ac.uk/ws/files/372959715/ICRA26_MagicSkin.pdf) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [BAT-WAM: Bridging Action and Touch in World-Action Models for Dexterous Hands](https://arxiv.org/abs/2611.10967) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
@@ -78,11 +85,11 @@
 | [Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands](https://arxiv.org/abs/2609.15726) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [Beyond Binary: Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation](https://arxiv.org/abs/2605.28812) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [Beyond Gestures: Estimating Full Hand Pose and Contact Forces from Wrist-Worn Pressure Sensor Array](https://arxiv.org/abs/2609.16518) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性 |
-| [Bi-Hap: a Bi-directional Learning-Based Control and Momentum-based Haptic Feedback System for Dexterous In-hand Telemanipulation](https://doi.org/10.1109/icra57385.2026.11697388) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互、灵巧操作与手内任务 |
+| [Bi-Hap: a Bi-directional Learning-Based Control and Momentum-based Haptic Feedback System for Dexterous In-hand Telemanipulation](https://doi.org/10.1109/ICRA57385.2026.11697388) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互、灵巧操作与手内任务 |
 | [BIDETA: Brain-Inspired Data-Efficient Tactile Adaptation for Unseen Sensors](https://arxiv.org/abs/2609.08673) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [BiView-Touch: Learning Bimanual Tactile Representations by Cross-Hand Completion](https://arxiv.org/abs/2609.23352) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [Blind Dexterous Grasping via Real2Sim2Real Tactile Policy Learning](https://arxiv.org/abs/2606.11767) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
-| [Built Different: Tactile Perception to Overcome Cross-Embodiment Capability Differences in Collaborative Manipulation](https://doi.org/10.1109/icra57385.2026.11696875) | 2026 · ICRA | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [Built Different: Tactile Perception to Overcome Cross-Embodiment Capability Differences in Collaborative Manipulation](https://arxiv.org/pdf/2409.14896) | 2026 · ICRA | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [CAAT: Contact-Aware Attention Scaling and Tactile Masking for Data-Efficient Contact-Rich Manipulation](https://arxiv.org/abs/2608.01102) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [Calibration-Free Surface Normals Estimation in Vision-Based Tactile Sensing using Universal Photometric Stereo](https://arxiv.org/abs/2609.31754) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [Can a Robot Read Braille? - Learning to Adapt Contact via Imitation Learning for Tactile Braille Recognition](https://arxiv.org/abs/2609.30676) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
@@ -94,22 +101,26 @@
 | [Cognitive and Behavioural Effects of Haptic Feedback for ROV Teleoperation in Hazardous Environments](https://arxiv.org/abs/2611.06689) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、物理人机交互与触觉交互 |
 | [Compliance for Free: Learning Identifiable Impedance via Bilateral Teleoperation](https://arxiv.org/abs/2609.19976) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配 |
 | [Compliant In-hand Rolling Manipulation Using Tactile Sensing](https://arxiv.org/abs/2603.04301) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、灵巧操作与手内任务 |
-| [Constructing Contact Estimation Models for Barometric Tactile Sensors](https://doi.org/10.1109/icra57385.2026.11697189) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
+| [Constructing Contact Estimation Models for Barometric Tactile Sensors](https://doi.org/10.1109/ICRA57385.2026.11697189) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [Contact Status Recognition and Slip Detection with a Bio-inspired Tactile Hand](https://arxiv.org/abs/2603.18370) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、灵巧操作与手内任务 |
 | [Contact-Aware Neural Dynamics](https://arxiv.org/abs/2601.12796) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [Contact-Grounded Policy: Dexterous Visuotactile Policy with Generative Contact Grounding](https://arxiv.org/abs/2603.05687) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [CONTACT: CONtact-aware TACTile Learning for Robotic Disassembly](https://arxiv.org/abs/2603.08560) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [ConTact: Contrastive Tactile Alignment for Sim-to-Real Robotic Manipulation](https://doi.org/10.1109/icra57385.2026.11696004) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [ConTact: Contrastive Tactile Alignment for Sim-to-Real Robotic Manipulation](https://doi.org/10.1109/ICRA57385.2026.11696004) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [ContactBench 1.0: A Benchmark for Everyday Contact-Rich Robotic Manipulation](https://arxiv.org/abs/2610.24512) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成 |
-| [ContactDP: Contact-Guided Diffusion Policy for Tight Insertion Tasks](https://arxiv.org/abs/2609.23800) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
-| [ContactWorld: What Representations Matter for Vision-Tactile Latent World Models in Contact-Rich Manipulation](https://arxiv.org/abs/2606.13877) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触规划、优化与 MPC |
-| [Contributing Factors in Human-Robot Handshake: Compliance, Hand Grip, and Synchrony](https://doi.org/10.1109/icra57385.2026.11696443) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互 |
-| [CoorGrasp: Coordinated Contact Control for Adaptive Dexterous Grasping Under Uncertainty](https://arxiv.org/pdf/2607.03557) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、灵巧操作与手内任务 |
-| [CoPRE: Improving Sensitivity in Proprioceptive Contact Detection for Low-Cost Robot Arms](https://arxiv.org/abs/2609.27381) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、接触规划、优化与 MPC |
-| [Cross-Modal Visuo-Tactile Object Perception](https://arxiv.org/abs/2604.02108) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性 |
-| [Cross-Modal Visuo-Tactile Representation Learning with Action Chunking Transformers for Contact-Rich Manipulation](https://arxiv.org/abs/2602.00514) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 
 ## 逐条纳入证据
+
+### 3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation
+
+- 阅读层级：**已核查**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.23961)。
+- 纳入理由：在机器人基座系对齐RGB-D点云与五指触觉位置/力向量，以手物和物物几何关系条件化VLA动作专家。
+- 证据边界：摘要报告UR7e与XHand五项实机任务；不据此声明跨手重定向、力学精确建模或独立复现。
+- 审核基础：title_and_abstract; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.23961)。
+- 元数据命中：title: dexterous, tactile；abstract: dexterous, hand object, contact, tactile, contact forces, force, forces, robot arm。
 
 ### Active Tactile Exploration for Rigid Body Pose and Shape Estimation
 
@@ -118,6 +129,7 @@
 - 纳入理由：Active Tactile Exploration 用接触物理约束损失同时估计刚体形状/位姿，并按期望信息增益选择触觉探索。
 - 证据边界：作者 DAIR 官方出版页列为 ICRA2026；几何/位姿估计不是手部重定向，也不直接输出稳定操作策略。
 - 审核基础：live author-lab publication entry and abstract; ICRA2026 stated by author lab; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2510.13595) · [来源 2](https://dair.engineering.upenn.edu/publications/)。
 - 元数据命中：title: tactile；abstract: contact, tactile。
 
@@ -128,6 +140,7 @@
 - 纳入理由：自监督指尖对应、少样本人类引导及接触分类器，适合比较标定与捏合对应。
 - 证据边界：接触分类器改善姿态对应不等于重建真实接触力。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2607.08341)。
 - 元数据命中：title: dexterous, retargeting；abstract: dexterous, robot hand, robotic hands, fingertip, retargeting, contact；taxonomy: Hand Retargeting。
 
@@ -139,6 +152,7 @@
 - 证据边界：摘要支持残差轨迹细化，未在本次审查中核验精确动作维度、公式或全部复现结果。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
 - 残差作用位置：明确残差 RL：在模拟中细化重定向轨迹。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2608.07045)。
 - 元数据命中：title: dexterous, retargeting, contact；abstract: dexterous, hand object, retargeting, contact, contacts, physical feasibility, residual reinforcement learning, simulation；taxonomy: Hand Retargeting。
 
@@ -149,8 +163,20 @@
 - 纳入理由：保留接触力目标，将视频/动捕/触觉手套汇成手与接触表示，并用触觉跟踪执行。
 - 证据边界：视频接触模型的预测与触觉实测来源要分开；开放环运动参考不等于无反馈触觉控制。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2610.36539)。
 - 元数据命中：title: dexterous, retargeting, contact；abstract: dexterous, retargeting, retargets, human demonstrations, contact, tactile, contact dynamics, contact force, dataset, data collection, motion capture, simulator, glove, gloves, force, forces；taxonomy: Hand Retargeting。
+
+### CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training
+
+- 阅读层级：**已核查**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.23963)。
+- 纳入理由：用可查询动作响应记忆与接触区域注意力监督为预训练VLA补充触觉信息。
+- 证据边界：属于触觉策略后训练；摘要未证明人手到多指机器人重定向，仿真和实机结果需分别比较。
+- 审核基础：title_and_abstract; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.23963)。
+- 元数据命中：title: contact, tactile；abstract: fingertip, contact, tactile, benchmark, force。
 
 ### DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation
 
@@ -159,8 +185,66 @@
 - 纳入理由：高力三指平台、统一腕坐标力表达和拆除操作任务集，关联手部力观测与任务接触。
 - 证据边界：硬件/任务集主贡献；作者声明 T-RO 接收不等于本次独立出版方核验。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2611.15981)。
 - 元数据命中：title: contact, force sensing, force；abstract: multi finger, robotic hand, fingertip, fingertips, contact, finger force, force sensing, benchmark, force, forces。
+
+### TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action
+
+- 阅读层级：**已核查**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.26405)。
+- 纳入理由：将视觉和已执行动作难以解释的未来触觉变化编码为训练目标，减少触觉监督的冗余。
+- 证据边界：Tokenizer与辅助预测头仅训练使用；部署仍有触觉输入分支。FR3夹爪实验不能自动当作多指手重定向证据。
+- 审核基础：title_and_abstract; selected official full-text sections 3.1-3.3 and 4.1; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.26405) · [来源 2](https://arxiv.org/html/2611.26405v1)。
+- 元数据命中：title: contact, contact dynamics；abstract: contact, tactile, contact dynamics, simulation, gripper。
+
+### TacPilot: Does Touch Need to Be Everywhere?
+
+- 阅读层级：**已核查**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.23804)。
+- 纳入理由：冻结ACT，以触觉残差修正末端与夹爪；感知刷新和动作干预由独立门控决定。
+- 证据边界：非多指重定向。§3.2闭环接触时同步全区域刷新；局部缓存复用节省来自离线消融，不能算在线或实机提速。四项实机任务为定性验证，量化完整任务表来自仿真。
+- 审核基础：title_and_abstract; selected official full-text sections 3.1-3.4; not reproduction。
+- 残差作用位置：动作空间残差：对由3维平移增量、3维旋转增量和绝对夹爪命令组成的7维基动作加有界修正；pose/gripper独立门控，BC训练。感知特征刷新是另一机制。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.23804) · [来源 2](https://arxiv.org/html/2611.23804v1)。
+- 元数据命中：abstract: contact, tactile, simulation, tactile sensors, gripper。
+
+### TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors
+
+- 阅读层级：**已核查**；分组：触觉、接触感知与交互重建。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.24207)。
+- 纳入理由：把灵巧手稀疏接触转为3D约束，以多尺度GPIS和几何先验补全物体表面；不依赖视觉或预训练形状模型。
+- 证据边界：任务是触觉形状重建；几何误差与接触约束不等于操作成功、接触力真值或重定向控制能力。
+- 审核基础：title_and_abstract; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.24207)。
+- 元数据命中：title: contacts, tactile；abstract: multi finger, robotic hand, contact, contacts, tactile, robotic arm。
+
+### TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation
+
+- 阅读层级：**已核查**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.25683)。
+- 纳入理由：用视觉动作一致性与时间对齐的触觉预测误差调节执行中修正，比较不同光照下的灵巧操作。
+- 证据边界：视觉可靠性是冻结策略对光照变化的一致性代理，不是正确动作或成功概率；不修改已执行命令。
+- 审核基础：title_and_abstract; selected official full-text sections 3.1-3.4; not reproduction。
+- 残差作用位置：Action Expert内部有界特征残差；后续网络转为未执行动作更新，不能记作直接关节或末端命令相加。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.25683) · [来源 2](https://arxiv.org/html/2611.25683v1)。
+- 元数据命中：title: dexterous；abstract: dexterous, tactile, benchmark, simulation。
+
+### TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.40349)。
+- 纳入理由：匹配人手与机器人指尖触觉布置；Tac-Retarget以接触位置和手内/双手接触图约束运动，合成机器人域观察及动作用于VLA微调。
+- 证据边界：v2 §IV-A3明确触觉不作为下游策略输入。无物体网格/位姿/仿真细化是数据转换条件，不代表评测不用仿真；动作回放与学习策略成功率分开。
+- 审核基础：primary_arxiv_v2_title_abstract; selected_methods_III-B_III-C_and_experiments_IV-A3_IV-A4_IV-B2_IV-C; not_full_paper_audit_or_reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2610.40349) · [来源 2](https://arxiv.org/html/2610.40349v2#S3.SS2) · [来源 3](https://arxiv.org/html/2610.40349v2#S4.SS1.SSS3)。
+- 元数据命中：title: dexterous, tactile；abstract: dexterous, fingertip, retargeting, retarget, human demonstrations, human demonstration, contact, tactile, simulation；taxonomy: Hand Retargeting。
 
 ### TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real
 
@@ -169,6 +253,7 @@
 - 纳入理由：由实测人手触觉驱动物理重放，生成接触/力标签和增强视频。
 - 证据边界：实测人手触觉、模拟生成力标签与实机机器人策略迁移是三种不同证据。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2611.17619)。
 - 元数据命中：abstract: dexterous, human demonstrations, contact, tactile, simulation, glove, force。
 
@@ -179,6 +264,7 @@
 - 纳入理由：从物体点云生成接触语义图，再合成和评估杂乱环境中的多指抓取。
 - 证据边界：接触语义图和抓取检测不是接触力真值，也不证明时序任务迁移。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2404.08844)。
 - 元数据命中：title: multi fingered, robotic hand, hand object, contact；abstract: dexterous, multi fingered, contact, dataset, datasets。
 
@@ -189,6 +275,7 @@
 - 纳入理由：结合时间一致性与接触图修正人手到机器人手的交互几何。
 - 证据边界：接触图和减少穿透不自动保证动力学可执行。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2505.01083)。
 - 元数据命中：title: dexterous, retargeting；abstract: dexterous, robotic hands, human hand, hand object, retargeting, contact；taxonomy: Hand Retargeting。
 
@@ -199,6 +286,7 @@
 - 纳入理由：法向及剪切触觉模型支持滑动接触下的手内平移，适合讨论摩擦与触觉闭环。
 - 证据边界：作者报告零样本 sim-to-real 不等于无模拟训练或无传感标定。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2407.07885)。
 - 元数据命中：title: tactile, force sensing, force；abstract: dexterous, robot hand, contact, tactile, simulation, forces。
 
@@ -209,6 +297,7 @@
 - 纳入理由：PolyTouch 集成相机触觉、声学和外围视觉，并用多模态反馈学习 tactile-diffusion 策略。
 - 证据边界：arXiv 注明 ICRA2025 最佳论文提名；传感器/机器人手指不等同于完整多指手重定向系统，寿命测试与任务成功率要分别比较。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2504.19341)。
 - 元数据命中：title: contact, tactile, tactile sensor；abstract: dexterous, human demonstrations, contact, tactile, haptic, contact sensing, tactile sensors。
 
@@ -219,6 +308,7 @@
 - 纳入理由：RDP 用慢速潜空间扩散策略生成动作块，快速触觉闭环在块执行中响应接触变化，并配套 TactAR 示教系统。
 - 证据边界：RSS2025 官方会议页已核查；快慢层次不等于多指手重定向，也不自动意味着显式动力学或力闭合证明。
 - 审核基础：live RSS2025 official proceedings abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://www.roboticsproceedings.org/rss21/p052.html)。
 - 元数据命中：title: contact, tactile；abstract: contact, tactile, force feedback, contact forces, force, forces。
 
@@ -229,6 +319,7 @@
 - 纳入理由：REASSEMBLE 围绕 NIST 装配板收集装拆示范，含事件相机、力矩、音频、多视角 RGB，适合接触阶段和任务反演研究。
 - 证据边界：数据集条目含成功与失败示范；不是多指手数据集，也不能把数据收集数量视为已学习策略性能。此次未核定顶会归属。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2502.05086)。
 - 元数据命中：title: contact, dataset, assembly；abstract: contact, force torque, dataset, datasets, benchmark, force, torque, assembly。
 
@@ -239,6 +330,7 @@
 - 纳入理由：利用触觉进行无视觉多指搜索与操作，可作接触感知策略的对照。
 - 证据边界：有先验信息的无视觉操作不等于任意未知任务的盲操作。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2401.12496)。
 - 元数据命中：title: tactile；abstract: multi finger, tactile, simulation。
 
@@ -249,6 +341,7 @@
 - 纳入理由：DiffTactile 将 FEM 触觉弹性体、多材料物体、罚函数接触和光学响应纳入可微仿真，支持参数辨识和触觉技能优化。
 - 证据边界：ICLR2024 官方论文页已核查；可微梯度依赖所用材料与接触近似，不能直接视为实机精确接触力真值。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2403.08716) · [来源 2](https://proceedings.iclr.cc/paper_files/paper/2024/hash/1cc70be9fb6a83bc46cf4ac21a91e0b0-Abstract-Conference.html)。
 - 元数据命中：title: contact, tactile, simulator；abstract: contact, tactile, contact dynamics, simulator, simulation, tactile sensor。
 
@@ -259,6 +352,7 @@
 - 纳入理由：FoAR 融合高频力/力矩与视觉，用未来接触预测调节模态使用，并通过反应式位置命令执行。
 - 证据边界：作者注释为 RA-L 接收，属于期刊证据；不能自动写成 ICRA/RSS 等会议，也不是多指手重定向。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2411.15753)。
 - 元数据命中：title: contact, force；abstract: contact, force torque, force, torque。
 
@@ -269,6 +363,7 @@
 - 纳入理由：第一人称多视角手物跟踪数据，可提供几何参考和重建评测输入。
 - 证据边界：动捕得到的手物位姿标注不是实测接触力真值。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2411.19167)。
 
 ### MimicTouch: Leveraging Multi-modal Human Tactile Demonstrations for Contact-rich Manipulation
@@ -279,6 +374,7 @@
 - 证据边界：CoRL2024 届次、PMLR2025 出版；另有 NeurIPS2023 Touch Processing Workshop 奖项，工作坊奖项不等于 NeurIPS 主会。迁移对象含夹爪，不应一律称多指手重定向。
 - 审核基础：live primary-source title and abstract review; not reproduction。
 - 残差作用位置：摘要明确 online residual RL；完整动作接口须按正文核实，不能自动推断为关节残差。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2310.16917) · [来源 2](https://proceedings.mlr.press/v270/yu25c.html)。
 - 元数据命中：title: contact, tactile；abstract: human hand, contact, tactile, dataset, data collection, gripper, insertion, assembly。
 
@@ -965,66 +1061,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: contact, benchmark；abstract: contact, tactile, benchmark, simulation。
-
-### ContactDP: Contact-Guided Diffusion Policy for Tight Insertion Tasks
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2609.23800)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: contact, insertion；abstract: fingertip, contact, tactile, compliant, force torque, hybrid position force, force, torque, insertion。
-
-### ContactWorld: What Representations Matter for Vision-Tactile Latent World Models in Contact-Rich Manipulation
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、接触规划、优化与 MPC。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2606.13877)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: contact, tactile；abstract: contact, tactile, benchmark, force, planning。
-
-### Contributing Factors in Human-Robot Handshake: Compliance, Hand Grip, and Synchrony
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57385.2026.11696443)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: compliance；abstract: tactile, haptic, compliance, compliant, manipulator, human robot interaction。
-
-### CoorGrasp: Coordinated Contact Control for Adaptive Dexterous Grasping Under Uncertainty
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、灵巧操作与手内任务。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57385.2026.11696385) · [arXiv / arxiv](https://arxiv.org/abs/2607.03557)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous, contact；abstract: dexterous, robotic hands, hand object, contact, contacts, tactile, contact forces, force, forces。
-
-### CoPRE: Improving Sensitivity in Proprioceptive Contact Detection for Low-Cost Robot Arms
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、接触规划、优化与 MPC。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2609.27381)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: contact, contact detection；abstract: contact, contacts, tactile, contact detection, tactile sensors, force, torque, torques, insertion, planning。
-
-### Cross-Modal Visuo-Tactile Object Perception
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2604.02108)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile；abstract: contact, friction, tactile, slip, contact dynamics。
-
-### Cross-Modal Visuo-Tactile Representation Learning with Action Chunking Transformers for Contact-Rich Manipulation
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2602.00514)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: contact, tactile；abstract: contact, tactile, data collection, gripper。

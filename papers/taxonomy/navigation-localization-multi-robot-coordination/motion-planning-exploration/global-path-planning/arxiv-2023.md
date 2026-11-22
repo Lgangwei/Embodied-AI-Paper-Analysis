@@ -1,12 +1,12 @@
 # Global Path Planning · 全局路径规划 · arXiv 2023
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 29 papers · complete list for this taxonomy leaf
+> 24 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -34,8 +34,3 @@
 | 2023-11-24 | Receding Horizon Optimization with PPUM: An Approach for Autonomous Robot Path Planning in Uncertain Environments | Zijian Ge, Jingjing Jiang, Matthew Coombes, Liang Sun | [Abstract](https://arxiv.org/abs/2311.14411) · [PDF](https://arxiv.org/pdf/2311.14411) | rule-assigned |
 | 2023-11-23 | Multi-Agent Motion Planning with Bézier Curve Optimization under Kinodynamic Constraints | Jingtian Yan, Jiaoyang Li | [Abstract](https://arxiv.org/abs/2311.14145) · [PDF](https://arxiv.org/pdf/2311.14145) | rule-assigned |
 | 2023-11-23 | MonoNav: MAV Navigation via Monocular Depth Estimation and Reconstruction | Nathaniel Simon, Anirudha Majumdar | [Abstract](https://arxiv.org/abs/2311.14100) · [PDF](https://arxiv.org/pdf/2311.14100) | rule-assigned |
-| 2023-11-21 | Joint-Space Multi-Robot Motion Planning with Learned Decentralized Heuristics | Fengze Xie, Marcus Dominguez-Kuhne, Benjamin Riviere, Jialin Song et al. | [Abstract](https://arxiv.org/abs/2311.12385) · [PDF](https://arxiv.org/pdf/2311.12385) | rule-assigned |
-| 2023-11-20 | Teaching Robots to Build Simulations of Themselves | Yuhang Hu, Jiong Lin, Hod Lipson | [Abstract](https://arxiv.org/abs/2311.12151) · [PDF](https://arxiv.org/pdf/2311.12151) | rule-assigned |
-| 2023-11-17 | Path Planning in 3D with Motion Primitives for Wind Energy-Harvesting Fixed-Wing Aircraft | Seung-Keol Ryu, Michael Moncton, Han-Lim Choi, Eric Frew | [Abstract](https://arxiv.org/abs/2311.10915) · [PDF](https://arxiv.org/pdf/2311.10915) | rule-assigned |
-| 2023-11-17 | Optimal Path Planning for Aerial Load Transportation in Complex Environments using PSO-Improved Artificial Potential Fields | Ali Akbar Rezaei Lori | [Abstract](https://arxiv.org/abs/2311.10675) · [PDF](https://arxiv.org/pdf/2311.10675) | rule-assigned |
-| 2023-11-16 | Scalable Multi-Robot Motion Planning Using Workspace Guidance-Informed Hypergraphs | Courtney McBeth, James Motes, Isaac Ngui, Marco Morales et al. | [Abstract](https://arxiv.org/abs/2311.10176) · [PDF](https://arxiv.org/pdf/2311.10176) | rule-assigned |

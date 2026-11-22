@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题 · Conference 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -25,7 +25,7 @@
 | 2025 | RoboGround: Robotic Manipulation with Grounded Vision-Language Priors | CVPR · Manipulation | [Paper](https://arxiv.org/pdf/2504.21530) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.02099) | needs-review |
 | 2025 | TASTE-Rob: Advancing Video Generation of Task-Oriented Hand-Object Interaction for Generalizable Robotic Manipulation | CVPR · Hand Object | [Paper](https://arxiv.org/pdf/2503.11423) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.02578) | needs-review |
 | 2025 | Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation | CVPR · Manipulation | [Paper](https://arxiv.org/pdf/2504.00420) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.02102) | needs-review |
-| 2025 | VidBot: Learning Generalizable 3D Actions from In-the-Wild 2D Human Videos for Zero-Shot Robotic Manipulation | CVPR · Manipulation | [Paper](https://mediatum.ub.tum.de/1779995) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.02576) | needs-review |
+| 2025 | VidBot: Learning Generalizable 3D Actions from In-the-Wild 2D Human Videos for Zero-Shot Robotic Manipulation | CVPR · Manipulation | [Paper](https://mediatum.ub.tum.de/doc/1779995/document.pdf) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.02576) | needs-review |
 | 2025 | Tactile Beyond Pixels: Multisensory Touch Representations for Robot Manipulation | CoRL · Tactile representation | [Paper](https://proceedings.mlr.press/v305/) · [Official](https://proceedings.mlr.press/v305/) | needs-review |
 | 2025 | $A_{0}$: An Affordance-Aware Hierarchical Model for General Robotic Manipulation | ICCV · Manipulation | [Paper](https://arxiv.org/pdf/2504.12636) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01253) | needs-review |
 | 2025 | AR-VRM: Imitating Human Motions for Visual Robot Manipulation with Analogical Reasoning | ICCV · Human-video transfer | [Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Yang_AR-VRM_Imitating_Human_Motions_for_Visual_Robot_Manipulation_with_Analogical_ICCV_2025_paper.html) · [Official](https://openaccess.thecvf.com/content/ICCV2025/html/Yang_AR-VRM_Imitating_Human_Motions_for_Visual_Robot_Manipulation_with_Analogical_ICCV_2025_paper.html) · [Code](https://github.com/idejie/ar) | needs-review |
@@ -86,7 +86,7 @@
 | 2025 | VITaL Pretraining: Visuo-Tactile Pretraining for Tactile and Non-Tactile Manipulation Policies | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2403.11898) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128336) | needs-review |
 | 2025 | A Novel Robot Hand with Hoeckens Linkages and Soft Phalanges for Scooping and Self-Adaptive Grasping in Environmental Constraints | IROS · Robot Hand | [Paper](https://arxiv.org/pdf/2510.13535) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246074) | needs-review |
 | 2025 | A Unified Framework to Learn Collision-Free Loco-Manipulation via Adversarial Motion Priors | IROS · Loco Manipulation | [Paper](https://doi.org/10.1109/IROS60139.2025.11245884) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245884) | needs-review |
-| 2025 | Adaptive Manipulation using Behavior Trees | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2406.14634) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245892) | needs-review |
+| 2025 | Adaptive Manipulation using Behavior Trees | IROS · Manipulation | [Paper](https://ora.ox.ac.uk/objects/uuid:cfc482c4-2237-4bff-949d-037178689f0e/files/r2227mr82f) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245892) | needs-review |
 | 2025 | Aerial Grasping via Maximizing Delta-Arm Workspace Utilization | IROS · Grasp | [Paper](https://arxiv.org/abs/2506.15539) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247296) | needs-review |
 | 2025 | AffordGrasp: In-Context Affordance Reasoning for Open-Vocabulary Task-Oriented Grasping in Clutter | IROS · Grasp | [Paper](https://arxiv.org/pdf/2503.00778) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245995) | needs-review |
 | 2025 | AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems | IROS · Manipulation | [Paper](https://arxiv.org/abs/2503.06669) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247088) | needs-review |

@@ -1,12 +1,12 @@
 # Long-horizon & Task-motion Planning · 长时程操作与任务运动规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Coordinated%20%26%20Complex%20Manipulation&specialty=Long-horizon%20%26%20Task-motion%20Planning#research-workbench)
 
-> 34 conference papers · 209 recent arXiv papers
+> 34 conference papers · 212 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -30,7 +30,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | FUNCanon: Learning Pose-Aware Action Primitives via Functional Object Canonicalization for Generalizable Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2509.19102) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696687) | rule-assigned |
 | 2026 | Large-Language-Model-Guided State Estimation for Partially Observable Task and Motion Planning | ICRA · State Estimation | [Paper](https://arxiv.org/pdf/2603.03704) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697209) | rule-assigned |
 | 2026 | MOSAIC: Skill-Centric Manipulation Planning with Physics Simulation | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2504.16738) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697074) | rule-assigned |
-| 2026 | Multi-modal Affordance Planner with Temporal-Context Action Policy for Long-Horizon Bimanual Robot Manipulation | ICRA · Bimanual | [Paper](https://doi.org/10.1109/icra57385.2026.11695814) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695814) | rule-assigned |
+| 2026 | Multi-modal Affordance Planner with Temporal-Context Action Policy for Long-Horizon Bimanual Robot Manipulation | ICRA · Bimanual | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695814) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695814) | rule-assigned |
 | 2026 | SymSkill: Symbol and Skill Co-Invention for Data-Efficient and Reactive Long-Horizon Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.01661) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696696) | rule-assigned |
 | 2026 | The Price Is Not Right: Neuro-Symbolic Methods Outperform VLAs on Structured Long-Horizon Manipulation Tasks with Significantly Lower Energy Consumption | ICRA · Vla | [Paper](https://arxiv.org/pdf/2602.19260) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696327) | rule-assigned |
 | 2025 | AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation | ICLR · Manipulation | [Paper](https://arxiv.org/abs/2410.00371) · [Index](https://dblp.org/rec/conf/iclr/DuanPKWTYKFMG25) | rule-assigned |
@@ -59,10 +59,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Task and Motion Planning with Large Language Models for Object Rearrangement | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2303.06247) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342169) | rule-assigned |
 | 2022 | Visually Grounded Task and Motion Planning for Mobile Manipulation | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/abs/2202.10667) · [Index](https://dblp.org/rec/journals/corr/abs-2202-10667) | rule-assigned |
 
-## Recent arXiv papers (209)
+## Recent arXiv papers (212)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation | Zilang Cen, Chao Tang, Fangcheng Liu, Weishi Mi et al. | [Abstract](https://arxiv.org/abs/2611.26341) · [PDF](https://arxiv.org/pdf/2611.26341) | rule-assigned |
+| 2026-11-18 | Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation | Zi-ang Cao, Kaiyuan Zheng, Yinzhen Xu, Haonan Duan et al. | [Abstract](https://arxiv.org/abs/2611.24926) · [PDF](https://arxiv.org/pdf/2611.24926) | rule-assigned |
 | 2026-11-12 | Remember What Changes the Odds: Critic-Gated Event Memory for Long-Horizon Manipulation | Xuanzhuo Liu, Chuankang Li, Maoqing Yao, Guanghui Ren | [Abstract](https://arxiv.org/abs/2611.16386) · [PDF](https://arxiv.org/pdf/2611.16386) | rule-assigned |
 | 2026-11-11 | BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation | Kun Chu, Xufeng Zhao, Jan-Gerrit Habekost, Cornelius Weber et al. | [Abstract](https://arxiv.org/abs/2611.15317) · [PDF](https://arxiv.org/pdf/2611.15317) | rule-assigned |
 | 2026-11-10 | A computational framework for understanding embodied plans | Aalap D. Shah, Basil Saeed, Joshua B. Tenenbaum, Tobias Gerstenberg et al. | [Abstract](https://arxiv.org/abs/2611.13669) · [PDF](https://arxiv.org/pdf/2611.13669) | rule-assigned |
@@ -80,6 +82,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-13 | RoboFQE: Rollout-Free Evaluation of Visual Robot Policies from Offline Trajectories | Yunfu Deng, Sangwoo Shin, Brahma S. Pavse, Josiah P. Hanna | [Abstract](https://arxiv.org/abs/2610.18699) · [PDF](https://arxiv.org/pdf/2610.18699) | rule-assigned |
 | 2026-10-13 | ReEnvision: Future-Guided Selective Action Repair for Long-Horizon Manipulation | Xiyin Zeng, Xuewei Huang, Yi Lu, Weihao Yuan et al. | [Abstract](https://arxiv.org/abs/2610.17977) · [PDF](https://arxiv.org/pdf/2610.17977) | rule-assigned |
 | 2026-10-13 | Model-Based Online Decision Making via Generative Trajectory Planning | Haldun Balim, Yilun Du, Na Li | [Abstract](https://arxiv.org/abs/2610.18677) · [PDF](https://arxiv.org/pdf/2610.18677) | rule-assigned |
+| 2026-10-13 | Let the Mind Conceive, Let the Hand Achieve: Coupling Grounded Action and Progress Evaluation for Long-Horizon Manipulation | Youpeng Wen, Gang Wang, Tianyu Huang, Weiwei Zhang et al. | [Abstract](https://arxiv.org/abs/2610.18352) · [PDF](https://arxiv.org/pdf/2610.18352) | rule-assigned |
 | 2026-10-12 | Evaluating Long-Horizon Robot Planning under Uncertainty | Harsh Muriki, Gayathri Aravindan, Yuchen Zheng, Sonia Chernova | [Abstract](https://arxiv.org/abs/2610.17326) · [PDF](https://arxiv.org/pdf/2610.17326) | rule-assigned |
 | 2026-10-11 | Exploring the Limits of Combinatorial Generalization in Embodied Manipulation | Xupeng Zhang, Yantai Yang, Chang Guo, Zhaokai Yin et al. | [Abstract](https://arxiv.org/abs/2610.15425) · [PDF](https://arxiv.org/pdf/2610.15425) | rule-assigned |
 | 2026-10-08 | SkillWeave: Weaving Heterogeneous Demonstrations into Long-Horizon Manipulation Skills | Ryosei Tamura, Xiaoxiang Dong, Uksang Yoo, Yuemin Mao et al. | [Abstract](https://arxiv.org/abs/2610.12046) · [PDF](https://arxiv.org/pdf/2610.12046) | rule-assigned |

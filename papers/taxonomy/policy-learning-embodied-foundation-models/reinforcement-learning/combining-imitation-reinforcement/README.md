@@ -1,12 +1,12 @@
 # Combining Imitation & Reinforcement · 模仿与强化学习结合
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Reinforcement%20Learning&specialty=Combining%20Imitation%20%26%20Reinforcement#research-workbench)
 
-> 0 conference papers · 18 recent arXiv papers
+> 0 conference papers · 19 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -24,10 +24,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 No conference papers currently map to this specialty.
 
-## Recent arXiv papers (18)
+## Recent arXiv papers (19)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation | Clinton Enwerem, Saleh Kemal, John S. Baras, Calin Belta | [Abstract](https://arxiv.org/abs/2611.25320) · [PDF](https://arxiv.org/pdf/2611.25320) | reviewed |
 | 2026-11-07 | Grip, Trace, Write: Force-Aware Imitation and Reinforcement Learning for High-DoF Robotic Handwriting | Rongqian Chen, Yiding Chen, Jijie Zhou, Tom Z. Jiahao | [Abstract](https://arxiv.org/abs/2611.10451) · [PDF](https://arxiv.org/pdf/2611.10451) | rule-assigned |
 | 2026-11-05 | Latent RL Priors for Data-Efficient Dexterous Manipulation | Yixiao Wang, Peiyi Chen, Mustafa Mukadam, Shreekant Gayaka et al. | [Abstract](https://arxiv.org/abs/2611.08458) · [PDF](https://arxiv.org/pdf/2611.08458) | reviewed |
 | 2026-10-20 | Learning Adaptable Dexterous Skills via Hybrid Dexterous Mimicking | Yuxuan Kuang, Jiashun Wang, Yixuan Sun, Yufei Ye et al. | [Abstract](https://arxiv.org/abs/2610.28628) · [PDF](https://arxiv.org/pdf/2610.28628) | reviewed |

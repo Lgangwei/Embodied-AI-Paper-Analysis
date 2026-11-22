@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题 · arXiv 2023
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 35 papers · complete list for this taxonomy leaf
+> 30 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -40,8 +40,3 @@
 | 2023-11-29 | Learning Free Terminal Time Optimal Closed-loop Control of Manipulators | Wei Hu, Yue Zhao, Weinan E, Jiequn Han et al. | [Abstract](https://arxiv.org/abs/2311.17749) · [PDF](https://arxiv.org/pdf/2311.17749) | needs-review |
 | 2023-11-28 | RGBGrasp: Image-based Object Grasping by Capturing Multiple Views during Robot Arm Movement with Neural Radiance Fields | Chang Liu, Kejian Shi, Kaichen Zhou, Haoxiao Wang et al. | [Abstract](https://arxiv.org/abs/2311.16592) · [PDF](https://arxiv.org/pdf/2311.16592) | needs-review |
 | 2023-11-23 | FViT-Grasp: Grasping Objects With Using Fast Vision Transformers | Arda Sarp Yenicesu, Berk Cicek, Ozgur S. Oguz | [Abstract](https://arxiv.org/abs/2311.13986) · [PDF](https://arxiv.org/pdf/2311.13986) | needs-review |
-| 2023-11-21 | Visually Guided Object Grasping | Radu Horaud, Fadi Dornaika, Bernard Espiau | [Abstract](https://arxiv.org/abs/2311.12660) · [PDF](https://arxiv.org/pdf/2311.12660) | needs-review |
-| 2023-11-21 | RFTrans: Leveraging Refractive Flow of Transparent Objects for Surface Normal Estimation and Manipulation | Tutian Tang, Jiyu Liu, Jieyi Zhang, Haoyuan Fu et al. | [Abstract](https://arxiv.org/abs/2311.12398) · [PDF](https://arxiv.org/pdf/2311.12398) | needs-review |
-| 2023-11-18 | Constraint-aware Policy for Compliant Manipulation | Daichi Saito, Kazuhiro Sasabuchi, Naoki Wake, Atsushi Kanehira et al. | [Abstract](https://arxiv.org/abs/2311.11007) · [PDF](https://arxiv.org/pdf/2311.11007) | needs-review |
-| 2023-11-17 | Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections | Lihan Zha, Yuchen Cui, Li-Heng Lin, Minae Kwon et al. | [Abstract](https://arxiv.org/abs/2311.10678) · [PDF](https://arxiv.org/pdf/2311.10678) | needs-review |
-| 2023-11-16 | Soft and Rigid Object Grasping With Cross-Structure Hand Using Bilateral Control-Based Imitation Learning | Koki Yamane, Sho Sakaino, Toshiaki Tsuji | [Abstract](https://arxiv.org/abs/2311.09555) · [PDF](https://arxiv.org/pdf/2311.09555) | needs-review |

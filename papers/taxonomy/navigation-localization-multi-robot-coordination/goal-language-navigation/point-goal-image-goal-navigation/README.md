@@ -1,12 +1,12 @@
 # Point-goal & Image-goal Navigation · 点目标与图像目标导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation&specialty=Point-goal%20%26%20Image-goal%20Navigation#research-workbench)
 
-> 27 conference papers · 122 recent arXiv papers
+> 27 conference papers · 123 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,7 +27,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | A scalar per patch from pre-trained ViTs enables fast moving navigation in the real world | ECCV · Navigation | [Paper](https://arxiv.org/abs/2606.21216) · [Index](https://dblp.org/rec/conf/eccv/JannyAW26) | rule-assigned |
 | 2026 | CompassNav: Steering From Path Imitation To Decision Understanding In Navigation | ICLR · Navigation | [Paper](https://arxiv.org/abs/2510.10154) · [Index](https://dblp.org/rec/conf/iclr/LiZXTL26) | rule-assigned |
 | 2026 | CLUE: Adaptively Prioritized Contextual Cues by Leveraging a Unified Semantic Map for Effective Zero-Shot Object-Goal Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2605.19206) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697331) | rule-assigned |
-| 2026 | DSSM-SG: Dynamic 3D Scene Graphs with Spatio-Semantic Memory for Long-Term Indoor Navigation Tasks | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/icra57385.2026.11695756) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695756) | rule-assigned |
+| 2026 | DSSM-SG: Dynamic 3D Scene Graphs with Spatio-Semantic Memory for Long-Term Indoor Navigation Tasks | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695756) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695756) | rule-assigned |
 | 2026 | Narrate2Nav: Real-Time Visual Navigation with Implicit Language Reasoning in Human-Centric Environments | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2506.14233) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696112) | rule-assigned |
 | 2026 | SurveilNav: Collaborative Object Goal Navigation with Robot and Surveillance System | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2606.25119) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697410) | rule-assigned |
 | 2026 | The One Ring: a Robotic Indoor Navigation Generalist | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2412.14401) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696447) | rule-assigned |
@@ -52,10 +52,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Topological Semantic Graph Memory for Image-Goal Navigation | CoRL · Navigation | [Paper](https://arxiv.org/abs/2209.08274) · [Index](https://dblp.org/rec/journals/corr/abs-2209-08274) | rule-assigned |
 | 2022 | ZSON: Zero-Shot Object-Goal Navigation using Multimodal Goal Embeddings | NeurIPS · Navigation | [Paper](https://arxiv.org/pdf/2206.12403) · [Index](https://dblp.org/rec/journals/corr/abs-2206-12403) | rule-assigned |
 
-## Recent arXiv papers (122)
+## Recent arXiv papers (123)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-15 | Sim-to-Real Room-Mediated Object-Goal Navigation with ROS 2 and Nav2 | Matthew Chua, Adam Scicluna, Gavin Paul | [Abstract](https://arxiv.org/abs/2611.19720) · [PDF](https://arxiv.org/pdf/2611.19720) | rule-assigned |
 | 2026-11-13 | Evaluating Language Models as Spatial Priors for Object-Goal Navigation | Jun Miura | [Abstract](https://arxiv.org/abs/2611.18123) · [PDF](https://arxiv.org/pdf/2611.18123) | rule-assigned |
 | 2026-11-11 | DroneDiffusion: Uncertainty-Guided Diffusion Path Planner for UAV Navigation | Ivan Valuev, Iana Zhura, Valerii Serpiva, Miguel Altamirano Cabrera et al. | [Abstract](https://arxiv.org/abs/2611.15277) · [PDF](https://arxiv.org/pdf/2611.15277) | rule-assigned |
 | 2026-11-09 | CSG-Nav: Confidence-Aware Semantic-Geometric Fusion for Robust Exploration and Accurate Zero-Shot Object-Goal Navigation | Shoubin Chen, Rui Xu, Zehao Wu, Kai Zhang et al. | [Abstract](https://arxiv.org/abs/2611.11978) · [PDF](https://arxiv.org/pdf/2611.11978) | rule-assigned |

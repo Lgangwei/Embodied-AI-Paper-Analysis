@@ -1,12 +1,12 @@
 # Local Avoidance & Trajectory Optimization · 局部避障与轨迹优化
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Motion%20Planning%20%26%20Exploration&specialty=Local%20Avoidance%20%26%20Trajectory%20Optimization#research-workbench)
 
-> 36 conference papers · 502 recent arXiv papers
+> 36 conference papers · 504 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -24,7 +24,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
-| 2026 | From VO to NAO: Reactive Robot Navigation using Velocity and Acceleration Obstacles | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra57385.2026.11695859) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695859) | rule-assigned |
+| 2026 | From VO to NAO: Reactive Robot Navigation using Velocity and Acceleration Obstacles | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695859) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695859) | rule-assigned |
 | 2026 | Gaussian Process Implicit Surfaces as Control Barrier Functions for Safe Robot Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2510.12919) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695796) | rule-assigned |
 | 2026 | Simulation-Driven Evolutionary Motion Parameterization for Contact-Rich Granular Scooping with a Soft Conical Robotic Hand | ICRA · Robotic Hand | [Paper](https://arxiv.org/pdf/2604.05531) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697467) | rule-assigned |
 | 2025 | Data-Driven Sampling Based Stochastic MPC for Skid-Steer Mobile Robot Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2411.03289) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127456) | rule-assigned |
@@ -61,10 +61,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | CoMBiNED: Multi-Constrained Model Based Planning for Navigation in Dynamic Environments | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981479) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981479) | rule-assigned |
 | 2022 | Imitation Learning and Model Integrated Excavator Trajectory Planning | IROS · Imitation Learning | [Paper](https://doi.org/10.1109/IROS47612.2022.9981220) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981220) | rule-assigned |
 
-## Recent arXiv papers (502)
+## Recent arXiv papers (504)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | Control-Aware Separating Hyperplanes for Control Barrier Functions in Planar Navigation | Aadarsh Ramachandiran, Rachel Kalpana Kalaimani | [Abstract](https://arxiv.org/abs/2611.23867) · [PDF](https://arxiv.org/pdf/2611.23867) | rule-assigned |
+| 2026-11-16 | Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs | Petar Lukovic, Tian Yi Lim, Marc Pollefeys, Pablo Speciale et al. | [Abstract](https://arxiv.org/abs/2611.21163) · [PDF](https://arxiv.org/pdf/2611.21163) | rule-assigned |
+| 2026-11-15 | Drone Navigation for Fast, Safe Emergency Response | Pranav Nedunghat, Jeffrey Mao, Praveen Merumugumala | [Abstract](https://arxiv.org/abs/2611.19818) · [PDF](https://arxiv.org/pdf/2611.19818) | rule-assigned |
 | 2026-11-12 | Robot Navigation and Obstacle Avoidance from Randomly Positioned External Cameras | Raul Steinmetz, Jair Augusto Bottega, Ayanori Yorozu, Akihisa Ohya | [Abstract](https://arxiv.org/abs/2611.16282) · [PDF](https://arxiv.org/pdf/2611.16282) | rule-assigned |
 | 2026-11-12 | Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety | Mariana Sosa Guzmán, Yide Song, Amin Abyaneh, Gregory Dudek et al. | [Abstract](https://arxiv.org/abs/2611.17566) · [PDF](https://arxiv.org/pdf/2611.17566) | rule-assigned |
 | 2026-11-11 | Generalized Inverse Kinematics via Conditional Flow | Kaitlyn Zhang, Tomás Lozano-Pérez, Leslie Pack Kaelbling | [Abstract](https://arxiv.org/abs/2611.15565) · [PDF](https://arxiv.org/pdf/2611.15565) | rule-assigned |
@@ -245,7 +248,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-02-27 | Layered Safety: Enhancing Autonomous Collision Avoidance via Multistage CBF Safety Filters | Erina Yamaguchi, Ryan M. Bena, Gilbert Bahati, Aaron D. Ames | [Abstract](https://arxiv.org/abs/2603.00338) · [PDF](https://arxiv.org/pdf/2603.00338) | rule-assigned |
 | 2026-02-25 | Hierarchical Trajectory Planning of Floating-Base Multi-Link Robot for Maneuvering in Confined Environments | Yicheng Chen, Jinjie Li, Haokun Liu, Zicheng Luo et al. | [Abstract](https://arxiv.org/abs/2602.22459) · [PDF](https://arxiv.org/pdf/2602.22459) | rule-assigned |
 | 2026-02-24 | Unified Complementarity-Based Contact Modeling and Planning for Soft Robots | Milad Azizkhani, Yue Chen | [Abstract](https://arxiv.org/abs/2602.21316) · [PDF](https://arxiv.org/pdf/2602.21316) | rule-assigned |
-| 2026-02-24 | Autonomous Sea Turtle Robot for Marine Fieldwork | Zach J. Patterson, Emily Sologuren, Levi Cai, Daniel Kim et al. | [Abstract](https://arxiv.org/abs/2602.21389) · [PDF](https://arxiv.org/pdf/2602.21389) | rule-assigned |
+| 2026-02-24 | An Autonomous Sea Turtle Robot that Follows Marine Animals | Zach J. Patterson, Emily Sologuren, Levi Cai, Daniel Kim et al. | [Abstract](https://arxiv.org/abs/2602.21389) · [PDF](https://arxiv.org/pdf/2602.21389) | rule-assigned |
 | 2026-02-23 | Energy-Based Injury Protection Database: Including Shearing Contact Thresholds for Hand and Finger Using Porcine Surrogates | Robin Jeanne Kirschner, Anna Huber, Carina M. Micheler, Dirk Müller et al. | [Abstract](https://arxiv.org/abs/2602.20362) · [PDF](https://arxiv.org/pdf/2602.20362) | rule-assigned |
 | 2026-02-21 | Learning to Localize Reference Trajectories in Image-Space for Visual Navigation | Finn Lukas Busch, Matti Vahs, Quantao Yang, Jesús Gerardo Ortega Peimbert et al. | [Abstract](https://arxiv.org/abs/2602.18803) · [PDF](https://arxiv.org/pdf/2602.18803) | rule-assigned |
 | 2026-02-19 | RA-Nav: A Risk-Aware Navigation System Based on Semantic Segmentation for Aerial Robots in Unpredictable Environments | Ziyi Zong, Xin Dong, Jinwu Xiang, Daochun Li et al. | [Abstract](https://arxiv.org/abs/2602.17515) · [PDF](https://arxiv.org/pdf/2602.17515) | rule-assigned |
@@ -566,7 +569,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-29 | Efficient optimization-based trajectory planning | Jiayu Fan, Nikolce Murgovski, Jun Liang | [Abstract](https://arxiv.org/abs/2312.17440) · [PDF](https://arxiv.org/pdf/2312.17440) | rule-assigned |
 | 2023-12-21 | Constraint-Informed Learning for Warm Starting Trajectory Optimization | Julia Briden, Changrak Choi, Kyongsik Yun, Richard Linares et al. | [Abstract](https://arxiv.org/abs/2312.14336) · [PDF](https://arxiv.org/pdf/2312.14336) | rule-assigned |
 | 2023-11-29 | Method for robotic motion compensation during PET imaging of mobile subjects | Junxiang Wang, Iulian I. Iordachita, Peter Kazanzides | [Abstract](https://arxiv.org/abs/2311.17861) · [PDF](https://arxiv.org/pdf/2311.17861) | rule-assigned |
-| 2023-11-16 | Model Checking for Closed-Loop Robot Reactive Planning | Christopher Chandler, Bernd Porr, Alice Miller, Giulia Lafratta | [Abstract](https://arxiv.org/abs/2311.09780) · [PDF](https://arxiv.org/pdf/2311.09780) | rule-assigned |
 
 ---
 

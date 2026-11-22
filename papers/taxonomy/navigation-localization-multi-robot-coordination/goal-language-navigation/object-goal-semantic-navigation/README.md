@@ -1,12 +1,12 @@
 # Object-goal & Semantic Navigation · 物体目标与语义导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation&specialty=Object-goal%20%26%20Semantic%20Navigation#research-workbench)
 
-> 27 conference papers · 106 recent arXiv papers
+> 27 conference papers · 109 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -30,7 +30,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | RAVEN: Resilient Aerial Navigation via Open-Set Semantic Memory and Behavior Adaptation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2509.23563) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696892) | rule-assigned |
 | 2026 | SSMG-Nav: Enhancing Lifelong Object Navigation with Semantic Skeleton Memory Graph | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2603.01813) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697433) | rule-assigned |
 | 2026 | Strive: Structured Representation Integrating VLM Reasoning for Efficient Object Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2505.06729) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696623) | rule-assigned |
-| 2026 | VLION: Vision-Language Guided Interactive Object Navigation with Mobile Manipulation | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra57385.2026.11696398) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696398) | rule-assigned |
+| 2026 | VLION: Vision-Language Guided Interactive Object Navigation with Mobile Manipulation | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696398) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696398) | rule-assigned |
 | 2025 | Active Perception Meets Rule-Guided RL: A Two-Phase Approach for Precise Object Navigation in Complex Environments | ICCV · Navigation | [Paper](https://doi.org/10.1109/ICCV51701.2025.00713) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00713) | rule-assigned |
 | 2025 | Multi-Floor Zero-Shot Object Navigation Policy | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2409.10906) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128607) | rule-assigned |
 | 2025 | Transferring Visual Knowledge: Semi-Supervised Instance Segmentation for Object Navigation Across Varying Height Viewpoints | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128621) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128621) | rule-assigned |
@@ -52,10 +52,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Zero-Shot Object Goal Visual Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2206.07423) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161289) | rule-assigned |
 | 2022 | Learning Active Camera for Multi-Object Navigation | NeurIPS · Navigation | [Paper](https://arxiv.org/abs/2210.07505) · [Index](https://dblp.org/rec/conf/nips/ChenJLH0LTG22) | rule-assigned |
 
-## Recent arXiv papers (106)
+## Recent arXiv papers (109)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | Improve How You Improve: Recursive Policy Self-Improvement for Zero-Shot Open-Vocabulary Multi-Object Navigation | Yang Li, Ziju Han, Aming WU, Zihao Zhang et al. | [Abstract](https://arxiv.org/abs/2611.23774) · [PDF](https://arxiv.org/pdf/2611.23774) | rule-assigned |
+| 2026-11-16 | Vision-Language Grounded Semantic Navigation for Autonomous Mobile Robots | Ravindran Vasoor Saravanan, Chittin Varunav Ravi, Madhumita Singh, Thirulok Sundar Mohan Rasu | [Abstract](https://arxiv.org/abs/2611.20558) · [PDF](https://arxiv.org/pdf/2611.20558) | rule-assigned |
+| 2026-11-14 | Toward Planning Representations That Separate Task Structure from Visual Content | Aarav Srivastava, Vishwas Sathish, Rajesh P. N. Rao | [Abstract](https://arxiv.org/abs/2611.19621) · [PDF](https://arxiv.org/pdf/2611.19621) | rule-assigned |
 | 2026-11-13 | ERA: Error-Resistant Autonomous Object Navigation with Predicted Depth | Shunyang Huang, Shuo Wang, Wenyuan Xie, Mingyu Lin et al. | [Abstract](https://arxiv.org/abs/2611.17730) · [PDF](https://arxiv.org/pdf/2611.17730) | rule-assigned |
 | 2026-11-11 | Decide Before You Move: Diffusion-Generated Search Reference for Zero-Shot Open-Vocabulary Object Navigation in Semi-Static Environments | Yuxuan Feng, Fujing Xie, Sören Schwertfeger, Hermann Blum | [Abstract](https://arxiv.org/abs/2611.15093) · [PDF](https://arxiv.org/pdf/2611.15093) | rule-assigned |
 | 2026-11-02 | SNAP: Semantic Navigation Among Pedestrians | Jakob Wolfram, Pascal Roth, Fan Yang, Cesar Cadena et al. | [Abstract](https://arxiv.org/abs/2611.03498) · [PDF](https://arxiv.org/pdf/2611.03498) | rule-assigned |

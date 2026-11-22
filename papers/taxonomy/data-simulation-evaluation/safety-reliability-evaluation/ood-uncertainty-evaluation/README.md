@@ -1,12 +1,12 @@
 # OOD & Uncertainty Evaluation · 分布外与不确定性评估
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Safety%20%26%20Reliability%20Evaluation&specialty=OOD%20%26%20Uncertainty%20Evaluation#research-workbench)
 
-> 8 conference papers · 147 recent arXiv papers
+> 8 conference papers · 146 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -33,7 +33,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | HRP: Human Affordances for Robotic Pre-Training | RSS · Affordance | [Paper](https://arxiv.org/abs/2407.18911) · [Index](https://dblp.org/rec/conf/rss/SriramaDB024) | rule-assigned |
 | 2023 | HYDRA: Hybrid Robot Actions for Imitation Learning | CoRL · Imitation Learning | [Paper](https://arxiv.org/abs/2306.17237) · [Index](https://dblp.org/rec/journals/corr/abs-2306-17237) | rule-assigned |
 
-## Recent arXiv papers (147)
+## Recent arXiv papers (146)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -183,7 +183,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-07 | Disentangled Neural Relational Inference for Interpretable Motion Prediction | Victoria M. Dax, Jiachen Li, Enna Sachdeva, Nakul Agarwal et al. | [Abstract](https://arxiv.org/abs/2401.03599) · [PDF](https://arxiv.org/pdf/2401.03599) | rule-assigned |
 | 2023-12-19 | MotionScript: Natural Language Descriptions for Expressive 3D Human Motions | Payam Jome Yazdian, Rachel Lagasse, Hamid Mohammadi, Eric Liu et al. | [Abstract](https://arxiv.org/abs/2312.12634) · [PDF](https://arxiv.org/pdf/2312.12634) | rule-assigned |
 | 2023-12-10 | Modifying RL Policies with Imagined Actions: How Predictable Policies Can Enable Users to Perform Novel Tasks | Isaac Sheidlower, Reuben Aronson, Elaine Short | [Abstract](https://arxiv.org/abs/2312.05991) · [PDF](https://arxiv.org/pdf/2312.05991) | rule-assigned |
-| 2023-11-16 | Robust Conformal Prediction for STL Runtime Verification under Distribution Shift | Yiqi Zhao, Bardh Hoxha, Georgios Fainekos, Jyotirmoy V. Deshmukh et al. | [Abstract](https://arxiv.org/abs/2311.09482) · [PDF](https://arxiv.org/pdf/2311.09482) | rule-assigned |
 
 ---
 

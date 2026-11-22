@@ -1,13 +1,14 @@
 # 会议来源 · 12
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 来源目录](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [RT-H: Action Hierarchies using Language](https://arxiv.org/abs/2403.01823) | 2024 · RSS | 宽范围待审候选 | 相关对照与范围待定 |
 | [Safe-By-Design Digital Twins for Human-Robot Interaction: A Use Case for Humanoid Service Robots](https://doi.org/10.1109/ICRA57147.2024.10611178) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、物理人机交互与触觉交互 |
 | [Safety-Critical Coordination of Legged Robots via Layered Controllers and Forward Reachable Set based Control Barrier Functions](https://arxiv.org/pdf/2312.08689) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、接触规划、优化与 MPC、足式与全身多接触 |
 | [Scaling Cross-Embodied Learning: One Policy for Manipulation, Navigation, Locomotion and Aviation](https://arxiv.org/abs/2408.11812) | 2024 · CoRL | 宽范围待审候选 | 重定向与示教迁移 |
@@ -107,9 +108,17 @@
 | [Hierarchical Adaptive Loco-manipulation Control for Quadruped Robots](https://arxiv.org/pdf/2209.13145) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、接触规划、优化与 MPC、足式与全身多接触 |
 | [Hierarchical Graph Neural Networks for Proprioceptive 6D Pose Estimation of In-hand Objects](https://arxiv.org/pdf/2306.15858) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [Hierarchical Whole-body Control of the cable-Suspended Aerial Manipulator endowed with Winch-based Actuation](https://arxiv.org/pdf/2305.16466) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
-| [Human-in-the-Loop Task and Motion Planning for Imitation Learning](https://arxiv.org/abs/2310.16014) | 2023 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
 
 ## 逐条纳入证据
+
+### RT-H: Action Hierarchies using Language
+
+- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
+- 来源记录：[RSS / conference](https://roboticsproceedings.org/rss20/index.html) · [arXiv / arxiv](https://arxiv.org/abs/2403.01823)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: datasets, forces。
 
 ### Safe-By-Design Digital Twins for Human-Robot Interaction: A Use Case for Humanoid Service Robots
 
@@ -1002,12 +1011,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: manipulator, whole body；abstract: wrench, torque, robotic arm, manipulator, whole body。
-
-### Human-in-the-Loop Task and Motion Planning for Imitation Learning
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/journals/corr/abs-2310-16014)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: planning；abstract: human demonstrations, contact, data collection, planning。

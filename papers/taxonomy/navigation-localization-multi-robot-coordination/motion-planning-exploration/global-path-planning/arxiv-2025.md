@@ -1,7 +1,7 @@
 # Global Path Planning · 全局路径规划 · arXiv 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -40,7 +40,7 @@
 | 2025-11-25 | Safe and Stable Neural Network Dynamical Systems for Robot Motion Planning | Allen Emmanuel Binny, Mahathi Anand, Hugo T. M. Kussaba, Lingyun Chen et al. | [Abstract](https://arxiv.org/abs/2511.20593) · [PDF](https://arxiv.org/pdf/2511.20593) | rule-assigned |
 | 2025-11-25 | Improved adaptive wind driven optimization algorithm for real-time path planning | Shiqian Liu, Azlan Mohd Zain, Le-le Mao | [Abstract](https://arxiv.org/abs/2511.20394) · [PDF](https://arxiv.org/pdf/2511.20394) | rule-assigned |
 | 2025-11-24 | Flow-Based Path Planning for Multiple Homogenous UAVs for Outdoor Formation-Flying | Mahmud Suhaimi Ibrahim, Shantanu Rahman, Muhammad Samin Hasan, Minhaj Uddin Ahmad et al. | [Abstract](https://arxiv.org/abs/2511.19653) · [PDF](https://arxiv.org/pdf/2511.19653) | rule-assigned |
-| 2025-11-24 | Asynchronous Distributed Multi-Robot Motion Planning Under Imperfect Communication | Ardalan Tajbakhsh, Augustinos Saravanos, James Zhu, Evangelos A. Theodorou et al. | [Abstract](https://arxiv.org/abs/2511.18703) · [PDF](https://arxiv.org/pdf/2511.18703) | rule-assigned |
+| 2025-11-24 | Delay-Aware Distributed Multi-Robot Motion Planning | Ardalan Tajbakhsh, Augustinos Saravanos, James Zhu, Evangelos A. Theodorou et al. | [Abstract](https://arxiv.org/abs/2511.18703) · [PDF](https://arxiv.org/pdf/2511.18703) | rule-assigned |
 | 2025-11-23 | An Analysis of Constraint-Based Multi-Agent Pathfinding Algorithms | Hannah Lee, James D. Motes, Marco Morales, Nancy M. Amato | [Abstract](https://arxiv.org/abs/2511.18604) · [PDF](https://arxiv.org/pdf/2511.18604) | rule-assigned |
 | 2025-11-22 | Time-aware Motion Planning in Dynamic Environments with Conformal Prediction | Kaier Liang, Licheng Luo, Yixuan Wang, Mingyu Cai et al. | [Abstract](https://arxiv.org/abs/2511.18170) · [PDF](https://arxiv.org/pdf/2511.18170) | rule-assigned |
 | 2025-11-21 | Vector Cost Behavioral Planning for Autonomous Robotic Systems with Contemporary Validation Strategies | Benjamin R. Toaz, Quentin Goss, John Thompson, Seta Boğosyan et al. | [Abstract](https://arxiv.org/abs/2511.17375) · [PDF](https://arxiv.org/pdf/2511.17375) | rule-assigned |

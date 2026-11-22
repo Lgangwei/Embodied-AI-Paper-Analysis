@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Tactile%20%26%20Multimodal%20Perception&specialty=Pending%20specialty%20review#research-workbench)
 
-> 42 conference papers · 104 recent arXiv papers
+> 42 conference papers · 105 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -24,13 +24,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
-| 2026 | A Tactile Rubbing Gripper for Reliable Fabric Separation | ICRA · Tactile | [Paper](https://doi.org/10.1109/icra57385.2026.11696008) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696008) | needs-review |
+| 2026 | A Tactile Rubbing Gripper for Reliable Fabric Separation | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696008) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696008) | needs-review |
 | 2026 | Learning Controlled Separation of Small Objects Between Two Fingers with a Tactile Skin | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2605.31486) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697077) | needs-review |
 | 2026 | Magnet-Based Soft Robotic Skin Using a 3D-Printed Multi-Lattice Structure and CNN-Based Tactile Super-Resolution | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2605.28352) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696460) | needs-review |
-| 2026 | Non-contact Tactile Perception in Human-Robot Interaction: Deep Learning-Enhanced Super-resolution Spatial Sensing | ICRA · Tactile | [Paper](https://doi.org/10.1109/icra57385.2026.11696435) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696435) | needs-review |
+| 2026 | Non-contact Tactile Perception in Human-Robot Interaction: Deep Learning-Enhanced Super-resolution Spatial Sensing | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696435) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696435) | needs-review |
 | 2026 | OCRA: Object-Centric Learning with 3D and Tactile Priors for Human-to-Robot Action Transfer | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2603.14401) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696205) | needs-review |
 | 2026 | SuckTac: Camera-based Tactile Sucker for Unstructured Surface Perception and Interaction | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2511.02294) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696453) | needs-review |
-| 2026 | Tactile Hide and Seek: Bimanual Object Blind Search and Retrieval via Tactile-Only Feedback | ICRA · Bimanual | [Paper](https://doi.org/10.1109/icra57385.2026.11696735) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696735) | needs-review |
+| 2026 | Tactile Hide and Seek: Bimanual Object Blind Search and Retrieval via Tactile-Only Feedback | ICRA · Bimanual | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696735) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696735) | needs-review |
 | 2025 | Learning Active Tactile Perception Through Belief-Space Control | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2312.00215) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127425) | needs-review |
 | 2025 | ShadowTac: Dense Measurement of Shear and Normal Deformation of a Tactile Membrane from Colored Shadows | ICRA · Tactile | [Paper](https://infoscience.epfl.ch/handle/20.500.14299/254682) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128441) | needs-review |
 | 2025 | Whisker-Based Active Tactile Perception for Contour Reconstruction | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2507.23305) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128114) | needs-review |
@@ -40,12 +40,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Tactile-Informed Action Primitives Mitigate Jamming in Dense Clutter | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2402.09564) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610224) | needs-review |
 | 2024 | TactileAR: Active Tactile Pattern Reconstruction | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2410.08619) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610669) | needs-review |
 | 2024 | TEXterity: Tactile Extrinsic deXterity | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2401.10230) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610622) | needs-review |
-| 2024 | A Case Study on Visual-Audio-Tactile Cross-Modal Retrieval | IROS · Tactile | [Paper](https://arxiv.org/pdf/2407.20709) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802105) | needs-review |
+| 2024 | A Case Study on Visual-Audio-Tactile Cross-Modal Retrieval | IROS · Tactile | [Paper](https://kclpure.kcl.ac.uk/ws/files/280014055/IROS24_2693_FI.pdf) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802105) | needs-review |
 | 2024 | A Novel Variable Stiffness Suspension System for Improved Stability and Control of Tactile Mobile Manipulators | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS58592.2024.10802223) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802223) | needs-review |
 | 2024 | Contact Stability Control of Stepping Over Partial Footholds Using Plantar Tactile Feedback | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS58592.2024.10802686) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802686) | needs-review |
 | 2024 | HyperTaxel: Hyper-Resolution for Taxel-Based Tactile Signals Through Contrastive Learning | IROS · Tactile | [Paper](https://arxiv.org/pdf/2408.08312) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802001) | needs-review |
 | 2024 | Multi-Modal Representation Learning with Tactile Data | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS58592.2024.10802699) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802699) | needs-review |
-| 2024 | Tactile Comfort: Lowering Heart Rate Through Interactions with a Pocket Robot | IROS · Tactile | [Paper](https://arxiv.org/pdf/2508.04372) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802076) | needs-review |
+| 2024 | Tactile Comfort: Lowering Heart Rate Through Interactions with a Pocket Robot | IROS · Tactile | [Paper](https://researcher.itu.dk/ws/files/109733615/Tactile_Comfort_Lowering_Heart_Rate_through_Touch_Interactions_with_a_Pocket_Robot-6.pdf) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802076) | needs-review |
 | 2024 | Zero-Shot Transfer of a Tactile-based Continuous Force Control Policy from Simulation to Robot | IROS · Simulation | [Paper](https://digital.csic.es/bitstream/10261/388305/1/2952-Zero-Shot-Transfer-of-a-Tactile-based-Continuous-Force-Control-Policy-from-Simulation-to-Robot.pdf) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802386) | needs-review |
 | 2023 | Dexterity from Touch: Self-Supervised Pre-Training of Tactile Representations with Robotic Play | CoRL · Tactile | [Paper](https://arxiv.org/abs/2303.12076) · [Index](https://dblp.org/rec/conf/corl/GuzeyECP23) | needs-review |
 | 2023 | Precise Robotic Needle-Threading with Tactile Perception and Reinforcement Learning | CoRL · Tactile | [Paper](https://arxiv.org/abs/2311.02396) · [Index](https://dblp.org/rec/journals/corr/abs-2311-02396) | needs-review |
@@ -56,7 +56,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Acquisition and Prediction of High-Density Tactile Field Data for Rigid and Flexible Objects | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS55552.2023.10341734) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341734) | needs-review |
 | 2023 | Deep Functional Predictive Control (deep-FPC): Robot Pushing 3-D Cluster Using Tactile Prediction | IROS · Tactile | [Paper](https://arxiv.org/pdf/2303.05393) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342410) | needs-review |
 | 2023 | On the Potentials of Surface Tactile Imaging and Dilated Residual Networks for Early Detection of Colorectal Cancer Polyps | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS55552.2023.10342161) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342161) | needs-review |
-| 2023 | Touch if it's Transparent! ACTOR: Active Tactile-Based Category-Level Transparent Object Reconstruction | IROS · Tactile | [Paper](https://eprints.gla.ac.uk/315591/1/315591.pdf) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341680) | needs-review |
+| 2023 | Touch if it's Transparent! ACTOR: Active Tactile-Based Category-Level Transparent Object Reconstruction | IROS · Tactile | [Paper](https://arxiv.org/pdf/2307.16254) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341680) | needs-review |
 | 2022 | Learning the Dynamics of Compliant Tool-Environment Interaction for Visuo-Tactile Contact Servoing | CoRL · Tactile | [Paper](https://arxiv.org/abs/2210.03836) · [Index](https://dblp.org/rec/journals/corr/abs-2210-03836) | needs-review |
 | 2022 | VIRDO++: Real-World, Visuo-tactile Dynamics and Perception of Deformable Objects | CoRL · Tactile | [Paper](https://arxiv.org/abs/2210.03701) · [Index](https://dblp.org/rec/journals/corr/abs-2210-03701) | needs-review |
 | 2022 | Learning to Synthesize Volumetric Meshes from Vision-based Tactile Imprints | ICRA · Tactile | [Paper](https://arxiv.org/abs/2203.15155) · [Index](https://dblp.org/rec/conf/icra/ZhuJTB22) | needs-review |
@@ -67,10 +67,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Soft Tactile Contour Following for Robot-Assisted Wiping and Bathing | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS47612.2022.9982071) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982071) | needs-review |
 | 2022 | Action Conditioned Tactile Prediction: a case study on slip prediction | RSS · Tactile | [Paper](https://arxiv.org/pdf/2205.09430) · [Index](https://dblp.org/rec/journals/corr/abs-2205-09430) | needs-review |
 
-## Recent arXiv papers (104)
+## Recent arXiv papers (105)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | LuxTac: A Flexible, Scalable, and Open-Source Optical Taxel Array with Distributed Three-Axis Force Sensing for Tactile Robot Learning | Md Rakibul Islam Prince, John Pelan, Zhiyuan Zhang, Adyaa Khera et al. | [Abstract](https://arxiv.org/abs/2611.23575) · [PDF](https://arxiv.org/pdf/2611.23575) | needs-review |
 | 2026-10-26 | High-resolution tactile observation makes hidden racket-control mechanisms learnable | Haoyang Tian, Zhengwei Li, Houcheng Li, Xu Yang et al. | [Abstract](https://arxiv.org/abs/2610.35563) · [PDF](https://arxiv.org/pdf/2610.35563) | needs-review |
 | 2026-10-20 | GPT-6-Astra Understands Touch and Outperform Vision--Tactile--Language--Action Models | Ziyong Wang, Yupei Lin, Runxuan Huang, Liang Lin et al. | [Abstract](https://arxiv.org/abs/2610.28457) · [PDF](https://arxiv.org/pdf/2610.28457) | needs-review |
 | 2026-10-17 | Touch Where It Matters: Learning Local Tactile Policies for Fine-Grained Gripper Control | Mingyuan Ba, Yanan Zhou, James Zhao, Weiming Zhi | [Abstract](https://arxiv.org/abs/2610.24485) · [PDF](https://arxiv.org/pdf/2610.24485) | needs-review |

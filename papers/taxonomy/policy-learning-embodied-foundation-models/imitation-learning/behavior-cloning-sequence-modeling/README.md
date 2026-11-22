@@ -1,12 +1,12 @@
 # Behavior Cloning & Sequence Modeling · 行为克隆与序列建模
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Imitation%20Learning&specialty=Behavior%20Cloning%20%26%20Sequence%20Modeling#research-workbench)
 
-> 14 conference papers · 132 recent arXiv papers
+> 14 conference papers · 135 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -39,10 +39,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Render and Diffuse: Aligning Image and Action Spaces for Diffusion-based Behaviour Cloning | RSS · Behaviour Cloning | [Paper](https://arxiv.org/abs/2405.18196) · [Index](https://dblp.org/rec/conf/rss/VosyliusSUJ24) | rule-assigned |
 | 2023 | A Framework for Few-Shot Policy Transfer Through Observation Mapping and Behavior Cloning | IROS · Behavior Cloning | [Paper](https://arxiv.org/pdf/2310.08836) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342477) | rule-assigned |
 
-## Recent arXiv papers (132)
+## Recent arXiv papers (135)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | TacPilot: Does Touch Need to Be Everywhere? | Yunzhen Zhang, Yuxiao Zhu, Jie Yang, Yufeng Miao et al. | [Abstract](https://arxiv.org/abs/2611.23804) · [PDF](https://arxiv.org/pdf/2611.23804) | reviewed |
+| 2026-11-16 | ThinkWAM: Rethinking Latent Futures for Action Refinement | Haoyun Tang, Baqiao Deng, Enjin Zhou, Songwen Tian et al. | [Abstract](https://arxiv.org/abs/2611.21258) · [PDF](https://arxiv.org/pdf/2611.21258) | rule-assigned |
+| 2026-11-16 | ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations | Xu Su, Shunlong Xiao, Qintao Yi, Mingkuan Zhao et al. | [Abstract](https://arxiv.org/abs/2611.20465) · [PDF](https://arxiv.org/pdf/2611.20465) | reviewed |
 | 2026-11-12 | Inner Product Regularization for Imitation Learning | Benjamin A. Christie, Tianyu Qiu, Amy H. Choi, David Fridovich-Keil et al. | [Abstract](https://arxiv.org/abs/2611.17159) · [PDF](https://arxiv.org/pdf/2611.17159) | rule-assigned |
 | 2026-11-10 | ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control | Xu Luo, Jiaying Yang, Hao Wu, Junlin Xie et al. | [Abstract](https://arxiv.org/abs/2611.13482) · [PDF](https://arxiv.org/pdf/2611.13482) | rule-assigned |
 | 2026-11-09 | The Relative Value of Demonstration Data: Execution Time Limits and Operator Mixtures in Behavior Cloning | Jiaxuan Guo, Xingyu Ren, Youran Sun, Jingxin Yang et al. | [Abstract](https://arxiv.org/abs/2611.11947) · [PDF](https://arxiv.org/pdf/2611.11947) | rule-assigned |
@@ -51,7 +54,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-25 | AdaPolicy: Action-Driven Anticipatory Robot Policies via Next-Chunk Prediction | Fan Yang, Yuting Su, Chen Zhao, Fugui Fan et al. | [Abstract](https://arxiv.org/abs/2610.34280) · [PDF](https://arxiv.org/pdf/2610.34280) | rule-assigned |
 | 2026-10-23 | Tiny Recursive Policy: Recursive Latent Refinement for Visuomotor Control | Hakan Aktas, Cengiz Oztireli | [Abstract](https://arxiv.org/abs/2610.33288) · [PDF](https://arxiv.org/pdf/2610.33288) | rule-assigned |
 | 2026-10-23 | DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning | Minho Park, Kinam Kim, Donghu Kim, Byungkun Lee et al. | [Abstract](https://arxiv.org/abs/2610.32093) · [PDF](https://arxiv.org/pdf/2610.32093) | rule-assigned |
-| 2026-10-20 | T-WLA: Bridging Slow Vision and Fast Touch | Kaichen Zhou, Yuzhen Chen, Hannah Yao, Chonghe Jiang et al. | [Abstract](https://arxiv.org/abs/2610.28814) · [PDF](https://arxiv.org/pdf/2610.28814) | rule-assigned |
+| 2026-10-20 | T-WLA: Bridging Slow Vision and Fast Touch with a World-Language-Action Model | Kaichen Zhou, Yuzhen Chen, Hannah Yao, Chonghe Jiang et al. | [Abstract](https://arxiv.org/abs/2610.28814) · [PDF](https://arxiv.org/pdf/2610.28814) | rule-assigned |
 | 2026-10-19 | ALIGN: Aligning Condition Estimation and Expression in Advantage-Conditioned Behavior Cloning | Zechen Wang, Zhenqi Qiu, Houlong Xiong, Suohang Zhang et al. | [Abstract](https://arxiv.org/abs/2610.26455) · [PDF](https://arxiv.org/pdf/2610.26455) | rule-assigned |
 | 2026-10-18 | TILDE: Teacher-in-the-Loop Distillation from Embodied Foundation Models | Yuxiang Lu, Yantong Liu, Jinghua Hou, Xueli Sun et al. | [Abstract](https://arxiv.org/abs/2610.25376) · [PDF](https://arxiv.org/pdf/2610.25376) | rule-assigned |
 | 2026-10-16 | Learning Robot Metareasoning: Adaptive Computation Budgets for Real-Time Control | Lorenzo Magnino, Antonio Marino, Michael Amir, Daigo Shishika et al. | [Abstract](https://arxiv.org/abs/2610.23662) · [PDF](https://arxiv.org/pdf/2610.23662) | rule-assigned |

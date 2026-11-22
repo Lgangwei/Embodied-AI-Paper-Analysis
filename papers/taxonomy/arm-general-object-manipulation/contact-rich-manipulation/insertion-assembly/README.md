@@ -1,12 +1,12 @@
 # Insertion & Assembly · 插入与装配
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Contact-rich%20Manipulation&specialty=Insertion%20%26%20Assembly#research-workbench)
 
-> 126 conference papers · 370 recent arXiv papers
+> 125 conference papers · 374 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (126)
+## Conference papers (125)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -28,15 +28,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Compositional Context Fine-Tuning Vision-Language Model for Complex Assembly Action Understanding from Videos | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2607.10797) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695916) | rule-assigned |
 | 2026 | IDfRA: Self-Verification for Iterative Design in Robotic Assembly | ICRA · Assembly | [Paper](https://arxiv.org/pdf/2509.16998) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697014) | rule-assigned |
 | 2026 | Leveraging Two Robotic Arms for Tight Assembly Performance Gains | ICRA · Assembly | [Paper](https://arxiv.org/pdf/2607.17876) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697537) | rule-assigned |
-| 2026 | LLM-Guided Semantic Stereo Adaptive Visual Servoing for Precise Peg-in-Hole | ICRA · Llm | [Paper](https://doi.org/10.1109/icra57385.2026.11697080) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697080) | rule-assigned |
+| 2026 | LLM-Guided Semantic Stereo Adaptive Visual Servoing for Precise Peg-in-Hole | ICRA · Llm | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697080) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697080) | rule-assigned |
 | 2026 | Manual2Skill++: Connector-Aware General Robotic Assembly from Instruction Manuals via Vision–Language Models | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2510.16344) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696095) | rule-assigned |
 | 2026 | Multi-Modal Manipulation via Multi-Modal Policy Consensus | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2509.23468) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697268) | rule-assigned |
-| 2026 | Programmable Assembly and Cooperative Manipulation of Heterogeneous Microspheres via Optoelectronic Tweezers | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11697109) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697109) | rule-assigned |
+| 2026 | Programmable Assembly and Cooperative Manipulation of Heterogeneous Microspheres via Optoelectronic Tweezers | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697109) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697109) | rule-assigned |
 | 2026 | Robust Online Residual Refinement via Koopman-Guided Dynamics Modeling | ICRA · Dynamics Model | [Paper](https://arxiv.org/pdf/2509.12562) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697387) | rule-assigned |
 | 2026 | SHaRe-RL: Structured, Interactive Reinforcement Learning for Contact-Rich Industrial Assembly Tasks | ICRA · Assembly | [Paper](https://arxiv.org/pdf/2509.13949) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696413) | rule-assigned |
 | 2026 | SPARR: Simulation-based Policies with Asymmetric Real-world Residuals for Assembly | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2602.23253) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696987) | rule-assigned |
 | 2026 | Symmetry-Aware Fusion of Vision and Tactile Sensing via Bilateral Force Priors for Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2602.13689) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696474) | rule-assigned |
-| 2026 | Tactile Execution Monitoring of Robotic Manipulation via Time-Series based Predictive Encoding | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11696475) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696475) | rule-assigned |
+| 2026 | Tactile Execution Monitoring of Robotic Manipulation via Time-Series based Predictive Encoding | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696475) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696475) | rule-assigned |
 | 2026 | The Curse of Precision: A Data Scaling Law for High-Precision Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2607.23108) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696208) | rule-assigned |
 | 2026 | TranTac: Leveraging Transient Tactile Signals for Contact-Rich Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2509.16550) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696888) | rule-assigned |
 | 2026 | Video-to-BT: Generating Reactive Behavior Trees from Human Demonstration Videos for Robotic Assembly | ICRA · Assembly | [Paper](https://arxiv.org/pdf/2509.16611) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697420) | rule-assigned |
@@ -92,7 +92,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Skill Learning in Robot-Assisted Micro-Manipulation Through Human Demonstrations with Attention Guidance | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610945) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610945) | rule-assigned |
 | 2024 | Symmetry-aware Reinforcement Learning for Robotic Assembly under Partial Observability with a Soft Wrist | ICRA · Assembly | [Paper](https://arxiv.org/pdf/2402.18002) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610103) | rule-assigned |
 | 2024 | Toward Automated Programming for Robotic Assembly Using ChatGPT | ICRA · Assembly | [Paper](https://arxiv.org/pdf/2405.08216) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610554) | rule-assigned |
-| 2024 | Towards Safer and More Efficient Construction - The Development of a Multi-Robotic System for Heavy Block Assembly | ICRA · Assembly | [Paper](https://www.iaarc.org/./publications/fulltext/04_ICRA_2024_Paper_58.pdf) · [Publisher](https://doi.org/10.22260/icra2024/0006) | rule-assigned |
 | 2024 | Using Large Language Models to Generate and Apply Contingency Handling Procedures in Collaborative Assembly Applications | ICRA · Large Language Model | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610875) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610875) | rule-assigned |
 | 2024 | Autonomous Robotic Assembly: From Part Singulation to Precise Assembly | IROS · Assembly | [Paper](https://arxiv.org/pdf/2406.05331) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802423) | rule-assigned |
 | 2024 | Beyond Feasibility: Efficiently Planning Robotic Assembly Sequences That Minimize Assembly Path Lengths | IROS · Assembly | [Paper](https://doi.org/10.1109/IROS58592.2024.10801475) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801475) | rule-assigned |
@@ -101,7 +100,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Enabling Maintainablity of Robot Programs in Assembly by Extracting Compositions of Force- and Position-Based Robot Skills from Learning-from-Demonstration Models | IROS · Assembly | [Paper](https://doi.org/10.1109/IROS58592.2024.10802802) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802802) | rule-assigned |
 | 2024 | Exploratory Motion Guided Tactile Learning for Shape-Consistent Robotic Insertion | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS58592.2024.10801550) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801550) | rule-assigned |
 | 2024 | JUICER: Data-Efficient Imitation Learning for Robotic Assembly | IROS · Assembly | [Paper](https://arxiv.org/pdf/2404.03729) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802498) | rule-assigned |
-| 2024 | Knowledge-based Programming by Demonstration using semantic action models for industrial assembly | IROS · Assembly | [Paper](https://mediatum.ub.tum.de/1755316) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802511) | rule-assigned |
+| 2024 | Knowledge-based Programming by Demonstration using semantic action models for industrial assembly | IROS · Assembly | [Paper](https://mediatum.ub.tum.de/doc/1755316/document.pdf) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802511) | rule-assigned |
 | 2024 | Ontology Based AI Planning and Scheduling for Robotic Assembly | IROS · Assembly | [Paper](https://doi.org/10.1109/IROS58592.2024.10802295) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802295) | rule-assigned |
 | 2024 | Optimal Robotic Assembly Sequence Planning (ORASP): A Sequential Decision-Making Approach | IROS · Assembly | [Paper](https://doi.org/10.1109/IROS58592.2024.10802475) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802475) | rule-assigned |
 | 2024 | PolyFit: A Peg-in-hole Assembly Framework for Unseen Polygon Shapes via Sim-to-real Adaptation | IROS · Sim To Real | [Paper](https://arxiv.org/pdf/2312.02531) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802554) | rule-assigned |
@@ -128,7 +127,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Flexible Gear Assembly with Visual Servoing and Force Feedback | IROS · Assembly | [Paper](https://arxiv.org/pdf/2303.03153) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341833) | rule-assigned |
 | 2023 | I2mpedance - A Passivity Based Integrative Impedance Controller for Precise and Compliant Manipulation and Interaction | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS55552.2023.10342370) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342370) | rule-assigned |
 | 2023 | InstaGrasp: An Entirely 3D Printed Adaptive Gripper with TPU Soft Elements and Minimal Assembly Time | IROS · Grasp | [Paper](https://arxiv.org/pdf/2305.17029) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341385) | rule-assigned |
-| 2023 | Learning Contact-Based State Estimation for Assembly Tasks | IROS · Assembly | [Paper](https://doi.org/10.1109/IROS55552.2023.10342219) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342219) | rule-assigned |
+| 2023 | Learning Contact-Based State Estimation for Assembly Tasks | IROS · Assembly | [Paper](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/624399/contact_based_state_estimation.pdf;jsessionid=2D00C8D893EE34912DD5C71663B72A30?sequence=1) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342219) | rule-assigned |
 | 2023 | Learning Robotic Assembly by Leveraging Physical Softness and Tactile Sensing | IROS · Assembly | [Paper](https://doi.org/10.1109/IROS55552.2023.10341471) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341471) | rule-assigned |
 | 2023 | Manipulation of Optical Force-Induced Micro-Assemblies at the Air-Liquid Interface | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS55552.2023.10341939) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341939) | rule-assigned |
 | 2023 | Optimal Decision Making in Robotic Assembly and Other Trial-and-Error Tasks | IROS · Assembly | [Paper](https://arxiv.org/pdf/2301.10846) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341863) | rule-assigned |
@@ -151,10 +150,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Tactile-Sensitive NewtonianVAE for High-Accuracy Industrial Connector Insertion | IROS · Tactile | [Paper](https://arxiv.org/pdf/2203.05955) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981610) | rule-assigned |
 | 2022 | Factory: Fast Contact for Robotic Assembly | RSS · Assembly | [Paper](https://arxiv.org/abs/2205.03532) · [Index](https://dblp.org/rec/journals/corr/abs-2205-03532) | rule-assigned |
 
-## Recent arXiv papers (370)
+## Recent arXiv papers (374)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | Recoverability, Not Invariance: Certified Safety for Robots at the Limits of Performance | Thomas A. Berrueta, Joshua D. Ibrahim, Gilchrist X. Johnson, John Lathrop et al. | [Abstract](https://arxiv.org/abs/2611.23589) · [PDF](https://arxiv.org/pdf/2611.23589) | rule-assigned |
+| 2026-11-17 | DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions | Hang Zhang, Qijian Tian, Yuan Xie, Xuhong Wang et al. | [Abstract](https://arxiv.org/abs/2611.22132) · [PDF](https://arxiv.org/pdf/2611.22132) | rule-assigned |
+| 2026-11-16 | ALOHA Lightning: Learning Fast and Precise Manipulation | John Hua Yao. Qi Wu, Yihuai Gao, Chelsea Finn, Zipeng Fu | [Abstract](https://arxiv.org/abs/2611.21919) · [PDF](https://arxiv.org/pdf/2611.21919) | rule-assigned |
+| 2026-11-14 | MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation | Zequan Zeng, Junqin Yang, Kai Wang | [Abstract](https://arxiv.org/abs/2611.19324) · [PDF](https://arxiv.org/pdf/2611.19324) | rule-assigned |
 | 2026-11-10 | TanCRAFT: Context-Reasoned Anticipatory Feedback for Assembly Tasks | Sassan Mokhtar, Lars Doorenbos, Marius Bock, Sina Mokhtar et al. | [Abstract](https://arxiv.org/abs/2611.14470) · [PDF](https://arxiv.org/pdf/2611.14470) | rule-assigned |
 | 2026-11-09 | Fastener-centric acquisition and AND/OR graph representation of state-dependent disassembly knowledge from CAD-derived virtual assemblies | Shiki Iwase | [Abstract](https://arxiv.org/abs/2611.13379) · [PDF](https://arxiv.org/pdf/2611.13379) | rule-assigned |
 | 2026-11-07 | Task-Critical Part Alignment Improves Imitation of Object Interactions | Denis Hadjivelichkov, Sebastian Ægidius, Valerio Modugno, Dimitrios Kanoulas | [Abstract](https://arxiv.org/abs/2611.10664) · [PDF](https://arxiv.org/pdf/2611.10664) | rule-assigned |

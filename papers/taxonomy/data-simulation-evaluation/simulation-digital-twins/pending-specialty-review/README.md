@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Pending%20specialty%20review#research-workbench)
 
-> 26 conference papers · 138 recent arXiv papers
+> 26 conference papers · 136 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -51,7 +51,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | HandoverSim: A Simulation Framework and Benchmark for Human-to-Robot Object Handovers | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2205.09747) · [Index](https://dblp.org/rec/journals/corr/abs-2205-09747) | needs-review |
 | 2022 | HoloOcean: An Underwater Robotics Simulator | ICRA · Simulator | [Paper](https://doi.org/10.1109/icra46639.2022.9812353) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812353) | needs-review |
 
-## Recent arXiv papers (138)
+## Recent arXiv papers (136)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -191,8 +191,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-20 | Realistic Rainy Weather Simulation for LiDARs in CARLA Simulator | Donglin Yang, Zhenfeng Liu, Wentao Jiang, Guohang Yan et al. | [Abstract](https://arxiv.org/abs/2312.12772) · [PDF](https://arxiv.org/pdf/2312.12772) | needs-review |
 | 2023-12-13 | High-accuracy Vision-Based Attitude Estimation System for Air-Bearing Spacecraft Simulators | Fabio Ornati, Gianfranco Di Domenico, Paolo Panicucci, Francesco Topputo | [Abstract](https://arxiv.org/abs/2312.08146) · [PDF](https://arxiv.org/pdf/2312.08146) | needs-review |
 | 2023-11-29 | DisMech: A Discrete Differential Geometry-based Physical Simulator for Soft Robots and Structures | Andrew Choi, Ran Jing, Andrew Sabelhaus, Mohammad Khalid Jawed | [Abstract](https://arxiv.org/abs/2311.18126) · [PDF](https://arxiv.org/pdf/2311.18126) | needs-review |
-| 2023-11-18 | Choose Your Simulator Wisely: A Review on Open-source Simulators for Autonomous Driving | Yueyuan Li, Wei Yuan, Songan Zhang, Weihao Yan et al. | [Abstract](https://arxiv.org/abs/2311.11056) · [PDF](https://arxiv.org/pdf/2311.11056) | needs-review |
-| 2023-11-17 | From Concept to Field Tests: Accelerated Development of Multi-AUV Missions Using a High-Fidelity Faster-than-Real-Time Simulator | Timothy R. Player, Arjo Chakravarty, Mabel M. Zhang, Ben Yair Raanan et al. | [Abstract](https://arxiv.org/abs/2311.10377) · [PDF](https://arxiv.org/pdf/2311.10377) | needs-review |
 
 ---
 

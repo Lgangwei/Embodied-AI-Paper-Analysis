@@ -1,12 +1,12 @@
 # Vision, Gloves & XR Input · 视觉／手套／XR 输入
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Teleoperation%20%26%20Shared%20Control&specialty=Vision%2C%20Gloves%20%26%20XR%20Input#research-workbench)
 
-> 74 conference papers · 326 recent arXiv papers
+> 74 conference papers · 332 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,15 +26,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2026 | UniHM: Unified Dexterous Hand Manipulation with Vision Language Model | ICLR · Language Model | [Paper](https://arxiv.org/abs/2603.00732) · [Index](https://dblp.org/rec/conf/iclr/ZhangLSW26) | rule-assigned |
 | 2026 | Cobalt: Crowdsourcing Robot Learning via Cloud-Based Teleoperation with Smartphones | ICRA · Teleoperation | [Paper](https://arxiv.org/pdf/2605.19138) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695941) | rule-assigned |
-| 2026 | Gaze-based Teleoperation with Intent Inference Model for Robotic Manipulators * | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/icra57385.2026.11696397) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696397) | rule-assigned |
+| 2026 | Gaze-based Teleoperation with Intent Inference Model for Robotic Manipulators * | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696397) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696397) | rule-assigned |
 | 2026 | HapCompass: A Rotational Haptic Device for Contact-Rich Robotic Teleoperation | ICRA · Teleoperation | [Paper](https://arxiv.org/pdf/2603.30042) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697404) | rule-assigned |
 | 2026 | Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm | ICRA · Teleoperation | [Paper](https://arxiv.org/pdf/2511.08377) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696246) | rule-assigned |
 | 2026 | Interpretable Multimodal Gesture Recognition for Drone and Mobile Robot Teleoperation via Log-Likelihood Ratio Fusion | ICRA · Teleoperation | [Paper](https://arxiv.org/pdf/2602.23694) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696154) | rule-assigned |
-| 2026 | Mixed Reality-Based, Immersive, Semi-Autonomous Robotic Telemanipulation for the Execution of Peg-In-Hole Tasks | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11696446) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696446) | rule-assigned |
+| 2026 | Mixed Reality-Based, Immersive, Semi-Autonomous Robotic Telemanipulation for the Execution of Peg-In-Hole Tasks | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696446) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696446) | rule-assigned |
 | 2026 | Open-Vocabulary Spatio-Temporal Scene Graph for Robot Perception and Teleoperation Planning | ICRA · Robot Perception | [Paper](https://arxiv.org/pdf/2509.23107) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695811) | rule-assigned |
 | 2026 | Real-Time and Accurate Collision-Free Teleoperation via Differentiable Constraint-Based Trajectory Planning | ICRA · Teleoperation | [Paper](https://arxiv.org/pdf/2606.08725) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697275) | rule-assigned |
 | 2026 | SUBTA: A Framework for Supported User-Guided Bimanual Teleoperation in Structured Assembly | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2603.10459) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696315) | rule-assigned |
-| 2026 | UTTG: A Universal Teleoperation Framework via Online Trajectory Generation | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/icra57385.2026.11696317) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696317) | rule-assigned |
+| 2026 | UTTG: A Universal Teleoperation Framework via Online Trajectory Generation | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696317) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696317) | rule-assigned |
 | 2025 | A Comparative Study Between a Virtual Wand and a One-to-One Approach for the Teleoperation of a Nearby Robotic Manipulator | ICRA · Teleoperation | [Paper](https://hal.science/hal-05367775) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127740) | rule-assigned |
 | 2025 | A Modeling and Control Strategy for the Gaze-Guided Teleoperation of Robotic Manipulators via Smart Glasses | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127772) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127772) | rule-assigned |
 | 2025 | Design, Implementation, and Validation of an Ungrounded Visuo-Tactile Haptic Interface for Robotic Teleoperation in High-Risk Steel Production | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128864) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128864) | rule-assigned |
@@ -68,7 +68,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Wearable Haptics for a Marionette-inspired Teleoperation of Highly Redundant Robotic Systems | ICRA · Teleoperation | [Paper](https://arxiv.org/pdf/2503.15998) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610788) | rule-assigned |
 | 2024 | A Tetherless Soft Robotic Wearable Haptic Human Machine Interface for Robot Teleoperation | IROS · Teleoperation | [Paper](https://doi.org/10.1109/IROS58592.2024.10802410) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802410) | rule-assigned |
 | 2024 | Demonstrating Trustworthiness in Open-Loop Model Mediated Teleoperation for Collecting Lunar Regolith Simulant* | IROS · Teleoperation | [Paper](https://research-information.bris.ac.uk/files/427902707/Demonstrating_Trustworthiness_in_Model_Mediated_Teleoperation_for_Collecting_Lunar_Regolith_Simulant.pdf) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801837) | rule-assigned |
-| 2024 | Exploring Cognitive Load Dynamics in Human-Machine Interaction for Teleoperation: A User-Centric Perspective on Remote Operation System Design | IROS · Teleoperation | [Paper](https://doi.org/10.1109/IROS58592.2024.10802226) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802226) | rule-assigned |
+| 2024 | Exploring Cognitive Load Dynamics in Human-Machine Interaction for Teleoperation: A User-Centric Perspective on Remote Operation System Design | IROS · Teleoperation | [Paper](https://zenodo.org/records/14701503) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802226) | rule-assigned |
 | 2024 | Fast Explicit-Input Assistance for Teleoperation in Clutter | IROS · Teleoperation | [Paper](https://arxiv.org/pdf/2402.02612) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802138) | rule-assigned |
 | 2024 | Is a Simulation better than Teleoperation for Acquiring Human Manipulation Skill Data? | IROS · Teleoperation | [Paper](https://doi.org/10.1109/IROS58592.2024.10801865) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801865) | rule-assigned |
 | 2024 | Local Linearity is All You Need (in Data-Driven Teleoperation) | IROS · Teleoperation | [Paper](https://doi.org/10.1109/IROS58592.2024.10802052) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802052) | rule-assigned |
@@ -95,14 +95,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Tactile Classification of Object Materials for Virtual Reality based Robot Teleoperation | ICRA · Teleoperation | [Paper](https://hal.science/hal-03644224) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811825) | rule-assigned |
 | 2022 | The effect of challenging work environment on human-robot interaction and cognitive load during teleoperation: a case study of teleoperated excavator in a virtual experiment | ICRA · Teleoperation | [Paper](https://doi.org/10.22260/icra2022/0017) · [Publisher](https://doi.org/10.22260/icra2022/0017) | rule-assigned |
 | 2022 | Haptic Teleoperation of High-dimensional Robotic Systems Using a Feedback MPC Framework | IROS · Teleoperation | [Paper](https://arxiv.org/pdf/2207.14635) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981290) | rule-assigned |
-| 2022 | Manipulability-Aware Shared Locomanipulation Motion Generation for Teleoperation of Mobile Manipulators | IROS · Teleoperation | [Paper](https://zenodo.org/record/7035640) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982220) | rule-assigned |
+| 2022 | Manipulability-Aware Shared Locomanipulation Motion Generation for Teleoperation of Mobile Manipulators | IROS · Teleoperation | [Paper](https://zenodo.org/records/7035640/files/main.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982220) | rule-assigned |
 | 2022 | The Predictive Kinematic Control Tree: Enhancing Teleoperation of Redundant Robots through Probabilistic User Models | IROS · Teleoperation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982150) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982150) | rule-assigned |
 | 2022 | Gaze Complements Control Input for Goal Prediction During Assisted Teleoperation | RSS · Teleoperation | [Paper](https://doi.org/10.15607/rss.2022.xviii.025) · [Publisher](https://doi.org/10.15607/rss.2022.xviii.025) | rule-assigned |
 
-## Recent arXiv papers (326)
+## Recent arXiv papers (332)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | PUPPET: Physical-Unified Platform for Presence, Embodiment, and Teleoperation | Mahika Vats, Milan Groshev, Carlos Gomez Cubero, Eduardo Castelló Ferrer | [Abstract](https://arxiv.org/abs/2611.26350) · [PDF](https://arxiv.org/pdf/2611.26350) | rule-assigned |
+| 2026-11-18 | TinyARM-X: A Series of Open-Source, Configurable, and Transparent Torque-Controlled Desktop-Scale Robotic Manipulators | Nicolas Kosanovic, Jean Chagas Vaz | [Abstract](https://arxiv.org/abs/2611.24554) · [PDF](https://arxiv.org/pdf/2611.24554) | rule-assigned |
+| 2026-11-18 | Teleoperated Haircutting with Delay Compensation and Passivity-Based Control for Unilateral Internet Teleoperation under Real Communication Uncertainties | Viridiana Luna-Zempoalteca, Zhendai Huang, Rosalba Galvan-Guerra, Antonio Rosales et al. | [Abstract](https://arxiv.org/abs/2611.24883) · [PDF](https://arxiv.org/pdf/2611.24883) | rule-assigned |
+| 2026-11-16 | AVD: A Multi-Sensor Teleoperated Wheelchair Platform with Safety-Aware Control | Namai Chandra, Madhur Thareja, Boby George | [Abstract](https://arxiv.org/abs/2611.20720) · [PDF](https://arxiv.org/pdf/2611.20720) | rule-assigned |
+| 2026-11-13 | Robot Demonstration Videos Should Include Transparency Disclosures | Nozomi Nakajima | [Abstract](https://arxiv.org/abs/2611.18982) · [PDF](https://arxiv.org/pdf/2611.18982) | rule-assigned |
 | 2026-11-12 | I See What You Want: Decoding Hierarchical Operator Intent from Visual Teleoperation History | Xiangyi Jia, Kaixian Qu, Shengzhi Wang, Chenyu Yang et al. | [Abstract](https://arxiv.org/abs/2611.16419) · [PDF](https://arxiv.org/pdf/2611.16419) | rule-assigned |
 | 2026-11-12 | HEIR: Harness Egocentric Intent for Human-Robot Interactions | Yichi Zhang, Bo Wang, Zhenghan Zhu, Yutong Han et al. | [Abstract](https://arxiv.org/abs/2611.17238) · [PDF](https://arxiv.org/pdf/2611.17238) | rule-assigned |
 | 2026-11-10 | A human-in-the-loop Control Paradigm for Construction Robotics: From VR-Guided Teleoperation to Semi-Autonomous Dual-Arm Operation | Jinhua Chen, Xiaoji Xu, Zhongyuan Liao, Huang Zhenmin et al. | [Abstract](https://arxiv.org/abs/2611.14062) · [PDF](https://arxiv.org/pdf/2611.14062) | rule-assigned |
@@ -240,6 +245,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-12-02 | Reframing Human-Robot Interaction Through Extended Reality: Unlocking Safer, Smarter, and More Empathic Interactions with Virtual Robots and Foundation Models | Yuchong Zhang, Yong Ma, Danica Kragic | [Abstract](https://arxiv.org/abs/2512.02569) · [PDF](https://arxiv.org/pdf/2512.02569) | rule-assigned |
 | 2025-12-01 | Learning Dexterous Manipulation Skills from Imperfect Simulations | Elvis Hsieh, Wen-Han Hsieh, Yen-Jen Wang, Toru Lin et al. | [Abstract](https://arxiv.org/abs/2512.02011) · [PDF](https://arxiv.org/pdf/2512.02011) | rule-assigned |
 | 2025-11-27 | Motion-to-Motion Latency Measurement Framework for Connected and Autonomous Vehicle Teleoperation | François Provost, Faisal Hawlader, Mehdi Testouri, Raphaël Frank | [Abstract](https://arxiv.org/abs/2511.22467) · [PDF](https://arxiv.org/pdf/2511.22467) | rule-assigned |
+| 2025-11-25 | Movement Information from a Robotic Effector Influences Human Performance During Object Handovers | Róisín Keenan, Joost C. Dessing | [Abstract](https://arxiv.org/abs/2511.20299) · [PDF](https://arxiv.org/pdf/2511.20299) | rule-assigned |
 | 2025-11-25 | ACE-F: A Cross Embodiment Foldable System with Force Feedback for Dexterous Teleoperation | Rui Yan, Jiajian Fu, Shiqi Yang, Lars Paulsen et al. | [Abstract](https://arxiv.org/abs/2511.20887) · [PDF](https://arxiv.org/pdf/2511.20887) | rule-assigned |
 | 2025-11-12 | MirrorLimb: Implementing hand pose acquisition and robot teleoperation based on RealMirror | Cong Tai, Hansheng Wu, Haixu Long, Zhengbin Long et al. | [Abstract](https://arxiv.org/abs/2511.08865) · [PDF](https://arxiv.org/pdf/2511.08865) | rule-assigned |
 | 2025-11-11 | Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm | Michael Bowman, Xiaoli Zhang | [Abstract](https://arxiv.org/abs/2511.08377) · [PDF](https://arxiv.org/pdf/2511.08377) | rule-assigned |

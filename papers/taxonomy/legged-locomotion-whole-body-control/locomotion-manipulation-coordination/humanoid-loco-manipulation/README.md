@@ -1,12 +1,12 @@
 # Humanoid Loco-manipulation · 人形移动操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Locomotion-Manipulation%20Coordination&specialty=Humanoid%20Loco-manipulation#research-workbench)
 
-> 13 conference papers · 165 recent arXiv papers
+> 13 conference papers · 168 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -38,10 +38,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Physically Consistent Online Inertial Adaptation for Humanoid Loco-manipulation | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2405.07901) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802012) | rule-assigned |
 | 2023 | Hierarchical Adaptive Loco-manipulation Control for Quadruped Robots | ICRA · Quadruped | [Paper](https://arxiv.org/pdf/2209.13145) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160523) | rule-assigned |
 
-## Recent arXiv papers (165)
+## Recent arXiv papers (168)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation | Kai Lu, Chenyang Ma, Ioannis Havoutis | [Abstract](https://arxiv.org/abs/2611.26596) · [PDF](https://arxiv.org/pdf/2611.26596) | rule-assigned |
+| 2026-11-19 | Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience | EngineAI | [Abstract](https://arxiv.org/abs/2611.26420) · [PDF](https://arxiv.org/pdf/2611.26420) | rule-assigned |
+| 2026-11-17 | Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration | Ting-Hsuan Chen, Siheng Zhao, Han Jiang, Qi Pan et al. | [Abstract](https://arxiv.org/abs/2611.22275) · [PDF](https://arxiv.org/pdf/2611.22275) | rule-assigned |
 | 2026-11-12 | FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation | Liangjun Xing, Ke Fan, Kailin Li, Bin Wang et al. | [Abstract](https://arxiv.org/abs/2611.17142) · [PDF](https://arxiv.org/pdf/2611.17142) | rule-assigned |
 | 2026-11-10 | ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads | Xianghui Wang, Aoran Fu, Liyou Luo, Shanze Wang et al. | [Abstract](https://arxiv.org/abs/2611.13929) · [PDF](https://arxiv.org/pdf/2611.13929) | rule-assigned |
 | 2026-11-08 | Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation | Yunheng Wang, Jiaxi Zhang, Wei Lu, Yuetong Fang et al. | [Abstract](https://arxiv.org/abs/2611.11554) · [PDF](https://arxiv.org/pdf/2611.11554) | rule-assigned |

@@ -1,13 +1,19 @@
 # 相关对照与范围待定 · 1
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 分组入口](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery](https://arxiv.org/abs/2611.25656) | 2026 · arXiv | 已核查 | 相关对照与范围待定 |
+| [DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping](https://arxiv.org/abs/2611.20273) | 2026 · arXiv | 已核查 | 灵巧操作与手内任务、相关对照与范围待定 |
+| [From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors](https://arxiv.org/abs/2611.21908) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务、相关对照与范围待定 |
+| [Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation](https://arxiv.org/abs/2611.25320) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、残差方法与执行修正、机械臂接触操作与装配、相关对照与范围待定 |
+| [ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations](https://arxiv.org/abs/2611.20465) | 2026 · arXiv | 已核查 | 残差方法与执行修正、相关对照与范围待定 |
+| [WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning](https://arxiv.org/abs/2611.21143) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、相关对照与范围待定 |
 | [2D and 3D Grasp Planners for the GET Asymmetrical Gripper](https://arxiv.org/abs/2604.26212) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance](https://arxiv.org/abs/2606.31329) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [A brain-inspired information fusion method for enhancing robot GPS outages navigation](https://arxiv.org/abs/2601.08244) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
@@ -21,21 +27,25 @@
 | [A Spiking Neural Architecture for Coordinating Arm and Locomotor Control](https://arxiv.org/abs/2606.11034) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [ActionGround: Training-Free Runtime Refinement of Frozen VLA Policies](https://arxiv.org/abs/2609.33256) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Adaptive Aerial Loco-Manipulation Policy Learning via LLM-Assisted Proactive Task Generation](https://arxiv.org/abs/2610.30810) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [Adaptive Curvature-Aware Routing for Stiff Cable Control via dual manipulation](https://doi.org/10.1109/icra57385.2026.11696283) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
+| [Adaptive Curvature-Aware Routing for Stiff Cable Control via dual manipulation](https://doi.org/10.1109/ICRA57385.2026.11696283) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
 | [Adaptive Hybrid Force-Vision Control with EMG-Derived References for Deformable Bottle Manipulation](https://arxiv.org/abs/2611.07235) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Adaptive Whole-Body MPC with Optimal Posture Planning for Humanoid Robots under Unknown Payloads](https://arxiv.org/abs/2610.12972) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Allometric Scaling Laws for Bipedal Robots](https://arxiv.org/abs/2603.22560) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [AMBIT: Anticipatory Multimodal Body Recruitment for Bimanual Tracking on a Humanoid](https://arxiv.org/abs/2609.33484) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [An Adaptive Control Architecture for Slope and Terrain Compensation in Autonomous Navigation in Mediterranean Greenhouses](https://arxiv.org/abs/2609.02487) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Analysis of Various Manipulator Configurations Based on Multi-Objective Black-Box Optimization](https://arxiv.org/abs/2601.02704) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
+| [ARMFUL: Learning Whole-Arm Grasp Configurations for Single-Arm Pickup of Large Objects](https://arxiv.org/abs/2611.20692) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning](https://arxiv.org/abs/2603.19078) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Assistance Torque Estimation via Dynamics-Aware Optimization for Lower-Limb Exoskeleton in Complex Environments](https://arxiv.org/abs/2609.15352) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Autonomous Precision Milling of Biological Structures via Generic Anatomical Priors and Active Boundary Perception](https://arxiv.org/abs/2609.12530) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
+| [Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment](https://arxiv.org/abs/2611.22445) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Batched Differentiable Rigid Body Dynamics in PyTorch for GPU-Accelerated Robot Learning](https://arxiv.org/abs/2605.31481) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Beyond Ensemble Disagreement: Predictive STL Monitoring of RL Locomotion under Distribution Shift](https://arxiv.org/abs/2611.02218) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [BeyondContact: A Reinforcement Learning Framework for Airflow-Based Non-Contact Manipulation](https://arxiv.org/abs/2611.03059) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Bidirectional Human-Robot Communication for Physical Human-Robot Interaction](https://arxiv.org/abs/2601.10796) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [BiGraspFormer: End-to-End Bimanual Grasp Transformer](https://arxiv.org/pdf/2509.19142) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
+| [BiPathCPG: A Novel Load-Sharing Design Architecture for Compound Planetary Gearboxes](https://arxiv.org/abs/2611.24142) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
+| [BoBDeLaN: Bounded-Bandwidth Context Adaptation for Deep Lagrangian Robot Control](https://arxiv.org/abs/2611.21209) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [BOKBO (Best of K Bad Options): Calibrated Abstention for VLA Policies](https://arxiv.org/abs/2605.30660) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Bootstrapping Self-Supervised Learning of Binary Classification Using Error Bounds: A Case Study on a Robotic Insertion Task](https://arxiv.org/abs/2607.29640) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Breaking speed scaling in quadrupedal robots via Huygens' coupled-pendulum dynamics](https://arxiv.org/abs/2609.13290) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
@@ -51,17 +61,17 @@
 | [Continual Online Personalization of Exoskeleton Control via Manifold-Aware Experience Replay](https://arxiv.org/abs/2606.17455) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [cuRoboV2-Fast: Fast Torque-Limited Collision-Free Motion Planning](https://arxiv.org/abs/2611.06913) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Cuttlebot: a platform demonstration for complex, autonomous, bio-inspired swimmers](https://arxiv.org/abs/2606.00197) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [DeepSkate: reinforcement learning of a robust controller for energy efficient quadruped skating](https://doi.org/10.1109/icra57385.2026.11696944) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
+| [DeepSkate: reinforcement learning of a robust controller for energy efficient quadruped skating](https://doi.org/10.1109/ICRA57385.2026.11696944) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
 | [Design and Analysis of a Nonlinear Parallel Mechanism Coupling for Dynamic Humanoid Legs](https://arxiv.org/abs/2610.16604) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Design and Attitude Control of an Underwater Quadruped Robot](https://arxiv.org/abs/2609.09217) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Design and Development of Modular Limbs for Reconfigurable Robots on the Moon](https://arxiv.org/abs/2601.04541) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Design Methodology of Hydraulically-driven Soft Robotic Gripper for a Large and Heavy Object](https://arxiv.org/abs/2601.09104) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [Designing and Validating a Self-Aligning Tool Changer for Modular Reconfigurable Manipulation Robots](https://arxiv.org/abs/2603.04760) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
+| [Differentiable Hydrodynamics for Whole-Body MPC of Underwater Robots](https://arxiv.org/abs/2611.25373) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Distributed Virtual Model Control for Scalable Human-Robot Collaboration in Shared Workspace](https://arxiv.org/abs/2602.17415) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Disturbance-Aware Adaptive Compensation in Hybrid Force-Position Locomotion Policy for Legged Robots](https://arxiv.org/pdf/2506.00472) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
 | [Disturbance-Aware Flight for Aerial Robots in Narrow Space](https://arxiv.org/abs/2607.17476) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Dream to Assist: Intent-Conditioned World Models for Shared Vehicle Control](https://arxiv.org/abs/2610.34650) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [DRL-SFM: Learning Social Navigation from Costmaps and Social Forces for Mobile Robots and Intelligent Wheelchairs](https://doi.org/10.1109/icra57385.2026.11697464) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
+| [DRL-SFM: Learning Social Navigation from Costmaps and Social Forces for Mobile Robots and Intelligent Wheelchairs](https://doi.org/10.1109/ICRA57385.2026.11697464) | 2026 · ICRA | 宽范围待审候选 | 相关对照与范围待定 |
 | [DSP-SLAM++: A Unified Framework for Multi-Class, High-Fidelity Object SLAM in the Wild](https://arxiv.org/abs/2606.25953) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [DuctAM: A Duct-Assisted Quadrotor-Based Aerial Manipulator Enabling High-Force Push-and-Pull Interactions](https://arxiv.org/abs/2609.15861) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Dynamic Evaluation of Classical and Control-Aware Optimal Trajectory Planning in Robot Manipulators](https://arxiv.org/abs/2607.05544) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
@@ -91,25 +101,81 @@
 | [FORTE: Task-Adaptive Force Capability Optimization for Mobile Manipulators](https://arxiv.org/abs/2609.21497) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [FRAPPE: Infusing World Modeling into Generalist Policies via Multiple Future Representation Alignment](https://arxiv.org/abs/2602.17259) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [From Language to Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance](https://arxiv.org/abs/2510.14952) | 2026 · ICLR | 宽范围待审候选 | 相关对照与范围待定 |
+| [From Temperature-Limited to Battery-Limited Legged Locomotion](https://arxiv.org/abs/2611.22231) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Gait Generation Balancing Joint Load and Mobility for Legged Modular Robots with Easily Detachable Joints](https://arxiv.org/abs/2603.04757) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Generative Control as Optimization: Time Unconditional Flow Matching for Adaptive and Robust Robotic Control](https://arxiv.org/abs/2603.17834) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [GeoLoco: Leveraging 3D Geometric Priors from Visual Foundation Model for Robust RGB-Only Humanoid Locomotion](https://arxiv.org/abs/2603.07624) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [Geometry-Aware Motion Latents for Learning Robust Manipulation Policies](https://arxiv.org/abs/2607.04714) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [GPO: Growing Policy Optimization for Legged Robot Locomotion and Whole-Body Control](https://arxiv.org/abs/2601.20668) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 | [GPU-Accelerated Astrodynamics World Models for Spacecraft Rendezvous and Proximity Operations](https://arxiv.org/abs/2609.03067) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [Grounded Semantic Re-Binding for Robust Instruction Generalization in Vision-Language-Action Models](https://arxiv.org/abs/2608.02497) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control](https://arxiv.org/abs/2611.06523) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling](https://arxiv.org/abs/2603.29090) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [Health-Conditioned Vision-Language-Action Models for Malfunction-Aware Robot Control](https://arxiv.org/abs/2605.16056) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [Height Control and Optimal Torque Planning for Jumping With Wheeled-Bipedal Robots](https://arxiv.org/abs/2605.03302) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [Helical Tendon-Driven Continuum Robot with Programmable Follow-the-Leader Operation](https://arxiv.org/abs/2601.13177) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [High-Degree-of-Freedom Lightweight Bioinspired Leg for Enhanced Mobility in Small Robots](https://arxiv.org/abs/2606.18680) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [Hip Energized Monopedal Hopping](https://arxiv.org/abs/2608.10387) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [How Well Do Pseudo-Rigid Body Models Capture Real Plants? In-Field Validation of Simulated Blueberry Canes](https://arxiv.org/abs/2609.13627) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [HULK: Learning Whole-Body Forceful Loco-Manipulation for Humanoids](https://arxiv.org/abs/2610.08970) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
-| [Human-Aware Robot Behaviour in Self-Driving Labs](https://arxiv.org/abs/2603.08420) | 2026 · arXiv | 宽范围待审候选 | 相关对照与范围待定 |
 
 ## 逐条纳入证据
+
+### A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery
+
+- 阅读层级：**已核查**；分组：相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.25656)。
+- 纳入理由：将工具功能区作为可检验的可供性假设，在重建仿真中修订，再条件化π0.5以适应未见工具。
+- 证据边界：这里retargeting是跨工具轨迹迁移，不是灵巧手重定向；可作功能约束迁移的相邻比较。
+- 审核基础：title_and_abstract; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.25656)。
+- 元数据命中：abstract: retargeting, simulation, tool use。
+
+### DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping
+
+- 阅读层级：**已核查**；分组：灵巧操作与手内任务、相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.20273)。
+- 纳入理由：统一关节接口、形态编码和时序记忆支持多种臂手组合的强化学习抓取策略。
+- 证据边界：11/15首发、11/17修订，不能称11/16后的新发表；跨臂手抓取泛化不等于人手示范重定向。
+- 审核基础：title_and_abstract; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.20273)。
+- 元数据命中：title: dexterous；abstract: dexterous, retargeting, simulation, grippers。
+
+### From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务、相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.21908)。
+- 纳入理由：PriDex按物体轨迹置信度平衡物体与双腕先验，RL生成双手操作示范，再训练视觉扩散策略。
+- 证据边界：保留任务交互并重生成机器人动作，不直接复制人手关节；首发11/16 21:23:58UTC，即香港11/17，需作为快照边界单列。
+- 审核基础：title_and_abstract; selected official full-text sections III-A to III-E; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.21908) · [来源 2](https://arxiv.org/html/2611.21908v1)。
+- 元数据命中：title: dexterous；abstract: dexterous, motion transfer, data generation, simulation。
+
+### Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation
+
+- 阅读层级：**已核查**；分组：接触、力与阻抗控制、残差方法与执行修正、机械臂接触操作与装配、相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.25320)。
+- 纳入理由：用阶段性控制器替换的完成增益分配残差RL预算，区分失败被发现的阶段与值得纠正的阶段。
+- 证据边界：证据为仿真质点对接与双臂装配。全状态控制器用于示范与训练预算估计；执行残差仍接收task monitor给出的阶段索引。阶段起点恢复仅用于训练，held-out评测从完整reset开始；不能外推为实机多指验证或无阶段监控部署。
+- 审核基础：title_and_abstract; selected official full-text sections 2.1, 3.1, 3.3 including Eq.6, training/evaluation protocols; not reproduction。
+- 残差作用位置：冻结模仿基策略的有界动作残差；按阶段及动作分量分配训练，非表征残差。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.25320) · [来源 2](https://arxiv.org/html/2611.25320v1) · [来源 3](https://arxiv.org/html/2611.25320v1#S2.SS1) · [来源 4](https://arxiv.org/html/2611.25320v1#S3.SS3)。
+
+### ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations
+
+- 阅读层级：**已核查**；分组：残差方法与执行修正、相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.20465)。
+- 纳入理由：冻结主策略，从当前及两份历史缓存读出动作修正，适合比较不用额外视觉编码器的残差适配。
+- 证据边界：摘要证据为RoboTwin和双臂任务，不能直接当作接触/灵巧手重定向方法。11/16首发需单列边界。
+- 审核基础：title_and_abstract; not reproduction。
+- 残差作用位置：显式动作残差；corrector不看原图，但读取主干缓存，不能称整个系统无视觉。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.20465)。
+
+### WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.21143)。
+- 纳入理由：双目惯性采集与几何时序优化恢复米制3D手运动，提供离线与因果流式模型及WinDEX-Hand数据。
+- 证据边界：主要贡献是手运动重建与数据流程；重投影和关节误差不等于手物接触、承重或完整任务正确。11/16首发需单列边界。
+- 审核基础：title_and_abstract; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.21143)。
+- 元数据命中：title: dexterous；abstract: dataset, motion capture。
 
 ### 2D and 3D Grasp Planners for the GET Asymmetrical Gripper
 
@@ -291,6 +357,15 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: manipulator；abstract: torque, manipulator, manipulators。
 
+### ARMFUL: Learning Whole-Arm Grasp Configurations for Single-Arm Pickup of Large Objects
+
+- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.20692)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dataset, datasets, simulation, forces, gripper, planner。
+
 ### Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning
 
 - 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
@@ -317,6 +392,15 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：abstract: force。
+
+### Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment
+
+- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.22445)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: torque。
 
 ### Batched Differentiable Rigid Body Dynamics in PyTorch for GPU-Accelerated Robot Learning
 
@@ -362,6 +446,24 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：abstract: simulation, force。
+
+### BiPathCPG: A Novel Load-Sharing Design Architecture for Compound Planetary Gearboxes
+
+- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.24142)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: torque, legged。
+
+### BoBDeLaN: Bounded-Bandwidth Context Adaptation for Deep Lagrangian Robot Control
+
+- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.21209)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: torque, model predictive control。
 
 ### BOKBO (Best of K Bad Options): Calibrated Abstention for VLA Policies
 
@@ -543,14 +645,14 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: gripper；abstract: force, gripper, grippers。
 
-### Designing and Validating a Self-Aligning Tool Changer for Modular Reconfigurable Manipulation Robots
+### Differentiable Hydrodynamics for Whole-Body MPC of Underwater Robots
 
 - 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2603.04760)。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.25373)。
 - 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
 - 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: force。
+- 元数据命中：title: mpc, whole body；abstract: simulator, force, forces, torques, manipulator, trajectory optimization, model predictive control, mpc, whole body。
 
 ### Distributed Virtual Model Control for Scalable Human-Robot Collaboration in Shared Workspace
 
@@ -858,6 +960,15 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: retargeting, locomotion；abstract: retargeting, retarget, locomotion。
 
+### From Temperature-Limited to Battery-Limited Legged Locomotion
+
+- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.22231)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: legged, locomotion；abstract: torque, torques, quadruped, legged, locomotion, walking。
+
 ### Gait Generation Balancing Joint Load and Mobility for Legged Modular Robots with Easily Detachable Joints
 
 - 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
@@ -865,7 +976,7 @@
 - 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
 - 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: legged；abstract: torque, locomotion。
+- 元数据命中：title: legged；abstract: force, forces, legged, locomotion。
 
 ### Generative Control as Optimization: Time Unconditional Flow Matching for Adaptive and Robust Robotic Control
 
@@ -911,102 +1022,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：abstract: simulation, torques, planning。
-
-### Grounded Semantic Re-Binding for Robust Instruction Generalization in Vision-Language-Action Models
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2608.02497)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: benchmark, force。
-
-### H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.06523)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: torque, planning, planner, whole body, locomotion。
-
-### HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2603.29090)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: dataset, benchmark, forces。
-
-### Health-Conditioned Vision-Language-Action Models for Malfunction-Aware Robot Control
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2605.16056)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: dataset, torque, gripper。
-
-### Height Control and Optimal Torque Planning for Jumping With Wheeled-Bipedal Robots
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2605.03302)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: torque, planning, bipedal；abstract: simulation, simulation platform, force, torque, planning, bipedal。
-
-### Helical Tendon-Driven Continuum Robot with Programmable Follow-the-Leader Operation
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2601.13177)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: simulation, forces, insertion。
-
-### High-Degree-of-Freedom Lightweight Bioinspired Leg for Enhanced Mobility in Small Robots
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2606.18680)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: force, locomotion。
-
-### Hip Energized Monopedal Hopping
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2608.10387)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: simulation, torque, torques, biped, locomotion。
-
-### How Well Do Pseudo-Rigid Body Models Capture Real Plants? In-Field Validation of Simulated Blueberry Canes
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2609.13627)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: dataset, simulation, forces, planning。
-
-### HULK: Learning Whole-Body Forceful Loco-Manipulation for Humanoids
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.08970)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: whole body；abstract: simulation, force, forces, model predictive control, mpc, whole body。
-
-### Human-Aware Robot Behaviour in Self-Driving Labs
-
-- 阅读层级：**宽范围待审候选**；分组：相关对照与范围待定。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2603.08420)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: forces, human robot interaction。

@@ -1,12 +1,12 @@
 # Occupancy & Scene Representation · 占据与场景表达
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=Occupancy%20%26%20Scene%20Representation#research-workbench)
 
-> 35 conference papers · 342 recent arXiv papers
+> 35 conference papers · 344 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,12 +27,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Perceptual 3D Simulation With Physical World Modeling | CVPR · Simulation | [Paper](https://arxiv.org/abs/2606.27575) · [Index](https://dblp.org/rec/conf/cvpr/LeeKVWY26) | rule-assigned |
 | 2026 | Context Matters! Relaxing Goals with LLMs for Feasible 3D Scene Planning | ICRA · Llm | [Paper](https://arxiv.org/pdf/2506.15828) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696962) | rule-assigned |
 | 2026 | KeySG: Hierarchical Keyframe-Based 3D Scene Graphs | ICRA · 3D Scene | [Paper](https://arxiv.org/pdf/2510.01049) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697466) | rule-assigned |
-| 2026 | Language Enabled Hierarchical Scene Graphs For Precision Agriculture Autonomy | ICRA · Scene Graph | [Paper](https://doi.org/10.1109/icra57385.2026.11695996) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695996) | rule-assigned |
-| 2026 | One Prompt, Many Rooms: A Force-Directed Approach to 3D Scene Generation for Robotics Simulation | ICRA · Simulation | [Paper](https://doi.org/10.1109/icra57385.2026.11696816) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696816) | rule-assigned |
+| 2026 | Language Enabled Hierarchical Scene Graphs For Precision Agriculture Autonomy | ICRA · Scene Graph | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695996) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695996) | rule-assigned |
+| 2026 | One Prompt, Many Rooms: A Force-Directed Approach to 3D Scene Generation for Robotics Simulation | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696816) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696816) | rule-assigned |
 | 2026 | Relationship-Aware Hierarchical 3D Scene Graph for Task Reasoning | ICRA · 3D Scene | [Paper](https://arxiv.org/pdf/2602.02456) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696439) | rule-assigned |
-| 2026 | SA-VLM v2: Useful, Comprehensive, and Concise Guidance for Guide-Dog Robots Assisting the Visually Impaired | ICRA · Vlm | [Paper](https://doi.org/10.1109/icra57385.2026.11695842) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695842) | rule-assigned |
+| 2026 | SA-VLM v2: Useful, Comprehensive, and Concise Guidance for Guide-Dog Robots Assisting the Visually Impaired | ICRA · Vlm | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695842) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695842) | rule-assigned |
 | 2026 | Structured Interfaces for Automated Reasoning with 3D Scene Graphs | ICRA · 3D Scene | [Paper](https://arxiv.org/pdf/2510.16643) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695762) | rule-assigned |
-| 2026 | Y-MAP-Net: Learning from Foundation Models for Real-Time, Multi-Task Scene Perception | ICRA · Foundation Model | [Paper](https://doi.org/10.1109/icra57385.2026.11696039) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696039) | rule-assigned |
+| 2026 | Y-MAP-Net: Learning from Foundation Models for Real-Time, Multi-Task Scene Perception | ICRA · Foundation Model | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696039) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696039) | rule-assigned |
 | 2025 | Beyond Bare Queries: Open-Vocabulary Object Grounding with 3D Scene Graph | ICRA · 3D Scene | [Paper](https://arxiv.org/pdf/2406.07113) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128059) | rule-assigned |
 | 2025 | Enhancing 3D Scene Graphs with Real-Time Room Classification | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128432) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128432) | rule-assigned |
 | 2025 | Interaction-Driven Updates: 3D Scene Graph Maintenance During Robot Task Execution | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128194) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128194) | rule-assigned |
@@ -60,10 +60,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Semantic Abstraction: Open-World 3D Scene Understanding from 2D Vision-Language Models | CoRL · Language Model | [Paper](https://arxiv.org/pdf/2207.11514) · [Index](https://dblp.org/rec/conf/corl/HaS22) | rule-assigned |
 | 2022 | Hydra: A Real-time Spatial Perception System for 3D Scene Graph Construction and Optimization | RSS · 3D Scene | [Paper](https://arxiv.org/pdf/2201.13360) · [Publisher](https://doi.org/10.15607/rss.2022.xviii.050) | rule-assigned |
 
-## Recent arXiv papers (342)
+## Recent arXiv papers (344)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback | Yao Zhang, Zhuchenyang Liu, Yu Xiao | [Abstract](https://arxiv.org/abs/2611.25005) · [PDF](https://arxiv.org/pdf/2611.25005) | rule-assigned |
+| 2026-11-16 | VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling | Mengfei Duan, Yuheng Zhang, Guoqiang Zhao, Yuanfan Zheng et al. | [Abstract](https://arxiv.org/abs/2611.20507) · [PDF](https://arxiv.org/pdf/2611.20507) | rule-assigned |
 | 2026-11-11 | Imitating the Imperfect: Offline-to-Online Robust Imitation Learning from Heterogeneous Demonstrators | Cheng Pan, Nan Lu, Kai Arulkumaran, Josie Hughes | [Abstract](https://arxiv.org/abs/2611.16020) · [PDF](https://arxiv.org/pdf/2611.16020) | rule-assigned |
 | 2026-11-10 | Route-Time Conflict Maps for Cooperative End-to-End Autonomous Driving | Haohua Que, Mingkai Liu, Tianle Zhu, Zhipeng Bao et al. | [Abstract](https://arxiv.org/abs/2611.13494) · [PDF](https://arxiv.org/pdf/2611.13494) | rule-assigned |
 | 2026-11-10 | Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs | Kim Alexander Christensen, Dina Zimmermann, Martin Steinert, Eleni Kelasidi | [Abstract](https://arxiv.org/abs/2611.13903) · [PDF](https://arxiv.org/pdf/2611.13903) | rule-assigned |
@@ -97,7 +99,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-24 | TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations | Ayush Jain, Sreeharsha Paruchuri, Ishita Gupta, Fan Zhang et al. | [Abstract](https://arxiv.org/abs/2609.30222) · [PDF](https://arxiv.org/pdf/2609.30222) | rule-assigned |
 | 2026-09-23 | Kairos: Grounded Forecasting of Presence and Directional Flow in 4D Scene Graphs | Iacopo Catalano, Julio A. Placed, Javier Civera, Jorge Peña Queralta | [Abstract](https://arxiv.org/abs/2609.27467) · [PDF](https://arxiv.org/pdf/2609.27467) | rule-assigned |
 | 2026-09-22 | Minimal Recurrent Behavioral Memory for Imitation under Partial Observability | Xianyao Li, Fang Xu, Rui Min, Ruitong Tian et al. | [Abstract](https://arxiv.org/abs/2609.25757) · [PDF](https://arxiv.org/pdf/2609.25757) | rule-assigned |
-| 2026-09-16 | Risk-Aware World Modeling with Flow-Guided Occupancy Evolution for Selective Trajectory Planning in Automated Driving | Rongxiang Zeng, Linsen Cai, Jiafu Zhang, Yijie Zhong et al. | [Abstract](https://arxiv.org/abs/2609.18442) · [PDF](https://arxiv.org/pdf/2609.18442) | rule-assigned |
+| 2026-09-16 | RiskWorld: Risk-Aware World Modeling with Flow-Guided Occupancy Evolution for Selective Trajectory Planning in Automated Driving | Rongxiang Zeng, Linsen Cai, Jiafu Zhang, Yijie Zhong et al. | [Abstract](https://arxiv.org/abs/2609.18442) · [PDF](https://arxiv.org/pdf/2609.18442) | rule-assigned |
 | 2026-09-16 | 4D Radar Perception Algorithms for Autonomous Driving: A Review | Xumin Wu, Jun Zhou, Jilin Mei, Chen Min et al. | [Abstract](https://arxiv.org/abs/2609.19216) · [PDF](https://arxiv.org/pdf/2609.19216) | rule-assigned |
 | 2026-09-15 | DriveMCP: An Agentic AI framework for Advanced Driver Assistance System | Farzad Nadiri, Mehdi Cina, Ahmad B. Rad | [Abstract](https://arxiv.org/abs/2609.17247) · [PDF](https://arxiv.org/pdf/2609.17247) | rule-assigned |
 | 2026-09-14 | HydroMap: Probabilistic Water Surface Elevation Mapping for Semantic Scene Representation in Inland Waterways | Zhongbi Luo, Yunjia Wang, Herman Bruyninckx, Peter Slaets | [Abstract](https://arxiv.org/abs/2609.14903) · [PDF](https://arxiv.org/pdf/2609.14903) | rule-assigned |

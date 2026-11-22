@@ -1,12 +1,12 @@
 # Physics Engines & Parallel Simulation · 物理引擎与并行仿真
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Physics%20Engines%20%26%20Parallel%20Simulation#research-workbench)
 
-> 16 conference papers · 134 recent arXiv papers
+> 16 conference papers · 137 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,7 +26,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2026 | SPEAR: A Simulator for Photorealistic Embodied AI Research | ECCV · Simulator | [Paper](https://arxiv.org/abs/2607.06701) · [Index](https://dblp.org/rec/journals/corr/abs-2607-06701) | rule-assigned |
 | 2026 | ROOM: A Physics-Based Continuum Robot Simulator for Photorealistic Medical Datasets Generation | ICRA · Simulator | [Paper](https://arxiv.org/pdf/2509.13177) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696113) | rule-assigned |
-| 2026 | The iMETRO Dynamic Simulation: An Open-Source Simulator for Intravehicular Space Robotics Research | ICRA · Simulation | [Paper](https://doi.org/10.1109/icra57385.2026.11696400) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696400) | rule-assigned |
+| 2026 | The iMETRO Dynamic Simulation: An Open-Source Simulator for Intravehicular Space Robotics Research | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696400) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696400) | rule-assigned |
 | 2026 | Unreal Robotics Lab: A High-Fidelity Robotics Simulator with Advanced Physics and Rendering | ICRA · Simulator | [Paper](https://arxiv.org/pdf/2504.14135) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696537) | rule-assigned |
 | 2025 | MetaUrban: An Embodied AI Simulation Platform for Urban Micromobility | ICLR · Urban simulation | [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/file/ad63cdaffe7c95c5f9c12276cdd893f9-Paper-Conference.pdf) · [Official](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ad63cdaffe7c95c5f9c12276cdd893f9-Abstract-Conference.html) | rule-assigned |
 | 2025 | Dynamic Tube MPC: Learning Tube Dynamics with Massively Parallel Simulation for Robust Safety in Practice | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2411.15350) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127279) | rule-assigned |
@@ -41,10 +41,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Out-of-Dynamics Imitation Learning from Multimodal Demonstrations | CoRL · Imitation Learning | [Paper](https://arxiv.org/abs/2211.06839) · [Index](https://dblp.org/rec/conf/corl/Qiu0CL22) | rule-assigned |
 | 2022 | Gazebo Fluids: SPH-based simulation of fluid interaction with articulated rigid body dynamics | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982036) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982036) | rule-assigned |
 
-## Recent arXiv papers (134)
+## Recent arXiv papers (137)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | Arboreus: A Realistic Boreal Forest Simulator with Topographic Terrain and Satellite-Informed Parametric Tree Distributions | F. Labra Caso, A. Saradagi, A. Koval, G. Nikolakopoulos | [Abstract](https://arxiv.org/abs/2611.22908) · [PDF](https://arxiv.org/pdf/2611.22908) | rule-assigned |
+| 2026-11-16 | ASTRA: ASV Simulator for Transferable Realistic Autonomy | Tsimafei Lazouski, Cody Sheltraw, Alan Papalia, Maani Ghaffari | [Abstract](https://arxiv.org/abs/2611.21789) · [PDF](https://arxiv.org/pdf/2611.21789) | rule-assigned |
+| 2026-11-14 | Physics-Informed Causal Reasoning for Nonstationary Robot Dynamics | Jungjin Lee, Se Jin Kim, Sung Kwon On, Insoon Yang | [Abstract](https://arxiv.org/abs/2611.19251) · [PDF](https://arxiv.org/pdf/2611.19251) | rule-assigned |
 | 2026-11-13 | EViDS: An Environment--Vehicle Dynamics Integrated Simulation Platform for Intelligent Chassis Development | Lu Xiong, Yiming Zhou, Xuge Hu, Yi Zhang et al. | [Abstract](https://arxiv.org/abs/2611.17660) · [PDF](https://arxiv.org/pdf/2611.17660) | rule-assigned |
 | 2026-11-12 | Alloy: A Multi-Material Physics Engine for Robot Learning | Pranay Gupta, Deepanshu Rohilla | [Abstract](https://arxiv.org/abs/2611.16312) · [PDF](https://arxiv.org/pdf/2611.16312) | rule-assigned |
 | 2026-11-06 | RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation | Ke Zhang, Lixin Xu, Ziyi Wang, Xiyue Dong et al. | [Abstract](https://arxiv.org/abs/2611.08939) · [PDF](https://arxiv.org/pdf/2611.08939) | reviewed |

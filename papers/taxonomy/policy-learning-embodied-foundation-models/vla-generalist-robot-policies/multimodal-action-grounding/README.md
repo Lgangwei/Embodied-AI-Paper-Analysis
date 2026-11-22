@@ -1,12 +1,12 @@
 # Multimodal Action Grounding · 多模态动作对齐
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=VLA%20%26%20Generalist%20Robot%20Policies&specialty=Multimodal%20Action%20Grounding#research-workbench)
 
-> 10 conference papers · 43 recent arXiv papers
+> 10 conference papers · 47 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -35,10 +35,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Robotic Skill Acquisition via Instruction Augmentation with Vision-Language Models | RSS · Language Model | [Paper](https://arxiv.org/abs/2211.11736) · [Index](https://dblp.org/rec/conf/rss/XiaoCSWBHLT23) | rule-assigned |
 | 2022 | Embodied Concept Learner: Self-supervised Learning of Concepts and Mapping through Instruction Following | CoRL · Instruction Following | [Paper](https://arxiv.org/abs/2304.03767) · [Index](https://dblp.org/rec/conf/corl/DingXCC0TG22) | rule-assigned |
 
-## Recent arXiv papers (43)
+## Recent arXiv papers (47)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation | Xudi Ge, Yepeng Liu, Haifeng Liu, Enze Shi et al. | [Abstract](https://arxiv.org/abs/2611.25683) · [PDF](https://arxiv.org/pdf/2611.25683) | reviewed |
+| 2026-11-19 | TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action | Weile Li, Yunfan Lou, Muqing Shi, Zihao Zhang et al. | [Abstract](https://arxiv.org/abs/2611.26405) · [PDF](https://arxiv.org/pdf/2611.26405) | reviewed |
+| 2026-11-18 | CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training | Chengye Song, Rui Song, Shengqi Wang, Jiawei Zhang et al. | [Abstract](https://arxiv.org/abs/2611.23963) · [PDF](https://arxiv.org/pdf/2611.23963) | reviewed |
+| 2026-11-18 | 3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation | Xin Zhang, Shiqi Zhang, Siyuan Cao, Juncheng Cai et al. | [Abstract](https://arxiv.org/abs/2611.23961) · [PDF](https://arxiv.org/pdf/2611.23961) | reviewed |
 | 2026-10-28 | AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs | Haotian Zhai, Tianming Sha, Junnan Li | [Abstract](https://arxiv.org/abs/2610.38744) · [PDF](https://arxiv.org/pdf/2610.38744) | rule-assigned |
 | 2026-10-26 | Preemptive Instruction Following with Resumption | Zerun Liu, Lechao Cheng, Yimin Liu, Shengeng Tang et al. | [Abstract](https://arxiv.org/abs/2610.35576) · [PDF](https://arxiv.org/pdf/2610.35576) | rule-assigned |
 | 2026-10-19 | Cartender: Verifiable Language-Conditioned Driving by Learning the Drives Not Taken | Zhiwen Chen, Benjin Zhu, Yan Xie, Jun Ma | [Abstract](https://arxiv.org/abs/2610.26390) · [PDF](https://arxiv.org/pdf/2610.26390) | rule-assigned |

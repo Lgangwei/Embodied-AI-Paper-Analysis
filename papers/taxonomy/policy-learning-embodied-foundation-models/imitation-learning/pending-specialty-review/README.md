@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Imitation%20Learning&specialty=Pending%20specialty%20review#research-workbench)
 
-> 66 conference papers · 508 recent arXiv papers
+> 66 conference papers · 514 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -28,7 +28,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | VLMgineer: Vision-Language Models as Robotic Toolsmiths | ICLR · Language Model | [Paper](https://www.semanticscholar.org/paper/44c22ed64a78c2685e4fa24a9ee63bbee3ce0571) · [Index](https://dblp.org/rec/conf/iclr/GaoLSLZFJ26) | needs-review |
 | 2026 | LAST: Bridging Vision-Language and Action Manifolds via Gromov-Wasserstein Alignment | ICML · Representation alignment | [Paper](https://openreview.net/forum?id=gIkOQkb4fU) · [Official](https://openreview.net/forum?id=gIkOQkb4fU) | needs-review |
 | 2026 | Flow-Enabled Generalization to Human Demonstrations in Few-Shot Imitation Learning | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2602.10594) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696026) | needs-review |
-| 2026 | IRPFuzz: Fuzzing Industrial Robot Protocol via LLM-driven Traffic Semantic Analysis | ICRA · Llm | [Paper](https://doi.org/10.1109/icra57385.2026.11696045) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696045) | needs-review |
+| 2026 | IRPFuzz: Fuzzing Industrial Robot Protocol via LLM-driven Traffic Semantic Analysis | ICRA · Llm | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696045) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696045) | needs-review |
 | 2026 | LLM-HBT: Dynamic Behavior Tree Construction for Adaptive Coordination in Heterogeneous Robots | ICRA · Llm | [Paper](https://arxiv.org/pdf/2510.09963) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697176) | needs-review |
 | 2026 | MERGE: Guided Vision-Language Models for Multi-Actor Event Reasoning and Grounding in Human–Robot Interaction | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2603.18988) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695754) | needs-review |
 | 2026 | Unlocking the Potential of Soft Actor–Critic for Imitation Learning | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2509.24539) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696489) | needs-review |
@@ -68,7 +68,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Large Language Models for Robot Task Allocation | ICRA · Large Language Model | [Paper](https://www.iaarc.org/./publications/fulltext/05_ICRA_2024_Paper_61.pdf) · [Publisher](https://doi.org/10.22260/icra2024/0007) | needs-review |
 | 2024 | LLM-BT: Performing Robotic Adaptive Tasks based on Large Language Models and Behavior Trees | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2404.05134) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610183) | needs-review |
 | 2024 | Prompting Multi-Modal Tokens to Enhance End-to-End Autonomous Driving Imitation Learning with LLMs | ICRA · Llm | [Paper](https://arxiv.org/pdf/2404.04869) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611614) | needs-review |
-| 2024 | Are Large Language Models Aligned with People’s Social Intuitions for Human–Robot Interactions? | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2403.05701) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801325) | needs-review |
+| 2024 | Are Large Language Models Aligned with People’s Social Intuitions for Human–Robot Interactions? | IROS · Large Language Model | [Paper](https://kclpure.kcl.ac.uk/ws/files/364787654/IROS_LLMs_for_Social_HRI.pdf) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801325) | needs-review |
 | 2024 | Combining Ontological Knowledge and Large Language Model for User-Friendly Service Robots | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2410.16804) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802273) | needs-review |
 | 2024 | DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment | IROS · Language Model | [Paper](https://arxiv.org/pdf/2307.00329) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802284) | needs-review |
 | 2024 | DriVLMe: Enhancing LLM-based Autonomous Driving Agents with Embodied and Social Experiences | IROS · Llm | [Paper](https://arxiv.org/pdf/2406.03008) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802555) | needs-review |
@@ -91,10 +91,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning and Retrieval from Prior Data for Skill-based Imitation Learning | CoRL · Imitation Learning | [Paper](https://arxiv.org/pdf/2210.11435) · [Index](https://dblp.org/rec/journals/corr/abs-2210-11435) | needs-review |
 | 2022 | Divide & Conquer Imitation Learning | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2204.07404) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982020) | needs-review |
 
-## Recent arXiv papers (508)
+## Recent arXiv papers (514)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | Dynamic Human-Robot Role Allocation through Entropy-Based Monitoring and LLM Reasoning | Elena Merlo, Marta Lagomarsino, Hamidreza Raei, Arash Ajoudani | [Abstract](https://arxiv.org/abs/2611.26090) · [PDF](https://arxiv.org/pdf/2611.26090) | needs-review |
+| 2026-11-19 | Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience | Ziyue Wang, Yaopeng Yang, Liyi Zhou | [Abstract](https://arxiv.org/abs/2611.26376) · [PDF](https://arxiv.org/pdf/2611.26376) | needs-review |
+| 2026-11-18 | ZERITH V2.5: From Predictive Power to Policy Learnability | Chenxi Han, Ruby, Epoch, Orion et al. | [Abstract](https://arxiv.org/abs/2611.23746) · [PDF](https://arxiv.org/pdf/2611.23746) | needs-review |
+| 2026-11-18 | Lost Between Mind, Model Collaboration, and Motion: Understanding and Measuring Cross-Model Action Misalignment in Commercial Robots | Yuhang Huang, Junchao Li, Boyang Ma, Minghui Xu et al. | [Abstract](https://arxiv.org/abs/2611.24100) · [PDF](https://arxiv.org/pdf/2611.24100) | needs-review |
+| 2026-11-17 | VLM-guided Grounding Expert for Generalised Referring Expression Comprehension | Mingcheng Zhu, Wentian Xu, Tao Lin, Shiying Duan et al. | [Abstract](https://arxiv.org/abs/2611.22625) · [PDF](https://arxiv.org/pdf/2611.22625) | needs-review |
+| 2026-11-16 | Robotic Reward Models in the Foundation-Model Era | Guoqiang Liang, Yiqi Lin, Shangchen Zhou, Wenzheng Zeng et al. | [Abstract](https://arxiv.org/abs/2611.20741) · [PDF](https://arxiv.org/pdf/2611.20741) | needs-review |
+| 2026-11-16 | Linglong Agent Service: A Runtime for Centralized Agent Reasoning and Distributed Execution | Hua Zhang, Min Jiang | [Abstract](https://arxiv.org/abs/2611.21129) · [PDF](https://arxiv.org/pdf/2611.21129) | needs-review |
 | 2026-11-10 | Taxonomy-Agnostic Neurosymbolic Grounding of Robot Kinematics | Bastien Dussard, Aur{é}lie Clodic, Guillaume Sarthou | [Abstract](https://arxiv.org/abs/2611.13850) · [PDF](https://arxiv.org/pdf/2611.13850) | needs-review |
 | 2026-11-09 | RAIL: Representation-Aligned Imitation Learning for Student-Compatible Teacher Policies | Meraj Mammadov, Pedro Zuidberg Dos Martires, Johannes Andreas Stork | [Abstract](https://arxiv.org/abs/2611.12251) · [PDF](https://arxiv.org/pdf/2611.12251) | needs-review |
 | 2026-11-08 | CAFE: Closed-Loop Autonomous Task Formulation and Execution without Instance-Specific Instructions | Mingjia Chen, Xuewen Zhao, Philip Dames, Qi Mao et al. | [Abstract](https://arxiv.org/abs/2611.12983) · [PDF](https://arxiv.org/pdf/2611.12983) | needs-review |
@@ -602,7 +609,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-11-30 | Categorical Traffic Transformer: Interpretable and Diverse Behavior Prediction with Tokenized Latent | Yuxiao Chen, Sander Tonkens, Marco Pavone | [Abstract](https://arxiv.org/abs/2311.18307) · [PDF](https://arxiv.org/pdf/2311.18307) | needs-review |
 | 2023-11-29 | LEAP: LLM-Generation of Egocentric Action Programs | Eadom Dessalene, Michael Maynord, Cornelia Fermüller, Yiannis Aloimonos | [Abstract](https://arxiv.org/abs/2312.00055) · [PDF](https://arxiv.org/pdf/2312.00055) | needs-review |
 | 2023-11-24 | Robot Learning in the Era of Foundation Models: A Survey | Xuan Xiao, Jiahang Liu, Zhipeng Wang, Yanmin Zhou et al. | [Abstract](https://arxiv.org/abs/2311.14379) · [PDF](https://arxiv.org/pdf/2311.14379) | needs-review |
-| 2023-11-20 | Multi-Agent Strategy Explanations for Human-Robot Collaboration | Ravi Pandya, Michelle Zhao, Changliu Liu, Reid Simmons et al. | [Abstract](https://arxiv.org/abs/2311.11955) · [PDF](https://arxiv.org/pdf/2311.11955) | needs-review |
 
 ---
 

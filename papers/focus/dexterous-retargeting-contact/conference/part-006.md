@@ -1,13 +1,14 @@
 # 会议来源 · 6
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 来源目录](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [Diff-LfD: Contact-aware Model-based Learning from Visual Demonstration for Robotic Manipulation via Differentiable Physics-based Simulation and Rendering](https://www.semanticscholar.org/paper/de3eb53f4e4e5eec707ccd7f1991566697a68e13) | 2023 · CoRL | 明确元数据候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配 |
 | [DiffClothAI: Differentiable Cloth Simulation with Intersection-free Frictional Contact and Differentiable Two-Way Coupling with Articulated Rigid Bodies](https://doi.org/10.1109/IROS55552.2023.10341573) | 2023 · IROS | 明确元数据候选 | 数据集、仿真与数据生成、接触力学与物理可行性、机械臂接触操作与装配 |
 | [DTact: A Vision-Based Tactile Sensor that Measures High-Resolution 3D Geometry Directly from Darkness](https://arxiv.org/pdf/2209.13916) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 | [Dynamic Finger Gaits via Pivoting and Adapting Contact Forces](https://doi.org/10.1109/IROS55552.2023.10342156) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、灵巧操作与手内任务 |
@@ -28,9 +29,9 @@
 | [In-Hand Manipulation in Power Grasp: Design of an Adaptive Robot Hand with Active Surfaces](https://doi.org/10.1109/ICRA48891.2023.10161516) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、灵巧操作与手内任务 |
 | [Kinematically-Decoupled Impedance Control for Fast Object Visual Servoing and Grasping on Quadruped Manipulators](https://arxiv.org/pdf/2307.04918) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、足式与全身多接触 |
 | [LEAP Hand: Low-Cost, Efficient, and Anthropomorphic Hand for Robot Learning](https://arxiv.org/abs/2309.06440) | 2023 · RSS | 明确元数据候选 | 灵巧操作与手内任务 |
-| [Learn from Incomplete Tactile Data: Tactile Representation Learning with Masked Autoencoders](https://arxiv.org/pdf/2307.07358) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
+| [Learn from Incomplete Tactile Data: Tactile Representation Learning with Masked Autoencoders](https://uwe-repository.worktribe.com/preview/14697028/insufficient_touch.pdf) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [Learning an Efficient Terrain Representation for Haptic Localization of a Legged Robot](https://arxiv.org/pdf/2209.15135) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、足式与全身多接触 |
-| [Learning Contact-Based State Estimation for Assembly Tasks](https://doi.org/10.1109/IROS55552.2023.10342219) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Learning Contact-Based State Estimation for Assembly Tasks](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/624399/contact_based_state_estimation.pdf;jsessionid=2D00C8D893EE34912DD5C71663B72A30?sequence=1) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
 | [Learning Dexterous Manipulation from Exemplar Object Trajectories and Pre-Grasps](https://arxiv.org/pdf/2209.11221) | 2023 · ICRA | 明确元数据候选 | 灵巧操作与手内任务 |
 | [Learning Robotic Assembly by Leveraging Physical Softness and Tactile Sensing](https://doi.org/10.1109/IROS55552.2023.10341471) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [Learning Score-based Grasping Primitive for Human-assisting Dexterous Grasping](https://arxiv.org/pdf/2309.06038) | 2023 · NeurIPS | 明确元数据候选 | 残差方法与执行修正、灵巧操作与手内任务 |
@@ -47,7 +48,7 @@
 | [On the Utility of Koopman Operator Theory in Learning Dexterous Manipulation Skills](https://arxiv.org/pdf/2303.13446) | 2023 · CoRL | 明确元数据候选 | 灵巧操作与手内任务 |
 | [Online Non-linear Centroidal MPC for Humanoid Robots Payload Carrying with Contact-Stable Force Parametrization](https://arxiv.org/pdf/2305.10917) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、接触规划、优化与 MPC |
 | [Picking by Tilting: In-Hand Manipulation for Object Picking using Effector with Curved Form](https://arxiv.org/pdf/2411.16055) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
-| [Placing by Touching: An Empirical Study on the Importance of Tactile Sensing for Precise Object Placing](https://arxiv.org/pdf/2210.02054) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
+| [Placing by Touching: An Empirical Study on the Importance of Tactile Sensing for Precise Object Placing](https://digital.csic.es/bitstream/10261/355082/1/IROS2023_Tactile_Placing.pdf) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [Polymer-Based Self-Calibrated Optical Fiber Tactile Sensor](https://arxiv.org/pdf/2303.00619) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配 |
 | [Precise Robotic Needle-Threading with Tactile Perception and Reinforcement Learning](https://arxiv.org/abs/2311.02396) | 2023 · CoRL | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [Probabilistic Contact State Estimation for Legged Robots using Inertial Information](https://arxiv.org/pdf/2303.00538) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、足式与全身多接触 |
@@ -74,7 +75,7 @@
 | [Tactile-Filter: Interactive Tactile Perception for Part Mating](https://arxiv.org/abs/2303.06034) | 2023 · RSS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 | [The New Dexterity Adaptive Humanlike Robot Hand: Employing a Reconfigurable Palm for Robust Grasping and Dexterous Manipulation](https://doi.org/10.1109/ICRA48891.2023.10161369) | 2023 · ICRA | 明确元数据候选 | 灵巧操作与手内任务 |
 | [Touch Classification on Robotic Skin using Multimodal Tactile Sensing Modules](https://doi.org/10.1109/ICRA48891.2023.10160400) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [Touch if it's Transparent! ACTOR: Active Tactile-Based Category-Level Transparent Object Reconstruction](https://eprints.gla.ac.uk/315591/1/315591.pdf) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
+| [Touch if it's Transparent! ACTOR: Active Tactile-Based Category-Level Transparent Object Reconstruction](https://arxiv.org/pdf/2307.16254) | 2023 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
 | [Towards Exact Interaction Force Control for Underactuated Quadrupedal Systems with Orthogonal Projection and Quadratic Programming](https://arxiv.org/pdf/2210.10238) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、接触力学与物理可行性、足式与全身多接触 |
 | [Towards Generalized Robot Assembly through Compliance-Enabled Contact Formations](https://arxiv.org/pdf/2303.05565) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配 |
 | [Towards Open-Set Material Recognition using Robot Tactile Sensing](https://doi.org/10.1109/ICRA48891.2023.10161108) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建 |
@@ -107,9 +108,17 @@
 | [Contact-implicit Trajectory and Grasp Planning for Soft Continuum Manipulators](https://doi.org/10.1109/IROS47612.2022.9981044) | 2022 · IROS | 明确元数据候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC |
 | [CPQNet: Contact Points Quality Network for Robotic Grasping](https://doi.org/10.1109/IROS47612.2022.9981372) | 2022 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [Cutaneous Feedback Interface for Teleoperated In-Hand Manipulation](https://arxiv.org/pdf/2303.03250) | 2022 · IROS | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互、灵巧操作与手内任务 |
-| [DenseTact: Optical Tactile Sensor for Dense Shape Reconstruction](https://arxiv.org/abs/2201.01367) | 2022 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 
 ## 逐条纳入证据
+
+### Diff-LfD: Contact-aware Model-based Learning from Visual Demonstration for Robotic Manipulation via Differentiable Physics-based Simulation and Rendering
+
+- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配。
+- 来源记录：[CoRL / conference](https://dblp.org/rec/conf/corl/ZhuKXSBLLZYLT023)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: contact, simulation。
 
 ### DiffClothAI: Differentiable Cloth Simulation with Intersection-free Frictional Contact and Differentiable Two-Way Coupling with Articulated Rigid Bodies
 
@@ -1004,12 +1013,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: in hand manipulation；abstract: dexterous, in hand manipulation, contact, friction, haptic, simulator, force, grippers, haptic feedback。
-
-### DenseTact: Optical Tactile Sensor for Dense Shape Reconstruction
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务。
-- 来源记录：[ICRA / conference](https://dblp.org/rec/journals/corr/abs-2201-01367)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, tactile sensor；abstract: in hand manipulation, contact, tactile, tactile sensor, tactile sensors。

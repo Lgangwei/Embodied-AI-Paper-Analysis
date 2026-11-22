@@ -1,7 +1,7 @@
 # 残差方法与执行修正 · 1
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 分组入口](README.md) · [专题总览](../README.md)
@@ -11,8 +11,15 @@
 | [C2Dex: Contact-Consistent Reconstruction and Retargeting for Dexterous Manipulation from Monocular Video](https://arxiv.org/abs/2608.07045) | 2026 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务 |
 | [Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting and Residual Policy Learning](https://arxiv.org/abs/2609.24093) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务 |
 | [FAR-Dex: Few-shot Data Augmentation and Adaptive Residual Policy Refinement for Dexterous Manipulation](https://arxiv.org/pdf/2603.10451) | 2026 · ICRA | 已核查 | 接触、力与阻抗控制、数据集、仿真与数据生成、残差方法与执行修正、灵巧操作与手内任务 |
+| [Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation](https://arxiv.org/abs/2611.25320) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、残差方法与执行修正、机械臂接触操作与装配、相关对照与范围待定 |
+| [OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting](https://arxiv.org/abs/2610.14379) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务 |
+| [ReForce: Learning Force-aware Retargeting for Dexterous Manipulation](https://arxiv.org/abs/2608.15560) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
+| [ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations](https://arxiv.org/abs/2611.20465) | 2026 · arXiv | 已核查 | 残差方法与执行修正、相关对照与范围待定 |
+| [TacPilot: Does Touch Need to Be Everywhere?](https://arxiv.org/abs/2611.23804) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、机械臂接触操作与装配 |
+| [TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation](https://arxiv.org/abs/2611.25683) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务 |
 | [Efficient Residual Learning with Mixture-of-Experts for Universal Dexterous Grasping](https://arxiv.org/abs/2410.02475) | 2025 · ICLR | 已核查 | 接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [ManipTrans: Efficient Dexterous Bimanual Manipulation Transfer via Residual Learning](https://arxiv.org/abs/2503.21860) | 2025 · CVPR | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
+| [DexH2R: Task-oriented Dexterous Manipulation from Human to Robots](https://arxiv.org/abs/2411.04428) | 2024 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [MimicTouch: Leveraging Multi-modal Human Tactile Demonstrations for Contact-rich Manipulation](https://arxiv.org/abs/2310.16917) | 2024 · CoRL | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、机械臂接触操作与装配 |
 | [ResPilot: Teleoperated Finger Gaiting via Gaussian Process Residual Learning](https://arxiv.org/abs/2409.09140) | 2024 · CoRL | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [RESPRECT: Speeding-up Multi-fingered Grasping with Residual Reinforcement Learning](https://arxiv.org/abs/2401.14858) | 2024 · arXiv | 已核查 | 接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
@@ -30,7 +37,6 @@
 | [Master Micro Residual Correction with Adaptive Tactile Fusion and Force-Mixed Control for Contact-Rich Manipulation](https://arxiv.org/abs/2603.15152) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、残差方法与执行修正、机械臂接触操作与装配、接触规划、优化与 MPC |
 | [Morphometric Imitation: From Morphology and Contact Aware Hand Retargeting to Sim-to-Real Visuomotor Policy](https://arxiv.org/abs/2609.28660) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务 |
 | [Neuromorphic BrailleNet: Accurate and Generalizable Braille Reading Beyond Single Characters through Event-Based Optical Tactile Sensing](https://arxiv.org/abs/2601.19079) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正 |
-| [OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting](https://arxiv.org/abs/2610.14379) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、残差方法与执行修正、接触规划、优化与 MPC、灵巧操作与手内任务 |
 | [OmniTacTune: Policy-Agnostic Real-World RL for Tactile Residual Adaptation of Visual Policies](https://arxiv.org/abs/2607.03723) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正 |
 | [PhaForce: Phase-Scheduled Visual-Force Policy Learning with Slow Planning and Fast Correction for Contact-Rich Manipulation](https://arxiv.org/abs/2603.08342) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、残差方法与执行修正、机械臂接触操作与装配、接触规划、优化与 MPC |
 | [RATE: Risk-Aware Tactile Encoding for Contact-rich Robotic Manipulation](https://arxiv.org/abs/2610.03538) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、机械臂接触操作与装配 |
@@ -42,7 +48,7 @@
 | [Robust Slip Detection and Material Classification via Spatiotemporal Transformers on a Uniformly-Illuminated Visuo-Tactile Sensor](https://arxiv.org/abs/2608.24162) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、残差方法与执行修正 |
 | [Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation](https://arxiv.org/abs/2611.07532) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、接触力学与物理可行性、残差方法与执行修正、机械臂接触操作与装配 |
 | [TACROSS: An Efficient and Low-Cost Scalable Human Touch System Across Heterogeneous Tactile Sensors for Dexterous Robot Learning](https://arxiv.org/abs/2610.11945) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务 |
-| [TacTip-based Dynamic Contact Force Estimation with Sequential Tactile Images and Its Applications to Robotic Force Tracking](https://doi.org/10.1109/icra57385.2026.11695909) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、残差方法与执行修正 |
+| [TacTip-based Dynamic Contact Force Estimation with Sequential Tactile Images and Its Applications to Robotic Force Tracking](https://doi.org/10.1109/ICRA57385.2026.11695909) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、残差方法与执行修正 |
 | [THETA: Triangulated Hand-State Estimation for Teleoperation and Automation in Robotic Hand Control](https://arxiv.org/abs/2601.07768) | 2026 · arXiv | 明确元数据候选 | 残差方法与执行修正、灵巧操作与手内任务 |
 | [TouchWorld: A Predictive and Reactive Tactile Foundation Model for Dexterous Manipulation](https://arxiv.org/abs/2607.07287) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、残差方法与执行修正、接触规划、优化与 MPC、灵巧操作与手内任务 |
 | [Towards High-DoF Dexterous Manipulation through VLA Post-Training](https://arxiv.org/abs/2609.19666) | 2026 · arXiv | 明确元数据候选 | 残差方法与执行修正、灵巧操作与手内任务 |
@@ -54,7 +60,6 @@
 | [Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference-Scoped Exploration](https://arxiv.org/abs/2509.09671) | 2025 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [Dexterous Manipulation Transfer via Progressive Kinematic-Dynamic Alignment](https://arxiv.org/abs/2511.10987) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [RL-Driven Data Generation for Robust Vision-Based Dexterous Grasping](https://arxiv.org/abs/2504.18084) | 2025 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、残差方法与执行修正、灵巧操作与手内任务 |
-| [DexH2R: Task-oriented Dexterous Manipulation from Human to Robots](https://arxiv.org/abs/2411.04428) | 2024 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [Touch-to-Touch Translation -- Learning the Mapping Between Heterogeneous Tactile Sensing Technologies](https://arxiv.org/abs/2411.02187) | 2024 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正 |
 | [Enable Natural Tactile Interaction for Robot Dog based on Large-format Distributed Flexible Pressure Sensors](https://arxiv.org/pdf/2303.07595) | 2023 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、物理人机交互与触觉交互 |
 | [Learning Score-based Grasping Primitive for Human-assisting Dexterous Grasping](https://arxiv.org/pdf/2309.06038) | 2023 · NeurIPS | 明确元数据候选 | 残差方法与执行修正、灵巧操作与手内任务 |
@@ -103,11 +108,6 @@
 | [Deformable Linear Object Surface Placement Using Elastica Planning and Local Shape Control](https://arxiv.org/abs/2503.08545) | 2025 · arXiv | 宽范围待审候选 | 残差方法与执行修正、灵巧操作与手内任务 |
 | [Fabrica: Dual-Arm Assembly of General Multi-Part Objects via Integrated Planning and Learning](https://arxiv.org/abs/2506.05168) | 2025 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、残差方法与执行修正、机械臂接触操作与装配、接触规划、优化与 MPC |
 | [HAFO: A Force-Adaptive Control Framework for Humanoid Robots in Intense Interaction Environments](https://arxiv.org/abs/2511.20275) | 2025 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、残差方法与执行修正、足式与全身多接触 |
-| [HDMI: Learning Interactive Humanoid Whole-Body Control from Human Videos](https://arxiv.org/abs/2509.16757) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、足式与全身多接触 |
-| [Multi-Loco: Unifying Multi-Embodiment Legged Locomotion via Reinforcement Learning Augmented Diffusion](https://arxiv.org/abs/2506.11470) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、残差方法与执行修正 |
-| [Residual MPC: Blending Reinforcement Learning with GPU-Parallelized Model Predictive Control](https://arxiv.org/abs/2510.12717) | 2025 · arXiv | 宽范围待审候选 | 残差方法与执行修正 |
-| [Residual Policy Learning for Perceptive Quadruped Control Using Differentiable Simulation](https://arxiv.org/pdf/2410.03076) | 2025 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、接触力学与物理可行性、残差方法与执行修正、足式与全身多接触 |
-| [ResMimic: From General Motion Tracking to Humanoid Whole-body Loco-Manipulation via Residual Learning](https://arxiv.org/abs/2510.05070) | 2025 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、残差方法与执行修正、足式与全身多接触 |
 
 ## 逐条纳入证据
 
@@ -119,6 +119,7 @@
 - 证据边界：摘要支持残差轨迹细化，未在本次审查中核验精确动作维度、公式或全部复现结果。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
 - 残差作用位置：明确残差 RL：在模拟中细化重定向轨迹。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2608.07045)。
 - 元数据命中：title: dexterous, retargeting, contact；abstract: dexterous, hand object, retargeting, contact, contacts, physical feasibility, residual reinforcement learning, simulation；taxonomy: Hand Retargeting。
 
@@ -130,6 +131,7 @@
 - 证据边界：共享策略适用设置、四个硬件任务与全部数据量不可混为全量实机成功。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
 - 残差作用位置：明确两处残差 RL：模拟 MANO 物理细化及机器人重定向后的驱动适配。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2609.24093)。
 - 元数据命中：title: dexterous, retargeting, human demonstrations, contact, residual policy；abstract: dexterous, robot hand, robot hands, human hand, retargeting, human demonstrations, contact, contacts, contact forces, residual policy, residual reinforcement learning, dataset, motion capture, forces；taxonomy: Hand Retargeting。
 
@@ -141,8 +143,79 @@
 - 证据边界：摘要未给本次可核验的完整残差数学接口；不能从标题推断残差作用在力矩或接触力上。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
 - 残差作用位置：明确 FAR-DexRes 策略细化模块；结合多步轨迹片段与观测特征。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2603.10451)。
 - 元数据命中：title: dexterous, residual policy；abstract: dexterous, multi fingered, simulator, simulation。
+
+### Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation
+
+- 阅读层级：**已核查**；分组：接触、力与阻抗控制、残差方法与执行修正、机械臂接触操作与装配、相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.25320)。
+- 纳入理由：用阶段性控制器替换的完成增益分配残差RL预算，区分失败被发现的阶段与值得纠正的阶段。
+- 证据边界：证据为仿真质点对接与双臂装配。全状态控制器用于示范与训练预算估计；执行残差仍接收task monitor给出的阶段索引。阶段起点恢复仅用于训练，held-out评测从完整reset开始；不能外推为实机多指验证或无阶段监控部署。
+- 审核基础：title_and_abstract; selected official full-text sections 2.1, 3.1, 3.3 including Eq.6, training/evaluation protocols; not reproduction。
+- 残差作用位置：冻结模仿基策略的有界动作残差；按阶段及动作分量分配训练，非表征残差。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.25320) · [来源 2](https://arxiv.org/html/2611.25320v1) · [来源 3](https://arxiv.org/html/2611.25320v1#S2.SS1) · [来源 4](https://arxiv.org/html/2611.25320v1#S3.SS3)。
+
+### OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.14379)。
+- 纳入理由：以物体表面的逐链接触误差信号引导统一跟踪策略，把运动学参考变成具有动力学约束的机器人轨迹。
+- 证据边界：仿真策略有状态反馈；UR5e＋Wuji Hand 2实机实验播放已生成轨迹，明确为开环，不能写成实机在线闭环残差控制。
+- 审核基础：primary_arxiv_v1_title_abstract; selected_methods_III-A_eq1_TableI_and_hardware_deployment_IV-B; not_full_paper_audit_or_reproduction。
+- 残差作用位置：动作残差：PPO学习26维关节目标偏移（6臂＋20手），加到运动学关节参考上；仿真策略展开生成重定向轨迹。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2610.14379) · [来源 2](https://arxiv.org/html/2610.14379v1#S3.SS1) · [来源 3](https://arxiv.org/html/2610.14379v1#S4.SS2)。
+- 元数据命中：title: dexterous, retargeting；abstract: dexterous, retargeting, human demonstrations, contact, contact dynamics, dynamically feasible, residual policy, residual learning, simulation, planning；taxonomy: Hand Retargeting。
+
+### ReForce: Learning Force-aware Retargeting for Dexterous Manipulation
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2608.15560)。
+- 纳入理由：结合当前关节与指尖力、目标运动与目标力及其误差，学习力感知跟踪器，适配示范回放或上游策略给出的参考。
+- 证据边界：后验未来窗口均值是训练条件，不是动作标签；实机以力反馈跟踪参考，上游ACT参考策略与ReForce控制层分开。
+- 审核基础：primary_arxiv_v1_title_abstract; selected_methods_3.1_eq1-3_3.2_BC_objective_eq4-5_and_3.3_controller_composition; not_full_paper_audit_or_reproduction。
+- 残差作用位置：执行修正：行为克隆/MSE监督模拟交互中的一步关节增量；输出有界增量并累加到关节命令。不是残差强化学习，也不等同于固定的q_ref＋delta结构。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2608.15560) · [来源 2](https://arxiv.org/html/2608.15560v1#S3.SS1) · [来源 3](https://arxiv.org/html/2608.15560v1#S3.SS2) · [来源 4](https://arxiv.org/html/2608.15560v1#S3.SS3)。
+- 元数据命中：title: dexterous, retargeting, force；abstract: dexterous, multi finger, retargeting, retargeted, human demonstrations, contact, force tracking, simulation, force, forces；taxonomy: Hand Retargeting。
+
+### ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations
+
+- 阅读层级：**已核查**；分组：残差方法与执行修正、相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.20465)。
+- 纳入理由：冻结主策略，从当前及两份历史缓存读出动作修正，适合比较不用额外视觉编码器的残差适配。
+- 证据边界：摘要证据为RoboTwin和双臂任务，不能直接当作接触/灵巧手重定向方法。11/16首发需单列边界。
+- 审核基础：title_and_abstract; not reproduction。
+- 残差作用位置：显式动作残差；corrector不看原图，但读取主干缓存，不能称整个系统无视觉。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.20465)。
+
+### TacPilot: Does Touch Need to Be Everywhere?
+
+- 阅读层级：**已核查**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.23804)。
+- 纳入理由：冻结ACT，以触觉残差修正末端与夹爪；感知刷新和动作干预由独立门控决定。
+- 证据边界：非多指重定向。§3.2闭环接触时同步全区域刷新；局部缓存复用节省来自离线消融，不能算在线或实机提速。四项实机任务为定性验证，量化完整任务表来自仿真。
+- 审核基础：title_and_abstract; selected official full-text sections 3.1-3.4; not reproduction。
+- 残差作用位置：动作空间残差：对由3维平移增量、3维旋转增量和绝对夹爪命令组成的7维基动作加有界修正；pose/gripper独立门控，BC训练。感知特征刷新是另一机制。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.23804) · [来源 2](https://arxiv.org/html/2611.23804v1)。
+- 元数据命中：abstract: contact, tactile, simulation, tactile sensors, gripper。
+
+### TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation
+
+- 阅读层级：**已核查**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.25683)。
+- 纳入理由：用视觉动作一致性与时间对齐的触觉预测误差调节执行中修正，比较不同光照下的灵巧操作。
+- 证据边界：视觉可靠性是冻结策略对光照变化的一致性代理，不是正确动作或成功概率；不修改已执行命令。
+- 审核基础：title_and_abstract; selected official full-text sections 3.1-3.4; not reproduction。
+- 残差作用位置：Action Expert内部有界特征残差；后续网络转为未执行动作更新，不能记作直接关节或末端命令相加。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.25683) · [来源 2](https://arxiv.org/html/2611.25683v1)。
+- 元数据命中：title: dexterous；abstract: dexterous, tactile, benchmark, simulation。
 
 ### Efficient Residual Learning with Mixture-of-Experts for Universal Dexterous Grasping
 
@@ -152,6 +225,7 @@
 - 证据边界：多物体抓取泛化不等于沿人手参考的时序重定向。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
 - 残差作用位置：明确残差动作与混合专家权重。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2410.02475)。
 - 元数据命中：title: dexterous, residual learning；abstract: dexterous, residual policy, residual actions, dataset, datasets。
 
@@ -163,8 +237,21 @@
 - 证据边界：仿真手配置、实机手自由度与真实部署覆盖范围必须分别核对。
 - 审核基础：title_abstract_and_selected_method_sections; not independent reproduction。
 - 残差作用位置：在预训练模仿器的模拟动作向量上逐元素叠加残差；向量含关节 PD 目标位置和腕部 6 维施力，随后按关节限制裁剪。模拟接触力属于观测、奖励和终止信号，不能当作同一个残差输出；实机接口须另核。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2503.21860) · [来源 2](https://arxiv.org/html/2503.21860v1#S3.SS1) · [来源 3](https://arxiv.org/html/2503.21860v1#S3.SS3)。
 - 元数据命中：title: dexterous, residual learning；abstract: dexterous, robotic hands, human hands, hand object, dataset, datasets, simulation。
+
+### DexH2R: Task-oriented Dexterous Manipulation from Human to Robots
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.04428)。
+- 纳入理由：先把人手轨迹运动学重定向为关节增量，再以手和物体目标轨迹及当前状态条件化RL残差，用任务反馈修正原始动作。
+- 证据边界：v2实机FANUC＋Leap Hand明确为开环执行；仿真中的对象状态条件不能被写成实机在线视觉/触觉闭环。首发2024，2026-01-13为修订。
+- 审核基础：primary_arxiv_v2_title_abstract; selected_methods_III-B_III-C_and_experiments_Q3_real_robot_open_loop; not_full_paper_audit_or_reproduction。
+- 残差作用位置：动作残差：primitive为相邻重定向关节差，goal-conditioned RL学习补偿后与其组合；不要与OATH的关节位置参考残差混同。。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2411.04428) · [来源 2](https://arxiv.org/html/2411.04428v2#S3.SS2) · [来源 3](https://arxiv.org/html/2411.04428v2#S3.SS3) · [来源 4](https://arxiv.org/html/2411.04428v2#S4.SS2)。
+- 元数据命中：title: dexterous；abstract: dexterous, human hand, human hands, retargeting, retargeted, human demonstrations, contact, residual policy, residual action, data collection, simulation。
 
 ### MimicTouch: Leveraging Multi-modal Human Tactile Demonstrations for Contact-rich Manipulation
 
@@ -174,6 +261,7 @@
 - 证据边界：CoRL2024 届次、PMLR2025 出版；另有 NeurIPS2023 Touch Processing Workshop 奖项，工作坊奖项不等于 NeurIPS 主会。迁移对象含夹爪，不应一律称多指手重定向。
 - 审核基础：live primary-source title and abstract review; not reproduction。
 - 残差作用位置：摘要明确 online residual RL；完整动作接口须按正文核实，不能自动推断为关节残差。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2310.16917) · [来源 2](https://proceedings.mlr.press/v270/yu25c.html)。
 - 元数据命中：title: contact, tactile；abstract: human hand, contact, tactile, dataset, data collection, gripper, insertion, assembly。
 
@@ -185,6 +273,7 @@
 - 证据边界：不把高斯过程残差学习与神经残差策略混为统一算法。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
 - 残差作用位置：明确 GP 残差：修正/扩展手映射工作空间；不是同一种残差 RL 动作控制器。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2409.09140)。
 - 元数据命中：title: finger gaiting, residual learning；abstract: dexterous, multi fingered, robot hand, robot hands, human hand, finger gaiting, fingertips, contacts。
 
@@ -196,6 +285,7 @@
 - 证据边界：不需要任务示范，因此不是示范重定向；模拟和实机结果分开。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
 - 残差作用位置：明确预训练策略上的残差策略；关注新物体适配。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2401.14858)。
 - 元数据命中：title: multi fingered, residual reinforcement learning；abstract: dexterous, multi fingered, anthropomorphic hand, residual policy, residual reinforcement learning, residual learning, benchmark, grippers。
 
@@ -207,6 +297,7 @@
 - 证据边界：arXiv 明注 CoRL2023；残差作用于柔顺控制参数，不应笼统写成关节动作或特征残差。
 - 审核基础：live CoRL2023 official proceedings abstract and selected method section 3.2; not reproduction。
 - 残差作用位置：在线优化导纳模型 M、K、D 的参数残差，原文优化变量为对角 M 的逆、M逆乘K、M逆乘D；不是关节动作残差。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2310.10509) · [来源 2](https://proceedings.mlr.press/v229/zhang23e.html) · [来源 3](https://proceedings.mlr.press/v229/zhang23e/zhang23e.pdf)。
 - 元数据命中：title: contact, admittance, residual learning；abstract: contact, compliance, simulation, force, assembly, screwing。
 
@@ -339,16 +430,6 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 残差作用位置：representation-or-model; not action residual。
 - 元数据命中：title: tactile；abstract: contact, tactile, resnet, tactile sensor。
-
-### OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、残差方法与执行修正、接触规划、优化与 MPC、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.14379)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 残差作用位置：action/control phrase; locus needs source review。
-- 元数据命中：title: dexterous, retargeting；abstract: dexterous, retargeting, human demonstrations, contact, contact dynamics, dynamically feasible, residual policy, residual learning, simulation, planning；taxonomy: Hand Retargeting。
 
 ### OmniTacTune: Policy-Agnostic Real-World RL for Tactile Residual Adaptation of Visual Policies
 
@@ -579,16 +660,6 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 残差作用位置：action/control phrase; locus needs source review。
 - 元数据命中：title: dexterous, data generation；abstract: dexterous, multi finger, contact, contacts, residual policy, simulation。
-
-### DexH2R: Task-oriented Dexterous Manipulation from Human to Robots
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.04428)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 残差作用位置：action/control phrase; locus needs source review。
-- 元数据命中：title: dexterous；abstract: dexterous, human hand, human hands, retargeting, retargeted, human demonstrations, contact, residual policy, residual action, data collection, simulation。
 
 ### Touch-to-Touch Translation -- Learning the Mapping Between Heterogeneous Tactile Sensing Technologies
 
@@ -1069,53 +1140,3 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 残差作用位置：action/control phrase; locus needs source review。
 - 元数据命中：title: force；abstract: force control, residual action, force, whole body, locomotion。
-
-### HDMI: Learning Interactive Humanoid Whole-Body Control from Human Videos
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、足式与全身多接触。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2509.16757)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 残差作用位置：action/control phrase; locus needs source review。
-- 元数据命中：title: whole body；abstract: retargets, contact, residual action, datasets, simulation, whole body。
-
-### Multi-Loco: Unifying Multi-Embodiment Legged Locomotion via Reinforcement Learning Augmented Diffusion
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、残差方法与执行修正。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2506.11470)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 残差作用位置：action/control phrase; locus needs source review。
-- 元数据命中：title: legged, locomotion；abstract: residual policy, datasets, simulation, biped, legged, locomotion。
-
-### Residual MPC: Blending Reinforcement Learning with GPU-Parallelized Model Predictive Control
-
-- 阅读层级：**宽范围待审候选**；分组：残差方法与执行修正。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2510.12717)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 残差作用位置：action/control phrase; locus needs source review。
-- 元数据命中：title: model predictive control, mpc；abstract: residual policy, torque, model predictive control, mpc, whole body, locomotion。
-
-### Residual Policy Learning for Perceptive Quadruped Control Using Differentiable Simulation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、数据集、仿真与数据生成、接触力学与物理可行性、残差方法与执行修正、足式与全身多接触。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11127448) · [arXiv / arxiv](https://arxiv.org/abs/2410.03076)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 残差作用位置：action/control phrase; locus needs source review。
-- 元数据命中：title: residual policy, simulation, quadruped；abstract: contact, contact dynamics, residual policy, simulation, quadruped, locomotion。
-
-### ResMimic: From General Motion Tracking to Humanoid Whole-body Loco-Manipulation via Residual Learning
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、残差方法与执行修正、足式与全身多接触。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2510.05070)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 残差作用位置：action/control phrase; locus needs source review。
-- 元数据命中：title: residual learning, whole body；abstract: contact, residual policy, residual learning, simulation, whole body, locomotion。

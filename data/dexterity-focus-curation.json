@@ -1,6 +1,6 @@
 {
-  "checked_on": "2026-11-16",
-  "review_scope": "Targeted primary-source review spanning contact control/mechanics/planning, tactile perception, dexterous manipulation and retargeting; title/abstracts, official publication records and selected method/hardware sections where recorded. Not a full-paper audit of all candidates, independent reproduction, or global literature completeness.",
+  "checked_on": "2026-11-22",
+  "review_scope": "Targeted primary-source review spanning contact control/mechanics/planning, tactile perception, dexterous manipulation and retargeting; title/abstracts, official publication records and selected method/hardware sections where recorded. Per-entry checked_on preserves the actual review date. Not a full-paper audit of all candidates, independent reproduction, or global literature completeness.",
   "curated_in_catalog": [
     {
       "arxiv_id": "2503.07541",
@@ -14,7 +14,8 @@
       "urls": [
         "https://arxiv.org/abs/2503.07541"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2607.08341",
@@ -29,7 +30,8 @@
       "urls": [
         "https://arxiv.org/abs/2607.08341"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2505.01083",
@@ -44,7 +46,8 @@
       "urls": [
         "https://arxiv.org/abs/2505.01083"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2505.24853",
@@ -54,13 +57,15 @@
         "contact-control",
         "dexterous-manipulation"
       ],
-      "why_zh": "功能重定向通过人类手物示范的物体状态目标学习双手操作策略。",
-      "residual_role": "核心是逐步撤去虚拟物体控制器的课程；不据此称为残差策略学习。",
-      "boundary_zh": "虚拟辅助需区分训练引导和最终执行；不要把模拟基准全部解释为实机验证。",
+      "why_zh": "以人类手物示范的物体状态目标学习双手功能重定向；虚拟物体控制器随课程逐渐撤去，策略接管任务。已核对ICML 2026官方PMLR论文页。",
+      "residual_role": "虚拟物体控制器是训练课程辅助；其逐步撤去不能直接称为动作残差策略或残差RL。",
+      "boundary_zh": "官方发表为ICML 2026、PMLR 306:86198–86213；arXiv首发年份与会议年份分开。模拟基准和训练辅助不能当作全部实机闭环验证。",
       "urls": [
-        "https://arxiv.org/abs/2505.24853"
+        "https://arxiv.org/abs/2505.24853",
+        "https://proceedings.mlr.press/v306/mandi26a.html"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "official_PMLR_ICML2026_proceedings_metadata_and_abstract; targeted_venue_and_curriculum_verification_only; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
     },
     {
       "arxiv_id": "2511.09484",
@@ -77,7 +82,8 @@
       "urls": [
         "https://arxiv.org/abs/2511.09484"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2610.01849",
@@ -93,7 +99,8 @@
       "urls": [
         "https://arxiv.org/abs/2610.01849"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2502.09614",
@@ -109,7 +116,8 @@
       "urls": [
         "https://arxiv.org/abs/2502.09614"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2503.21860",
@@ -128,7 +136,8 @@
         "https://arxiv.org/html/2503.21860v1#S3.SS1",
         "https://arxiv.org/html/2503.21860v1#S3.SS3"
       ],
-      "review_basis": "title_abstract_and_selected_method_sections; not independent reproduction"
+      "review_basis": "title_abstract_and_selected_method_sections; not independent reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2608.07045",
@@ -145,7 +154,8 @@
       "urls": [
         "https://arxiv.org/abs/2608.07045"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2610.36539",
@@ -162,7 +172,8 @@
       "urls": [
         "https://arxiv.org/abs/2610.36539"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2609.24093",
@@ -179,7 +190,8 @@
       "urls": [
         "https://arxiv.org/abs/2609.24093"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2607.00033",
@@ -196,7 +208,8 @@
       "urls": [
         "https://arxiv.org/abs/2607.00033"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2408.07855",
@@ -212,7 +225,8 @@
       "urls": [
         "https://arxiv.org/abs/2408.07855"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2408.09612",
@@ -228,7 +242,8 @@
       "urls": [
         "https://arxiv.org/abs/2408.09612"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2407.11436",
@@ -243,7 +258,8 @@
       "urls": [
         "https://arxiv.org/abs/2407.11436"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2409.12339",
@@ -259,7 +275,8 @@
       "urls": [
         "https://arxiv.org/abs/2409.12339"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2503.08222",
@@ -275,7 +292,8 @@
       "urls": [
         "https://arxiv.org/abs/2503.08222"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2407.07885",
@@ -291,7 +309,8 @@
       "urls": [
         "https://arxiv.org/abs/2407.07885"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2401.12496",
@@ -307,7 +326,8 @@
       "urls": [
         "https://arxiv.org/abs/2401.12496"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2409.09140",
@@ -324,7 +344,8 @@
       "urls": [
         "https://arxiv.org/abs/2409.09140"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2410.02475",
@@ -340,7 +361,8 @@
       "urls": [
         "https://arxiv.org/abs/2410.02475"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2401.14858",
@@ -356,7 +378,8 @@
       "urls": [
         "https://arxiv.org/abs/2401.14858"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2603.10451",
@@ -373,7 +396,8 @@
       "urls": [
         "https://arxiv.org/abs/2603.10451"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2411.19167",
@@ -388,7 +412,8 @@
       "urls": [
         "https://arxiv.org/abs/2411.19167"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2611.17619",
@@ -403,7 +428,8 @@
       "urls": [
         "https://arxiv.org/abs/2611.17619"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2611.15981",
@@ -420,7 +446,8 @@
       "urls": [
         "https://arxiv.org/abs/2611.15981"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2610.30969",
@@ -436,7 +463,8 @@
       "urls": [
         "https://arxiv.org/abs/2610.30969"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2404.08844",
@@ -452,7 +480,8 @@
       "urls": [
         "https://arxiv.org/abs/2404.08844"
       ],
-      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction"
+      "review_basis": "title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2202.00164",
@@ -467,7 +496,8 @@
         "https://arxiv.org/abs/2202.00164",
         "https://proceedings.mlr.press/v164/mandikal22a.html"
       ],
-      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction"
+      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2403.07788",
@@ -483,7 +513,8 @@
         "https://arxiv.org/abs/2403.07788",
         "https://roboticsproceedings.org/rss20/p043.html"
       ],
-      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction"
+      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2402.14795",
@@ -499,7 +530,8 @@
         "https://arxiv.org/abs/2402.14795",
         "https://openaccess.thecvf.com/content/CVPR2024/html/Wang_CyberDemo_Augmenting_Simulated_Human_Demonstration_for_Real-World_Dexterous_Manipulation_CVPR_2024_paper.html"
       ],
-      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction"
+      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2410.24185",
@@ -514,7 +546,8 @@
         "https://arxiv.org/abs/2410.24185",
         "https://dexmimicgen.github.io/"
       ],
-      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction"
+      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Contact-Aware Imitation Learning Through Contact Factorization",
@@ -531,7 +564,8 @@
         "https://arxiv.org/html/2610.09533v1"
       ],
       "review_basis": "live abstract and selected full-text sections III/IV and Fig.3; not reproduction",
-      "arxiv_id": "2610.09533"
+      "arxiv_id": "2610.09533",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Towards Tight Convex Relaxations for Contact-Rich Manipulation",
@@ -548,7 +582,8 @@
         "https://www.roboticsproceedings.org/rss20/p132.html"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2402.10312"
+      "arxiv_id": "2402.10312",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "DIFFTACTILE: A Physics-based Differentiable Tactile Simulator for Contact-rich Robotic Manipulation",
@@ -565,7 +600,8 @@
         "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1cc70be9fb6a83bc46cf4ac21a91e0b0-Abstract-Conference.html"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2403.08716"
+      "arxiv_id": "2403.08716",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation",
@@ -581,7 +617,8 @@
         "https://www.roboticsproceedings.org/rss21/p052.html"
       ],
       "review_basis": "live RSS2025 official proceedings abstract review; not reproduction",
-      "arxiv_id": "2503.02881"
+      "arxiv_id": "2503.02881",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "FORGE: Force-Guided Exploration for Robust Contact-Rich Manipulation under Uncertainty",
@@ -597,7 +634,8 @@
         "https://arxiv.org/abs/2408.04587"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2408.04587"
+      "arxiv_id": "2408.04587",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Efficient Sim-to-real Transfer of Contact-Rich Manipulation Skills with Online Admittance Residual Learning",
@@ -615,7 +653,8 @@
         "https://proceedings.mlr.press/v229/zhang23e/zhang23e.pdf"
       ],
       "review_basis": "live CoRL2023 official proceedings abstract and selected method section 3.2; not reproduction",
-      "arxiv_id": "2310.10509"
+      "arxiv_id": "2310.10509",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "ForceMimic: Force-Centric Imitation Learning with Force-Motion Capture System for Contact-Rich Manipulation",
@@ -631,7 +670,8 @@
         "https://arxiv.org/abs/2410.07554"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2410.07554"
+      "arxiv_id": "2410.07554",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "FoAR: Force-Aware Reactive Policy for Contact-Rich Robotic Manipulation",
@@ -647,7 +687,8 @@
         "https://arxiv.org/abs/2411.15753"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2411.15753"
+      "arxiv_id": "2411.15753",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Contact-Implicit Model Predictive Control for Dexterous In-hand Manipulation: A Long-Horizon and Robust Approach",
@@ -664,7 +705,8 @@
         "https://arxiv.org/abs/2402.18897"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2402.18897"
+      "arxiv_id": "2402.18897",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Contact-Implicit Model Predictive Control: Controlling Diverse Quadruped Motions Without Pre-Planned Contact Modes or Trajectories",
@@ -680,7 +722,8 @@
         "https://arxiv.org/abs/2312.08961"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2312.08961"
+      "arxiv_id": "2312.08961",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Dexterous Contact-Rich Manipulation via the Contact Trust Region",
@@ -697,7 +740,8 @@
         "https://arxiv.org/abs/2505.02291"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2505.02291"
+      "arxiv_id": "2505.02291",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly",
@@ -713,7 +757,8 @@
         "https://arxiv.org/abs/2502.05086"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2502.05086"
+      "arxiv_id": "2502.05086",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Explicit Contact Optimization in Whole-Body Contact-Rich Manipulation",
@@ -729,7 +774,8 @@
         "https://arxiv.org/abs/2408.15726"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2408.15726"
+      "arxiv_id": "2408.15726",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "MimicTouch: Leveraging Multi-modal Human Tactile Demonstrations for Contact-rich Manipulation",
@@ -748,7 +794,8 @@
         "https://proceedings.mlr.press/v270/yu25c.html"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2310.16917"
+      "arxiv_id": "2310.16917",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies",
@@ -764,7 +811,8 @@
         "https://arxiv.org/abs/2504.19341"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2504.19341"
+      "arxiv_id": "2504.19341",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Just Add Force for Contact-Rich Robot Policies",
@@ -780,7 +828,8 @@
         "https://arxiv.org/abs/2410.13124"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2410.13124"
+      "arxiv_id": "2410.13124",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Is Linear Feedback on Smoothed Dynamics Sufficient for Stabilizing Contact-Rich Plans?",
@@ -796,7 +845,8 @@
         "https://arxiv.org/abs/2411.06542"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2411.06542"
+      "arxiv_id": "2411.06542",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "IndustReal: Transferring Contact-Rich Assembly Tasks from Simulation to Reality",
@@ -813,7 +863,8 @@
         "https://www.roboticsproceedings.org/rss19/p039.html"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2305.17110"
+      "arxiv_id": "2305.17110",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Learning Preconditions of Hybrid Force-Velocity Controllers for Contact-Rich Manipulation",
@@ -830,7 +881,8 @@
         "https://proceedings.mlr.press/v205/liang23a.html"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2206.12728"
+      "arxiv_id": "2206.12728",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Grasp'D: Differentiable Contact-rich Grasp Synthesis for Multi-fingered Hands",
@@ -846,7 +898,8 @@
         "https://arxiv.org/abs/2208.12250"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2208.12250"
+      "arxiv_id": "2208.12250",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Fast-Grasp'D: Dexterous Multi-finger Grasp Generation Through Differentiable Simulation",
@@ -862,7 +915,8 @@
         "https://arxiv.org/abs/2306.08132"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2306.08132"
+      "arxiv_id": "2306.08132",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Efficient and Safe Contact-rich pHRI via Subtask Detection and Motion Estimation using Deep Learning",
@@ -878,7 +932,8 @@
         "https://arxiv.org/abs/2407.14161"
       ],
       "review_basis": "live primary-source title and abstract review; not reproduction",
-      "arxiv_id": "2407.14161"
+      "arxiv_id": "2407.14161",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Push Anything: Single- and Multi-Object Pushing From First Sight with Contact-Implicit MPC",
@@ -895,7 +950,8 @@
         "https://dair.engineering.upenn.edu/publications/"
       ],
       "review_basis": "live author-lab publication entry and abstract; ICRA2026 stated by author lab; not reproduction",
-      "arxiv_id": "2510.19974"
+      "arxiv_id": "2510.19974",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Active Tactile Exploration for Rigid Body Pose and Shape Estimation",
@@ -912,7 +968,456 @@
         "https://dair.engineering.upenn.edu/publications/"
       ],
       "review_basis": "live author-lab publication entry and abstract; ICRA2026 stated by author lab; not reproduction",
-      "arxiv_id": "2510.13595"
+      "arxiv_id": "2510.13595",
+      "checked_on": "2026-11-16"
+    },
+    {
+      "arxiv_id": "2610.14379",
+      "title": "OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting",
+      "groups": [
+        "retargeting",
+        "contact-control",
+        "contact-mechanics",
+        "residual",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "以物体表面的逐链接触误差信号引导统一跟踪策略，把运动学参考变成具有动力学约束的机器人轨迹。",
+      "residual_role": "动作残差：PPO学习26维关节目标偏移（6臂＋20手），加到运动学关节参考上；仿真策略展开生成重定向轨迹。",
+      "boundary_zh": "仿真策略有状态反馈；UR5e＋Wuji Hand 2实机实验播放已生成轨迹，明确为开环，不能写成实机在线闭环残差控制。",
+      "urls": [
+        "https://arxiv.org/abs/2610.14379",
+        "https://arxiv.org/html/2610.14379v1#S3.SS1",
+        "https://arxiv.org/html/2610.14379v1#S4.SS2"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract; selected_methods_III-A_eq1_TableI_and_hardware_deployment_IV-B; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2610.06331",
+      "title": "DexForge: High-Fidelity Physics-Informed Dexterous Retargeting",
+      "groups": [
+        "retargeting",
+        "contact-mechanics",
+        "contact-planning",
+        "datasets-simulation",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "从人类视频重建手物运动，以接触感知的运动学对齐和力感知的可微动力学细化生成可执行示范。",
+      "residual_role": "摘要描述基于梯度的控制细化；不能仅因存在修正步骤就归为学习式残差策略。",
+      "boundary_zh": "区分参考生成、仿真回放与实机开环执行；跨手和跨数据集实验不等于所有任务均已实机验证。",
+      "urls": [
+        "https://arxiv.org/abs/2610.06331"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.05754",
+      "title": "GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting",
+      "groups": [
+        "retargeting",
+        "contact-mechanics",
+        "contact-planning",
+        "datasets-simulation",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "GRASP-TO从已存仿真采样拟合局部代价梯度并引导采样；GRASP-MPC通过滚动时域生成长示范，不要求可微模拟器。",
+      "residual_role": "核心是采样式轨迹优化和MPC；下游PPO跟踪由生成参考训练，不能据此把GRASP本身称为残差RL。",
+      "boundary_zh": "论文包含多指手及人形本体；轨迹优化、下游跟踪和硬件演示是不同证据层级，不能混用各自成功率。",
+      "urls": [
+        "https://arxiv.org/abs/2611.05754"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2610.26762",
+      "title": "DexOAK: Object-Aware Kinematic Retargeting",
+      "groups": [
+        "retargeting",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "用手物交互图的拉普拉斯目标生成种子参考，再训练由人手关键点和物体点云条件化的前馈网络，并以接触和碰撞损失细化。",
+      "residual_role": "学习的是直接运动学映射及其微调；摘要未据此定义执行时动作残差策略。",
+      "boundary_zh": "输出运动学参考与下游动力学细化应分开；硬件开环回放不能直接解释为接触反馈策略的闭环能力。",
+      "urls": [
+        "https://arxiv.org/abs/2610.26762"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2606.16272",
+      "title": "TopoRetarget: Interaction-Preserving Retargeting for Dexterous Manipulation",
+      "groups": [
+        "retargeting",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "以手物稀疏交互图、距离加权拉普拉斯变形、方向一致性和运动学约束保留跨本体交互结构，并处理物体穿透。",
+      "residual_role": "核心为几何重定向；参考可用于训练下游RL，不应把下游控制器的学习方式归给几何模块。",
+      "boundary_zh": "接触几何对齐不等于力学可行或任务成功；接触精度、下游策略表现与Wuji实机演示应分别比较。",
+      "urls": [
+        "https://arxiv.org/abs/2606.16272"
+      ],
+      "review_basis": "primary_arxiv_v2_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2608.15560",
+      "title": "ReForce: Learning Force-aware Retargeting for Dexterous Manipulation",
+      "groups": [
+        "retargeting",
+        "contact-control",
+        "residual",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "结合当前关节与指尖力、目标运动与目标力及其误差，学习力感知跟踪器，适配示范回放或上游策略给出的参考。",
+      "residual_role": "执行修正：行为克隆/MSE监督模拟交互中的一步关节增量；输出有界增量并累加到关节命令。不是残差强化学习，也不等同于固定的q_ref＋delta结构。",
+      "boundary_zh": "后验未来窗口均值是训练条件，不是动作标签；实机以力反馈跟踪参考，上游ACT参考策略与ReForce控制层分开。",
+      "urls": [
+        "https://arxiv.org/abs/2608.15560",
+        "https://arxiv.org/html/2608.15560v1#S3.SS1",
+        "https://arxiv.org/html/2608.15560v1#S3.SS2",
+        "https://arxiv.org/html/2608.15560v1#S3.SS3"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract; selected_methods_3.1_eq1-3_3.2_BC_objective_eq4-5_and_3.3_controller_composition; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2610.40349",
+      "title": "TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation",
+      "groups": [
+        "retargeting",
+        "contact-perception",
+        "datasets-simulation",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "匹配人手与机器人指尖触觉布置；Tac-Retarget以接触位置和手内/双手接触图约束运动，合成机器人域观察及动作用于VLA微调。",
+      "residual_role": "触觉用于重定向监督和接触约束；不能把接触对齐或附录柔顺补偿自动标成学习式动作残差。",
+      "boundary_zh": "v2 §IV-A3明确触觉不作为下游策略输入。无物体网格/位姿/仿真细化是数据转换条件，不代表评测不用仿真；动作回放与学习策略成功率分开。",
+      "urls": [
+        "https://arxiv.org/abs/2610.40349",
+        "https://arxiv.org/html/2610.40349v2#S3.SS2",
+        "https://arxiv.org/html/2610.40349v2#S4.SS1.SSS3"
+      ],
+      "review_basis": "primary_arxiv_v2_title_abstract; selected_methods_III-B_III-C_and_experiments_IV-A3_IV-A4_IV-B2_IV-C; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2610.29997",
+      "title": "DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations",
+      "groups": [
+        "retargeting",
+        "contact-control",
+        "datasets-simulation",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "通过PPO与成功轨迹行为克隆循环学习通用双手跟踪；按两手接触角色设置物体中心奖励，并构建BiHOI双手交互数据。",
+      "residual_role": "摘要核查支持PPO＋BC训练；不能仅凭参考跟踪结构就认定存在动作残差相加模块。",
+      "boundary_zh": "训练对象的新轨迹与未见对象是不同泛化测试；数据规模、跟踪控制结果和实机闭环能力须按原实验协议分别判断。",
+      "urls": [
+        "https://arxiv.org/abs/2610.29997"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.14092",
+      "title": "DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning",
+      "groups": [
+        "retargeting",
+        "datasets-simulation",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "以InteractionMesh重定向和保持局部手物交互的机械臂轨迹扩增，结合RL手指策略产生机器人示范，再训练视觉语言动作策略。",
+      "residual_role": "摘要区分预计算机械臂轨迹与RL手指控制；未据此确认学习式动作残差结构。",
+      "boundary_zh": "扩增机器人示范不能计为新采集的人类示范；示范生成、仿真执行和下游实机策略验证属于不同阶段。",
+      "urls": [
+        "https://arxiv.org/abs/2611.14092"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2610.17572",
+      "title": "EgoCPT: Learning Dexterous Manipulation from a Single Ego-Centric Video with Contact-Aware Optimization",
+      "groups": [
+        "retargeting",
+        "contact-planning",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "结合单段第一人称视频及估计的人手轨迹，通过迭代机器人—物体接触点优化产生可部署的机器人手轨迹。",
+      "residual_role": "核心为接触感知优化；不能把优化后的轨迹修正自动等同于学习式残差策略。",
+      "boundary_zh": "需要手轨迹估计输入；带噪EgoDex与高质量TACO设置应分开，几何接触优化不能直接替代显式力反馈证据。",
+      "urls": [
+        "https://arxiv.org/abs/2610.17572"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2610.39582",
+      "title": "Kinematic-Tactile Aligned Dexterous Retargeting with Contact Wrench Space Alignment",
+      "groups": [
+        "retargeting",
+        "contact-control",
+        "contact-mechanics",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "先对齐运动学和接触几何，再由人手触觉力与几何构造物体中心扳手支撑描述，优化机器人指尖力目标并转换为关节位置修正。",
+      "residual_role": "这里的位置修正来自优化式力/扳手空间对齐；摘要不能支持将其称为学习式残差RL。",
+      "boundary_zh": "额外使用人手触觉力，与仅几何重定向比较须明确输入差异；仿真与三种实机倒水条件的指标不能跨协议合并。",
+      "urls": [
+        "https://arxiv.org/abs/2610.39582"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2411.04428",
+      "title": "DexH2R: Task-oriented Dexterous Manipulation from Human to Robots",
+      "groups": [
+        "retargeting",
+        "contact-control",
+        "residual",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "先把人手轨迹运动学重定向为关节增量，再以手和物体目标轨迹及当前状态条件化RL残差，用任务反馈修正原始动作。",
+      "residual_role": "动作残差：primitive为相邻重定向关节差，goal-conditioned RL学习补偿后与其组合；不要与OATH的关节位置参考残差混同。",
+      "boundary_zh": "v2实机FANUC＋Leap Hand明确为开环执行；仿真中的对象状态条件不能被写成实机在线视觉/触觉闭环。首发2024，2026-01-13为修订。",
+      "urls": [
+        "https://arxiv.org/abs/2411.04428",
+        "https://arxiv.org/html/2411.04428v2#S3.SS2",
+        "https://arxiv.org/html/2411.04428v2#S3.SS3",
+        "https://arxiv.org/html/2411.04428v2#S4.SS2"
+      ],
+      "review_basis": "primary_arxiv_v2_title_abstract; selected_methods_III-B_III-C_and_experiments_Q3_real_robot_open_loop; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2610.40210",
+      "title": "AcrossDEX 1.0: From Human Motion Pretraining to Bimanual Dexterous Manipulation across Hand Embodiments",
+      "groups": [
+        "retargeting",
+        "datasets-simulation",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "用HOT3D-Aria人手运动预训练，经仿真专家生成机器人示范；共享腕部表达并分离不同手本体的手指字段，实现跨手视觉策略适配。",
+      "residual_role": "摘要比较回归、扩散与流匹配动作头；不能据此推定具有学习式执行残差模块。",
+      "boundary_zh": "人手预测预训练、仿真专家与实机视觉闭环适配分别核算；动作分块执行前缀并重新规划，不等于一次开环执行整段预测。",
+      "urls": [
+        "https://arxiv.org/abs/2610.40210"
+      ],
+      "review_basis": "primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.23804",
+      "title": "TacPilot: Does Touch Need to Be Everywhere?",
+      "groups": [
+        "contact-control",
+        "contact-perception",
+        "residual",
+        "arm-contact"
+      ],
+      "why_zh": "冻结ACT，以触觉残差修正末端与夹爪；感知刷新和动作干预由独立门控决定。",
+      "residual_role": "动作空间残差：对由3维平移增量、3维旋转增量和绝对夹爪命令组成的7维基动作加有界修正；pose/gripper独立门控，BC训练。感知特征刷新是另一机制。",
+      "boundary_zh": "非多指重定向。§3.2闭环接触时同步全区域刷新；局部缓存复用节省来自离线消融，不能算在线或实机提速。四项实机任务为定性验证，量化完整任务表来自仿真。",
+      "urls": [
+        "https://arxiv.org/abs/2611.23804",
+        "https://arxiv.org/html/2611.23804v1"
+      ],
+      "review_basis": "title_and_abstract; selected official full-text sections 3.1-3.4; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.25683",
+      "title": "TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation",
+      "groups": [
+        "contact-control",
+        "contact-perception",
+        "residual",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "用视觉动作一致性与时间对齐的触觉预测误差调节执行中修正，比较不同光照下的灵巧操作。",
+      "residual_role": "Action Expert内部有界特征残差；后续网络转为未执行动作更新，不能记作直接关节或末端命令相加。",
+      "boundary_zh": "视觉可靠性是冻结策略对光照变化的一致性代理，不是正确动作或成功概率；不修改已执行命令。",
+      "urls": [
+        "https://arxiv.org/abs/2611.25683",
+        "https://arxiv.org/html/2611.25683v1"
+      ],
+      "review_basis": "title_and_abstract; selected official full-text sections 3.1-3.4; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.26405",
+      "title": "TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action",
+      "groups": [
+        "contact-control",
+        "contact-perception",
+        "arm-contact"
+      ],
+      "why_zh": "将视觉和已执行动作难以解释的未来触觉变化编码为训练目标，减少触觉监督的冗余。",
+      "residual_role": "触觉innovation属于信号/表征残差，不是动作残差；不因此纳入residual组。",
+      "boundary_zh": "Tokenizer与辅助预测头仅训练使用；部署仍有触觉输入分支。FR3夹爪实验不能自动当作多指手重定向证据。",
+      "urls": [
+        "https://arxiv.org/abs/2611.26405",
+        "https://arxiv.org/html/2611.26405v1"
+      ],
+      "review_basis": "title_and_abstract; selected official full-text sections 3.1-3.3 and 4.1; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.23961",
+      "title": "3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation",
+      "groups": [
+        "contact-control",
+        "contact-perception",
+        "dexterous-manipulation"
+      ],
+      "why_zh": "在机器人基座系对齐RGB-D点云与五指触觉位置/力向量，以手物和物物几何关系条件化VLA动作专家。",
+      "residual_role": "核对摘要未建立显式动作残差，几何与触觉条件化不等于残差策略。",
+      "boundary_zh": "摘要报告UR7e与XHand五项实机任务；不据此声明跨手重定向、力学精确建模或独立复现。",
+      "urls": [
+        "https://arxiv.org/abs/2611.23961"
+      ],
+      "review_basis": "title_and_abstract; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.23963",
+      "title": "CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training",
+      "groups": [
+        "contact-control",
+        "contact-perception"
+      ],
+      "why_zh": "用可查询动作响应记忆与接触区域注意力监督为预训练VLA补充触觉信息。",
+      "residual_role": "记忆检索与注意力监督不是已证实的动作残差结构。",
+      "boundary_zh": "属于触觉策略后训练；摘要未证明人手到多指机器人重定向，仿真和实机结果需分别比较。",
+      "urls": [
+        "https://arxiv.org/abs/2611.23963"
+      ],
+      "review_basis": "title_and_abstract; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.24207",
+      "title": "TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors",
+      "groups": [
+        "contact-perception"
+      ],
+      "why_zh": "把灵巧手稀疏接触转为3D约束，以多尺度GPIS和几何先验补全物体表面；不依赖视觉或预训练形状模型。",
+      "residual_role": "未建立动作残差。",
+      "boundary_zh": "任务是触觉形状重建；几何误差与接触约束不等于操作成功、接触力真值或重定向控制能力。",
+      "urls": [
+        "https://arxiv.org/abs/2611.24207"
+      ],
+      "review_basis": "title_and_abstract; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.25320",
+      "title": "Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation",
+      "groups": [
+        "residual",
+        "arm-contact",
+        "contact-control",
+        "related-comparisons"
+      ],
+      "why_zh": "用阶段性控制器替换的完成增益分配残差RL预算，区分失败被发现的阶段与值得纠正的阶段。",
+      "residual_role": "冻结模仿基策略的有界动作残差；按阶段及动作分量分配训练，非表征残差。",
+      "boundary_zh": "证据为仿真质点对接与双臂装配。全状态控制器用于示范与训练预算估计；执行残差仍接收task monitor给出的阶段索引。阶段起点恢复仅用于训练，held-out评测从完整reset开始；不能外推为实机多指验证或无阶段监控部署。",
+      "urls": [
+        "https://arxiv.org/abs/2611.25320",
+        "https://arxiv.org/html/2611.25320v1",
+        "https://arxiv.org/html/2611.25320v1#S2.SS1",
+        "https://arxiv.org/html/2611.25320v1#S3.SS3"
+      ],
+      "review_basis": "title_and_abstract; selected official full-text sections 2.1, 3.1, 3.3 including Eq.6, training/evaluation protocols; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.25656",
+      "title": "A^2-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery",
+      "groups": [
+        "related-comparisons"
+      ],
+      "why_zh": "将工具功能区作为可检验的可供性假设，在重建仿真中修订，再条件化π0.5以适应未见工具。",
+      "residual_role": "摘要未建立动作残差。",
+      "boundary_zh": "这里retargeting是跨工具轨迹迁移，不是灵巧手重定向；可作功能约束迁移的相邻比较。",
+      "urls": [
+        "https://arxiv.org/abs/2611.25656"
+      ],
+      "review_basis": "title_and_abstract; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.21908",
+      "title": "From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors",
+      "groups": [
+        "retargeting",
+        "dexterous-manipulation",
+        "datasets-simulation",
+        "related-comparisons"
+      ],
+      "why_zh": "PriDex按物体轨迹置信度平衡物体与双腕先验，RL生成双手操作示范，再训练视觉扩散策略。",
+      "residual_role": "RL精炼不自动等于冻结策略动作残差；核对部分未建立该结构。",
+      "boundary_zh": "保留任务交互并重生成机器人动作，不直接复制人手关节；首发11/16 21:23:58UTC，即香港11/17，需作为快照边界单列。",
+      "urls": [
+        "https://arxiv.org/abs/2611.21908",
+        "https://arxiv.org/html/2611.21908v1"
+      ],
+      "review_basis": "title_and_abstract; selected official full-text sections III-A to III-E; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.21143",
+      "title": "WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning",
+      "groups": [
+        "retargeting",
+        "datasets-simulation",
+        "related-comparisons"
+      ],
+      "why_zh": "双目惯性采集与几何时序优化恢复米制3D手运动，提供离线与因果流式模型及WinDEX-Hand数据。",
+      "residual_role": "未建立动作残差。",
+      "boundary_zh": "主要贡献是手运动重建与数据流程；重投影和关节误差不等于手物接触、承重或完整任务正确。11/16首发需单列边界。",
+      "urls": [
+        "https://arxiv.org/abs/2611.21143"
+      ],
+      "review_basis": "title_and_abstract; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.20465",
+      "title": "ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations",
+      "groups": [
+        "residual",
+        "related-comparisons"
+      ],
+      "why_zh": "冻结主策略，从当前及两份历史缓存读出动作修正，适合比较不用额外视觉编码器的残差适配。",
+      "residual_role": "显式动作残差；corrector不看原图，但读取主干缓存，不能称整个系统无视觉。",
+      "boundary_zh": "摘要证据为RoboTwin和双臂任务，不能直接当作接触/灵巧手重定向方法。11/16首发需单列边界。",
+      "urls": [
+        "https://arxiv.org/abs/2611.20465"
+      ],
+      "review_basis": "title_and_abstract; not reproduction",
+      "checked_on": "2026-11-22"
+    },
+    {
+      "arxiv_id": "2611.20273",
+      "title": "DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping",
+      "groups": [
+        "dexterous-manipulation",
+        "related-comparisons"
+      ],
+      "why_zh": "统一关节接口、形态编码和时序记忆支持多种臂手组合的强化学习抓取策略。",
+      "residual_role": "核对摘要未建立动作残差。",
+      "boundary_zh": "11/15首发、11/17修订，不能称11/16后的新发表；跨臂手抓取泛化不等于人手示范重定向。",
+      "urls": [
+        "https://arxiv.org/abs/2611.20273"
+      ],
+      "review_basis": "title_and_abstract; not reproduction",
+      "checked_on": "2026-11-22"
     }
   ],
   "external_foundations": [
@@ -930,7 +1435,8 @@
         "https://arxiv.org/abs/2008.11200",
         "https://grab.is.tue.mpg.de/"
       ],
-      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed"
+      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2203.15709",
@@ -946,7 +1452,8 @@
         "https://arxiv.org/abs/2203.15709",
         "https://oakink.net/"
       ],
-      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed"
+      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2403.19417",
@@ -962,7 +1469,8 @@
         "https://arxiv.org/abs/2403.19417",
         "https://oakink.net/v2/"
       ],
-      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed"
+      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2104.04631",
@@ -978,7 +1486,8 @@
         "https://arxiv.org/abs/2104.04631",
         "https://dex-ycb.github.io/"
       ],
-      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed"
+      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2104.07267",
@@ -992,7 +1501,8 @@
       "urls": [
         "https://arxiv.org/abs/2104.07267"
       ],
-      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed"
+      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2007.09545",
@@ -1008,7 +1518,8 @@
         "https://arxiv.org/abs/2007.09545",
         "https://contactpose.cc.gatech.edu/"
       ],
-      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed"
+      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2204.13662",
@@ -1025,7 +1536,8 @@
         "https://arctic.is.tue.mpg.de/"
       ],
       "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed",
-      "conference_year": 2023
+      "conference_year": 2023,
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2401.08399",
@@ -1041,7 +1553,8 @@
         "https://arxiv.org/abs/2401.08399",
         "https://taco2024.github.io/"
       ],
-      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed"
+      "review_basis": "official_arxiv_title_and_abstract; official project page where linked; no dataset access or experiments performed",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "1910.03135",
@@ -1059,7 +1572,8 @@
         "https://research.nvidia.com/publication/2020-05_dexpilot-vision-based-teleoperation-dexterous-robotic-hand-arm-system",
         "https://ieeexplore.ieee.org/document/9197124/"
       ],
-      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction"
+      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "arxiv_id": "2108.05877",
@@ -1077,7 +1591,8 @@
         "https://arxiv.org/abs/2108.05877",
         "https://yzqin.github.io/dexmv/"
       ],
-      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction"
+      "review_basis": "title_and_abstract; official proceedings or author project publication information where linked; not reproduction",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Compliance and Force Control for Computer-Controlled Manipulators",
@@ -1093,7 +1608,8 @@
         "https://publications.ri.cmu.edu/compliance-and-force-control-for-computer-controlled-manipulators",
         "https://doi.org/10.1109/TSMC.1981.4308708"
       ],
-      "review_basis": "live author-institution abstract and citation review"
+      "review_basis": "live author-institution abstract and citation review",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Hybrid Position/Force Control of Manipulators",
@@ -1109,7 +1625,8 @@
         "https://fab.cba.mit.edu/classes/865.15/classes/measurement/hybrid-position-force.pdf",
         "https://doi.org/10.1115/1.3139652"
       ],
-      "review_basis": "live original paper abstract and selected introduction; institutional teaching copy"
+      "review_basis": "live original paper abstract and selected introduction; institutional teaching copy",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Impedance Control: An Approach to Manipulation: Part I—Theory",
@@ -1126,7 +1643,8 @@
         "https://newmanlab.mit.edu/wp-content/uploads/2017/09/1985-impedance-control-an-approach-to-manipulation-part-I-theory.pdf",
         "https://doi.org/10.1115/1.3140702"
       ],
-      "review_basis": "live author-lab indexed original paper excerpt and bibliography; direct PDF fetch unavailable"
+      "review_basis": "live author-lab indexed original paper excerpt and bibliography; direct PDF fetch unavailable",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "MuJoCo: A physics engine for model-based control",
@@ -1142,7 +1660,8 @@
         "https://roboti.us/lab/papers/TodorovIROS12.pdf",
         "https://doi.org/10.1109/IROS.2012.6386109"
       ],
-      "review_basis": "live original author-hosted paper abstract review; not a review of current engine implementation"
+      "review_basis": "live original author-hosted paper abstract review; not a review of current engine implementation",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "A Direct Method for Trajectory Optimization of Rigid Bodies Through Contact",
@@ -1158,7 +1677,8 @@
         "https://dair.seas.upenn.edu/assets/pdf/Posa2014.pdf",
         "https://doi.org/10.1177/0278364913506757"
       ],
-      "review_basis": "live original author-hosted paper abstract and author publication metadata review"
+      "review_basis": "live original author-hosted paper abstract and author publication metadata review",
+      "checked_on": "2026-11-16"
     },
     {
       "title": "Learning to Slide Unknown Objects with Differentiable Physics Simulations",
@@ -1175,7 +1695,8 @@
         "https://www.roboticsproceedings.org/rss16/p099.html",
         "https://arxiv.org/abs/2005.05456"
       ],
-      "review_basis": "live official RSS2020 proceedings abstract and bibliographic review"
+      "review_basis": "live official RSS2020 proceedings abstract and bibliographic review",
+      "checked_on": "2026-11-16"
     }
   ],
   "discovery_notes": [
@@ -1196,6 +1717,15 @@
     },
     {
       "note_zh": "External classical sources remain separate from current catalog candidate/source counts."
+    },
+    {
+      "note_zh": "2026-11-22：额外核查25条库内论文（13篇既有核心论文、8篇11月16日后首发、4篇边界日期或旧窗修订论文），另重新核实DexMachina的ICML 2026官方发表信息。这是人工核查增量，不是新发表25篇。"
+    },
+    {
+      "note_zh": "新增收录、旧文补收与版本修订分别记入docs/catalog-refresh-2026-11-22.md。首发日期沿用arXiv原始UTC日期；PriDex的2026-11-16 21:23:58 UTC对应香港11月17日。"
+    },
+    {
+      "note_zh": "TacPilot的动作空间残差与TipDex-VTLA动作专家内部的特征残差分开记录。TacInno的innovation监督不等于动作残差；A^2-VLA的工具迁移列为相邻比较，不当作人手到多指手重定向。"
     }
   ]
 }

@@ -1,12 +1,12 @@
 # Model Predictive Control · 模型预测控制
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Model-based%20Decision%20Making&specialty=Model%20Predictive%20Control#research-workbench)
 
-> 11 conference papers · 303 recent arXiv papers
+> 11 conference papers · 306 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -36,10 +36,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Nonlinear Model Predictive Control with Cost Function Scheduling for a Wheeled Mobile Robot | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS47612.2022.9981066) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981066) | rule-assigned |
 | 2022 | SMS-MPC: Adversarial Learning-based Simultaneous Prediction Control with Single Model for Mobile Robots | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS47612.2022.9981289) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981289) | rule-assigned |
 
-## Recent arXiv papers (303)
+## Recent arXiv papers (306)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-16 | BoBDeLaN: Bounded-Bandwidth Context Adaptation for Deep Lagrangian Robot Control | Lucas Schulze, Sucheth Shenoy, Jan Peters, Oleg Arenz | [Abstract](https://arxiv.org/abs/2611.21209) · [PDF](https://arxiv.org/pdf/2611.21209) | rule-assigned |
+| 2026-11-14 | Leaning Over to Reach Far-Away Objects | Allen Devaraj, William Xie, Nikolaus Correll | [Abstract](https://arxiv.org/abs/2611.19100) · [PDF](https://arxiv.org/pdf/2611.19100) | rule-assigned |
 | 2026-11-13 | Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation | Zihao Lu, Trong Gia Hung Nguyen, Fuquan Wang, Yifan Zhu | [Abstract](https://arxiv.org/abs/2611.18298) · [PDF](https://arxiv.org/pdf/2611.18298) | reviewed |
 | 2026-11-12 | An Integrated Architecture for Data-Efficient Real-Time Neural Imitation of Nonlinear Time-Optimal Model Predictive Control | Maarten De Baecke, Flavia Sofia Acerbo, Andrea Giusti, Wilm Decré | [Abstract](https://arxiv.org/abs/2611.17005) · [PDF](https://arxiv.org/pdf/2611.17005) | rule-assigned |
 | 2026-11-10 | FAME-QP: A GPU-Accelerated Quadratic-Programming Solver for Real-Time Model Predictive Control | Santosh Mohan Rajkumar, Debdipta Goswami, Stephanie Stockar | [Abstract](https://arxiv.org/abs/2611.13766) · [PDF](https://arxiv.org/pdf/2611.13766) | rule-assigned |
@@ -94,6 +96,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-24 | Scaling Nonlinear Optimization: Many Problems One GPU | John Viljoen, Johanna Haffner, Lasse Peters, Masayoshi Tomizuka et al. | [Abstract](https://arxiv.org/abs/2606.26341) · [PDF](https://arxiv.org/pdf/2606.26341) | rule-assigned |
 | 2026-06-23 | TurboMPC: Fast, Scalable, and Differentiable Model Predictive Control on the GPU | Gabriel Bravo-Palacios, Jianghan Zhang, Zachary Pestrikov, Brian Plancher et al. | [Abstract](https://arxiv.org/abs/2606.24039) · [PDF](https://arxiv.org/pdf/2606.24039) | rule-assigned |
 | 2026-06-22 | AdaReP:Adaptive Re-Planning under Model Mismatch for Neural World-Model Predictive Control | Yutian Cheng, Xiaojian Ma, Xianhao Wang, Min Yang et al. | [Abstract](https://arxiv.org/abs/2606.23079) · [PDF](https://arxiv.org/pdf/2606.23079) | rule-assigned |
+| 2026-06-18 | Stable Transformer-Actor-Critic Model Predictive Control: A Contraction Analysis Approach | Antonio Marino, Valerio Modugno, Marco Cognetti | [Abstract](https://arxiv.org/abs/2606.20197) · [PDF](https://arxiv.org/pdf/2606.20197) | rule-assigned |
 | 2026-06-10 | MPPI-based Informative Trajectory Planning for Search and Capture of Drifting Targets with ASVs | Sanjeev Ramkumar Sudha, Marija Popović, Erlend M. Coates | [Abstract](https://arxiv.org/abs/2606.12019) · [PDF](https://arxiv.org/pdf/2606.12019) | rule-assigned |
 | 2026-06-02 | RSC: Decentralized Rigid Formation Flocking for Large-Scale Swarms via Hybrid Predictive Control and Online Reconfiguration | Ganyu Zou, Linhan Wang, Chen Dai, Siji Chen et al. | [Abstract](https://arxiv.org/abs/2606.04248) · [PDF](https://arxiv.org/pdf/2606.04248) | rule-assigned |
 | 2026-06-02 | Distribution-Free Risk-Aware Planning and Control Under Uncertainty Using Conformal Spectral Risk Control | Junsik Eom, Tulga Ersal | [Abstract](https://arxiv.org/abs/2606.04185) · [PDF](https://arxiv.org/pdf/2606.04185) | rule-assigned |

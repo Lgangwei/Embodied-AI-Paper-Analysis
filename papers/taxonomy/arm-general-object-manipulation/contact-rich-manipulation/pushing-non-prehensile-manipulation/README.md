@@ -1,12 +1,12 @@
 # Pushing & Non-prehensile Manipulation · 推滑与非抓取操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Contact-rich%20Manipulation&specialty=Pushing%20%26%20Non-prehensile%20Manipulation#research-workbench)
 
-> 49 conference papers · 146 recent arXiv papers
+> 49 conference papers · 145 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -25,9 +25,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | AdaptPNP: Integrating Prehensile and Non-Prehensile Skills for Adaptive Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2511.11052) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696979) | rule-assigned |
-| 2026 | ALOHA Lightning: Learning Fast and Precise Manipulation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11696199) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696199) | rule-assigned |
+| 2026 | ALOHA Lightning: Learning Fast and Precise Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2611.21919) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696199) | rule-assigned |
 | 2026 | CAIMAN: Causal Action Influence Detection for Sample-Efficient Loco-Manipulation | ICRA · Loco Manipulation | [Paper](https://arxiv.org/pdf/2502.00835) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695908) | rule-assigned |
-| 2026 | Dynamic Scoop-and-Flick Manipulation for Rapid Non-Prehensile High-Arc Object Transfer | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11695751) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695751) | rule-assigned |
+| 2026 | Dynamic Scoop-and-Flick Manipulation for Rapid Non-Prehensile High-Arc Object Transfer | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695751) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695751) | rule-assigned |
 | 2026 | Phys2Real: Fusing VLM Priors with Interactive Online Adaptation for Uncertainty-Aware Sim-to-Real Manipulation | ICRA · Vlm | [Paper](https://arxiv.org/pdf/2510.11689) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695746) | rule-assigned |
 | 2026 | Uncertainty-Aware Non-Prehensile Manipulation with Mobile Manipulators under Object-Induced Occlusion | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2602.01731) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696078) | rule-assigned |
 | 2025 | DyWA: Dynamics-Adaptive World Action Model for Generalizable Non-Prehensile Manipulation | ICCV · Manipulation | [Paper](https://arxiv.org/pdf/2503.16806) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01029) | rule-assigned |
@@ -68,13 +68,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Visuo-Tactile Transformers for Manipulation | CoRL · Manipulation | [Paper](https://arxiv.org/abs/2210.00121) · [Index](https://dblp.org/rec/conf/corl/ChenMSF22) | rule-assigned |
 | 2022 | Attentive One-Shot Meta-Imitation Learning From Visual Demonstration | ICRA · Imitation Learning | [Paper](https://doi.org/10.1109/icra46639.2022.9812281) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812281) | rule-assigned |
 | 2022 | Persistent Homology for Effective Non-Prehensile Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/abs/2202.02937) · [Index](https://dblp.org/rec/conf/icra/VieiraNGWYB22) | rule-assigned |
-| 2022 | Push-to-See: Learning Non-Prehensile Manipulation to Enhance Instance Segmentation via Deep Q-Learning | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA46639.2022.9811645) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811645) | rule-assigned |
+| 2022 | Push-to-See: Learning Non-Prehensile Manipulation to Enhance Instance Segmentation via Deep Q-Learning | ICRA · Manipulation | [Paper](https://nottingham-repository.worktribe.com/preview/7535013/2022-Serhan-ICRA22-PushToSee.pdf) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811645) | rule-assigned |
 | 2022 | Tactile-Guided Dynamic Object Planar Manipulation | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981270) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981270) | rule-assigned |
 | 2022 | Task-Oriented Contact Optimization for Pushing Manipulation with Mobile Robots | IROS · Mobile Robot | [Paper](https://iris.unimore.it/bitstream/11380/1295974/1/multi_robot_pushing.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982177) | rule-assigned |
 | 2022 | To ask for help or not to ask: A predictive approach to human-in-the-loop motion planning for robot manipulation tasks | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981679) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981679) | rule-assigned |
 | 2022 | Data Augmentation for Manipulation | RSS · Manipulation | [Paper](https://arxiv.org/abs/2205.02886) · [Index](https://dblp.org/rec/journals/corr/abs-2205-02886) | rule-assigned |
 
-## Recent arXiv papers (146)
+## Recent arXiv papers (145)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -223,7 +223,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-06 | SKOOTR: A SKating, Omni-Oriented, Tripedal Robot | Adam Joshua Hung, Challen Enninful Adu, Talia Y. Moore | [Abstract](https://arxiv.org/abs/2402.04374) · [PDF](https://arxiv.org/pdf/2402.04374) | rule-assigned |
 | 2024-01-31 | Force Push: Robust Single-Point Pushing with Force Feedback | Adam Heins, Angela P. Schoellig | [Abstract](https://arxiv.org/abs/2401.17517) · [PDF](https://arxiv.org/pdf/2401.17517) | rule-assigned |
 | 2023-12-06 | On the Role of the Action Space in Robot Manipulation Learning and Sim-to-Real Transfer | Elie Aljalbout, Felix Frank, Maximilian Karl, Patrick van der Smagt | [Abstract](https://arxiv.org/abs/2312.03673) · [PDF](https://arxiv.org/pdf/2312.03673) | rule-assigned |
-| 2023-11-19 | Tactile Active Inference Reinforcement Learning for Efficient Robotic Manipulation Skill Acquisition | Zihao Liu, Xing Liu, Yizhai Zhang, Zhengxiong Liu et al. | [Abstract](https://arxiv.org/abs/2311.11287) · [PDF](https://arxiv.org/pdf/2311.11287) | rule-assigned |
 
 ---
 

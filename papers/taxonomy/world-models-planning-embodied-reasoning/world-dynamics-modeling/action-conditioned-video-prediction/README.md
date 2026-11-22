@@ -1,12 +1,12 @@
 # Action-conditioned Video Prediction · 动作条件视频预测
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=World%20%26%20Dynamics%20Modeling&specialty=Action-conditioned%20Video%20Prediction#research-workbench)
 
-> 4 conference papers · 122 recent arXiv papers
+> 4 conference papers · 130 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | SAMPO:Scale-wise Autoregression with Motion PrOmpt for generative world models | NeurIPS · World Model | [Paper](https://arxiv.org/abs/2509.15536) · [Index](https://dblp.org/rec/conf/nips/WangTWLLDXZTH25) | rule-assigned |
 | 2024 | iVideoGPT: Interactive VideoGPTs are Scalable World Models | NeurIPS · World Model | [Paper](https://arxiv.org/abs/2405.15223) · [Index](https://dblp.org/rec/journals/corr/abs-2405-15223) | rule-assigned |
 
-## Recent arXiv papers (122)
+## Recent arXiv papers (130)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning | Yuxin Jiang, Wenqiang Sun, Jiaqi Li, Yuchao Gu et al. | [Abstract](https://arxiv.org/abs/2611.26617) · [PDF](https://arxiv.org/pdf/2611.26617) | rule-assigned |
+| 2026-11-18 | Render the Robot, Generate the World: One Video World Model Across Embodiments | Yash Jangir, Karan Mirakhor, Renos Zabounidis, Muhammad Zubair Irshad et al. | [Abstract](https://arxiv.org/abs/2611.24925) · [PDF](https://arxiv.org/pdf/2611.24925) | rule-assigned |
+| 2026-11-17 | ReLAP: Latent Action Pretraining through Recurrent Video Prediction in JEPA Space | R. Gnana Praveen, Ali Rouzbayani, Zhiying Jiang, Bidhan Roy | [Abstract](https://arxiv.org/abs/2611.22077) · [PDF](https://arxiv.org/pdf/2611.22077) | rule-assigned |
+| 2026-11-17 | Making Future-Predictive Representations Actionable | Fangchuan Wang, Hao Zhang, Qiyan Zhao, Huanqi Zhao et al. | [Abstract](https://arxiv.org/abs/2611.22994) · [PDF](https://arxiv.org/pdf/2611.22994) | rule-assigned |
+| 2026-11-16 | AR-WAM: efficient streaming world-action modeling for autonomous driving | Baiting Luo, Shatadal Mishra, Ahmadreza Moradipari, Nejib Ammar | [Abstract](https://arxiv.org/abs/2611.21851) · [PDF](https://arxiv.org/pdf/2611.21851) | rule-assigned |
+| 2026-11-15 | The Flip Test: Video World Models Fail to Learn the World State | Mi Luo, Lijun Yu, Adams Wei Yu, Ang Cao et al. | [Abstract](https://arxiv.org/abs/2611.19822) · [PDF](https://arxiv.org/pdf/2611.19822) | rule-assigned |
+| 2026-11-15 | DiffWAM: Learning World Action Model from Consecutive Visual Difference | Xinheng Zhang, Haoyu Xiong, Chao Jing, Xiaohan Zhang et al. | [Abstract](https://arxiv.org/abs/2611.19904) · [PDF](https://arxiv.org/pdf/2611.19904) | rule-assigned |
+| 2026-11-15 | Cache or Denoise Less? Residual Reuse in a Flow-Matching World Action Model | Abhinav Gupta, Nissan Pow | [Abstract](https://arxiv.org/abs/2611.19709) · [PDF](https://arxiv.org/pdf/2611.19709) | rule-assigned |
+| 2026-11-14 | ResWAM: Learning What Changes, Not What Stays, for World-Action Models | Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Jason Corso et al. | [Abstract](https://arxiv.org/abs/2611.19559) · [PDF](https://arxiv.org/pdf/2611.19559) | rule-assigned |
 | 2026-11-11 | Prediction or Persistence? What Future-Prediction Scores Miss About World Models | Animesh Maheshwari | [Abstract](https://arxiv.org/abs/2611.15082) · [PDF](https://arxiv.org/pdf/2611.15082) | rule-assigned |
 | 2026-11-10 | WAM is capable in BEHAVIOR-1K: the 2nd-place solution to the 2026 BEHAVIOR Challenge | Yelin He, Jiaquan Ye, Xinming Wei, Wenjie Xiao et al. | [Abstract](https://arxiv.org/abs/2611.13818) · [PDF](https://arxiv.org/pdf/2611.13818) | rule-assigned |
 | 2026-11-10 | LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning | Xuheng Zhang, Yiming Zhang, Jialin Gao, Hao Chen et al. | [Abstract](https://arxiv.org/abs/2611.14048) · [PDF](https://arxiv.org/pdf/2611.14048) | rule-assigned |
@@ -49,7 +58,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-26 | Video World Models Need Predictable Latents | Mattia Scardecchia, Sherry Yang | [Abstract](https://arxiv.org/abs/2610.34663) · [PDF](https://arxiv.org/pdf/2610.34663) | rule-assigned |
 | 2026-10-26 | OSWAM: An Effective World Action Model with One-Step Action Generation | Guowen Zhang, Liyi Chen, Xu Hu, Pengfei Wang et al. | [Abstract](https://arxiv.org/abs/2610.35850) · [PDF](https://arxiv.org/pdf/2610.35850) | rule-assigned |
 | 2026-10-26 | E0.5: From Reconstructive to Future-Predictive 3D Foundations for Robotic World-Action Modeling | X-Era AI Lab Team, :, Jianhao Lai, Zhihao Zhan et al. | [Abstract](https://arxiv.org/abs/2610.36011) · [PDF](https://arxiv.org/pdf/2610.36011) | rule-assigned |
-| 2026-10-25 | What Does World Modeling Actually Improve in Robot Action Learning? | Hanwen Cui, Yuanyuan Li, Qing Guo, Zhida Zhang et al. | [Abstract](https://arxiv.org/abs/2610.34593) · [PDF](https://arxiv.org/pdf/2610.34593) | rule-assigned |
 | 2026-10-25 | AuRA: From Atoms to Bits through Autonomous Robot Interaction | Xinchen Yu, Yoonkyo Jung, Haoran Chen, Zikui Cai et al. | [Abstract](https://arxiv.org/abs/2610.34452) · [PDF](https://arxiv.org/pdf/2610.34452) | rule-assigned |
 | 2026-10-22 | UniFlowWAM: A Unified World-Action Model with Visual Semantics and 4D Geometry | Jialin Tian, Zhuofan Li, Xinkai Wang, Bokai Lin et al. | [Abstract](https://arxiv.org/abs/2610.30991) · [PDF](https://arxiv.org/pdf/2610.30991) | rule-assigned |
 | 2026-10-22 | Skeleton-Grounded Latent Action Model for Robot World Models | Qi Lv, Jiayi Lin, Yuxin Jiang, Jianzong Wang et al. | [Abstract](https://arxiv.org/abs/2610.31474) · [PDF](https://arxiv.org/pdf/2610.31474) | reviewed |

@@ -1,7 +1,7 @@
 # conference classification review · 1401–1456
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Review queue](README.md)
@@ -10,7 +10,7 @@
 |---|---|---|---|
 | [Online Payload Identification for Tactile Robots Using the Momentum Observer](https://doi.org/10.1109/icra46639.2022.9811691) | 2022 · conference | Perception, Representation & State Estimation → Tactile & Multimodal Perception → Pending specialty review | title:perception or state; title:tactile |
 | [Optimizing Demonstrated Robot Manipulation Skills for Temporal Logic Constraints](https://arxiv.org/pdf/2209.03001) | 2022 · conference | 暂定二级 / provisional: Arm & General Object Manipulation → Grasping & Pick-place → Pending specialty review | title:object manipulation; fallback |
-| [ParaPose: Parameter and Domain Randomization Optimization for Pose Estimation using Synthetic Data](https://arxiv.org/pdf/2203.00945) | 2022 · conference | 暂定二级 / provisional: Perception, Representation & State Estimation → 3D Environment Perception → Pending specialty review | title:perception or state; fallback |
+| [ParaPose: Parameter and Domain Randomization Optimization for Pose Estimation using Synthetic Data](https://findresearcher.sdu.dk/ws/files/220065804/parapose.pdf) | 2022 · conference | 暂定二级 / provisional: Perception, Representation & State Estimation → 3D Environment Perception → Pending specialty review | title:perception or state; fallback |
 | [Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation](https://arxiv.org/pdf/2209.05451) | 2022 · conference | 暂定二级 / provisional: Arm & General Object Manipulation → Grasping & Pick-place → Pending specialty review | title:object manipulation; fallback |
 | [Perception Engine Using a Multi-Sensor Head to Enable High-level Humanoid Robot Behaviors](https://doi.org/10.1109/icra46639.2022.9812178) | 2022 · conference | 暂定二级 / provisional: Legged Locomotion & Whole-body Control → Bipedal & Humanoid Locomotion → Pending specialty review | title:locomotion or whole body; fallback |
 | [Pouring by Feel: An Analysis of Tactile and Proprioceptive Sensing for Accurate Pouring](https://arxiv.org/pdf/2310.18473) | 2022 · conference | Perception, Representation & State Estimation → Tactile & Multimodal Perception → Pending specialty review | title:perception or state; title:tactile |
@@ -23,7 +23,7 @@
 | [Reactive Stepping for Humanoid Robots using Reinforcement Learning: Application to Standing Push Recovery on the Exoskeleton Atalante](https://arxiv.org/pdf/2203.01148) | 2022 · conference | Robot Hardware & Systems → Sensors & Human Interfaces → Pending specialty review | title:hardware or deployment contribution; title:exoskeleton |
 | [Real-time Acoustic Holography with Physics-based Deep Learning for Acoustic Robotic Manipulation](https://doi.org/10.1109/IROS47612.2022.9981395) | 2022 · conference | 暂定二级 / provisional: Arm & General Object Manipulation → Grasping & Pick-place → Pending specialty review | title:object manipulation; fallback |
 | [Realistic Real-Time Simulation of RGB and Depth Sensors for Dynamic Scenarios using Augmented Image Based Rendering](https://doi.org/10.1109/IROS47612.2022.9982014) | 2022 · conference | 暂定二级 / provisional: Data, Simulation & Evaluation → Datasets & Data Engineering → Pending specialty review | fallback; fallback |
-| [Recognizing object surface material from impact sounds for robot manipulation](https://upcommons.upc.edu/bitstream/2117/385200/1/2619-Recognizing-object-surface-material-from-impact-sounds-for-robot-manipulation.pdf) | 2022 · conference | 暂定二级 / provisional: Arm & General Object Manipulation → Grasping & Pick-place → Pending specialty review | title:object manipulation; fallback |
+| [Recognizing object surface material from impact sounds for robot manipulation](https://hdl.handle.net/2117/385200) | 2022 · conference | 暂定二级 / provisional: Arm & General Object Manipulation → Grasping & Pick-place → Pending specialty review | title:object manipulation; fallback |
 | [Relationship Oriented Semantic Scene Understanding for Daily Manipulation Tasks](https://doi.org/10.1109/IROS47612.2022.9981960) | 2022 · conference | 暂定二级 / provisional: Arm & General Object Manipulation → Grasping & Pick-place → Pending specialty review | title:object manipulation; fallback |
 | [Rethinking Sim2Real: Lower Fidelity Simulation Leads to Higher Sim2Real Transfer in Navigation](https://arxiv.org/pdf/2207.10821) | 2022 · conference | 暂定二级 / provisional: Navigation, Localization & Multi-robot Coordination → Localization & Mapping → Pending specialty review | title:navigation or localization; fallback |
 | [Rigid Skeleton Enhanced Dexterous Soft Finger Possessing Proprioception](https://doi.org/10.1109/IROS47612.2022.9981292) | 2022 · conference | 暂定二级 / provisional: Dexterous Hands, Retargeting & Teleoperation → Multifinger Grasping & Control → Pending specialty review | title:dexterous hands or teleoperation; fallback |

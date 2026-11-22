@@ -1,7 +1,7 @@
 # Data Curation & Quality · 数据清洗、标注与质量评估
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Datasets%20%26%20Data%20Engineering&specialty=Data%20Curation%20%26%20Quality#research-workbench)
@@ -32,7 +32,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Jacquard V2: Refining Datasets using the Human In the Loop Data Correction Method | ICRA · Dataset | [Paper](https://arxiv.org/pdf/2402.05747) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611652) | rule-assigned |
 | 2024 | Mobile Robot Oriented Large-Scale Indoor Dataset for Dynamic Scene Understanding | ICRA · Mobile Robot | [Paper](https://arxiv.org/pdf/2406.19791) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611489) | rule-assigned |
 | 2024 | NYC-Indoor-VPR: A Long-Term Indoor Visual Place Recognition Dataset with Semi-Automatic Annotation | ICRA · Dataset | [Paper](https://arxiv.org/pdf/2404.00504) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610564) | rule-assigned |
-| 2024 | Diff-Control: A Stateful Diffusion-based Policy for Imitation Learning | IROS · Imitation Learning | [Paper](https://kyutech.repo.nii.ac.jp/records/2001257) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801557) | rule-assigned |
+| 2024 | Diff-Control: A Stateful Diffusion-based Policy for Imitation Learning | IROS · Imitation Learning | [Paper](https://kyutech.repo.nii.ac.jp/record/2001257/files/10445310.pdf) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801557) | rule-assigned |
 | 2024 | HO-Cap: A Capture System and Dataset for 3D Reconstruction and Pose Tracking of Hand-Object Interaction | NeurIPS · Hand Object | [Paper](https://arxiv.org/abs/2406.06843) · [Index](https://dblp.org/rec/journals/corr/abs-2406-06843) | rule-assigned |
 | 2023 | 3D-DAT: 3D-Dataset Annotation Toolkit for Robotic Vision | ICRA · Dataset | [Paper](https://repositum.tuwien.at/bitstream/20.500.12708/192801/1/Suchi-2023-3D-DAT%203D-Dataset%20Annotation%20Toolkit%20for%20Robotic%20Vision-am.pdf) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160669) | rule-assigned |
 | 2023 | On Human Grasping and Manipulation in Kitchens: Automated Annotation, Insights, and Metrics for Effective Data Collection | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161171) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161171) | rule-assigned |
@@ -42,6 +42,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | DOCK: Dual-Stream-Inspired Self-Supervised Object-Centric Representations Grounded in Robot Kinematics | Pengju Liu, Caiwen Ding | [Abstract](https://arxiv.org/abs/2611.23578) · [PDF](https://arxiv.org/pdf/2611.23578) | rule-assigned |
 | 2026-11-09 | SWAM: Scaling World Action Models with Cross-Modal Alignment | Yu Zhou, Xinyuan Xia, Xuankun Yang, Yinghao Yang et al. | [Abstract](https://arxiv.org/abs/2611.12870) · [PDF](https://arxiv.org/pdf/2611.12870) | rule-assigned |
 | 2026-11-08 | ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset | Haonan Chen, Sicheng Isabella Lu, Haitian Li, Jiajin Wu et al. | [Abstract](https://arxiv.org/abs/2611.11085) · [PDF](https://arxiv.org/pdf/2611.11085) | rule-assigned |
 | 2026-11-03 | GUILD: Guided Iterative Data Collection for Imitation Learning | Shivin Dass, Kevin Nguyen, Rohan Yelandur, Junhong Xu et al. | [Abstract](https://arxiv.org/abs/2611.05368) · [PDF](https://arxiv.org/pdf/2611.05368) | reviewed |
@@ -138,7 +139,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-28 | Towards a large-scale fused and labeled dataset of human pose while interacting with robots in shared urban areas | E. Sherafat, B. Farooq | [Abstract](https://arxiv.org/abs/2402.10077) · [PDF](https://arxiv.org/pdf/2402.10077) | rule-assigned |
 | 2023-11-30 | Multi-label Annotation for Visual Multi-Task Learning Models | G. Sharma, A. Angleraud, R. Pieters | [Abstract](https://arxiv.org/abs/2311.18300) · [PDF](https://arxiv.org/pdf/2311.18300) | rule-assigned |
 | 2023-11-23 | Constraint-Guided Online Data Selection for Scalable Data-Driven Safety Filters in Uncertain Robotic Systems | Jason J. Choi, Fernando Castañeda, Wonsuhk Jung, Bike Zhang et al. | [Abstract](https://arxiv.org/abs/2311.13824) · [PDF](https://arxiv.org/pdf/2311.13824) | rule-assigned |
-| 2023-11-19 | RflyMAD: A Dataset for Multicopter Fault Detection and Health Assessment | Xiangli Le, Bo Jin, Gen Cui, Xunhua Dai et al. | [Abstract](https://arxiv.org/abs/2311.11340) · [PDF](https://arxiv.org/pdf/2311.11340) | rule-assigned |
 
 ---
 

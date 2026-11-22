@@ -1,12 +1,12 @@
 # Body & Hand Pose · 人体与手部姿态
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Human%20%26%20Hand-object%20Perception&specialty=Body%20%26%20Hand%20Pose#research-workbench)
 
-> 3 conference papers · 46 recent arXiv papers
+> 3 conference papers · 47 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -28,10 +28,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Contextual Emotion Recognition using Large Vision Language Models | IROS · Language Model | [Paper](https://arxiv.org/pdf/2405.08992) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802538) | rule-assigned |
 | 2023 | PoseFusion: Robust Object-in-Hand Pose Estimation with SelectLSTM | IROS · In Hand | [Paper](https://arxiv.org/pdf/2304.04523) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341688) | rule-assigned |
 
-## Recent arXiv papers (46)
+## Recent arXiv papers (47)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-16 | WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning | Hongyu Ma, Hairong Qu, Shiqi Zhao, Yongsong Yang et al. | [Abstract](https://arxiv.org/abs/2611.21143) · [PDF](https://arxiv.org/pdf/2611.21143) | reviewed |
 | 2026-11-09 | EgoLabel: Zero-Shot Egocentric Auto-Labeling with Cross-Modal Consistency | Xiaozhi Zhang, Changjia Xu, Yaoyuan Yan, Haoxiang Jie et al. | [Abstract](https://arxiv.org/abs/2611.12149) · [PDF](https://arxiv.org/pdf/2611.12149) | rule-assigned |
 | 2026-10-19 | EgoRayFormer: Ray-Space Stereo Refinement for Egocentric 3D Human Pose Estimation | Haozhe Wang, Songyuan Wu, Jihai Xu, Jie Zhao | [Abstract](https://arxiv.org/abs/2610.26641) · [PDF](https://arxiv.org/pdf/2610.26641) | rule-assigned |
 | 2026-09-08 | TacClip: a clip-on sensor measures dynamic contact forces without covering the fingerpads | Yuqian Ye, Hao Li, Jingxi Xu, Haojun Feng et al. | [Abstract](https://arxiv.org/abs/2609.08214) · [PDF](https://arxiv.org/pdf/2609.08214) | rule-assigned |

@@ -1,12 +1,12 @@
 # Detection & Segmentation · 物体检测与分割
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Object%20%26%20Interaction%20Perception&specialty=Detection%20%26%20Segmentation#research-workbench)
 
-> 23 conference papers · 519 recent arXiv papers
+> 23 conference papers · 518 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -25,7 +25,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | DRUM: Diffusion-based Raydrop-aware Unpaired Mapping for Sim2Real LiDAR Segmentation | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2603.26263) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697452) | rule-assigned |
-| 2026 | Multi-state Consistency Visual Language Model Combine Wavelet Transform for Weakly Supervised Robot Image Segmentation | ICRA · Language Model | [Paper](https://doi.org/10.1109/icra57385.2026.11696915) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696915) | rule-assigned |
+| 2026 | Multi-state Consistency Visual Language Model Combine Wavelet Transform for Weakly Supervised Robot Image Segmentation | ICRA · Language Model | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696915) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696915) | rule-assigned |
 | 2025 | 2HandedAfforder: Learning Precise Actionable Bimanual Affordances from Human Videos | ICCV · Bimanual | [Paper](https://arxiv.org/pdf/2503.09320) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01368) | rule-assigned |
 | 2025 | Domain Randomization for Object Detection in Manufacturing Applications Using Synthetic Data: A Comprehensive Study | ICRA · Synthetic Data | [Paper](https://arxiv.org/pdf/2506.07539) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128647) | rule-assigned |
 | 2025 | VLM-Vac: Enhancing Smart Vacuums Through VLM Knowledge Distillation and Language-Guided Experience Replay | ICRA · Vlm | [Paper](https://arxiv.org/pdf/2409.14096) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128167) | rule-assigned |
@@ -36,7 +36,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Action-By-Detection: Efficient Forklift Action Detection for Autonomous Mobile Robots in Warehouses | ICRA · Mobile Robot | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611659) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611659) | rule-assigned |
 | 2024 | Few-Shot Panoptic Segmentation With Foundation Models | ICRA · Foundation Model | [Paper](https://arxiv.org/pdf/2309.10726) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611624) | rule-assigned |
 | 2024 | RoboLLM: Robotic Vision Tasks Grounded on Multimodal Large Language Models | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2310.10221) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610797) | rule-assigned |
-| 2024 | Tree Instance Segmentation and Traits Estimation for Forestry Environments Exploiting LiDAR Data Collected by Mobile Robots | ICRA · Mobile Robot | [Paper](https://ora.ox.ac.uk/objects/uuid:d29224bc-f133-484f-b8eb-f99fb34b6eb3/files/sx920fz468) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611169) | rule-assigned |
+| 2024 | Tree Instance Segmentation and Traits Estimation for Forestry Environments Exploiting LiDAR Data Collected by Mobile Robots | ICRA · Mobile Robot | [Paper](https://www.dora.lib4ri.ch/wsl/dload/wsl:37257/PDF2/view) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611169) | rule-assigned |
 | 2024 | Extrinsic Calibration of Multiple LiDARs for a Mobile Robot based on Floor Plane And Object Segmentation | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2403.14161) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802291) | rule-assigned |
 | 2024 | Making the Flow Glow – Robot Perception under Severe Lighting Conditions using Normalizing Flow Gradients | IROS · Robot Perception | [Paper](https://arxiv.org/pdf/2412.07565) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801601) | rule-assigned |
 | 2024 | Multi-target Tracking with Occlusion Resistance for Mobile Robots in Dynamic Environments* | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS58592.2024.10802834) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802834) | rule-assigned |
@@ -48,10 +48,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Demonstrate Once, Imitate Immediately (DOME): Learning Visual Servoing for One-Shot Imitation Learning | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2204.02863) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981982) | rule-assigned |
 | 2022 | SESR: Self-Ensembling Sim-to-Real Instance Segmentation for Auto-Store Bin Picking | IROS · Sim To Real | [Paper](https://doi.org/10.1109/IROS47612.2022.9981845) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981845) | rule-assigned |
 
-## Recent arXiv papers (519)
+## Recent arXiv papers (518)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | ALIVE: Bring Foundation Features to Life with Events | Rong Zou, Haiqing Hao, Davide Scaramuzza | [Abstract](https://arxiv.org/abs/2611.24579) · [PDF](https://arxiv.org/pdf/2611.24579) | rule-assigned |
+| 2026-11-16 | MVSTF: Multi-View Spatio-Temporal Fusion for LiDAR-Based Moving Object Segmentation | Jiaoju Zhou, Chao Ye, Xuebo Yang, Weiyang Lin | [Abstract](https://arxiv.org/abs/2611.20872) · [PDF](https://arxiv.org/pdf/2611.20872) | rule-assigned |
+| 2026-11-16 | GHySSeg: Real-Time Geometric Ground and Road Segmentation for Hybrid Solid-State LiDAR | Martín Palos, Fernando García | [Abstract](https://arxiv.org/abs/2611.21507) · [PDF](https://arxiv.org/pdf/2611.21507) | rule-assigned |
 | 2026-11-10 | HiPFuse: Real-Time LiDAR Semantic Segmentation for Robotic Perception on Edge Devices | Haiyang Wu, George Vosselman, Ville Lehtola | [Abstract](https://arxiv.org/abs/2611.14025) · [PDF](https://arxiv.org/pdf/2611.14025) | rule-assigned |
 | 2026-11-09 | SAM-VTP: Video Memory and Measured Geometry for Continuous Traversability Segmentation | Lucas Hoefs, Hui Xie, Senjian An, Fangyi Zhang | [Abstract](https://arxiv.org/abs/2611.12099) · [PDF](https://arxiv.org/pdf/2611.12099) | rule-assigned |
 | 2026-11-09 | RaMOD: Moving-Object Detection from Raw mmWave Radar Cubes under Ego Motion | Yuan Fang, Long Zhuang, Lingzi Xing, Xijia Wei et al. | [Abstract](https://arxiv.org/abs/2611.13271) · [PDF](https://arxiv.org/pdf/2611.13271) | rule-assigned |
@@ -567,10 +570,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-03 | A Data-efficient Framework for Robotics Large-scale LiDAR Scene Parsing | Kangcheng Liu | [Abstract](https://arxiv.org/abs/2312.02208) · [PDF](https://arxiv.org/pdf/2312.02208) | rule-assigned |
 | 2023-11-29 | PillarNeSt: Embracing Backbone Scaling and Pretraining for Pillar-based 3D Object Detection | Weixin Mao, Tiancai Wang, Diankun Zhang, Junjie Yan et al. | [Abstract](https://arxiv.org/abs/2311.17770) · [PDF](https://arxiv.org/pdf/2311.17770) | rule-assigned |
 | 2023-11-23 | Low Latency Instance Segmentation by Continuous Clustering for LiDAR Sensors | Andreas Reich, Mirko Maehlisch | [Abstract](https://arxiv.org/abs/2311.13976) · [PDF](https://arxiv.org/pdf/2311.13976) | rule-assigned |
-| 2023-11-21 | Mobile-Seed: Joint Semantic Segmentation and Boundary Detection for Mobile Robots | Youqi Liao, Shuhao Kang, Jianping Li, Yang Liu et al. | [Abstract](https://arxiv.org/abs/2311.12651) · [PDF](https://arxiv.org/pdf/2311.12651) | rule-assigned |
-| 2023-11-21 | A Safer Vision-based Autonomous Planning System for Quadrotor UAVs with Dynamic Obstacle Trajectory Prediction and Its Application with LLMs | Jiageng Zhong, Ming Li, Yinliang Chen, Zihang Wei et al. | [Abstract](https://arxiv.org/abs/2311.12893) · [PDF](https://arxiv.org/pdf/2311.12893) | rule-assigned |
-| 2023-11-17 | Labeling Indoor Scenes with Fusion of Out-of-the-Box Perception Models | Yimeng Li, Navid Rajabi, Sulabh Shrestha, Md Alimoor Reza et al. | [Abstract](https://arxiv.org/abs/2311.10883) · [PDF](https://arxiv.org/pdf/2311.10883) | rule-assigned |
-| 2023-11-17 | A Video-Based Activity Classification of Human Pickers in Agriculture | Abhishesh Pal, Antonio C. Leite, Jon G. O. Gjevestad, Pål J. From | [Abstract](https://arxiv.org/abs/2311.10885) · [PDF](https://arxiv.org/pdf/2311.10885) | rule-assigned |
 
 ---
 

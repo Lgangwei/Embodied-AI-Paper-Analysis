@@ -1,15 +1,20 @@
 # Global Path Planning · 全局路径规划 · arXiv 2026
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 392 papers · complete list for this taxonomy leaf
+> 397 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | Spatially Conditioned Trajectory Diffusion | Yefim Nudelman, Dor Atzmon, Tom Tirer | [Abstract](https://arxiv.org/abs/2611.26127) · [PDF](https://arxiv.org/pdf/2611.26127) | rule-assigned |
+| 2026-11-19 | Exposure-Aware Informative Path Planning Using Deep Reinforcement Learning | Muzaffar Qureshi, Yihui Mao, James W. Cross, Kyle Volle et al. | [Abstract](https://arxiv.org/abs/2611.26302) · [PDF](https://arxiv.org/pdf/2611.26302) | rule-assigned |
+| 2026-11-16 | Hybrid Optimization-Generative Motion Planning for Multiagent Affine Formations | Zhonggang Li, Hongyu Zhou, Raj Thilak Rajan | [Abstract](https://arxiv.org/abs/2611.21264) · [PDF](https://arxiv.org/pdf/2611.21264) | rule-assigned |
+| 2026-11-16 | Better Calibrated, Better Planned: Uncertainty-Aware Multi-ASV Informative Path Planning for Oil Spill Monitoring | Alejandro Casado-Pérez, Marija Popović, Daniel Gutiérrez-Reina, Sergio L. Toral. et al. | [Abstract](https://arxiv.org/abs/2611.21783) · [PDF](https://arxiv.org/pdf/2611.21783) | rule-assigned |
+| 2026-11-14 | Depth-Aware Path Planning and Collision Avoidance for Robotic Nursing Assistants Using Real-Time 3D Vision | Peeyush Thakur, Dharmendra Sharma, Archit Sharma, Sandeep Gupta et al. | [Abstract](https://arxiv.org/abs/2611.19534) · [PDF](https://arxiv.org/pdf/2611.19534) | rule-assigned |
 | 2026-11-13 | PoliMop: Policy-in-the-Loop Motion Planning in 3D Spaces for Mobile Robots | Yael Fassbind, Valentin N. Hartmann, Huang Su, Yijiang Huang et al. | [Abstract](https://arxiv.org/abs/2611.18110) · [PDF](https://arxiv.org/pdf/2611.18110) | rule-assigned |
 | 2026-11-11 | DIVAL: Diffeomorphic Vector-Field Alignment for Nonholonomic Motion Planning | Yike Qiao, Xiaodong He, An Zhuo, Zhiyong Sun et al. | [Abstract](https://arxiv.org/abs/2611.14918) · [PDF](https://arxiv.org/pdf/2611.14918) | rule-assigned |
 | 2026-11-10 | SIGMO: Sigmoid Gated Interaction-Aware Motion Planning | Avinash Singh, Manish Saroya, Fatemeh Cheraghi Pouria, Faizan Tariq et al. | [Abstract](https://arxiv.org/abs/2611.14414) · [PDF](https://arxiv.org/pdf/2611.14414) | rule-assigned |
@@ -187,7 +192,7 @@
 | 2026-07-03 | Function-Space Diffusion for Motion Planning | Zinuo Chang, Yipu Chen, Byoungwoo Park, Hongzhe Yu et al. | [Abstract](https://arxiv.org/abs/2607.02977) · [PDF](https://arxiv.org/pdf/2607.02977) | rule-assigned |
 | 2026-07-03 | Continuous-Time Gaussian Belief Trees for Motion Planning | Rayan Mazouz, Qi Heng Ho, Zachary N. Sunberg, Morteza Lahijanian | [Abstract](https://arxiv.org/abs/2607.02884) · [PDF](https://arxiv.org/pdf/2607.02884) | rule-assigned |
 | 2026-07-02 | Path planning for unmanned naval surface vehicles | Daniel G. Schwartz | [Abstract](https://arxiv.org/abs/2607.01631) · [PDF](https://arxiv.org/pdf/2607.01631) | rule-assigned |
-| 2026-07-01 | Search-Based Spatiotemporal and Multi-Robot Motion Planning on Graphs of Space-Time Convex Sets | Jingtao Tang, Zining Mao, Lufan Yang, Hang Ma | [Abstract](https://arxiv.org/abs/2607.00444) · [PDF](https://arxiv.org/pdf/2607.00444) | rule-assigned |
+| 2026-07-01 | Spatiotemporal and Multi-Robot Motion Planning on Graphs of Space-Time Convex Sets | Jingtao Tang, Zining Mao, Lufan Yang, Hang Ma | [Abstract](https://arxiv.org/abs/2607.00444) · [PDF](https://arxiv.org/pdf/2607.00444) | rule-assigned |
 | 2026-07-01 | SE(2) Navigation Mesh | Shuyang Shi, Kaixian Qu, Changan Chen, Ines Kast et al. | [Abstract](https://arxiv.org/abs/2607.01454) · [PDF](https://arxiv.org/pdf/2607.01454) | rule-assigned |
 | 2026-07-01 | NeHMO: Neural Hamilton-Jacobi Reachability Learning for Decentralized Safe Multi-Arm Motion Planning | Qingyi Chen, Zachary Kingston, Ahmed H. Qureshi | [Abstract](https://arxiv.org/abs/2607.00326) · [PDF](https://arxiv.org/pdf/2607.00326) | rule-assigned |
 | 2026-07-01 | From Prediction Uncertainty to Conformalized Distance Fields for Safe Motion Planning | Jaeuk Shin, Yoonseok Ra, Insoon Yang | [Abstract](https://arxiv.org/abs/2607.00776) · [PDF](https://arxiv.org/pdf/2607.00776) | rule-assigned |

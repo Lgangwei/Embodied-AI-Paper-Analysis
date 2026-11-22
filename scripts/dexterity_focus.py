@@ -355,6 +355,7 @@ def build_focus(catalog: dict, arxiv: dict, curation: dict, status: dict) -> dic
             "residual_role": review.get("residual_role", selection.get("residual_role", "not established")),
             "boundary_zh": review.get("boundary_zh", selection.get("boundary_zh", "")),
             "review_basis": review.get("review_basis", "automated metadata phrase matching; not full-paper review"),
+            "review_checked_on": max((item.get("checked_on", curation.get("checked_on", "")) for item in reviews), default=""),
             "review_urls": list(dict.fromkeys(url for item in reviews for url in item.get("urls", []))),
             "evidence": dedup_evidence, "source_variants": variant_rows,
         })
@@ -418,6 +419,8 @@ def _detail(paper) -> list[str]:
              f"- 证据边界：{paper['boundary_zh']}", f"- 审核基础：{paper['review_basis']}。"]
     if "residual" in paper["groups"]:
         lines.append(f"- 残差作用位置：{paper['residual_role']}。")
+    if paper.get("review_checked_on"):
+        lines.append(f"- 本条来源核查日期：{paper['review_checked_on']}。文档同步日期不替代本条核查日期。")
     if paper["review_urls"]:
         lines.append("- 核查来源：" + " · ".join(f"[来源 {i + 1}]({url})" for i, url in enumerate(paper["review_urls"])) + "。")
     # Compact page evidence; complete match occurrences stay in JSON/CSV export.
@@ -440,7 +443,7 @@ def render_markdown(focus: dict, root: Path) -> dict[Path, str]:
     counts = focus["counts"]
     lines = ["# 接触方法、灵巧操作与重定向", "",
              "按可交叉的研究方向整理所有本体的接触方法，以及灵巧操作、重定向与示教迁移；覆盖机械臂、夹爪、多指手、足式／全身、物理人机交互、感知、仿真与规划，并单设相关对照／范围待定附录。", "",
-             f"范围：会议快照 **{focus['source_snapshots']['conference']}**，arXiv 快照 **{focus['source_snapshots']['arxiv']}**；人工来源核查日期 **{focus['curation_checked_on']}**。", "",
+             f"范围：会议快照 **{focus['source_snapshots']['conference']}**，arXiv 快照 **{focus['source_snapshots']['arxiv']}**；最近一批人工来源核查日期 **{focus['curation_checked_on']}**，各条核查日期分别保留。", "",
              f"当前共 **{counts['reading_records']:,} 条规范标题去重阅读记录**，保留 **{counts['source_records']:,} 条会议／预印本来源记录**。这不是全网论文总数；不同标题仍可能属于同一工作。", "",
              f"其中会议层 **{counts['conference_source_records']:,} 条来源记录**，arXiv 层 **{counts['arxiv_source_records']:,} 条来源记录**；**{counts['conference_arxiv_overlap_reading_records']:,} 条规范标题**同时出现在两层。两层来源数量可相加，标题阅读数量不可直接相加。", "",
              "[完整会议目录](conference/README.md) · [完整 arXiv 目录](arxiv/README.md) · [在线筛选](https://dld0621.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html)", "",
@@ -545,7 +548,7 @@ def render_markdown(focus: dict, root: Path) -> dict[Path, str]:
 
 def render_exports(focus: dict, root: Path) -> dict[Path, str]:
     buffer = io.StringIO(newline="")
-    columns = ["id", "title", "year", "venue", "tier", "groups", "paper_url", "why_zh", "residual_role", "boundary_zh", "review_basis", "review_urls", "source_variants", "evidence"]
+    columns = ["id", "title", "year", "venue", "tier", "groups", "paper_url", "why_zh", "residual_role", "boundary_zh", "review_basis", "review_checked_on", "review_urls", "source_variants", "evidence"]
     writer = csv.DictWriter(buffer, fieldnames=columns, lineterminator="\n")
     writer.writeheader()
     for paper in focus["papers"]:

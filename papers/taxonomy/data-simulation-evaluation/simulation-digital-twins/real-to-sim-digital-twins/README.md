@@ -1,7 +1,7 @@
 # Real-to-sim & Digital Twins · 现实场景重建与数字孪生
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Real-to-sim%20%26%20Digital%20Twins#research-workbench)
@@ -35,6 +35,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | Fast and Accurate Body Estimation in Pixels, World Space and Scenes | Jinkun Cao | [Abstract](https://arxiv.org/abs/2611.25801) · [PDF](https://arxiv.org/pdf/2611.25801) | rule-assigned |
+| 2026-11-18 | Conceptual full-vehicle modeling of a modular all-wheel-drive robotic ADS test platform as a foundation for a digital twin architecture | Felix Florian Schwald, Martin Meiners, Michael Viehof, Erik Hultman et al. | [Abstract](https://arxiv.org/abs/2611.24646) · [PDF](https://arxiv.org/pdf/2611.24646) | rule-assigned |
 | 2026-10-29 | ScheduleGen: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning | Neel Jawale, Stephan Pleines, Soha Pouya, Yuke Zhu et al. | [Abstract](https://arxiv.org/abs/2610.39429) · [PDF](https://arxiv.org/pdf/2610.39429) | rule-assigned |
 | 2026-10-27 | AuRaSim: A Ray-Tracing Based Automotive FMCW Radar Simulator for Dynamic Scenarios | Zhaoze Wang, Changxu Zhang, Tai Fei, Christopher Grimm et al. | [Abstract](https://arxiv.org/abs/2610.37403) · [PDF](https://arxiv.org/pdf/2610.37403) | rule-assigned |
 | 2026-10-23 | Semantic Representation for Agentic Self-Play in Automated Laboratories | Yves Delley, John Coller, Zachary Cutts, Alexander Daryin et al. | [Abstract](https://arxiv.org/abs/2610.32755) · [PDF](https://arxiv.org/pdf/2610.32755) | rule-assigned |
@@ -79,7 +81,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-05-21 | MoSA: Motion-constrained Stress Adaptation for Mitigating Real-to-Sim Gap in Continuum Dynamics via Learning Residual Anisotropy | Jiaxu Wang, Junhao He, Jingkai Sun, Yi Gu et al. | [Abstract](https://arxiv.org/abs/2605.22597) · [PDF](https://arxiv.org/pdf/2605.22597) | rule-assigned |
 | 2026-05-19 | Closed-Loop Hybrid Digital Twin Platform for Connected and Automated Vehicle Validation | Kanglong Quan, Zhebing Xia, Linfeng Jiang, Hao Yu et al. | [Abstract](https://arxiv.org/abs/2605.19490) · [PDF](https://arxiv.org/pdf/2605.19490) | rule-assigned |
 | 2026-05-08 | PhySPRING: Structure-Preserving Reduction of Physics-Informed Twins via GNN | Yixiong Jing, Xingyuan Chen, Guangming Wang, Olaf Wysocki et al. | [Abstract](https://arxiv.org/abs/2605.07687) · [PDF](https://arxiv.org/pdf/2605.07687) | rule-assigned |
-| 2026-04-17 | From Seeing to Simulating: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation | Jasper Lu, Zhenhao Shen, Yuanfei Wang, Shugao Liu et al. | [Abstract](https://arxiv.org/abs/2604.15805) · [PDF](https://arxiv.org/pdf/2604.15805) | rule-assigned |
 | 2026-04-14 | GeoVision-Enabled Digital Twin for Hybrid Autonomous-Teleoperated Medical Responses | Parham Kebria, Soheil Sabri, Laura J Brattain | [Abstract](https://arxiv.org/abs/2604.13248) · [PDF](https://arxiv.org/pdf/2604.13248) | rule-assigned |
 | 2026-04-09 | SIM1: Physics-Aligned Simulator as Zero-Shot Data Scaler in Deformable Worlds | Yunsong Zhou, Hangxu Liu, Xuekun Jiang, Xing Shen et al. | [Abstract](https://arxiv.org/abs/2604.08544) · [PDF](https://arxiv.org/pdf/2604.08544) | rule-assigned |
 | 2026-04-09 | AgiPIX: Bridging Simulation and Reality in Indoor Aerial Inspection | Sasanka Kuruppu Arachchige, Juan Jose Garcia, Changda Tian, Lauri Suomela et al. | [Abstract](https://arxiv.org/abs/2604.08009) · [PDF](https://arxiv.org/pdf/2604.08009) | rule-assigned |
@@ -91,7 +92,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-05 | Digital Twin Driven Textile Classification and Foreign Object Recognition in Automated Sorting Systems | Serkan Ergun, Tobias Mitterer, Hubert Zangl | [Abstract](https://arxiv.org/abs/2603.05230) · [PDF](https://arxiv.org/pdf/2603.05230) | rule-assigned |
 | 2026-03-04 | Digital-Twin Losses for Lane-Compliant Trajectory Prediction at Urban Intersections | Kuo-Yi Chao, Erik Leo Haß, Melina Gegg, Jiajie Zhang et al. | [Abstract](https://arxiv.org/abs/2603.05546) · [PDF](https://arxiv.org/pdf/2603.05546) | rule-assigned |
 | 2026-02-23 | Simulation-Ready Cluttered Scene Estimation via Physics-aware Joint Shape and Pose Optimization | Wei-Cheng Huang, Jiaheng Han, Xiaohan Ye, Zherong Pan et al. | [Abstract](https://arxiv.org/abs/2602.20150) · [PDF](https://arxiv.org/pdf/2602.20150) | rule-assigned |
-| 2026-02-18 | Machine Learning Driven Prediction of the Behavior of Biohybrid Actuators | Michail-Antisthenis Tsompanas, Marco Perez Hernandez, Faisal Abdul-Fattah, Karim Elhakim et al. | [Abstract](https://arxiv.org/abs/2602.16330) · [PDF](https://arxiv.org/pdf/2602.16330) | rule-assigned |
 | 2026-02-13 | Real-to-Sim for Highly Cluttered Environments via Physics-Consistent Inter-Object Reasoning | Tianyi Xiang, Jiahang Cao, Sikai Guo, Guoyang Zhao et al. | [Abstract](https://arxiv.org/abs/2602.12633) · [PDF](https://arxiv.org/pdf/2602.12633) | rule-assigned |
 | 2026-02-09 | Contact-Anchored Policies: Contact Conditioning Creates Strong Robot Utility Models | Zichen Jeff Cui, Omar Rayyan, Haritheja Etukuru, Bowen Tan et al. | [Abstract](https://arxiv.org/abs/2602.09017) · [PDF](https://arxiv.org/pdf/2602.09017) | rule-assigned |
 | 2026-02-02 | SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation | Mu Huang, Hui Wang, Kerui Ren, Linning Xu et al. | [Abstract](https://arxiv.org/abs/2602.02402) · [PDF](https://arxiv.org/pdf/2602.02402) | rule-assigned |

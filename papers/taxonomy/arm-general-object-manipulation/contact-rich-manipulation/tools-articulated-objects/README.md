@@ -1,12 +1,12 @@
 # Tools & Articulated Objects · 工具与关节物体操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Contact-rich%20Manipulation&specialty=Tools%20%26%20Articulated%20Objects#research-workbench)
 
-> 37 conference papers · 120 recent arXiv papers
+> 37 conference papers · 121 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -25,8 +25,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | Learning Part-Aware Dense 3D Feature Field for Generalizable Articulated Object Manipulation | ICLR · Manipulation | [Paper](https://arxiv.org/abs/2602.14193) · [Index](https://dblp.org/rec/conf/iclr/ChenJZLTLWD26) | rule-assigned |
-| 2026 | Learning Constraint-Aware Dynamical Systems from Human Demonstrations for Constrained Manipulation Tasks | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11695978) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695978) | rule-assigned |
-| 2026 | Planning Using Belief Summaries for Goal-Directed Manipulation of Articulated Objects with Force and Proprioception | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11695821) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695821) | rule-assigned |
+| 2026 | Learning Constraint-Aware Dynamical Systems from Human Demonstrations for Constrained Manipulation Tasks | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695978) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695978) | rule-assigned |
+| 2026 | Planning Using Belief Summaries for Goal-Directed Manipulation of Articulated Objects with Force and Proprioception | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695821) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695821) | rule-assigned |
 | 2026 | Robustness-Aware Tool Selection and Manipulation Planning with Learned Energy-Informed Guidance | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2506.03362) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695929) | rule-assigned |
 | 2026 | Vi-TacMan: Articulated Object Manipulation via Vision and Touch | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.06339) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697058) | rule-assigned |
 | 2025 | Physically Ground Commonsense Knowledge for Articulated Object Manipulation with Analytic Concepts | CVPR · Manipulation | [Paper](https://arxiv.org/abs/2503.23348) · [Index](https://dblp.org/rec/journals/corr/abs-2503-23348) | rule-assigned |
@@ -62,10 +62,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Sim2Real2: Actively Building Explicit Physics Model for Precise Articulated Object Manipulation | ICRA · Sim2Real | [Paper](https://arxiv.org/abs/2302.10693) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160370) | rule-assigned |
 | 2023 | Learning Environment-Aware Affordance for 3D Articulated Object Manipulation under Occlusions | NeurIPS · Manipulation | [Paper](https://arxiv.org/pdf/2309.07510) · [Index](https://dblp.org/rec/journals/corr/abs-2309-07510) | rule-assigned |
 
-## Recent arXiv papers (120)
+## Recent arXiv papers (121)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation | Chen Zhao, Zipeng Ye, Shifeng Bao, Yihan Lin et al. | [Abstract](https://arxiv.org/abs/2611.22584) · [PDF](https://arxiv.org/pdf/2611.22584) | rule-assigned |
 | 2026-11-09 | Flip Anything with Agentic Robotics Self-Learning | Shuangyu Xie, Kaiyuan Chen, Ken Goldberg | [Abstract](https://arxiv.org/abs/2611.11941) · [PDF](https://arxiv.org/pdf/2611.11941) | rule-assigned |
 | 2026-10-27 | Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use | Baptiste Bonin, Caro Strickland, Audrey Durand | [Abstract](https://arxiv.org/abs/2610.37533) · [PDF](https://arxiv.org/pdf/2610.37533) | rule-assigned |
 | 2026-10-27 | Kinematic Constraint-Referenced Evaluation for Articulated Object Manipulation | Baptiste Bonin, Caro Strickland, Audrey Durand | [Abstract](https://arxiv.org/abs/2610.37550) · [PDF](https://arxiv.org/pdf/2610.37550) | rule-assigned |

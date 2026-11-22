@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题 · arXiv 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -125,8 +125,8 @@
 | 2025-10-09 | Differentiable Particle Optimization for Fast Sequential Manipulation | Lucas Chen, Shrutheesh Raman Iyer, Zachary Kingston | [Abstract](https://arxiv.org/abs/2510.07674) · [PDF](https://arxiv.org/pdf/2510.07674) | needs-review |
 | 2025-10-08 | ELMUR: External Layer Memory with Update/Rewrite for Long-Horizon RL Problems | Egor Cherepanov, Alexey K. Kovalev, Aleksandr I. Panov | [Abstract](https://arxiv.org/abs/2510.07151) · [PDF](https://arxiv.org/pdf/2510.07151) | needs-review |
 | 2025-10-07 | Vision-Guided Targeted Grasping and Vibration for Robotic Pollination in Controlled Environments | Jaehwan Jeong, Tuan-Anh Vu, Radha Lahoti, Jiawen Wang et al. | [Abstract](https://arxiv.org/abs/2510.06146) · [PDF](https://arxiv.org/pdf/2510.06146) | needs-review |
+| 2025-10-07 | Learning Latent Volumetric Dynamics for Multimodal Goal-Conditioned Robot Manipulation of Hair | Chengyang Zhao, Uksang Yoo, Arkadeep Narayan Chaudhury, Giljoo Nam et al. | [Abstract](https://arxiv.org/abs/2510.06199) · [PDF](https://arxiv.org/pdf/2510.06199) | needs-review |
 | 2025-10-07 | FORGE-Tree: Diffusion-Forcing Tree Search for Long-Horizon Robot Manipulation | Yanjia Huang, Shuo Liu, Sheng Liu, Qingxiao Xu et al. | [Abstract](https://arxiv.org/abs/2510.21744) · [PDF](https://arxiv.org/pdf/2510.21744) | needs-review |
-| 2025-10-07 | DYMO-Hair: Generalizable Volumetric Dynamics Modeling for Robot Hair Manipulation | Chengyang Zhao, Uksang Yoo, Arkadeep Narayan Chaudhury, Giljoo Nam et al. | [Abstract](https://arxiv.org/abs/2510.06199) · [PDF](https://arxiv.org/pdf/2510.06199) | needs-review |
 | 2025-10-07 | Correlation-Aware Dual-View Pose and Velocity Estimation for Dynamic Robotic Manipulation | Mahboubeh Zarei, Robin Chhabra, Farrokh Janabi-Sharifi | [Abstract](https://arxiv.org/abs/2510.05536) · [PDF](https://arxiv.org/pdf/2510.05536) | needs-review |
 | 2025-10-06 | Everything-Grasping (EG) Gripper: A Universal Gripper with Synergistic Suction-Grasping Capabilities for Cross-Scale and Cross-State Manipulation | Jianshu Zhou, Jing Shu, Tianle Pan, Puchen Zhu et al. | [Abstract](https://arxiv.org/abs/2510.04585) · [PDF](https://arxiv.org/pdf/2510.04585) | needs-review |
 | 2025-10-02 | LangGrasp: Leveraging Fine-Tuned LLMs for Language Interactive Robot Grasping with Ambiguous Instructions | Yunhan Lin, Wenqi Wu, Zhijie Zhang, Huasong Min | [Abstract](https://arxiv.org/abs/2510.02104) · [PDF](https://arxiv.org/pdf/2510.02104) | needs-review |

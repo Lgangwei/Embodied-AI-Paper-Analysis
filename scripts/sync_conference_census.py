@@ -106,6 +106,9 @@ def normalized_title(title: str) -> str:
 
 def venue_matches(value: str, aliases: tuple[str, ...]) -> bool:
     normalized = value.casefold().replace("ieee/rsj ", "").replace("ieee ", "")
+    # Workshops can name their host conference without being its main venue.
+    if re.search(r"\bworkshops?\b", normalized):
+        return False
     return any(alias in normalized for alias in aliases)
 
 

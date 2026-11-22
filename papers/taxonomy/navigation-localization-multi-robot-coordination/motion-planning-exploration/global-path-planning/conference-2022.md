@@ -1,7 +1,7 @@
 # Global Path Planning · 全局路径规划 · Conference 2022
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -31,7 +31,7 @@
 | 2022 | Informative Path Planning for Active Learning in Aerial Semantic Mapping | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2203.01652) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981738) | rule-assigned |
 | 2022 | Non-Parametric Modeling of Spatio-Temporal Human Activity Based on Mobile Robot Observations | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2203.06911) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982067) | rule-assigned |
 | 2022 | Online Complete Coverage Path Planning of a Reconfigurable Robot using Glasius Bio-inspired Neural Network and Genetic Algorithm | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS47612.2022.9981667) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981667) | rule-assigned |
-| 2022 | Optimal and Risk-Aware Path Planning considering Localization Uncertainty for Space Exploration Rovers | IROS · Exploration | [Paper](https://orbilu.uni.lu/handle/10993/57807) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981179) | rule-assigned |
+| 2022 | Optimal and Risk-Aware Path Planning considering Localization Uncertainty for Space Exploration Rovers | IROS · Exploration | [Paper](https://orbilu.uni.lu/bitstream/10993/57807/1/IROS22_planning.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981179) | rule-assigned |
 | 2022 | Polynomial Time Near-Time-Optimal Multi-Robot Path Planning in Three Dimensions with Applications to Large-Scale UAV Coordination | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2207.02735) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982231) | rule-assigned |
 | 2022 | PUTN: A Plane-fitting based Uneven Terrain Navigation Framework | IROS · Navigation | [Paper](https://arxiv.org/pdf/2203.04541) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981038) | rule-assigned |
 | 2022 | Reactive Neural Path Planning with Dynamic Obstacle Avoidance in a Condensed Configuration Space | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2207.03959) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981453) | rule-assigned |

@@ -1,7 +1,7 @@
 # Fault & Failure Analysis · 故障与失效分析
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Safety%20%26%20Reliability%20Evaluation&specialty=Fault%20%26%20Failure%20Analysis#research-workbench)
@@ -32,6 +32,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-13 | Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran, Ali Taheri Garakani, Mandana Shabanzadeh Nasrollah-Abadi, Yousef Ashrafi et al. | [Abstract](https://arxiv.org/abs/2611.18855) · [PDF](https://arxiv.org/pdf/2611.18855) | rule-assigned |
 | 2026-11-12 | Maximizing LLM Utility While Managing LLM Fallibility | Ekta U. Samani, Christopher G. Atkeson | [Abstract](https://arxiv.org/abs/2611.17020) · [PDF](https://arxiv.org/pdf/2611.17020) | rule-assigned |
 | 2026-11-04 | A Layered View of LLM Support in Underwater Robotics | Federico Celi, Leonardo Zacchini, Gabriele Ferri | [Abstract](https://arxiv.org/abs/2611.06162) · [PDF](https://arxiv.org/pdf/2611.06162) | rule-assigned |
 | 2026-10-26 | Resource-Performance Trade-offs in Intra-Aisle Robotic Picking: A Discrete-Event Simulation Comparison of Shuttle Configurations With and Without an Onboard Tote Lift | Mohsen Reda Mahmoud Moursi | [Abstract](https://arxiv.org/abs/2610.34708) · [PDF](https://arxiv.org/pdf/2610.34708) | rule-assigned |
@@ -143,7 +144,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-15 | On the Vulnerability of LLM/VLM-Controlled Robotics | Xiyang Wu, Souradip Chakraborty, Ruiqi Xian, Jing Liang et al. | [Abstract](https://arxiv.org/abs/2402.10340) · [PDF](https://arxiv.org/pdf/2402.10340) | rule-assigned |
 | 2024-02-05 | Review on Fault Diagnosis and Fault-Tolerant Control Scheme for Robotic Manipulators: Recent Advances in AI, Machine Learning, and Digital Twin | Md Muzakkir Quamar, Ali Nasir | [Abstract](https://arxiv.org/abs/2402.02980) · [PDF](https://arxiv.org/pdf/2402.02980) | rule-assigned |
 | 2024-01-15 | Consolidating Trees of Robotic Plans Generated Using Large Language Models to Improve Reliability | Md Sadman Sakib, Yu Sun | [Abstract](https://arxiv.org/abs/2401.07868) · [PDF](https://arxiv.org/pdf/2401.07868) | rule-assigned |
-| 2023-11-17 | Dimensionality Reduction of Dynamics on Lie Manifolds via Structure-Aware Canonical Correlation Analysis | Wooyoung Chung, Daniel Polani, Stas Tiomkin | [Abstract](https://arxiv.org/abs/2311.10327) · [PDF](https://arxiv.org/pdf/2311.10327) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Cloth & Garments · 布料与衣物
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Deformable%20Object%20Manipulation&specialty=Cloth%20%26%20Garments#research-workbench)
 
-> 22 conference papers · 56 recent arXiv papers
+> 22 conference papers · 57 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -28,8 +28,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Learning Efficient Robotic Garment Manipulation with Standardization | ICML · Manipulation | [Paper](https://arxiv.org/abs/2506.22769) · [Index](https://dblp.org/rec/journals/corr/abs-2506-22769) | rule-assigned |
 | 2025 | Hybrid Gripper with Passive Pneumatic Soft Joints for Grasping Deformable Thin Objects | ICRA · Grasp | [Paper](https://arxiv.org/pdf/2410.05789) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127915) | rule-assigned |
 | 2025 | A Convex Formulation of Material Points and Rigid Bodies with GPU-Accelerated Async-Coupling for Interactive Simulation | IROS · Simulation | [Paper](https://arxiv.org/abs/2503.05046) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245821) | rule-assigned |
-| 2025 | Can Real-to-Sim Approaches Capture Dynamic Fabric Behavior for Robotic Fabric Manipulation? | IROS · Manipulation | [Paper](https://eprints.gla.ac.uk/360594/) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245811) | rule-assigned |
-| 2025 | Evaluating the Pre-Dressing Step: Unfolding Medical Garments via Imitation Learning | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2507.18436) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247713) | rule-assigned |
+| 2025 | Can Real-to-Sim Approaches Capture Dynamic Fabric Behavior for Robotic Fabric Manipulation? | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2503.16310) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245811) | rule-assigned |
+| 2025 | Evaluating the Pre-Dressing Step: Unfolding Medical Garments via Imitation Learning | IROS · Imitation Learning | [Paper](https://hdl.handle.net/2117/461043) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247713) | rule-assigned |
 | 2025 | Learning Generalizable Language-Conditioned Cloth Manipulation from Long Demonstrations | IROS · Language Conditioned | [Paper](https://arxiv.org/pdf/2503.04557) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246306) | rule-assigned |
 | 2025 | SKT: Integrating State-Aware Keypoint Trajectories with Vision-Language Models for Robotic Garment Manipulation | IROS · Language Model | [Paper](https://arxiv.org/pdf/2409.18082) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246904) | rule-assigned |
 | 2024 | UniGarmentManip: A Unified Framework for Category-Level Garment Manipulation via Dense Visual Correspondence | CVPR · Manipulation | [Paper](https://arxiv.org/pdf/2405.06903) · [Publisher](https://doi.org/10.1109/CVPR52733.2024.01546) | rule-assigned |
@@ -41,16 +41,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Learning Robot Manipulation from Cross-Morphology Demonstration | CoRL · Manipulation | [Paper](https://arxiv.org/abs/2304.03833) · [Index](https://dblp.org/rec/conf/corl/SalhotraLS23) | rule-assigned |
 | 2023 | Learning to Grasp Clothing Structural Regions for Garment Manipulation Tasks | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2306.14553) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342086) | rule-assigned |
 | 2023 | QDP: Learning to Sequentially Optimise Quasi-Static and Dynamic Manipulation Primitives for Robotic Cloth Manipulation | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2303.13320) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342002) | rule-assigned |
-| 2023 | Quadratic Dynamic Matrix Control for Fast Cloth Manipulation | IROS · Manipulation | [Paper](https://upcommons.upc.edu/bitstreams/14be0a3b-9c7e-4595-9989-7cdcbf746561/download) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341850) | rule-assigned |
+| 2023 | Quadratic Dynamic Matrix Control for Fast Cloth Manipulation | IROS · Manipulation | [Paper](https://digital.csic.es/bitstream/10261/353409/1/2758-Quadratic-dynamic-matrix-control-for-fast-cloth-manipulation.pdf) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341850) | rule-assigned |
 | 2022 | Visuotactile Affordances for Cloth Manipulation with Local Control | CoRL · Tactile | [Paper](https://arxiv.org/abs/2212.05108) · [Index](https://dblp.org/rec/conf/corl/SunilWSAG22) | rule-assigned |
 | 2022 | Learning to Singulate Layers of Cloth using Tactile Feedback | IROS · Tactile | [Paper](https://arxiv.org/pdf/2207.11196) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981341) | rule-assigned |
 | 2022 | Iterative residual policy: For goal-conditioned dynamic manipulation of deformable objects | RSS · Manipulation | [Paper](https://arxiv.org/pdf/2203.00663) · [Publisher](https://doi.org/10.1177/02783649231201201) | rule-assigned |
 | 2022 | Mesh-based Dynamics with Occlusion Reasoning for Cloth Manipulation | RSS · Manipulation | [Paper](https://arxiv.org/pdf/2206.02881) · [Index](https://dblp.org/rec/journals/corr/abs-2206-02881) | rule-assigned |
 
-## Recent arXiv papers (56)
+## Recent arXiv papers (57)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation | Xianzhe Fan, Chi-Pin Huang, Fu-En Yang, Jing Wang et al. | [Abstract](https://arxiv.org/abs/2611.25105) · [PDF](https://arxiv.org/pdf/2611.25105) | rule-assigned |
 | 2026-10-30 | Suspended-Fabric Robotic Manipulation Surfaces: Modelling, Design Space, and Multimodular Extensio | Pratik Ingle, Jørn Lambertsen, Kasper Støy, Andres Faiña | [Abstract](https://arxiv.org/abs/2610.41982) · [PDF](https://arxiv.org/pdf/2610.41982) | rule-assigned |
 | 2026-10-09 | Continuous-Time Cloth Dynamics with Physics-Informed Neural ODEs | Yingdong Ru, Lipeng Zhuang, Zhuo He, Gerardo Aragon Camarasa | [Abstract](https://arxiv.org/abs/2610.14342) · [PDF](https://arxiv.org/pdf/2610.14342) | rule-assigned |
 | 2026-10-07 | Same Action, Different Outcome: Variability in Dynamic Cloth Manipulation | Mahed Dadgostar, Guillem Alenyà, Júlia Borràs | [Abstract](https://arxiv.org/abs/2610.10801) · [PDF](https://arxiv.org/pdf/2610.10801) | rule-assigned |

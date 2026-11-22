@@ -297,7 +297,7 @@ def build_receipt(before: dict, after: dict, conference: tuple[dict, dict],
             "Removed records show their last observed baseline classification, not a newly verified current classification.",
             "Taxonomy and title/abstract review are not evidence that every paper has been manually read in full or reproduced.",
         ],
-        "publication_status": "Receipt preparation does not merge PR #1 or publish the main branch/site; verify GitHub status separately.",
+        "publication_status": "Preparing a receipt does not merge a pull request or publish the main branch/site; verify GitHub status separately.",
     }
 
 
@@ -410,7 +410,7 @@ def render_receipt(receipt: dict) -> str:
         "- API 候选数量一致只说明数量核对通过，不能证明纳入规则、分页身份或语义分类完美。",
         "- 使用现有分类与标题/摘要审核例外，不代表每篇已经人工全文精读或完成实验复现。",
         "- 论文原始发表日期、既有分析审核日期和历史收据保留；当前文档同步不等于正文重新精读。",
-        "- 本收据的生成不会合并 PR #1，也不会发布主分支或公开网站；PR 未合并期间这些内容仍仅在更新分支上，远端状态需另行核验。",
+        "- 生成收据不会自动合并更新请求或发布网站；是否已进入主分支、部署是否完成，需另行核验 GitHub 与正式网站。",
         "", f"[机器可读刷新收据](../data/catalog-refresh-{receipt['date']}.json) · [日期与覆盖报告](coverage-report.md) · [分类图谱](../papers/taxonomy/README.md)", "",
     ])
     return "\n".join(lines)

@@ -1,7 +1,7 @@
 # Force, Contact & Slip Estimation · 力、接触与滑移估计
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Tactile%20%26%20Multimodal%20Perception&specialty=Force%2C%20Contact%20%26%20Slip%20Estimation#research-workbench)
@@ -24,8 +24,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
-| 2026 | TacTip-based Dynamic Contact Force Estimation with Sequential Tactile Images and Its Applications to Robotic Force Tracking | ICRA · Tactile | [Paper](https://doi.org/10.1109/icra57385.2026.11695909) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695909) | rule-assigned |
-| 2026 | UVDtact: UV Marker-Embedded Fingertip-Like Vision-Based Tactile Sensor for Shape Reconstruction and Force Estimation | ICRA · Tactile | [Paper](https://doi.org/10.1109/icra57385.2026.11697065) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697065) | rule-assigned |
+| 2026 | TacTip-based Dynamic Contact Force Estimation with Sequential Tactile Images and Its Applications to Robotic Force Tracking | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695909) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695909) | rule-assigned |
+| 2026 | UVDtact: UV Marker-Embedded Fingertip-Like Vision-Based Tactile Sensor for Shape Reconstruction and Force Estimation | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697065) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697065) | rule-assigned |
 | 2025 | Simultaneous Collision Detection and Force Estimation for Dynamic Quadrupedal Locomotion | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2504.17201) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128205) | rule-assigned |
 | 2025 | Tactile-based force estimation for interaction control with robot fingers | IROS · Tactile | [Paper](https://arxiv.org/pdf/2411.13335) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246923) | rule-assigned |
 | 2025 | The Foundation for Tactile Robots: Approaching the Holistic Analysis of a Robot’s Force Sensing Capabilities | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS60139.2025.11246184) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246184) | rule-assigned |

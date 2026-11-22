@@ -1,12 +1,12 @@
 # Multisensor State Estimation · 多传感器状态估计
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=State%20Estimation%20%26%20Active%20Perception&specialty=Multisensor%20State%20Estimation#research-workbench)
 
-> 26 conference papers · 233 recent arXiv papers
+> 26 conference papers · 235 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -51,10 +51,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | STEADY: Simultaneous State Estimation and Dynamics Learning from Indirect Observations | IROS · State Estimation | [Paper](https://arxiv.org/pdf/2203.01299) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981279) | rule-assigned |
 | 2022 | The Uncertainty Aware Salted Kalman Filter: State Estimation for Hybrid Systems with Uncertain Guards | IROS · State Estimation | [Paper](https://arxiv.org/pdf/2202.12729) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981218) | rule-assigned |
 
-## Recent arXiv papers (233)
+## Recent arXiv papers (235)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | Communications-free Collective Intelligence Via Allocentric Belief | Cameron Mehlman, Arjun Mulchandani, Hovik Grigoryan, Anurag Koyyada et al. | [Abstract](https://arxiv.org/abs/2611.24858) · [PDF](https://arxiv.org/pdf/2611.24858) | rule-assigned |
+| 2026-11-18 | A Synthetic Multi-Modal Testbed for Security Stress Testing of Agentic Counter-UAS Systems | Ivan A. Fernandez, Jingdao Chen | [Abstract](https://arxiv.org/abs/2611.25249) · [PDF](https://arxiv.org/pdf/2611.25249) | rule-assigned |
 | 2026-11-09 | Particle Filtering with Generative Trajectory Models for State Estimation and Control | Lukas Lao Beyer, Samvit Das, Sertac Karaman | [Abstract](https://arxiv.org/abs/2611.11732) · [PDF](https://arxiv.org/pdf/2611.11732) | rule-assigned |
 | 2026-11-09 | Modeling and Estimation of a Towed Marine System | Josef Matouš, Simon Hoff, Damiano Varagnolo, Marius S. Rundhovde et al. | [Abstract](https://arxiv.org/abs/2611.12568) · [PDF](https://arxiv.org/pdf/2611.12568) | rule-assigned |
 | 2026-11-09 | Generalizable Output Feedback Optimal Control via Transformers Without Explicit State Estimation | Maitham F. AL-Sunni, Turki Bin Mohaya, John M. Dolan, Peter Seiler | [Abstract](https://arxiv.org/abs/2611.11815) · [PDF](https://arxiv.org/pdf/2611.11815) | rule-assigned |

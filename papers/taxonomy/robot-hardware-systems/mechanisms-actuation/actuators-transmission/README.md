@@ -1,12 +1,12 @@
 # Actuators & Transmission · 执行器与传动
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation&specialty=Actuators%20%26%20Transmission#research-workbench)
 
-> 47 conference papers · 338 recent arXiv papers
+> 47 conference papers · 347 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -47,7 +47,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Spherical Scissor-Like Reconfigurable Palm Design in Robotic Hands: Insights from Human Hand Functionality | IROS · Robotic Hand | [Paper](https://doi.org/10.1109/IROS60139.2025.11246345) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246345) | rule-assigned |
 | 2025 | Transformable Modular Robots: A CPG-Based Approach to Independent and Collective Locomotion | IROS · Locomotion | [Paper](https://arxiv.org/abs/2503.13674) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246141) | rule-assigned |
 | 2025 | ZBOT: A Novel Modular Robot Capable of Active Transformation from Snake to Bipedal Configuration through RL | IROS · Biped | [Paper](https://doi.org/10.1109/IROS60139.2025.11246225) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246225) | rule-assigned |
-| 2024 | Adaptive State Estimation with Constant-Curvature Dynamics Using Force-Torque Sensors with Application to a Soft Pneumatic Actuator | ICRA · State Estimation | [Paper](https://repo.uni-hannover.de/handle/123456789/20230) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610370) | rule-assigned |
+| 2024 | Adaptive State Estimation with Constant-Curvature Dynamics Using Force-Torque Sensors with Application to a Soft Pneumatic Actuator | ICRA · State Estimation | [Paper](https://repo.uni-hannover.de/bitstreams/6ee49f41-b3ed-428c-b9ac-744b233c7e5d/download) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610370) | rule-assigned |
 | 2024 | Kinesthetic-based In-Hand Object Recognition with an Underactuated Robotic Hand | ICRA · In Hand | [Paper](https://arxiv.org/pdf/2401.16802) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611291) | rule-assigned |
 | 2024 | MoDem-V2: Visuo-Motor World Models for Real-World Robot Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2309.14236) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611121) | rule-assigned |
 | 2024 | Non-Axiomatic Reasoning for an Autonomous Mobile Robot | ICRA · Mobile Robot | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611411) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611411) | rule-assigned |
@@ -72,10 +72,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Agile Hybrid Whole-body Motor Skills for Thruster-Aided Humanoid Robots | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS47612.2022.9981974) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981974) | rule-assigned |
 | 2022 | Omnidirectional walking of a quadruped robot enabled by compressible tendon-driven soft actuators | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS47612.2022.9981314) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981314) | rule-assigned |
 
-## Recent arXiv papers (338)
+## Recent arXiv papers (347)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots | Kento Kawaharazuka, Yoshimoto Ribayashi, Takahiro Hattori, Shunnosuke Yoshimura et al. | [Abstract](https://arxiv.org/abs/2611.24279) · [PDF](https://arxiv.org/pdf/2611.24279) | rule-assigned |
+| 2026-11-18 | OmniFish: A Bioinspired, Modular, Reconfigurable Soft Robotic Fish Enabling Multi-Modal Swimming | Mathias Jensen, Saravana Prashanth Murali Babu | [Abstract](https://arxiv.org/abs/2611.24511) · [PDF](https://arxiv.org/pdf/2611.24511) | rule-assigned |
+| 2026-11-18 | High-Precision Docking of Differential-Drive Mobile Robots Through LiDAR and Vision Collaboration | Zaide Zhang, Zheyuan Zhang | [Abstract](https://arxiv.org/abs/2611.24191) · [PDF](https://arxiv.org/pdf/2611.24191) | rule-assigned |
+| 2026-11-18 | Emo-H2A: Driving a Facial Robot Directly from LLM Hidden States at Token Rate | Yige Liu, Jingcheng Huang, Hao Sun, Min Li et al. | [Abstract](https://arxiv.org/abs/2611.23932) · [PDF](https://arxiv.org/pdf/2611.23932) | rule-assigned |
+| 2026-11-18 | BiPathCPG: A Novel Load-Sharing Design Architecture for Compound Planetary Gearboxes | Deepak Kapa, Aman Singh, Saketh Vegesna, Suryank Joshi et al. | [Abstract](https://arxiv.org/abs/2611.24142) · [PDF](https://arxiv.org/pdf/2611.24142) | rule-assigned |
+| 2026-11-16 | Weight-space programming for tractor guidance controller: large language models natively write neural network weights that steer a real tractor | Timo Oksanen | [Abstract](https://arxiv.org/abs/2611.21958) · [PDF](https://arxiv.org/pdf/2611.21958) | rule-assigned |
+| 2026-11-16 | Non-Imaging Optical Tactile Sensors for Robotics: Transduction Principles, System Integration, and Robotic Applications | Hao Wu, Yu Feng, Haotian Guo, Huichan Zhao et al. | [Abstract](https://arxiv.org/abs/2611.20770) · [PDF](https://arxiv.org/pdf/2611.20770) | rule-assigned |
+| 2026-11-15 | Right Goal, Wrong Body: Re-grounding Frozen VLAs under Actuation Shift | Umer Siddique, Peilang Li, Yongcan Cao | [Abstract](https://arxiv.org/abs/2611.20244) · [PDF](https://arxiv.org/pdf/2611.20244) | rule-assigned |
+| 2026-11-13 | TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation | Yiting Chen, Kelin Yu, Sarthak Kaingade, Bryan Trinh et al. | [Abstract](https://arxiv.org/abs/2611.18976) · [PDF](https://arxiv.org/pdf/2611.18976) | rule-assigned |
 | 2026-11-13 | Per-Agent-Safe Navigation of Globally Driven Robot Collectives via Affine Field Design | Seunghwan Jang, Steven Ceron, Wei Xiao | [Abstract](https://arxiv.org/abs/2611.17859) · [PDF](https://arxiv.org/pdf/2611.17859) | rule-assigned |
 | 2026-11-09 | HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks | Holiday Robotics, :, Jeongmin Lee, Taehyeon Kim et al. | [Abstract](https://arxiv.org/abs/2611.11789) · [PDF](https://arxiv.org/pdf/2611.11789) | rule-assigned |
 | 2026-11-09 | Design of a hybrid tendon-linkage finger with coupled and adaptive motion | Hyojae Kang, Giup Seo, Jae-Young Lee, Yeong Jae Park et al. | [Abstract](https://arxiv.org/abs/2611.11885) · [PDF](https://arxiv.org/pdf/2611.11885) | rule-assigned |

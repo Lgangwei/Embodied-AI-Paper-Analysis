@@ -1,12 +1,12 @@
 # 3D Reconstruction · 三维重建
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=3D%20Reconstruction#research-workbench)
 
-> 8 conference papers · 246 recent arXiv papers
+> 8 conference papers · 249 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -25,7 +25,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | GaussTwin: Unified Simulation and Correction with Gaussian Splatting for Robotic Digital Twins | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2603.05108) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696587) | rule-assigned |
-| 2026 | GS-UVCE: Gaussian Splatting-Driven Unsupervised Visual Consistency Enhancement for Underwater 3D Scene Reconstruction | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/icra57385.2026.11696993) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696993) | rule-assigned |
+| 2026 | GS-UVCE: Gaussian Splatting-Driven Unsupervised Visual Consistency Enhancement for Underwater 3D Scene Reconstruction | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696993) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696993) | rule-assigned |
 | 2026 | Observer–Actor: Active Vision Imitation Learning with Sparse-View Gaussian Splatting | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2511.18140) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697290) | rule-assigned |
 | 2025 | Real-Time 3D Reconstruction via Camera-Lidar (2D) Fusion for Mobile Robots: A Gaussian Splatting Approach | ICRA · Mobile Robot | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128228) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128228) | rule-assigned |
 | 2025 | The Radiance of Neural Fields: Democratizing Photorealistic and Dynamic Robotic Simulation | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2411.16940) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128250) | rule-assigned |
@@ -33,10 +33,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Dynamic 3D Gaussian Tracking for Graph-Based Neural Dynamics Modeling | CoRL · Dynamics Model | [Paper](https://arxiv.org/abs/2410.18912) · [Index](https://dblp.org/rec/journals/corr/abs-2410-18912) | rule-assigned |
 | 2024 | Touch-GS: Visual-Tactile Supervised 3D Gaussian Splatting | IROS · Tactile | [Paper](https://arxiv.org/pdf/2403.09875) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802412) | rule-assigned |
 
-## Recent arXiv papers (246)
+## Recent arXiv papers (249)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors | Yoobin Shin, Jaeyoung Lee, Jieun Kang, Hyun Song et al. | [Abstract](https://arxiv.org/abs/2611.24207) · [PDF](https://arxiv.org/pdf/2611.24207) | reviewed |
+| 2026-11-18 | Improving While Deployed: Learning Proactive End-to-End Driving from Imperfect Human Takeover Data | Yangang Ren, Di Zeng, Jun Li, Zirui Li et al. | [Abstract](https://arxiv.org/abs/2611.23719) · [PDF](https://arxiv.org/pdf/2611.23719) | rule-assigned |
+| 2026-11-16 | Déjà-Events: Multi-view 3D Geometry with Event Cameras via Sparsity-Aware Adaptive Gating | Arda Cinar Demirtas, Pablo Varela Bernal, Marc Pollefeys, Sunghwan Hong | [Abstract](https://arxiv.org/abs/2611.21302) · [PDF](https://arxiv.org/pdf/2611.21302) | rule-assigned |
 | 2026-11-06 | OfficeTwin: Realizing 3D Reconstruction of Redundant Scenes through Partial Viewpoint Perception | Quanyun Wu, Kyle Gao, Daisy Li, Kshitij Goyal et al. | [Abstract](https://arxiv.org/abs/2611.10241) · [PDF](https://arxiv.org/pdf/2611.10241) | rule-assigned |
 | 2026-11-03 | Visibility-Aware Reference Generation for Benchmarking Visual 3D Reconstruction in Vegetation-Rich Environments | Zhipeng Zhong, Matthew Coombes, Cunjia Liu | [Abstract](https://arxiv.org/abs/2611.05361) · [PDF](https://arxiv.org/pdf/2611.05361) | rule-assigned |
 | 2026-10-31 | 3D Neural Rendering for Automated Ultrasonic Laser Scans | Thomas Pierson, Matthew Mitchell, Kira Perna, Anand Iyer et al. | [Abstract](https://arxiv.org/abs/2611.00527) · [PDF](https://arxiv.org/pdf/2611.00527) | rule-assigned |

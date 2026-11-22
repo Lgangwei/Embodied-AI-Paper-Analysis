@@ -1,7 +1,7 @@
 # Human-to-robot Kinematic Retargeting · 人体到机器人运动学重定向
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Motion%20Transfer&specialty=Human-to-robot%20Kinematic%20Retargeting#research-workbench)
@@ -48,7 +48,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-29 | Dense Temporal Motion Retargeting for Legged Robots | Jaeryeong Kim, Taerim Yoon, Jin Cheng, Sungjoon Choi et al. | [Abstract](https://arxiv.org/abs/2609.38617) · [PDF](https://arxiv.org/pdf/2609.38617) | rule-assigned |
 | 2026-09-24 | BeyondRetarget: Learning Executable Humanoid Motions Directly from Monocular Video | Tianyu Xiong, Yi Lu, Jinrui Wang, Ziqi Liang et al. | [Abstract](https://arxiv.org/abs/2609.29850) · [PDF](https://arxiv.org/pdf/2609.29850) | rule-assigned |
 | 2026-09-17 | Learning Scene-Aware Humanoid Locomotion through 3D Clutter from Immersive Human Demonstrations | Beichen Wang, Tong Xu, Daniel Kosukhin, Yuen-Hei Yeung et al. | [Abstract](https://arxiv.org/abs/2609.21107) · [PDF](https://arxiv.org/pdf/2609.21107) | rule-assigned |
-| 2026-09-10 | Morphology-Aware Human Motion Retargeting for Wheeled-Humanoid Loco-Manipulation | Chenbo Xia, Chao Ye | [Abstract](https://arxiv.org/abs/2609.11357) · [PDF](https://arxiv.org/pdf/2609.11357) | rule-assigned |
+| 2026-09-10 | Morphology-Aware Human Motion Retargeting for Wheeled-Humanoid Loco-Manipulation | Chenbo Xia, Xiang Li, Hao Zhang, Bohan Wu et al. | [Abstract](https://arxiv.org/abs/2609.11357) · [PDF](https://arxiv.org/pdf/2609.11357) | rule-assigned |
 | 2026-09-02 | Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence | Hanyang Cao, Yuetong Fang, Taesoo Kwon, Runyi Yu et al. | [Abstract](https://arxiv.org/abs/2609.02134) · [PDF](https://arxiv.org/pdf/2609.02134) | rule-assigned |
 | 2026-08-04 | Shooting for Contact: Contact-Implicit Multiple Shooting for Dynamic Motion Retargeting | Sergio A. Esteban, Jason H. K. Siu, Derrick Mach, Junheng Li et al. | [Abstract](https://arxiv.org/abs/2608.03116) · [PDF](https://arxiv.org/pdf/2608.03116) | rule-assigned |
 | 2026-06-29 | WARP: Whole-Body Retargeting for Learning from Offline Human Demonstrations | Zhenyang Chen, Chuizheng Kong, Chuye Zhang, Yuanshao Yang et al. | [Abstract](https://arxiv.org/abs/2606.29940) · [PDF](https://arxiv.org/pdf/2606.29940) | rule-assigned |

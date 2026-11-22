@@ -1,12 +1,12 @@
 # Robot Demonstration Datasets · 机器人示教数据集
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Datasets%20%26%20Data%20Engineering&specialty=Robot%20Demonstration%20Datasets#research-workbench)
 
-> 14 conference papers · 72 recent arXiv papers
+> 14 conference papers · 73 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -39,10 +39,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | SiT Dataset: Socially Interactive Pedestrian Trajectory Dataset for Social Navigation Robots | NeurIPS · Navigation | [Paper](https://doi.org/10.52202/075280-1067) · [Publisher](https://doi.org/10.52202/075280-1067) | rule-assigned |
 | 2022 | PATO: Policy Assisted TeleOperation for Scalable Robot Data Collection | RSS · Teleoperation | [Paper](https://arxiv.org/abs/2212.04708) · [Index](https://dblp.org/rec/journals/corr/abs-2212-04708) | rule-assigned |
 
-## Recent arXiv papers (72)
+## Recent arXiv papers (73)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot | Xinke Lyu, Bowen Yang, Zhicheng Wang | [Abstract](https://arxiv.org/abs/2611.24138) · [PDF](https://arxiv.org/pdf/2611.24138) | rule-assigned |
+| 2026-11-17 | Hidden Variables Behind Real-Robot Data Quality: Lessons from Hundreds of Thousands of Hours | Maniformer Real-World Manipulation Team, Che Tsang Calvin, Xingyu Chen, Bowen Jiang et al. | [Abstract](https://arxiv.org/abs/2611.22388) · [PDF](https://arxiv.org/pdf/2611.22388) | rule-assigned |
 | 2026-11-11 | CrowdMAPS: Crowdsourcing Multiple Actions per State for Real-World Imitation Learning | Yilong Song, Harshvardhan Chandirasekar, Karthik Desingh, Chen Zhu-Tian | [Abstract](https://arxiv.org/abs/2611.15078) · [PDF](https://arxiv.org/pdf/2611.15078) | rule-assigned |
 | 2026-11-06 | ToolDex: An Ego-Exo Human Demonstration Dataset for Creative Physical Tool Use | Mohamed Elmoghany, Kehan Li, Ruoqu Chen, Tarun Chiruvolu et al. | [Abstract](https://arxiv.org/abs/2611.09036) · [PDF](https://arxiv.org/pdf/2611.09036) | rule-assigned |
 | 2026-11-03 | PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data | Kewei Zhang, Juncheng Ma, Guodong Lv, Duomin Wang et al. | [Abstract](https://arxiv.org/abs/2611.05320) · [PDF](https://arxiv.org/pdf/2611.05320) | rule-assigned |
@@ -114,7 +116,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-04-11 | AdaDemo: Data-Efficient Demonstration Expansion for Generalist Robotic Agent | Tongzhou Mu, Yijie Guo, Jie Xu, Ankit Goyal et al. | [Abstract](https://arxiv.org/abs/2404.07428) · [PDF](https://arxiv.org/pdf/2404.07428) | rule-assigned |
 | 2024-03-08 | Efficient Data Collection for Robotic Manipulation via Compositional Generalization | Jensen Gao, Annie Xie, Ted Xiao, Chelsea Finn et al. | [Abstract](https://arxiv.org/abs/2403.05110) · [PDF](https://arxiv.org/pdf/2403.05110) | rule-assigned |
 | 2023-12-14 | WIT-UAS: A Wildland-fire Infrared Thermal Dataset to Detect Crew Assets From Aerial Views | Andrew Jong, Mukai Yu, Devansh Dhrafani, Siva Kailas et al. | [Abstract](https://arxiv.org/abs/2312.09159) · [PDF](https://arxiv.org/pdf/2312.09159) | rule-assigned |
-| 2023-11-21 | InteRACT: Transformer Models for Human Intent Prediction Conditioned on Robot Actions | Kushal Kedia, Atiksh Bhardwaj, Prithwish Dan, Sanjiban Choudhury | [Abstract](https://arxiv.org/abs/2311.12943) · [PDF](https://arxiv.org/pdf/2311.12943) | rule-assigned |
 
 ---
 

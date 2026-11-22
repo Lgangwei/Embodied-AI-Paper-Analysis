@@ -1,12 +1,12 @@
 # Video-to-robot Demonstrations · 视频到机器人示教
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Human%20Demonstrations%20to%20Dexterous%20Skills&specialty=Video-to-robot%20Demonstrations#research-workbench)
 
-> 24 conference papers · 153 recent arXiv papers
+> 24 conference papers · 156 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -49,10 +49,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Human-to-Robot Imitation in the Wild | RSS · Learning from human video | [Paper](https://www.roboticsproceedings.org/rss18/p026.pdf) · [Official](https://www.roboticsproceedings.org/rss18/p026.html) | rule-assigned |
 | 2022 | Robotic Telekinesis: Learning a Robotic Hand Imitator by Watching Humans on Youtube | RSS · Robotic Hand | [Paper](https://arxiv.org/abs/2202.10448) · [Index](https://dblp.org/rec/conf/rss/SivakumarSP22) | rule-assigned |
 
-## Recent arXiv papers (153)
+## Recent arXiv papers (156)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data | Yaping Li, Zhihong Liu, Jiacheng Li, Yi Yang et al. | [Abstract](https://arxiv.org/abs/2611.24585) · [PDF](https://arxiv.org/pdf/2611.24585) | rule-assigned |
+| 2026-11-17 | PAIR: Bringing Household Robots into the Smart Home | Junseong Pyo, Hyeongjin Kim, Jongwook Han, Seungwon Kook et al. | [Abstract](https://arxiv.org/abs/2611.23070) · [PDF](https://arxiv.org/pdf/2611.23070) | rule-assigned |
+| 2026-11-16 | From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors | Yanghong Liu, Yang Chen, Kailang Xu, Bang Du et al. | [Abstract](https://arxiv.org/abs/2611.21908) · [PDF](https://arxiv.org/pdf/2611.21908) | reviewed |
 | 2026-11-08 | Off-Policy RL with Online Inference Tuning: My Solution to the CoRL 2026 RoboEval Challenge | Ilia Larchenko | [Abstract](https://arxiv.org/abs/2611.11464) · [PDF](https://arxiv.org/pdf/2611.11464) | rule-assigned |
 | 2026-11-03 | Synthesizing Dexterous Robot Demonstrations from Human Videos via Virtual Try-On | Seungyong Lee, Suhyeok Jang, Minyoung Kim, Jinwoo Shin | [Abstract](https://arxiv.org/abs/2611.05163) · [PDF](https://arxiv.org/pdf/2611.05163) | reviewed |
 | 2026-10-29 | WorldBridge: Bridging Video and Action for Task Generalization in World Action Models | Jun Cen, Yubo Guo, Hao Li, Liangkai Li et al. | [Abstract](https://arxiv.org/abs/2610.40748) · [PDF](https://arxiv.org/pdf/2610.40748) | rule-assigned |

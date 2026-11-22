@@ -1,0 +1,389 @@
+{
+  "checked_on": "2026-11-22",
+  "scope": "Targeted primary-source review, not independent reproduction or full-paper audit. All 25 additional focus identities admitted in refreshed arXiv source. Existing review dates retained.",
+  "additional_focus_reviewed_ids": [
+    "2610.14379",
+    "2610.06331",
+    "2611.05754",
+    "2610.26762",
+    "2606.16272",
+    "2608.15560",
+    "2610.40349",
+    "2610.29997",
+    "2611.14092",
+    "2610.17572",
+    "2610.39582",
+    "2411.04428",
+    "2610.40210",
+    "2611.23804",
+    "2611.25683",
+    "2611.26405",
+    "2611.23961",
+    "2611.23963",
+    "2611.24207",
+    "2611.25320",
+    "2611.25656",
+    "2611.21908",
+    "2611.21143",
+    "2611.20465",
+    "2611.20273"
+  ],
+  "existing_focus_rechecked_ids": [
+    "2505.24853"
+  ],
+  "general_candidates_not_added_to_focus": [
+    "2611.24940",
+    "2611.25667"
+  ],
+  "core_review_summary": {
+    "purpose": "补充人工核查既有条目，不是2026-11-16之后新增发表的论文清单",
+    "additional_curated_records": 13,
+    "newly_submitted_after_2026_11_16": 0,
+    "existing_entry_patches": 1,
+    "notable_version_updates": [
+      {
+        "arxiv_id": "2610.40349",
+        "first_submitted": "2026-10-29",
+        "latest_revision": "2026-11-17",
+        "note_zh": "本轮时间窗口内有v2修订，不是新论文。"
+      }
+    ]
+  },
+  "new_source_periods": [
+    {
+      "arxiv_id": "2611.23804",
+      "title": "TacPilot: Does Touch Need to Be Everywhere?",
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.23804"
+    },
+    {
+      "arxiv_id": "2611.25683",
+      "title": "TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation",
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.25683"
+    },
+    {
+      "arxiv_id": "2611.26405",
+      "title": "TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action",
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.26405"
+    },
+    {
+      "arxiv_id": "2611.23961",
+      "title": "3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation",
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.23961"
+    },
+    {
+      "arxiv_id": "2611.23963",
+      "title": "CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training",
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.23963"
+    },
+    {
+      "arxiv_id": "2611.24207",
+      "title": "TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors",
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.24207"
+    },
+    {
+      "arxiv_id": "2611.25320",
+      "title": "Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation",
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.25320"
+    },
+    {
+      "arxiv_id": "2611.25656",
+      "title": "A^2-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery",
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.25656"
+    },
+    {
+      "arxiv_id": "2611.21908",
+      "title": "From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors",
+      "original_published": "2026-11-16",
+      "period": "snapshot_boundary_first_submission",
+      "source": "https://arxiv.org/abs/2611.21908"
+    },
+    {
+      "arxiv_id": "2611.21143",
+      "title": "WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning",
+      "original_published": "2026-11-16",
+      "period": "snapshot_boundary_first_submission",
+      "source": "https://arxiv.org/abs/2611.21143"
+    },
+    {
+      "arxiv_id": "2611.20465",
+      "title": "ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations",
+      "original_published": "2026-11-16",
+      "period": "snapshot_boundary_first_submission",
+      "source": "https://arxiv.org/abs/2611.20465"
+    },
+    {
+      "arxiv_id": "2611.20273",
+      "title": "DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping",
+      "original_published": "2026-11-15",
+      "period": "prior_window_revision",
+      "source": "https://arxiv.org/abs/2611.20273"
+    },
+    {
+      "arxiv_id": "2611.24940",
+      "title": "Z-sight: Unifying Vision-Language-Action and Latent World Modeling",
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.24940"
+    },
+    {
+      "arxiv_id": "2611.25667",
+      "title": "CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control",
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "source": "https://arxiv.org/abs/2611.25667"
+    }
+  ],
+  "taxonomy_reviewed_entries": [
+    {
+      "arxiv_id": "2611.23804",
+      "title": "TacPilot: Does Touch Need to Be Everywhere?",
+      "classification_path": [
+        "Policy Learning & Embodied Foundation Models",
+        "Imitation Learning",
+        "Behavior Cloning & Sequence Modeling"
+      ],
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; selected official full-text sections 3.1-3.4; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.23804",
+        "https://arxiv.org/html/2611.23804v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.25683",
+      "title": "TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation",
+      "classification_path": [
+        "Policy Learning & Embodied Foundation Models",
+        "VLA & Generalist Robot Policies",
+        "Multimodal Action Grounding"
+      ],
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; selected official full-text sections 3.1-3.4; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.25683",
+        "https://arxiv.org/html/2611.25683v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.26405",
+      "title": "TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action",
+      "classification_path": [
+        "Policy Learning & Embodied Foundation Models",
+        "VLA & Generalist Robot Policies",
+        "Multimodal Action Grounding"
+      ],
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; selected official full-text sections 3.1-3.3 and 4.1; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.26405",
+        "https://arxiv.org/html/2611.26405v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.23961",
+      "title": "3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation",
+      "classification_path": [
+        "Policy Learning & Embodied Foundation Models",
+        "VLA & Generalist Robot Policies",
+        "Multimodal Action Grounding"
+      ],
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.23961"
+      ]
+    },
+    {
+      "arxiv_id": "2611.23963",
+      "title": "CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training",
+      "classification_path": [
+        "Policy Learning & Embodied Foundation Models",
+        "VLA & Generalist Robot Policies",
+        "Multimodal Action Grounding"
+      ],
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.23963"
+      ]
+    },
+    {
+      "arxiv_id": "2611.24207",
+      "title": "TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors",
+      "classification_path": [
+        "Perception, Representation & State Estimation",
+        "3D Environment Perception",
+        "3D Reconstruction"
+      ],
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.24207"
+      ]
+    },
+    {
+      "arxiv_id": "2611.25320",
+      "title": "Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation",
+      "classification_path": [
+        "Policy Learning & Embodied Foundation Models",
+        "Reinforcement Learning",
+        "Combining Imitation & Reinforcement"
+      ],
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; selected official full-text sections 2, 3 and 4.2; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.25320",
+        "https://arxiv.org/html/2611.25320v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.25656",
+      "title": "A^2-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery",
+      "classification_path": [
+        "Policy Learning & Embodied Foundation Models",
+        "Generalization & Adaptation",
+        "Few-shot & Test-time Adaptation"
+      ],
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.25656"
+      ]
+    },
+    {
+      "arxiv_id": "2611.21908",
+      "title": "From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors",
+      "classification_path": [
+        "Dexterous Hands, Retargeting & Teleoperation",
+        "Human Demonstrations to Dexterous Skills",
+        "Video-to-robot Demonstrations"
+      ],
+      "original_published": "2026-11-16",
+      "period": "snapshot_boundary_first_submission",
+      "review_basis": "title_and_abstract; selected official full-text sections III-A to III-E; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.21908",
+        "https://arxiv.org/html/2611.21908v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.21143",
+      "title": "WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning",
+      "classification_path": [
+        "Perception, Representation & State Estimation",
+        "Human & Hand-object Perception",
+        "Body & Hand Pose"
+      ],
+      "original_published": "2026-11-16",
+      "period": "snapshot_boundary_first_submission",
+      "review_basis": "title_and_abstract; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.21143"
+      ]
+    },
+    {
+      "arxiv_id": "2611.20465",
+      "title": "ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations",
+      "classification_path": [
+        "Policy Learning & Embodied Foundation Models",
+        "Imitation Learning",
+        "Behavior Cloning & Sequence Modeling"
+      ],
+      "original_published": "2026-11-16",
+      "period": "snapshot_boundary_first_submission",
+      "review_basis": "title_and_abstract; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.20465"
+      ]
+    },
+    {
+      "arxiv_id": "2611.20273",
+      "title": "DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping",
+      "classification_path": [
+        "Dexterous Hands, Retargeting & Teleoperation",
+        "Multifinger Grasping & Control",
+        "Cross-hand Generalization"
+      ],
+      "original_published": "2026-11-15",
+      "period": "prior_window_revision",
+      "review_basis": "title_and_abstract; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.20273"
+      ]
+    },
+    {
+      "arxiv_id": "2611.24940",
+      "title": "Z-sight: Unifying Vision-Language-Action and Latent World Modeling",
+      "classification_path": [
+        "World Models, Planning & Embodied Reasoning",
+        "World & Dynamics Modeling",
+        "Latent Dynamics"
+      ],
+      "original_published": "2026-11-18",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.24940"
+      ]
+    },
+    {
+      "arxiv_id": "2611.25667",
+      "title": "CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control",
+      "classification_path": [
+        "World Models, Planning & Embodied Reasoning",
+        "World & Dynamics Modeling",
+        "Latent Dynamics"
+      ],
+      "original_published": "2026-11-19",
+      "period": "new_first_submission",
+      "review_basis": "title_and_abstract; not reproduction",
+      "urls": [
+        "https://arxiv.org/abs/2611.25667"
+      ]
+    }
+  ],
+  "independent_precision_review": {
+    "checked_on": "2026-11-22",
+    "sources": [
+      "https://arxiv.org/html/2611.23804v1",
+      "https://arxiv.org/html/2611.25320v1#S3.SS3"
+    ],
+    "corrections": [
+      "TacPilot residual offsets a 7D base action; the gripper component of the residual is not itself an absolute command. Offline cached-region savings do not establish online control speedup.",
+      "Residual Learning Allocation uses phase-start resets only in training; held-out evaluation starts from full task reset. The full-state substitution controller is a training/budget-estimation aid, whereas the residual policy consumes a task-monitor phase index at execution.",
+      "TacPilot and ReRead use offline BC correction; classify under Behavior Cloning & Sequence Modeling rather than implying interactive data aggregation."
+    ]
+  },
+  "official_conference_backfill": {
+    "title": "DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation",
+    "venue": "ICML",
+    "year": 2026,
+    "checked_on": "2026-11-22",
+    "official_url": "https://proceedings.mlr.press/v306/mandi26a.html",
+    "note": "New conference source row for an older paper already admitted in arXiv; not a new original publication."
+  }
+}

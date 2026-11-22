@@ -1,0 +1,815 @@
+{
+  "checked_on": "2026-11-22",
+  "baseline_commit": "efaee2d1cf65d3dc17710e1ade8ae5c749c26ac4",
+  "scope": "42 ICRA titles absent from the latest Semantic Scholar robot-query snapshot; retain only individually source-verified prior conference records. These are historical retained records, not new publications or new additions.",
+  "verified": [
+    {
+      "baseline_record": {
+        "title": "A CBF-Adaptive Control Architecture for Visual Navigation for UAV in the Presence of Uncertainties",
+        "year": 2024,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2402.10729",
+        "official_url": "https://doi.org/10.1109/ICRA57147.2024.10611530",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57147.2024.10611530",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "A CBF-Adaptive Control Architecture for Visual Navigation for UAV in the Presence of Uncertainties",
+      "year_evidence": 2024,
+      "registered_doi": "10.1109/icra57147.2024.10611530",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "A Dual-Channel Framework for Blind Perceptual Quality Assessment in Bilateral Teleoperation",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://doi.org/10.1109/icra57385.2026.11697224",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11697224",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11697224",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "A Dual-Channel Framework for Blind Perceptual Quality Assessment in Bilateral Teleoperation",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11697224",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "A Pin-Array Structured Climbing Robot for Stable Locomotion on Steep Rocky Terrain",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2603.16543",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11696688",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11696688",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "A Pin-Array Structured Climbing Robot for Stable Locomotion on Steep Rocky Terrain",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11696688",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Adaptive Diffusion Constrained Sampling for Bimanual Robot Manipulation",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2505.13667",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11696510",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11696510",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Adaptive Diffusion Constrained Sampling for Bimanual Robot Manipulation",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11696510",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Adaptive Model Predictive Control with Data-driven Error Model for Quadrupedal Locomotion",
+        "year": 2024,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2407.10124",
+        "official_url": "https://doi.org/10.1109/ICRA57147.2024.10611302",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57147.2024.10611302",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Adaptive Model Predictive Control with Data-driven Error Model for Quadrupedal Locomotion",
+      "year_evidence": 2024,
+      "registered_doi": "10.1109/icra57147.2024.10611302",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Adaptive Whole-body Robotic Tool-use Learning on Low-rigidity Plastic-made Humanoids Using Vision and Tactile Sensors",
+        "year": 2024,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2405.04826",
+        "official_url": "https://doi.org/10.1109/ICRA57147.2024.10610913",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57147.2024.10610913",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Adaptive Whole-body Robotic Tool-use Learning on Low-rigidity Plastic-made Humanoids Using Vision and Tactile Sensors",
+      "year_evidence": 2024,
+      "registered_doi": "10.1109/icra57147.2024.10610913",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Adversarial Game-Theoretic Algorithm for Dexterous Grasp Synthesis",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2511.05809",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11696904",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11696904",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Adversarial Game-Theoretic Algorithm for Dexterous Grasp Synthesis",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11696904",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Cage: Causal Attention Enables Data-Efficient Generalizable Robotic Manipulation",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2410.14974",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11127739",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11127739",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Cage: Causal Attention Enables Data-Efficient Generalizable Robotic Manipulation",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11127739",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "CDF-Glove: A Cable-Driven Force Feedback Glove for Dexterous Teleoperation",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2603.05804",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11696309",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11696309",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "CDF-Glove: A Cable-Driven Force Feedback Glove for Dexterous Teleoperation",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11696309",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "CLUE: Adaptively Prioritized Contextual Cues by Leveraging a Unified Semantic Map for Effective Zero-Shot Object-Goal Navigation",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2605.19206",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11697331",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11697331",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "CLUE: Adaptively Prioritized Contextual Cues by Leveraging a Unified Semantic Map for Effective Zero-Shot Object-Goal Navigation",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11697331",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "CoDex: Learning Compositional Dexterous Functional Manipulation without Demonstrations",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2606.31909",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11695956",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11695956",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "CoDex: Learning Compositional Dexterous Functional Manipulation without Demonstrations",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11695956",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Deformable Multibody Modeling for Model Predictive Control in Legged Locomotion with Embodied Compliance",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2504.20301",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11128827",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11128827",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Deformable Multibody Modeling for Model Predictive Control in Legged Locomotion with Embodied Compliance",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11128827",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Development of a New Biped Robot with Adaptive Suction Modules for Climbing on Curved Surfaces",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://doi.org/10.1109/ICRA55743.2025.11127762",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11127762",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11127762",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Development of a New Biped Robot with Adaptive Suction Modules for Climbing on Curved Surfaces",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11127762",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "DYMO-Hair: Generalizable Volumetric DYnamics Modeling for Robot Hair Manipulation",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2510.06199",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11696219",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11696219",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "DYMO-Hair: Generalizable Volumetric DYnamics Modeling for Robot Hair Manipulation",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11696219",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Dynamically Feasible Path Planning in Cluttered Environments via Reachable BéZier Polytopes",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2411.13507",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11127577",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11127577",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Dynamically Feasible Path Planning in Cluttered Environments via Reachable BéZier Polytopes",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11127577",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "EnvoDat: A Large-Scale Multisensory Dataset for Robotic Spatial Awareness and Semantic Reasoning in Heterogeneous Environments",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2410.22200",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11127594",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11127594",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "EnvoDat: A Large-Scale Multisensory Dataset for Robotic Spatial Awareness and Semantic Reasoning in Heterogeneous Environments",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11127594",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "FLEX: A Framework for Learning Robot-Agnostic Force-Based Skills Involving Sustained Contact Object Manipulation",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/abs/2503.13418",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11127866",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11127866",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "FLEX: A Framework for Learning Robot-Agnostic Force-Based Skills Involving Sustained Contact Object Manipulation",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11127866",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "FP3: A 3D Foundation Policy for Robotic Manipulation",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2503.08950",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11697164",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11697164",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "FP3: A 3D Foundation Policy for Robotic Manipulation",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11697164",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Gaussian Splatting Visual MPC for Granular Media Manipulation",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2410.09740",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11128002",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11128002",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Gaussian Splatting Visual MPC for Granular Media Manipulation",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11128002",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Learning Agent-Aware Affordances for Closed-Loop Interaction with Articulated Objects",
+        "year": 2023,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2209.05802",
+        "official_url": "https://doi.org/10.1109/ICRA48891.2023.10160747",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA48891.2023.10160747",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Learning Agent-Aware Affordances for Closed-Loop Interaction with Articulated Objects",
+      "year_evidence": 2023,
+      "registered_doi": "10.1109/icra48891.2023.10160747",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Learning Agile Locomotion and Adaptive Behaviors via RL-augmented MPC",
+        "year": 2024,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2310.09442",
+        "official_url": "https://doi.org/10.1109/ICRA57147.2024.10610453",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57147.2024.10610453",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Learning Agile Locomotion and Adaptive Behaviors via RL-augmented MPC",
+      "year_evidence": 2024,
+      "registered_doi": "10.1109/icra57147.2024.10610453",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Learning Crowd Behaviors in Navigation with Attention-based Spatial-Temporal Graphs",
+        "year": 2024,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2401.06226",
+        "official_url": "https://doi.org/10.1109/ICRA57147.2024.10610279",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57147.2024.10610279",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Learning Crowd Behaviors in Navigation with Attention-based Spatial-Temporal Graphs",
+      "year_evidence": 2024,
+      "registered_doi": "10.1109/icra57147.2024.10610279",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Learning Force Control for Legged Manipulation",
+        "year": 2024,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2405.01402",
+        "official_url": "https://doi.org/10.1109/ICRA57147.2024.10611066",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57147.2024.10611066",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Learning Force Control for Legged Manipulation",
+      "year_evidence": 2024,
+      "registered_doi": "10.1109/icra57147.2024.10611066",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Learning Risk-Aware Costmaps via Inverse Reinforcement Learning for Off-Road Navigation",
+        "year": 2023,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2302.00134",
+        "official_url": "https://doi.org/10.1109/ICRA48891.2023.10161268",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA48891.2023.10161268",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Learning Risk-Aware Costmaps via Inverse Reinforcement Learning for Off-Road Navigation",
+      "year_evidence": 2023,
+      "registered_doi": "10.1109/icra48891.2023.10161268",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "MoE-DP: An MoE-Enhanced Diffusion Policy for Robust Long-Horizon Robotic Manipulation with Skill Decomposition and Failure Recovery",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2511.05007",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11696770",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11696770",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "MoE-DP: An MoE-Enhanced Diffusion Policy for Robust Long-Horizon Robotic Manipulation with Skill Decomposition and Failure Recovery",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11696770",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Path Planning Using Instruction-Guided Probabilistic Roadmaps",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2502.16515",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11127823",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11127823",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Path Planning Using Instruction-Guided Probabilistic Roadmaps",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11127823",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "PersONAL: Towards a Comprehensive Benchmark for Personalized Embodied Agents",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2509.19843",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11696070",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11696070",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "PersONAL: Towards a Comprehensive Benchmark for Personalized Embodied Agents",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11696070",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Pose Retargeting from a Single RGB Camera: Optimization-Based Hand Pose Retargeting and Wrist Pose Estimation",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://eprints.whiterose.ac.uk/id/eprint/238695/1/ICRA26_0903_FI.pdf",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11697437",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11697437",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Pose Retargeting from a Single RGB Camera: Optimization-Based Hand Pose Retargeting and Wrist Pose Estimation",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11697437",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "QuickGrasp: Lightweight Antipodal Grasp Planning with Point Clouds",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2504.19716",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11128143",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11128143",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "QuickGrasp: Lightweight Antipodal Grasp Planning with Point Clouds",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11128143",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Real-Time Generative Grasping with Spatio-temporal Sparse Convolution",
+        "year": 2023,
+        "venue": "ICRA",
+        "paper_url": "https://doi.org/10.1109/ICRA48891.2023.10161529",
+        "official_url": "https://doi.org/10.1109/ICRA48891.2023.10161529",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA48891.2023.10161529",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Real-Time Generative Grasping with Spatio-temporal Sparse Convolution",
+      "year_evidence": 2023,
+      "registered_doi": "10.1109/icra48891.2023.10161529",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Reimagination with Test-time Observation Interventions: Distractor-Robust World Model Predictions for Visual Model Predictive Control",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2506.16565",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11696601",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11696601",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Reimagination with Test-time Observation Interventions: Distractor-Robust World Model Predictions for Visual Model Predictive Control",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11696601",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "ReMEmbR: Building and Reasoning Over Long-Horizon Spatio-Temporal Memory for Robot Navigation",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2409.13682",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11127706",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11127706",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "ReMEmbR: Building and Reasoning Over Long-Horizon Spatio-Temporal Memory for Robot Navigation",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11127706",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Risk-Aware Reinforcement Learning with Bandit-Based Adaptation for Quadrupedal Locomotion",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2510.14338",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11695854",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11695854",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Risk-Aware Reinforcement Learning with Bandit-Based Adaptation for Quadrupedal Locomotion",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11695854",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Self-Corrective Task Planning by Inverse Prompting with Large Language Models",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/abs/2503.07317",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11128028",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11128028",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Self-Corrective Task Planning by Inverse Prompting with Large Language Models",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11128028",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Sense in Motion with Belief Clustering: Efficient Gas Source Localization with Mobile Robots",
+        "year": 2024,
+        "venue": "ICRA",
+        "paper_url": "https://infoscience.epfl.ch/bitstreams/2abb588a-b524-4612-bc8d-22f5fa9a1434/download",
+        "official_url": "https://doi.org/10.1109/ICRA57147.2024.10611440",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57147.2024.10611440",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Sense in Motion with Belief Clustering: Efficient Gas Source Localization with Mobile Robots",
+      "year_evidence": 2024,
+      "registered_doi": "10.1109/icra57147.2024.10611440",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "The New Dexterity Adaptive Humanlike Robot Hand: Employing a Reconfigurable Palm for Robust Grasping and Dexterous Manipulation",
+        "year": 2023,
+        "venue": "ICRA",
+        "paper_url": "https://doi.org/10.1109/ICRA48891.2023.10161369",
+        "official_url": "https://doi.org/10.1109/ICRA48891.2023.10161369",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA48891.2023.10161369",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "The New Dexterity Adaptive Humanlike Robot Hand: Employing a Reconfigurable Palm for Robust Grasping and Dexterous Manipulation",
+      "year_evidence": 2023,
+      "registered_doi": "10.1109/icra48891.2023.10161369",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Toward Automated Programming for Robotic Assembly Using ChatGPT",
+        "year": 2024,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2405.08216",
+        "official_url": "https://doi.org/10.1109/ICRA57147.2024.10610554",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57147.2024.10610554",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Toward Automated Programming for Robotic Assembly Using ChatGPT",
+      "year_evidence": 2024,
+      "registered_doi": "10.1109/icra57147.2024.10610554",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Visually Robust Adversarial Imitation Learning from Videos with Contrastive Learning",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2407.12792",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11127595",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11127595",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Visually Robust Adversarial Imitation Learning from Videos with Contrastive Learning",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11127595",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "VividFace: Real-Time and Realistic Facial Expression Shadowing for Humanoid Robots",
+        "year": 2026,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2602.07506",
+        "official_url": "https://doi.org/10.1109/ICRA57385.2026.11696970",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA57385.2026.11696970",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "VividFace: Real-Time and Realistic Facial Expression Shadowing for Humanoid Robots",
+      "year_evidence": 2026,
+      "registered_doi": "10.1109/icra57385.2026.11696970",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "Zero-Shot Object Goal Visual Navigation",
+        "year": 2023,
+        "venue": "ICRA",
+        "paper_url": "https://arxiv.org/pdf/2206.07423",
+        "official_url": "https://doi.org/10.1109/ICRA48891.2023.10161289",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA48891.2023.10161289",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "Zero-Shot Object Goal Visual Navigation",
+      "year_evidence": 2023,
+      "registered_doi": "10.1109/icra48891.2023.10161289",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    },
+    {
+      "baseline_record": {
+        "title": "ZSORN: Language-Driven Object-Centric Zero-Shot Object Retrieval and Navigation",
+        "year": 2025,
+        "venue": "ICRA",
+        "paper_url": "https://doi.org/10.1109/ICRA55743.2025.11128436",
+        "official_url": "https://doi.org/10.1109/ICRA55743.2025.11128436",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.1109/ICRA55743.2025.11128436",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+      "title_evidence": "ZSORN: Language-Driven Object-Centric Zero-Shot Object Retrieval and Navigation",
+      "year_evidence": 2025,
+      "registered_doi": "10.1109/icra55743.2025.11128436",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "IEEE",
+      "source_basis": "Publisher-deposited Crossref DOI work metadata confirms the exact registered title, ICRA proceedings venue, publication year and DOI. This is a source identity/retention check, not a full-text or scientific-quality review. Absence from the latest Semantic Scholar query is not withdrawal evidence."
+    }
+  ],
+  "unresolved": [
+    {
+      "baseline_record": {
+        "title": "Towards Safer and More Efficient Construction - The Development of a Multi-Robotic System for Heavy Block Assembly",
+        "year": 2024,
+        "venue": "ICRA",
+        "paper_url": "https://www.iaarc.org/./publications/fulltext/04_ICRA_2024_Paper_58.pdf",
+        "official_url": "https://doi.org/10.22260/icra2024/0006",
+        "source_type": "publisher"
+      },
+      "evidence_url": "https://api.crossref.org/works/10.22260/icra2024/0006",
+      "checked_on": "2026-11-22",
+      "venue_evidence": "Proceedings of the 3rd Future of Construction Workshop at the International Conference on Robotics and Automation (ICRA 2024)",
+      "title_evidence": "Towards Safer and More Efficient Construction - The Development of a Multi-Robotic System for Heavy Block Assembly",
+      "year_evidence": 2024,
+      "registered_doi": "10.22260/icra2024/0006",
+      "registered_type": "proceedings-article",
+      "publisher_evidence": "International Association for Automation and Robotics in Construction (IAARC)",
+      "source_basis": "Publisher-deposited Crossref DOI metadata confirms the registered title, workshop container, publisher, year and DOI. Workshop attribution is a source correction, not withdrawal evidence.",
+      "disposition": "verified_non_main_conference_workshop",
+      "retention_recommended": false,
+      "reason": "Crossref identifies this as Proceedings of the 3rd Future of Construction Workshop at ICRA 2024, published by IAARC, not the main IEEE ICRA proceedings. Keep out of main-conference census under the existing main-venue scope; record a source/venue correction, not a withdrawal."
+    }
+  ],
+  "refresh_run_notes": {
+    "completed_source_refresh": "The first complete 10-venue query on 2026-11-22 finished successfully; it supplies the recorded venue-discovery counts.",
+    "post_review_validation_retry": "After adding an explicit workshop venue gate, a second full-query validation attempt reached RSS/CoRL/ICRA/IROS, then exhausted HTTP 429 retries. No partial retry data was written. The completed snapshot plus the 41 primary-source retentions and one main-venue correction remain the published source.",
+    "scope": "Primary-source retentions review source identity only. The gate prevents future workshop venue strings from passing merely because they mention a host conference."
+  }
+}

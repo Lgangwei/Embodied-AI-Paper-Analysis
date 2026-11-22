@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Multifinger%20Grasping%20%26%20Control&specialty=Pending%20specialty%20review#research-workbench)
 
-> 65 conference papers · 233 recent arXiv papers
+> 65 conference papers · 234 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,10 +26,10 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2026 | Towards Human-Like Robot Handwriting via Contour-Aware Generation | CVPR · Robot Hand | [Paper](https://www.semanticscholar.org/paper/655c4270f0d72edfbbfcafda4bfdc875cc4f350d) · [Index](https://dblp.org/rec/conf/cvpr/QinDZHHH26) | needs-review |
 | 2026 | DemoGrasp: Universal Dexterous Grasping from a Single Demonstration | ICLR · Dexterous | [Paper](https://arxiv.org/abs/2509.22149) · [Index](https://dblp.org/rec/conf/iclr/YuanHWMXL26) | needs-review |
-| 2026 | Approximated Collision Detection for Contact-Rich Dexterous Manipulation With Nonnegative Least Squares | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11697285) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697285) | needs-review |
+| 2026 | Approximated Collision Detection for Contact-Rich Dexterous Manipulation With Nonnegative Least Squares | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697285) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697285) | needs-review |
 | 2026 | CoDex: Learning Compositional Dexterous Functional Manipulation without Demonstrations | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2606.31909) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695956) | needs-review |
-| 2026 | Contributing Factors in Human-Robot Handshake: Compliance, Hand Grip, and Synchrony | ICRA · Robot Hand | [Paper](https://doi.org/10.1109/icra57385.2026.11696443) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696443) | needs-review |
-| 2026 | Dexterous Planar Pushing under Uncertain Object Properties: A Contact-Aware Goal-Oriented Approach | ICRA · Dexterous | [Paper](https://doi.org/10.1109/icra57385.2026.11697092) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697092) | needs-review |
+| 2026 | Contributing Factors in Human-Robot Handshake: Compliance, Hand Grip, and Synchrony | ICRA · Robot Hand | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696443) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696443) | needs-review |
+| 2026 | Dexterous Planar Pushing under Uncertain Object Properties: A Contact-Aware Goal-Oriented Approach | ICRA · Dexterous | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697092) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697092) | needs-review |
 | 2026 | DextrAH-RGB: Visuomotor Policies to Grasp Anything with Dexterous Hands | ICRA · Grasp | [Paper](https://arxiv.org/pdf/2412.01791) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695813) | needs-review |
 | 2026 | FAR-Dex: Few-shot Data Augmentation and Adaptive Residual Policy Refinement for Dexterous Manipulation | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2603.10451) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695779) | needs-review |
 | 2026 | Learning Dexterous Manipulation with Quantized Hand State | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2509.17450) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696505) | needs-review |
@@ -53,7 +53,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | UpViTaL: Unpaired Visual-Tactile Self-Supervised Representation Learning for Dexterous Robotic Manipulation | ICRA · Dexterous | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127230) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127230) | needs-review |
 | 2025 | Adaptive Visuo-Tactile Fusion with Predictive Force Attention for Dexterous Manipulation | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2505.13982) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246476) | needs-review |
 | 2025 | GRASPLAT: Enabling dexterous grasping through novel view synthesis | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2510.19200) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246749) | needs-review |
-| 2025 | Integrating Ergonomics and Manipulability for Upper Limb Postural Optimization in Bimanual Human-Robot Collaboration | IROS · Bimanual | [Paper](https://arxiv.org/pdf/2511.04009) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246359) | needs-review |
+| 2025 | Integrating Ergonomics and Manipulability for Upper Limb Postural Optimization in Bimanual Human-Robot Collaboration | IROS · Bimanual | [Paper](https://uwe-repository.worktribe.com/preview/15587925/li2025preprint.pdf) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246359) | needs-review |
 | 2025 | Learning Adaptive Dexterous Grasping from Single Demonstrations | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2503.20208) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246731) | needs-review |
 | 2025 | LensDFF: Language-enhanced Sparse Feature Distillation for Efficient Few-Shot Dexterous Manipulation | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2503.03890) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247703) | needs-review |
 | 2025 | Refer and Grasp: Vision-Language Guided Continuous Dexterous Grasping | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS60139.2025.11247415) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247415) | needs-review |
@@ -90,10 +90,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Toward Dexterous Flapping Flight: Effective Large Yaw Torque Generation by $2\times 2$-Degrees-of-Freedom Flapping Wings | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS47612.2022.9981990) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981990) | needs-review |
 | 2022 | Towards Human-Level Bimanual Dexterous Manipulation with Reinforcement Learning | NeurIPS · Dexterous | [Paper](https://arxiv.org/abs/2206.08686) · [Index](https://dblp.org/rec/conf/nips/ChenWWFJLMDZY22) | needs-review |
 
-## Recent arXiv papers (233)
+## Recent arXiv papers (234)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-15 | DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use | Beining Han, Jia Deng | [Abstract](https://arxiv.org/abs/2611.20202) · [PDF](https://arxiv.org/pdf/2611.20202) | needs-review |
 | 2026-11-12 | BWM-Forge: Agentic World Programming for Embodied Intelligence | BWM Team | [Abstract](https://arxiv.org/abs/2611.16221) · [PDF](https://arxiv.org/pdf/2611.16221) | needs-review |
 | 2026-11-09 | Grasp-Taxonomy Conditioning as a Mode Switch for Dexterous Grasping of Climbing Holds | Rumi Loghmani, Abraham George, Amir Barati Farimani | [Abstract](https://arxiv.org/abs/2611.12017) · [PDF](https://arxiv.org/pdf/2611.12017) | needs-review |
 | 2026-11-04 | Dexterous Robotic Hands in the Foundation-Model Era: A Full-Stack Survey of Hardware, Data, Cross-Embodiment Transfer, Learning, and Evaluation | Ji Pei | [Abstract](https://arxiv.org/abs/2611.06724) · [PDF](https://arxiv.org/pdf/2611.06724) | needs-review |

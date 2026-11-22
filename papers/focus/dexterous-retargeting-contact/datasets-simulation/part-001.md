@@ -1,16 +1,24 @@
 # 数据集、仿真与数据生成 · 1
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 分组入口](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [AcrossDEX 1.0: From Human Motion Pretraining to Bimanual Dexterous Manipulation across Hand Embodiments](https://arxiv.org/abs/2610.40210) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务 |
+| [DexForge: High-Fidelity Physics-Informed Dexterous Retargeting](https://arxiv.org/abs/2610.06331) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、接触规划、优化与 MPC、灵巧操作与手内任务 |
 | [DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation](https://arxiv.org/abs/2611.15981) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
+| [DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning](https://arxiv.org/abs/2611.14092) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务 |
+| [DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations](https://arxiv.org/abs/2610.29997) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [FAR-Dex: Few-shot Data Augmentation and Adaptive Residual Policy Refinement for Dexterous Manipulation](https://arxiv.org/pdf/2603.10451) | 2026 · ICRA | 已核查 | 接触、力与阻抗控制、数据集、仿真与数据生成、残差方法与执行修正、灵巧操作与手内任务 |
+| [From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors](https://arxiv.org/abs/2611.21908) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务、相关对照与范围待定 |
+| [GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting](https://arxiv.org/abs/2611.05754) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、接触规划、优化与 MPC、灵巧操作与手内任务 |
+| [TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation](https://arxiv.org/abs/2610.40349) | 2026 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real](https://arxiv.org/abs/2611.17619) | 2026 · arXiv | 已核查 | 触觉、接触感知与交互重建、数据集、仿真与数据生成 |
+| [WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning](https://arxiv.org/abs/2611.21143) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、相关对照与范围待定 |
 | [DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation via Imitation Learning](https://arxiv.org/pdf/2410.24185) | 2025 · ICRA | 已核查 | 数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [ForceMimic: Force-Centric Imitation Learning with Force-Motion Capture System for Contact-Rich Manipulation](https://arxiv.org/pdf/2410.07554) | 2025 · ICRA | 已核查 | 接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配 |
 | [REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly](https://arxiv.org/abs/2502.05086) | 2025 · arXiv | 已核查 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配 |
@@ -30,7 +38,7 @@
 | [A Visuo-Tactile Data Collection System with Haptic Feedback for Coarse-to-Fine Imitation Learning](https://arxiv.org/abs/2605.08757) | 2026 · arXiv | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、接触力学与物理可行性、机械臂接触操作与装配、物理人机交互与触觉交互 |
 | [A wearable haptic device for edge and surface simulation](https://arxiv.org/abs/2604.00752) | 2026 · arXiv | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、物理人机交互与触觉交互 |
 | [Aero Hand Open: A Simulation-Ready Tendon-Driven Hand for Dexterous Manipulation Learning](https://arxiv.org/abs/2608.28578) | 2026 · arXiv | 明确元数据候选 | 数据集、仿真与数据生成、灵巧操作与手内任务 |
-| [Amortized NeuralSDF-Mesh Collision Detection for Robotic Contact Simulation](https://doi.org/10.1109/icra57385.2026.11696362) | 2026 · ICRA | 明确元数据候选 | 数据集、仿真与数据生成 |
+| [Amortized NeuralSDF-Mesh Collision Detection for Robotic Contact Simulation](https://doi.org/10.1109/ICRA57385.2026.11696362) | 2026 · ICRA | 明确元数据候选 | 数据集、仿真与数据生成 |
 | [AutoDex: An Automated Real-World System for Dexterous Grasping Data Collection](https://arxiv.org/abs/2606.23689) | 2026 · arXiv | 明确元数据候选 | 数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [BayesContact: Uncertain Pose Estimation via Visuo-Tactile Proposals and Simulation-based Inference](https://arxiv.org/abs/2607.16123) | 2026 · arXiv | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配 |
 | [Benchmarking Dexterity of Multifingered Robot Hands: A Review and Perspective](https://arxiv.org/abs/2609.05585) | 2026 · arXiv | 明确元数据候选 | 数据集、仿真与数据生成、灵巧操作与手内任务 |
@@ -60,6 +68,7 @@
 | [DPed-VLN: A Benchmark for Socially Compliant Vision-and-Language Navigation in Dynamic Pedestrian Environments](https://arxiv.org/abs/2609.21504) | 2026 · arXiv | 明确元数据候选 | 数据集、仿真与数据生成 |
 | [Dreaming the Sound of Contact: Leveraging Video and Audio Generation for Zero-Shot Force-Aware Manipulation and Data Generation](https://arxiv.org/abs/2609.19137) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、接触力学与物理可行性 |
 | [Dual Quaternion Based Contact Modeling for Fast and Smooth Collision Recovery of Quadrotors](https://arxiv.org/abs/2603.14698) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、数据集、仿真与数据生成 |
+| [Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot](https://arxiv.org/abs/2611.24138) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [EgoInfinity: A Web-Scale 4D Hand-Object Interaction Data Engine for Any-View Robot Retargeting and Video-to-Action Robot Learning](https://arxiv.org/abs/2606.17385) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配 |
 | [Ensuring Interaction Safety in Multitask Exoskeleton Control: A Simulation-Trained Variable Impedance Framework](https://arxiv.org/abs/2606.06370) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、接触力学与物理可行性、物理人机交互与触觉交互 |
 | [ETac: A Lightweight and Efficient Tactile Simulation Framework for Learning Dexterous Manipulation](https://arxiv.org/pdf/2604.20295) | 2026 · ICRA | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、接触力学与物理可行性、机械臂接触操作与装配、灵巧操作与手内任务 |
@@ -99,17 +108,30 @@
 | [Scalable Multi-Task Data Generation via Reinforcement Learning for Language-Conditioned Bimanual Dexterous Manipulation](https://arxiv.org/abs/2606.22471) | 2026 · arXiv | 明确元数据候选 | 数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [Simulation-Driven Evolutionary Motion Parameterization for Contact-Rich Granular Scooping with a Soft Conical Robotic Hand](https://arxiv.org/pdf/2604.05531) | 2026 · ICRA | 明确元数据候选 | 数据集、仿真与数据生成、接触规划、优化与 MPC、灵巧操作与手内任务 |
 | [Smoothly Differentiable and Efficiently Vectorizable Contact Manifold Generation](https://arxiv.org/abs/2602.20304) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、数据集、仿真与数据生成 |
-| [SoftVTBench: A Deformation-Aware Visuo-Tactile Dataset and Benchmark for Deformable-Object Manipulation](https://arxiv.org/abs/2608.18701) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配 |
-| [SoftVTBench: A Safety-Aware Visuo-Tactile Benchmark for Physically Constrained Robotic Manipulation of Deformable Objects (Early Version)](https://arxiv.org/abs/2607.04234) | 2026 · arXiv | 明确元数据候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成 |
-| [TaCauchy: An Extensible FEM Framework for Vision-Based Tactile Simulation](https://arxiv.org/abs/2606.20426) | 2026 · arXiv | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成 |
-| [TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation](https://arxiv.org/abs/2610.20320) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
-| [TacCoRL: Integrating Tactile Feedback into VLA via Simulation](https://arxiv.org/abs/2606.11743) | 2026 · arXiv | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成 |
-| [TaCo: A Benchmark for Lossless and Lossy Codecs of Heterogeneous Tactile Data](https://arxiv.org/abs/2602.09893) | 2026 · ICLR | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
-| [TactiDex: A Real-World Tactile-Guided Benchmark for Human-Like Dexterous Manipulation](https://arxiv.org/abs/2607.09190) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
-| [Tactile In-Hand Object Rotation: A Comparative Study of Hand Morphology in Simulation and Hardware](https://arxiv.org/abs/2610.26759) | 2026 · arXiv | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、接触力学与物理可行性、灵巧操作与手内任务 |
-| [Tactile Sim2Real without Tactile Simulation via Bottlenecked Latent Reconstruction](https://arxiv.org/abs/2608.15897) | 2026 · arXiv | 明确元数据候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配 |
 
 ## 逐条纳入证据
+
+### AcrossDEX 1.0: From Human Motion Pretraining to Bimanual Dexterous Manipulation across Hand Embodiments
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.40210)。
+- 纳入理由：用HOT3D-Aria人手运动预训练，经仿真专家生成机器人示范；共享腕部表达并分离不同手本体的手指字段，实现跨手视觉策略适配。
+- 证据边界：人手预测预训练、仿真专家与实机视觉闭环适配分别核算；动作分块执行前缀并重新规划，不等于一次开环执行整段预测。
+- 审核基础：primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2610.40210)。
+- 元数据命中：title: dexterous；abstract: dexterous, contact, contact dynamics, simulation。
+
+### DexForge: High-Fidelity Physics-Informed Dexterous Retargeting
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、接触规划、优化与 MPC、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.06331)。
+- 纳入理由：从人类视频重建手物运动，以接触感知的运动学对齐和力感知的可微动力学细化生成可执行示范。
+- 证据边界：区分参考生成、仿真回放与实机开环执行；跨手和跨数据集实验不等于所有任务均已实机验证。
+- 审核基础：primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2610.06331)。
+- 元数据命中：title: dexterous, retargeting；abstract: dexterous, hand object, retargeting, human demonstrations, contact, contacts, simulator, force；taxonomy: Hand Retargeting。
 
 ### DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation
 
@@ -118,8 +140,31 @@
 - 纳入理由：高力三指平台、统一腕坐标力表达和拆除操作任务集，关联手部力观测与任务接触。
 - 证据边界：硬件/任务集主贡献；作者声明 T-RO 接收不等于本次独立出版方核验。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2611.15981)。
 - 元数据命中：title: contact, force sensing, force；abstract: multi finger, robotic hand, fingertip, fingertips, contact, finger force, force sensing, benchmark, force, forces。
+
+### DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.14092)。
+- 纳入理由：以InteractionMesh重定向和保持局部手物交互的机械臂轨迹扩增，结合RL手指策略产生机器人示范，再训练视觉语言动作策略。
+- 证据边界：扩增机器人示范不能计为新采集的人类示范；示范生成、仿真执行和下游实机策略验证属于不同阶段。
+- 审核基础：primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.14092)。
+- 元数据命中：title: dexterous, human hand, hand object；abstract: dexterous, robot hand, human hand, hand object, retargeting, contact, datasets, demonstration generation, simulation；taxonomy: Hand Retargeting。
+
+### DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.29997)。
+- 纳入理由：通过PPO与成功轨迹行为克隆循环学习通用双手跟踪；按两手接触角色设置物体中心奖励，并构建BiHOI双手交互数据。
+- 证据边界：训练对象的新轨迹与未见对象是不同泛化测试；数据规模、跟踪控制结果和实机闭环能力须按原实验协议分别判断。
+- 审核基础：primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2610.29997)。
+- 元数据命中：title: dexterous, human demonstrations；abstract: dexterous, retargeted, contact, contacts, dataset；taxonomy: Hand Retargeting。
 
 ### FAR-Dex: Few-shot Data Augmentation and Adaptive Residual Policy Refinement for Dexterous Manipulation
 
@@ -129,8 +174,42 @@
 - 证据边界：摘要未给本次可核验的完整残差数学接口；不能从标题推断残差作用在力矩或接触力上。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
 - 残差作用位置：明确 FAR-DexRes 策略细化模块；结合多步轨迹片段与观测特征。。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2603.10451)。
 - 元数据命中：title: dexterous, residual policy；abstract: dexterous, multi fingered, simulator, simulation。
+
+### From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务、相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.21908)。
+- 纳入理由：PriDex按物体轨迹置信度平衡物体与双腕先验，RL生成双手操作示范，再训练视觉扩散策略。
+- 证据边界：保留任务交互并重生成机器人动作，不直接复制人手关节；首发11/16 21:23:58UTC，即香港11/17，需作为快照边界单列。
+- 审核基础：title_and_abstract; selected official full-text sections III-A to III-E; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.21908) · [来源 2](https://arxiv.org/html/2611.21908v1)。
+- 元数据命中：title: dexterous；abstract: dexterous, motion transfer, data generation, simulation。
+
+### GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、接触规划、优化与 MPC、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.05754)。
+- 纳入理由：GRASP-TO从已存仿真采样拟合局部代价梯度并引导采样；GRASP-MPC通过滚动时域生成长示范，不要求可微模拟器。
+- 证据边界：论文包含多指手及人形本体；轨迹优化、下游跟踪和硬件演示是不同证据层级，不能混用各自成功率。
+- 审核基础：primary_arxiv_v1_title_abstract_and_submission_metadata; not_full_paper_audit_or_reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.05754)。
+- 元数据命中：title: retargeting, contact；abstract: dexterous, retargeting, human demonstrations, contact, contact dynamics, simulator, planning, mpc, whole body；taxonomy: Hand Retargeting。
+
+### TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.40349)。
+- 纳入理由：匹配人手与机器人指尖触觉布置；Tac-Retarget以接触位置和手内/双手接触图约束运动，合成机器人域观察及动作用于VLA微调。
+- 证据边界：v2 §IV-A3明确触觉不作为下游策略输入。无物体网格/位姿/仿真细化是数据转换条件，不代表评测不用仿真；动作回放与学习策略成功率分开。
+- 审核基础：primary_arxiv_v2_title_abstract; selected_methods_III-B_III-C_and_experiments_IV-A3_IV-A4_IV-B2_IV-C; not_full_paper_audit_or_reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2610.40349) · [来源 2](https://arxiv.org/html/2610.40349v2#S3.SS2) · [来源 3](https://arxiv.org/html/2610.40349v2#S4.SS1.SSS3)。
+- 元数据命中：title: dexterous, tactile；abstract: dexterous, fingertip, retargeting, retarget, human demonstrations, human demonstration, contact, tactile, simulation；taxonomy: Hand Retargeting。
 
 ### TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real
 
@@ -139,8 +218,20 @@
 - 纳入理由：由实测人手触觉驱动物理重放，生成接触/力标签和增强视频。
 - 证据边界：实测人手触觉、模拟生成力标签与实机机器人策略迁移是三种不同证据。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2611.17619)。
 - 元数据命中：abstract: dexterous, human demonstrations, contact, tactile, simulation, glove, force。
+
+### WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、相关对照与范围待定。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.21143)。
+- 纳入理由：双目惯性采集与几何时序优化恢复米制3D手运动，提供离线与因果流式模型及WinDEX-Hand数据。
+- 证据边界：主要贡献是手运动重建与数据流程；重投影和关节误差不等于手物接触、承重或完整任务正确。11/16首发需单列边界。
+- 审核基础：title_and_abstract; not reproduction。
+- 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.21143)。
+- 元数据命中：title: dexterous；abstract: dataset, motion capture。
 
 ### DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation via Imitation Learning
 
@@ -149,6 +240,7 @@
 - 纳入理由：由少量人类遥操作源示范自动合成双臂多指机器人轨迹，研究示范规模与策略学习并展示real-to-sim-to-real流程。
 - 证据边界：作者项目页标注ICRA2025；自动生成示范不是新采集的人类示范，也不自动等于跨人手/机器人手形态重定向。
 - 审核基础：title_and_abstract; official proceedings or author project publication information where linked; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2410.24185) · [来源 2](https://dexmimicgen.github.io/)。
 - 元数据命中：title: dexterous, data generation；abstract: dexterous, multi fingered, human demonstrations, datasets, data generation, data collection, simulation。
 
@@ -159,6 +251,7 @@
 - 纳入理由：ForceMimic 以 ForceCapture 收集力-运动示范，HybridIL 预测扳手与位姿并用混合力位控制执行接触技能。
 - 证据边界：arXiv 作者注释明确 ICRA2025；论文削皮示例中的力-运动迁移不能直接当成灵巧手关节重定向。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2410.07554)。
 - 元数据命中：title: contact, motion capture, force；abstract: contact, wrench, force feedback, force, forces。
 
@@ -169,6 +262,7 @@
 - 纳入理由：REASSEMBLE 围绕 NIST 装配板收集装拆示范，含事件相机、力矩、音频、多视角 RGB，适合接触阶段和任务反演研究。
 - 证据边界：数据集条目含成功与失败示范；不是多指手数据集，也不能把数据收集数量视为已学习策略性能。此次未核定顶会归属。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2502.05086)。
 - 元数据命中：title: contact, dataset, assembly；abstract: contact, force torque, dataset, datasets, benchmark, force, torque, assembly。
 
@@ -179,6 +273,7 @@
 - 纳入理由：采样式物理求解将运动学示范变成动态可行机器人轨迹，可作逐轨迹优化对照。
 - 证据边界：任务结构、接触引导和模拟成功与独立实物全程执行是不同证据。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2511.09484)。
 - 元数据命中：title: dexterous, retargeting；abstract: dexterous, retargeting, retargeted, human demonstrations, contact, dynamically feasible, dataset, datasets, whole body；taxonomy: Hand Retargeting。
 
@@ -189,6 +284,7 @@
 - 纳入理由：在仿真中对人类遥操作示范做课程化数据增强，再用少量真实示范微调机器人操作策略。
 - 证据边界：CVPR2024官方论文集可核查；示范增强、仿真预训练和真实微调应分别判断，不是零真实示范的普遍保证。
 - 审核基础：title_and_abstract; official proceedings or author project publication information where linked; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2402.14795) · [来源 2](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_CyberDemo_Augmenting_Simulated_Human_Demonstration_for_Real-World_Dexterous_Manipulation_CVPR_2024_paper.html)。
 - 元数据命中：title: dexterous, human demonstration；abstract: dexterous, human demonstrations, data collection。
 
@@ -199,6 +295,7 @@
 - 纳入理由：便携手部动捕配合DexIL，以逆运动学和点云模仿学习把人类腕部/手指示范用于机器人灵巧操作。
 - 证据边界：RSS2024官方论文集可核查；核心包括动捕、示教学习与可选人在环修正，不能仅因修正机制称为动作残差策略。
 - 审核基础：title_and_abstract; official proceedings or author project publication information where linked; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2403.07788) · [来源 2](https://roboticsproceedings.org/rss20/p043.html)。
 - 元数据命中：title: dexterous, data collection；abstract: dexterous, robot hands, human hand, dataset, data collection, motion capture。
 
@@ -209,6 +306,7 @@
 - 纳入理由：DiffTactile 将 FEM 触觉弹性体、多材料物体、罚函数接触和光学响应纳入可微仿真，支持参数辨识和触觉技能优化。
 - 证据边界：ICLR2024 官方论文页已核查；可微梯度依赖所用材料与接触近似，不能直接视为实机精确接触力真值。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2403.08716) · [来源 2](https://proceedings.iclr.cc/paper_files/paper/2024/hash/1cc70be9fb6a83bc46cf4ac21a91e0b0-Abstract-Conference.html)。
 - 元数据命中：title: contact, tactile, simulator；abstract: contact, tactile, contact dynamics, simulator, simulation, tactile sensor。
 
@@ -219,6 +317,7 @@
 - 纳入理由：FORGE 通过力阈值条件、动力学随机化和成功预测，将力感知装配策略从仿真转移到实际接触任务。
 - 证据边界：包含插接件与行星齿轮装配；不是人手到多指机器人手重定向。本次仅据 arXiv 摘要，不由项目名称推断会议录用。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2408.04587)。
 - 元数据命中：title: contact, force；abstract: contact, simulation, force, insertion, assembly。
 
@@ -229,6 +328,7 @@
 - 纳入理由：第一人称多视角手物跟踪数据，可提供几何参考和重建评测输入。
 - 证据边界：动捕得到的手物位姿标注不是实测接触力真值。
 - 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2411.19167)。
 
 ### Just Add Force for Contact-Rich Robot Policies
@@ -238,6 +338,7 @@
 - 纳入理由：Just Add Force 用电流估计夹爪力，收集精细抓取示范并比较含力反馈和仅位置的扩散策略。
 - 证据边界：电流式力估计有噪声，130 条示范与 30 个物体不代表所有精细抓取都泛化；此次只核定 arXiv，未核定顶会录用。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2410.13124)。
 - 元数据命中：title: contact, force；abstract: contact, tactile, force feedback, datasets, force, gripper。
 
@@ -248,6 +349,7 @@
 - 纳入理由：Fast-Grasp'D 加速可微多指抓取合成并提供 Grasp'D-1M，覆盖三种机器人手与视觉输入。
 - 证据边界：合成数据量、接触密度和模拟位移指标不同于真实任务完成率；ICRA2023 来源保留既有会议 DOI，当前核查原摘要。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2306.08132)。
 - 元数据命中：title: dexterous, multi finger, simulation；abstract: multi finger, robotic hands, contact, contact dynamics, dataset, simulator, simulation, synthetic data。
 
@@ -258,6 +360,7 @@
 - 纳入理由：IndustReal 结合仿真感知策略更新、SDF 奖励、采样课程和部署时动作积分器，实现装配 RL 的 sim-to-real。
 - 证据边界：RSS2023 官方会议页已核查；动作积分器补偿误差不能自动归类成学习残差策略，装配实机证据也不等于多指手结果。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2305.17110) · [来源 2](https://www.roboticsproceedings.org/rss19/p039.html)。
 - 元数据命中：title: contact, simulation, assembly；abstract: contact, datasets, simulation, insertion, assembly。
 
@@ -268,6 +371,7 @@
 - 纳入理由：Grasp'D 用可微接触仿真优化高自由度手的密集接触抓取，处理非光滑表面与稀疏接触梯度困难。
 - 证据边界：主要是抓取合成与仿真稳定性证据，不等于完整动态手内操作或人手到机器人手重定向；ECCV2022 来源保留既有目录标签，当前核对重点为原摘要。
 - 审核基础：live primary-source title and abstract review; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2208.12250)。
 - 元数据命中：title: multi fingered, contact；abstract: multi finger, robotic hand, hand object, contact, simulation, gripper。
 
@@ -594,6 +698,15 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: contact；abstract: contact, friction, admittance, benchmarks。
+
+### Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot
+
+- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.24138)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: contact；abstract: dexterous, hand object, retargeting, retarget, contact, contacts, dataset, simulator, force, grippers。
 
 ### EgoInfinity: A Web-Scale 4D Hand-Object Interaction Data Engine for Any-View Robot Retargeting and Video-to-Action Robot Learning
 
@@ -947,84 +1060,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: contact；abstract: contact, simulation。
-
-### SoftVTBench: A Deformation-Aware Visuo-Tactile Dataset and Benchmark for Deformable-Object Manipulation
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2608.18701)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, dataset, benchmark；abstract: contact, tactile, slip, dataset, datasets, benchmark, benchmarks, gripper。
-
-### SoftVTBench: A Safety-Aware Visuo-Tactile Benchmark for Physically Constrained Robotic Manipulation of Deformable Objects (Early Version)
-
-- 阅读层级：**明确元数据候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2607.04234)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, benchmark；abstract: tactile, slip, benchmark, benchmarks。
-
-### TaCauchy: An Extensible FEM Framework for Vision-Based Tactile Simulation
-
-- 阅读层级：**明确元数据候选**；分组：触觉、接触感知与交互重建、数据集、仿真与数据生成。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2606.20426)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, simulation；abstract: contact, tactile, benchmarks, simulation, tactile sensors, force, forces。
-
-### TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.20320)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous, tactile, dataset；abstract: fingertip, human demonstrations, cross embodiment transfer, contact, tactile, dataset, datasets, data collection。
-
-### TacCoRL: Integrating Tactile Feedback into VLA via Simulation
-
-- 阅读层级：**明确元数据候选**；分组：触觉、接触感知与交互重建、数据集、仿真与数据生成。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2606.11743)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, simulation；abstract: contact, tactile, simulator, simulation。
-
-### TaCo: A Benchmark for Lossless and Lossy Codecs of Heterogeneous Tactile Data
-
-- 阅读层级：**明确元数据候选**；分组：触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务。
-- 来源记录：[ICLR / conference](https://dblp.org/rec/journals/corr/abs-2602-09893) · [arXiv / arxiv](https://arxiv.org/abs/2602.09893)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, benchmark；abstract: dexterous, tactile, datasets, benchmark。
-
-### TactiDex: A Real-World Tactile-Guided Benchmark for Human-Like Dexterous Manipulation
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2607.09190)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous, tactile, benchmark；abstract: dexterous, hand object, human demonstrations, contact, tactile, dataset, benchmark, force。
-
-### Tactile In-Hand Object Rotation: A Comparative Study of Hand Morphology in Simulation and Hardware
-
-- 阅读层级：**明确元数据候选**；分组：触觉、接触感知与交互重建、数据集、仿真与数据生成、接触力学与物理可行性、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.26759)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: hand object, tactile, simulation；abstract: in hand rotation, fingertip, anthropomorphic hand, leap hand, contact, tactile, contact maintenance, simulation, tactile sensors, force。
-
-### Tactile Sim2Real without Tactile Simulation via Bottlenecked Latent Reconstruction
-
-- 阅读层级：**明确元数据候选**；分组：触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2608.15897)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: tactile, simulation；abstract: contact, tactile, simulator, simulation, tactile sensors, forces, insertion。

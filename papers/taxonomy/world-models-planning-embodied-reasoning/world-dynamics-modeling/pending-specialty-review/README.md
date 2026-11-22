@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=World%20%26%20Dynamics%20Modeling&specialty=Pending%20specialty%20review#research-workbench)
@@ -38,7 +38,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Copilot4D: Learning Unsupervised World Models for Autonomous Driving via Discrete Diffusion | ICLR · World Model | [Paper](https://arxiv.org/abs/2311.01017) · [Index](https://dblp.org/rec/conf/iclr/ZhangX000U24) | needs-review |
 | 2024 | VisualPredicator: Learning Abstract World Models with Neuro-Symbolic Predicates for Robot Planning | ICLR · World Model | [Paper](https://arxiv.org/abs/2410.23156) · [Index](https://dblp.org/rec/journals/corr/abs-2410-23156) | needs-review |
 | 2024 | RoboDreamer: Learning Compositional World Models for Robot Imagination | ICML · Robot world models | [Paper](https://arxiv.org/abs/2404.12377) · [Official](https://proceedings.mlr.press/v235/) | needs-review |
-| 2024 | Automatic Configuration of Multi-Agent Model Predictive Controllers based on Semantic Graph World Models | ICRA · World Model | [Paper](https://arxiv.org/pdf/2311.01180) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610708) | needs-review |
+| 2024 | Automatic Configuration of Multi-Agent Model Predictive Controllers based on Semantic Graph World Models | ICRA · World Model | [Paper](https://pure.tue.nl/ws/files/321509011/2311.01180v1.pdf) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610708) | needs-review |
 | 2023 | Multi-View Masked World Models for Visual Robotic Manipulation | ICML · Multi-view world models | [Paper](https://proceedings.mlr.press/v202/seo23a.html) · [Official](https://proceedings.mlr.press/v202/seo23a.html) | needs-review |
 | 2022 | Masked World Models for Visual Control | CoRL · Visual world models | [Paper](https://proceedings.mlr.press/v205/seo23a.html) · [Official](https://proceedings.mlr.press/v205/seo23a.html) | needs-review |
 

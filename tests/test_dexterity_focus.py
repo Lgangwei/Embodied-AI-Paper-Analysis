@@ -158,12 +158,13 @@ class DexterityFocusTests(unittest.TestCase):
 
     def test_reviewed_identity_overrides_background_groups_and_external_is_separate(self):
         title = "TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real"
-        curation = {"checked_on": "2026-11-16", "curated_in_catalog": [{"title": title,
+        curation = {"checked_on": "2026-11-22", "curated_in_catalog": [{"title": title, "checked_on": "2026-11-16",
                     "groups": ["datasets-simulation"], "why_zh": "触觉数据生成", "boundary_zh": "不是已验证的跨机器人手重定向。", "review_basis": "selected full text", "urls": ["https://arxiv.org/abs/2611.17619"]}],
                     "external_foundations": [{"title": "GRAB", "year": 2020, "groups": ["datasets-simulation"], "urls": ["https://grab.is.tue.mpg.de/"]}]}
         result = focus([paper(title, "Human hand contact and retargeting can inform tactile datasets.")], curation=curation)
         selected = result["papers"][0]
         self.assertEqual(selected["tier"], "reviewed")
+        self.assertEqual(selected["review_checked_on"], "2026-11-16")
         self.assertEqual(selected["groups"], ["datasets-simulation"])
         self.assertEqual(result["counts"]["reading_records"], 1)
         self.assertEqual(result["counts"]["external_foundations"], 1)

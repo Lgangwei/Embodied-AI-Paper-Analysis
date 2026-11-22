@@ -1,12 +1,12 @@
 # Real-time & On-device Inference · 实时与端侧推理
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Computing%20%26%20Deployment%20Systems&specialty=Real-time%20%26%20On-device%20Inference#research-workbench)
 
-> 3 conference papers · 58 recent arXiv papers
+> 3 conference papers · 59 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,12 +26,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2026 | SeFA-Policy: Fast and Accurate Visuomotor Policy Learning with Selective Flow Alignment | ICRA · Visuomotor | [Paper](https://arxiv.org/pdf/2511.08583) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697226) | rule-assigned |
 | 2025 | On-Device Diffusion Transformer Policy for Efficient Robot Manipulation | ICCV · Manipulation | [Paper](https://arxiv.org/pdf/2508.00697) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01306) | rule-assigned |
-| 2025 | Falcon: Fast Visuomotor Policies via Partial Denoising | ICML · Visuomotor | [Paper](https://arxiv.org/abs/2503.00339) · [Index](https://dblp.org/rec/conf/icml/ChenLM0M0CZW0025) | rule-assigned |
+| 2025 | Falcon: Fast Visuomotor Policies via Partial Denoising | ICML · Visuomotor | [Paper](https://arxiv.org/abs/2503.00339) · [Index](https://dblp.org/rec/journals/corr/abs-2503-00339) | rule-assigned |
 
-## Recent arXiv papers (58)
+## Recent arXiv papers (59)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | TuringPAI: A Foundation for On-Device Physical AI | Qiman Wu, Hanlin Chen, Yuhua Wei, Mingyuan Wang et al. | [Abstract](https://arxiv.org/abs/2611.25474) · [PDF](https://arxiv.org/pdf/2611.25474) | rule-assigned |
 | 2026-11-07 | Locating and Repairing Domain Shift in VLM Trajectory Planning | Zhihong Cui, Hengyu Liu, Michael Alexander Riegler, Guandong Xu et al. | [Abstract](https://arxiv.org/abs/2611.10720) · [PDF](https://arxiv.org/pdf/2611.10720) | rule-assigned |
 | 2026-10-20 | Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning | Youwei Zhou, Bohan Hou, Yankai Fu, Yaoxu Lyu et al. | [Abstract](https://arxiv.org/abs/2610.28259) · [PDF](https://arxiv.org/pdf/2610.28259) | rule-assigned |
 | 2026-10-20 | De-Diffusing WAMs: Action-Sufficient Direct Prediction for Robot Control | Shaoyi Zheng, Zhongtao Jiang, Yue Peng, Wenbo Lu et al. | [Abstract](https://arxiv.org/abs/2610.28122) · [PDF](https://arxiv.org/pdf/2610.28122) | rule-assigned |

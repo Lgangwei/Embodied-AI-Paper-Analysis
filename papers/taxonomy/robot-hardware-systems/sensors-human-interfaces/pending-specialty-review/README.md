@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Sensors%20%26%20Human%20Interfaces&specialty=Pending%20specialty%20review#research-workbench)
 
-> 8 conference papers · 48 recent arXiv papers
+> 8 conference papers · 49 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -25,7 +25,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | CDF-Glove: A Cable-Driven Force Feedback Glove for Dexterous Teleoperation | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2603.05804) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696309) | needs-review |
-| 2026 | MIMO: A Multimodal Imitation Learning Framework for Mobile Manipulation with Exoskeleton-VR Teleoperation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11697478) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697478) | needs-review |
+| 2026 | MIMO: A Multimodal Imitation Learning Framework for Mobile Manipulation with Exoskeleton-VR Teleoperation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697478) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697478) | needs-review |
 | 2026 | SpikeATac: A Multimodal Tactile Finger with Taxelized Dynamic Sensing for Dexterous Manipulation | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2510.27048) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696054) | needs-review |
 | 2025 | Exo-ViHa: A Cross-Platform Exoskeleton System with Visual and Haptic Feedback for Efficient Dexterous Skill Learning | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2503.01543) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246287) | needs-review |
 | 2024 | Sensorized Soft Skin for Dexterous Robotic Hands | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2404.19448) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611404) | needs-review |
@@ -33,10 +33,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | A Force-Sensitive Exoskeleton for Teleoperation: An Application in Elderly Care Robotics | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161175) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161175) | needs-review |
 | 2022 | Reactive Stepping for Humanoid Robots using Reinforcement Learning: Application to Standing Push Recovery on the Exoskeleton Atalante | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2203.01148) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982234) | needs-review |
 
-## Recent arXiv papers (48)
+## Recent arXiv papers (49)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | Modelling the human-exoskeleton interaction interface - Benchmarking MuJoCo's deformable model | Lisette Masselink, Xiaolong Zhu Thomas George Thuruthel, Mohamed Irfan Refai | [Abstract](https://arxiv.org/abs/2611.24008) · [PDF](https://arxiv.org/pdf/2611.24008) | needs-review |
 | 2026-10-30 | Design and Validation of a Robotic Knee Exoskeleton with Musculoskeletal Simulation-Derived Biological Torque Control | Rajiv V. Joshi, Jimin An, Ilseung Park, Dawit Lee et al. | [Abstract](https://arxiv.org/abs/2610.41981) · [PDF](https://arxiv.org/pdf/2610.41981) | needs-review |
 | 2026-10-27 | Multi-Agent Reinforcement Learning of Co-Adaptive Hip Exoskeleton Control (MARL-Exo) for Metabolic Energy Reduction | Yifei Yuan, Jakob Wolf, Ghaith Androwis, Xianlian Zhou | [Abstract](https://arxiv.org/abs/2610.37441) · [PDF](https://arxiv.org/pdf/2610.37441) | needs-review |
 | 2026-10-06 | ExoBridge: Learning a Bare Hand to Hand-Worn Exoskeleton Mapping through Human Limb Coupling | Ruitong Tian, Xianyao Li, Noah B. Wilson, Fang Xu et al. | [Abstract](https://arxiv.org/abs/2610.07692) · [PDF](https://arxiv.org/pdf/2610.07692) | needs-review |

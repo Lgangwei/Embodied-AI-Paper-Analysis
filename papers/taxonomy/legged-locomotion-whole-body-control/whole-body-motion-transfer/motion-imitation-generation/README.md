@@ -1,12 +1,12 @@
 # Motion Imitation & Generation · 动作模仿与生成
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Motion%20Transfer&specialty=Motion%20Imitation%20%26%20Generation#research-workbench)
 
-> 25 conference papers · 302 recent arXiv papers
+> 25 conference papers · 307 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,7 +27,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | From Language to Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance | ICLR · Humanoid | [Paper](https://arxiv.org/abs/2510.14952) · [Index](https://dblp.org/rec/conf/iclr/LiWZPHWWCXZ26) | reviewed |
 | 2026 | Embracing Bulky Objects with Humanoid Robots: Whole-Body Manipulation with Reinforcement Learning | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2509.13534) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697242) | rule-assigned |
 | 2026 | Flip Stunts on Bicycle Robots using Iterative Motion Imitation | ICRA · Motion Imitation | [Paper](https://arxiv.org/pdf/2603.27944) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697028) | rule-assigned |
-| 2026 | MAKP: Multi-mode Accurate Kicking Policy for Humanoid Robots | ICRA · Humanoid | [Paper](https://doi.org/10.1109/icra57385.2026.11697574) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697574) | rule-assigned |
+| 2026 | MAKP: Multi-mode Accurate Kicking Policy for Humanoid Robots | ICRA · Humanoid | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697574) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697574) | rule-assigned |
 | 2026 | PMG: Parameterized Motion Generator for Human-like Locomotion Control | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2602.12656) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696988) | rule-assigned |
 | 2026 | Unveiling the Impact of Data and Model Scaling on High-Level Control for Humanoid Robots | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2511.09241) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696742) | rule-assigned |
 | 2025 | Enhancing Context-Aware Human Motion Prediction for Efficient Robot Handovers | IROS · Robot Hand | [Paper](https://hdl.handle.net/2117/459520) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246683) | rule-assigned |
@@ -50,10 +50,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Learning a Single Policy for Diverse Behaviors on a Quadrupedal Robot Using Scalable Motion Imitation | IROS · Quadruped | [Paper](https://arxiv.org/pdf/2303.15331) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341709) | rule-assigned |
 | 2022 | A Riemannian Take on Human Motion Analysis and Retargeting | IROS · Retargeting | [Paper](https://arxiv.org/pdf/2208.01372) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982127) | rule-assigned |
 
-## Recent arXiv papers (302)
+## Recent arXiv papers (307)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment | Koki Inami, Takashi Sato, Hiroyuki Oka, Shota Takizawa et al. | [Abstract](https://arxiv.org/abs/2611.22445) · [PDF](https://arxiv.org/pdf/2611.22445) | rule-assigned |
+| 2026-11-17 | ALERT: Extending Humanoid Motion Trackers with a General and Lightweight Human Avoidance Pipeline | Zhaoyang Li, Chiyu Zhang, Chengxin Xu, Peng Yang et al. | [Abstract](https://arxiv.org/abs/2611.22258) · [PDF](https://arxiv.org/pdf/2611.22258) | rule-assigned |
+| 2026-11-16 | XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute | Nico Bohlinger, Jan Peters | [Abstract](https://arxiv.org/abs/2611.20452) · [PDF](https://arxiv.org/pdf/2611.20452) | rule-assigned |
+| 2026-11-16 | ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression | Yongji Fu, Man Cao, Yi Zhou, Fei Lin et al. | [Abstract](https://arxiv.org/abs/2611.20950) · [PDF](https://arxiv.org/pdf/2611.20950) | rule-assigned |
+| 2026-11-16 | QTOP: Scaling Humanoid Motion Tracking with Quantile Critics | Markus Peschl, Dana Kianfar, Daniel Dijkman | [Abstract](https://arxiv.org/abs/2611.20791) · [PDF](https://arxiv.org/pdf/2611.20791) | rule-assigned |
+| 2026-11-16 | A Probabilistic Lateral Motion Prediction Model with Improved Response Fidelity for Vehicle-in-the-Loop Simulation | Xiangyang Ye, Chaosheng Huang, Jinwen Yang, Zhengxian Chen et al. | [Abstract](https://arxiv.org/abs/2611.21806) · [PDF](https://arxiv.org/pdf/2611.21806) | rule-assigned |
+| 2026-11-14 | ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation | Matthias Jammot, Pembe Gizem Özdil | [Abstract](https://arxiv.org/abs/2611.19153) · [PDF](https://arxiv.org/pdf/2611.19153) | rule-assigned |
 | 2026-11-12 | XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction | Kerui Gu, Xing Fu, Shuoyang Sun, Cheng Peng et al. | [Abstract](https://arxiv.org/abs/2611.17160) · [PDF](https://arxiv.org/pdf/2611.17160) | rule-assigned |
 | 2026-11-12 | BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU | Fuyi Chen | [Abstract](https://arxiv.org/abs/2611.16422) · [PDF](https://arxiv.org/pdf/2611.16422) | rule-assigned |
 | 2026-11-11 | ILA: A Transferable Interface-Level Adapter for Compliant Humanoid Motion Tracking | ZhuoChang Cai, Zihao Yan, Jinxuan Zhu, Yanjie Li et al. | [Abstract](https://arxiv.org/abs/2611.14985) · [PDF](https://arxiv.org/pdf/2611.14985) | rule-assigned |
@@ -165,10 +172,10 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-05-28 | DC-Motion: Decoupling Structure and Details via Discrete-Continuous Tokens for Human Motion Generation | Hequan Wang, Xuean Chen, Jiaxu Zhang, Zhengbo Zhang et al. | [Abstract](https://arxiv.org/abs/2606.14721) · [PDF](https://arxiv.org/pdf/2606.14721) | rule-assigned |
 | 2026-05-24 | Soft Pneumatic Actuators for Robotics: From Motion Generation to Performance Optimization | Mohammed Abboodi | [Abstract](https://arxiv.org/abs/2605.25109) · [PDF](https://arxiv.org/pdf/2605.25109) | rule-assigned |
 | 2026-05-23 | MuGen: Multi-Skill Generative Locomotion Controller for Humanoid Robots | Yusen Feng, Xiang Wang, Heyuan Yao, Zixi Kang et al. | [Abstract](https://arxiv.org/abs/2605.24592) · [PDF](https://arxiv.org/pdf/2605.24592) | rule-assigned |
-| 2026-05-22 | Direct Dynamic Retargeting for Humanoid Imitation Learning from Videos | Constant Roux, Ludovic De Matteïs, Armand Jordana, Valentin Guillet et al. | [Abstract](https://arxiv.org/abs/2605.23762) · [PDF](https://arxiv.org/pdf/2605.23762) | rule-assigned |
+| 2026-05-22 | Direct Dynamic Retargeting for Humanoid Imitation Learning from Videos | Constant Roux, Ludovic De Matteïs, Mathias Gatineau, Armand Jordana et al. | [Abstract](https://arxiv.org/abs/2605.23762) · [PDF](https://arxiv.org/pdf/2605.23762) | rule-assigned |
 | 2026-05-21 | Non-Contact Vibration-Based Damage Detection of Civil Structures Using a Cost-Effective Autonomous UAV | Javier Becerril, Maximiliano Vargas, Jennifer Herrera, Joanna Gutierrez et al. | [Abstract](https://arxiv.org/abs/2605.21914) · [PDF](https://arxiv.org/pdf/2605.21914) | rule-assigned |
 | 2026-05-12 | Real-Time Whole-Body Teleoperation of a Humanoid Robot Using IMU-Based Motion Capture with Sim2Sim and Sim2Real Validation | Hamza Ahmed Durrani, Suleman Khan | [Abstract](https://arxiv.org/abs/2605.12347) · [PDF](https://arxiv.org/pdf/2605.12347) | rule-assigned |
-| 2026-05-02 | SixthSense: Task-Agnostic Proprioception-Only Whole-Body Wrench Estimation for Humanoids | Xingzhou Chen, Xiayan Xu, Yan Ning, Jiyu Yu et al. | [Abstract](https://arxiv.org/abs/2605.01427) · [PDF](https://arxiv.org/pdf/2605.01427) | rule-assigned |
+| 2026-05-02 | SixthSense: Proprioception-Only Whole-Body Wrench Estimation for Humanoids | Xingzhou Chen, Xiayan Xu, Yan Ning, Jiyu Yu et al. | [Abstract](https://arxiv.org/abs/2605.01427) · [PDF](https://arxiv.org/pdf/2605.01427) | rule-assigned |
 | 2026-04-29 | Reactive Motion Generation via Phase-varying Neural Potential Functions | Ahmet Tekden, Dimitrios Kanoulas, Aude Billard, Yasemin Bekiroglu | [Abstract](https://arxiv.org/abs/2604.26450) · [PDF](https://arxiv.org/pdf/2604.26450) | rule-assigned |
 | 2026-04-27 | MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives | Tingwu Wang, Olivier Dionne, Michael De Ruyter, David Minor et al. | [Abstract](https://arxiv.org/abs/2604.24833) · [PDF](https://arxiv.org/pdf/2604.24833) | rule-assigned |
 | 2026-04-21 | Multi-Gait Learning for Humanoid Robots Using Reinforcement Learning with Selective Adversarial Motion Prior | Yuanye Wu, Keyi Wang, Linqi Ye, Boyang Xing | [Abstract](https://arxiv.org/abs/2604.19102) · [PDF](https://arxiv.org/pdf/2604.19102) | rule-assigned |
@@ -184,7 +191,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-27 | Partial Motion Imitation for Learning Cart Pushing with Legged Manipulators | Mili Das, Morgan Byrd, Donghoon Baek, Sehoon Ha | [Abstract](https://arxiv.org/abs/2603.26659) · [PDF](https://arxiv.org/pdf/2603.26659) | rule-assigned |
 | 2026-03-26 | SafeGuard ASF: SR Agentic Humanoid Robot System for Autonomous Industrial Safety | Thanh Nguyen Canh, Thang Tran Viet, Thanh Tuan Tran, Ben Wei Lim | [Abstract](https://arxiv.org/abs/2603.25353) · [PDF](https://arxiv.org/pdf/2603.25353) | rule-assigned |
 | 2026-03-19 | Empathetic Motion Generation for Humanoid Educational Robots via Reasoning-Guided Vision--Language--Motion Diffusion Architecture | Fuze Sun, Lingyu Li, Lekan Dai, Xinyu Fan | [Abstract](https://arxiv.org/abs/2603.18771) · [PDF](https://arxiv.org/pdf/2603.18771) | rule-assigned |
-| 2026-03-18 | RoboForge: Physically Optimized Text-guided Whole-Body Locomotion for Humanoids | Xichen Yuan, Zhe Li, Bofan Lyu, Kuangji Zuo et al. | [Abstract](https://arxiv.org/abs/2603.17927) · [PDF](https://arxiv.org/pdf/2603.17927) | rule-assigned |
 | 2026-03-17 | Ground Reaction Inertial Poser: Physics-based Human Motion Capture from Sparse IMUs and Insole Pressure Sensors | Ryosuke Hori, Jyun-Ting Song, Zhengyi Luo, Jinkun Cao et al. | [Abstract](https://arxiv.org/abs/2603.16233) · [PDF](https://arxiv.org/pdf/2603.16233) | rule-assigned |
 | 2026-03-16 | Kimodo: Scaling Controllable Human Motion Generation | Davis Rempe, Mathis Petrovich, Ye Yuan, Haotian Zhang et al. | [Abstract](https://arxiv.org/abs/2603.15546) · [PDF](https://arxiv.org/pdf/2603.15546) | rule-assigned |
 | 2026-03-16 | HALO:Closing Sim-to-Real Gap for Heavy-loaded Humanoid Agile Motion Skills via Differentiable Simulation | Xingyi Wang, Chenyun Zhang, Weiji Xie, Chao Yu et al. | [Abstract](https://arxiv.org/abs/2603.15084) · [PDF](https://arxiv.org/pdf/2603.15084) | rule-assigned |
@@ -355,7 +361,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-20 | A Recurrent Neural Network Enhanced Unscented Kalman Filter for Human Motion Prediction | Wansong Liu, Sibo Tian, Boyi Hu, Xiao Liang et al. | [Abstract](https://arxiv.org/abs/2402.13045) · [PDF](https://arxiv.org/pdf/2402.13045) | rule-assigned |
 | 2024-01-23 | Workspace Optimization Techniques to Improve Prediction of Human Motion During Human-Robot Collaboration | Yi-Shiuan Tung, Matthew B. Luebbers, Alessandro Roncone, Bradley Hayes | [Abstract](https://arxiv.org/abs/2401.12965) · [PDF](https://arxiv.org/pdf/2401.12965) | rule-assigned |
 | 2023-12-28 | InsActor: Instruction-driven Physics-based Characters | Jiawei Ren, Mingyuan Zhang, Cunjun Yu, Xiao Ma et al. | [Abstract](https://arxiv.org/abs/2312.17135) · [PDF](https://arxiv.org/pdf/2312.17135) | rule-assigned |
-| 2023-11-17 | Human motion trajectory prediction using the Social Force Model for real-time and low computational cost applications | Oscar Gil, Alberto Sanfeliu | [Abstract](https://arxiv.org/abs/2311.10582) · [PDF](https://arxiv.org/pdf/2311.10582) | rule-assigned |
 
 ---
 

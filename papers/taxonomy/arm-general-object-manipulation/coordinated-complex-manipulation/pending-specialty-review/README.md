@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Coordinated%20%26%20Complex%20Manipulation&specialty=Pending%20specialty%20review#research-workbench)
@@ -25,7 +25,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2025 | Active Vision Might Be All You Need: Exploring Active Vision in Bimanual Robotic Manipulation | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2409.17435) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128253) | needs-review |
-| 2025 | BiFold: Bimanual Cloth Folding with Language Guidance | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2501.16458) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127549) | needs-review |
+| 2025 | BiFold: Bimanual Cloth Folding with Language Guidance | ICRA · Bimanual | [Paper](https://hdl.handle.net/2117/442287) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127549) | needs-review |
 | 2025 | Frozen Triumph: Lessons from GARMI’s Bimanual Trophy Handover at the Kandahar Ski World Cup – Shaping Current Research Directions | IROS · Bimanual | [Paper](https://doi.org/10.1109/IROS60139.2025.11246754) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246754) | needs-review |
 | 2025 | GraphGarment: Learning Garment Dynamics for Bimanual Cloth Manipulation Tasks | IROS · Bimanual | [Paper](https://arxiv.org/pdf/2503.05817) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246283) | needs-review |
 | 2025 | Imitation-Guided Bimanual Planning for Stable Manipulation under Changing External Forces | IROS · Bimanual | [Paper](https://arxiv.org/pdf/2509.19261) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246712) | needs-review |

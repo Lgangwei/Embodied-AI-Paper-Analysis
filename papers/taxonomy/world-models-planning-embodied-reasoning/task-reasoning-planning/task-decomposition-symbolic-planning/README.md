@@ -1,12 +1,12 @@
 # Task Decomposition & Symbolic Planning · 任务分解与符号规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Task%20Reasoning%20%26%20Planning&specialty=Task%20Decomposition%20%26%20Symbolic%20Planning#research-workbench)
 
-> 49 conference papers · 231 recent arXiv papers
+> 49 conference papers · 232 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,7 +27,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | RoboAgent: Chaining Basic Capabilities for Embodied Task Planning | CVPR · Embodied planning | [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_RoboAgent_Chaining_Basic_Capabilities_for_Embodied_Task_Planning_CVPR_2026_paper.html) · [Official](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_RoboAgent_Chaining_Basic_Capabilities_for_Embodied_Task_Planning_CVPR_2026_paper.html) | rule-assigned |
 | 2026 | Hierarchical LLM-Based Multi-Agent Framework with Prompt Optimization for Multi-Robot Task Planning | ICRA · Llm | [Paper](https://arxiv.org/pdf/2602.21670) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697460) | rule-assigned |
 | 2026 | IMR-LLM: Industrial Multi-Robot Task Planning and Program Generation using Large Language Models | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2603.02669) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695905) | rule-assigned |
-| 2026 | Privacy-aware LLM-assisted Task Planning for Home Robots | ICRA · Llm | [Paper](https://doi.org/10.1109/icra57385.2026.11696813) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696813) | rule-assigned |
+| 2026 | Privacy-aware LLM-assisted Task Planning for Home Robots | ICRA · Llm | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696813) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696813) | rule-assigned |
 | 2026 | PSALM-V: Automating Symbolic Planning in Interactive Visual Environments with Large Language Models | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2506.20097) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695799) | rule-assigned |
 | 2026 | VeriGraph: Scene Graphs for Execution Verifiable Robot Planning | ICRA · Scene Graph | [Paper](https://arxiv.org/pdf/2411.10446) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697591) | rule-assigned |
 | 2025 | BadRobot: Jailbreaking Embodied LLM Agents in the Physical World | ICLR · Llm | [Paper](https://arxiv.org/abs/2407.20242) · [Index](https://dblp.org/rec/conf/iclr/ZhangZ00YLXWHLG25) | rule-assigned |
@@ -64,7 +64,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | ISR-LLM: Iterative Self-Refined Large Language Model for Long-Horizon Sequential Task Planning | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2308.13724) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610065) | rule-assigned |
 | 2024 | NNgTL: Neural Network Guided Optimal Temporal Logic Task Planning for Mobile Robots | ICRA · Mobile Robot | [Paper](https://arxiv.org/pdf/2309.14050) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611699) | rule-assigned |
 | 2024 | Optimal Scene Graph Planning with Large Language Model Guidance | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2309.09182) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610599) | rule-assigned |
-| 2024 | PlanCollabNL: Leveraging Large Language Models for Adaptive Plan Generation in Human-Robot Collaboration | ICRA · Large Language Model | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610055) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610055) | rule-assigned |
+| 2024 | PlanCollabNL: Leveraging Large Language Models for Adaptive Plan Generation in Human-Robot Collaboration | ICRA · Large Language Model | [Paper](https://kclpure.kcl.ac.uk/ws/files/249112922/Izquierdo-Badiola_ICRA2024.pdf) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610055) | rule-assigned |
 | 2024 | SMART-LLM: Smart Multi-Agent Robot Task Planning using Large Language Models | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2309.10062) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802322) | rule-assigned |
 | 2024 | Task Planning for Long-Horizon Cooking Tasks Based on Large Language Models | IROS · Large Language Model | [Paper](https://doi.org/10.1109/IROS58592.2024.10801687) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801687) | rule-assigned |
 | 2023 | SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Task Planning | CoRL · Large Language Model | [Paper](https://arxiv.org/pdf/2307.06135) · [Index](https://dblp.org/rec/conf/corl/RanaHGA0S23) | rule-assigned |
@@ -74,13 +74,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Robot Skill Learning with Identification of Preconditions and Postconditions via Level Set Estimation | IROS · Skill Learning | [Paper](https://doi.org/10.1109/IROS47612.2022.9981933) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981933) | rule-assigned |
 | 2022 | Toward Efficient Task Planning for Dual-Arm Tabletop Object Rearrangement | IROS · Object Rearrangement | [Paper](https://arxiv.org/pdf/2207.08078) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981715) | rule-assigned |
 
-## Recent arXiv papers (231)
+## Recent arXiv papers (232)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-16 | WTR-Drive: World-Task Decomposition with Structured Risk Supervision for End-to-End Driving | Haoyu Xing, Shaobing Ding, Guanglei Zhao, Guanhua Zhao et al. | [Abstract](https://arxiv.org/abs/2611.20510) · [PDF](https://arxiv.org/pdf/2611.20510) | rule-assigned |
 | 2026-11-12 | NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning | Xincheng Tan, Ke Wang, Yining Di, Minfeng Zhu | [Abstract](https://arxiv.org/abs/2611.16671) · [PDF](https://arxiv.org/pdf/2611.16671) | rule-assigned |
 | 2026-11-09 | Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation | Emanuele Cuzzocrea, Giuseppina Iannotti, Luca Rossini, Arturo Laurenzi et al. | [Abstract](https://arxiv.org/abs/2611.12409) · [PDF](https://arxiv.org/pdf/2611.12409) | rule-assigned |
 | 2026-10-29 | ProLoop: Progress-Aware Closed-Loop Framework via Structured State Relations for Long-Horizon Robotic Task Planning | Runxin Zou, Qingmiao Liang, Jiatao Zhang, Xinyan Lv et al. | [Abstract](https://arxiv.org/abs/2610.39319) · [PDF](https://arxiv.org/pdf/2610.39319) | rule-assigned |
+| 2026-10-29 | Kairos: A Unified PDDL Planner for Robots: Plans in Milliseconds, with a Guarantee for Every Answer | Francisco Martín Rico, Esther Aguado González, Francisco Miguel Moreno Olivo, Rodrigo Pérez Rodríguez et al. | [Abstract](https://arxiv.org/abs/2610.39454) · [PDF](https://arxiv.org/pdf/2610.39454) | rule-assigned |
 | 2026-10-29 | EmbodiExp: Compositional Experience Transfer for Embodied Agents | Zhifeng Gu, Ying Chen, Rui Jiang, Lei Yi et al. | [Abstract](https://arxiv.org/abs/2610.39180) · [PDF](https://arxiv.org/pdf/2610.39180) | rule-assigned |
 | 2026-10-26 | FISRF: Flexible Instructional Scaffolding Reflection Framework for Robotics Task Planning with Large Language Model | Qingmiao Liang, Jiatao Zhang, Runxin Zou, Yufan Song et al. | [Abstract](https://arxiv.org/abs/2610.35686) · [PDF](https://arxiv.org/pdf/2610.35686) | rule-assigned |
 | 2026-10-20 | SLoSa: Small, Low-Power, and Safe Foundation Models for Robotic Task Planning | Weizhe Xu, Jialiang Fan, Essien Taylor, Zijun Wang et al. | [Abstract](https://arxiv.org/abs/2610.28955) · [PDF](https://arxiv.org/pdf/2610.28955) | rule-assigned |
@@ -111,7 +113,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-05 | Neuro-Symbolic Learning for Long-Horizon Task Planning Under Complex Logical Constraints | Qiwei Du, Zitong Zhan, Shaoshu Su, Bowen Li et al. | [Abstract](https://arxiv.org/abs/2606.06877) · [PDF](https://arxiv.org/pdf/2606.06877) | rule-assigned |
 | 2026-05-09 | AssemPlanner: A Multi-Agent Based Task Planning Framework for Flexible Assembly System | Chenhao Zhang, Chaoran Zhang, Zhaobo Xu, Yongbo Yang et al. | [Abstract](https://arxiv.org/abs/2605.08831) · [PDF](https://arxiv.org/pdf/2605.08831) | rule-assigned |
 | 2026-05-06 | HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Tasks | Nandiraju Gireesh, Yuanliang Ju, Chaoyi Xu, Weiheng Liu et al. | [Abstract](https://arxiv.org/abs/2605.04525) · [PDF](https://arxiv.org/pdf/2605.04525) | rule-assigned |
-| 2026-04-29 | LLM-Flax : Generalizable Robotic Task Planning via Neuro-Symbolic Approaches with Large Language Models | Seongmin Kim, Daegyu Lee | [Abstract](https://arxiv.org/abs/2604.26569) · [PDF](https://arxiv.org/pdf/2604.26569) | rule-assigned |
+| 2026-04-29 | LLM-Flax: LLM-Generated Rules and Object Guidance for Neuro-Symbolic Task Planning | Seongmin Kim, Daegyu Lee | [Abstract](https://arxiv.org/abs/2604.26569) · [PDF](https://arxiv.org/pdf/2604.26569) | rule-assigned |
 | 2026-04-20 | SYMBOLIZER: Symbolic Model-free Task Planning with VLMs | Sami Azirar, Zlatan Ajanovic, Hermann Blum | [Abstract](https://arxiv.org/abs/2604.17830) · [PDF](https://arxiv.org/pdf/2604.17830) | rule-assigned |
 | 2026-04-13 | Ro-SLM: Onboard Small Language Models for Robot Task Planning and Operation Code Generation | Wenhao Wang, Yanyan Li, Long Jiao, Jiawei Yuan | [Abstract](https://arxiv.org/abs/2604.10929) · [PDF](https://arxiv.org/pdf/2604.10929) | rule-assigned |
 | 2026-04-09 | RoboAgent: Chaining Basic Capabilities for Embodied Task Planning | Peiran Xu, Jiaqi Zheng, Yadong Mu | [Abstract](https://arxiv.org/abs/2604.07774) · [PDF](https://arxiv.org/pdf/2604.07774) | rule-assigned |
@@ -308,7 +310,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-02 | Planning as In-Painting: A Diffusion-Based Embodied Task Planning Framework for Environments under Uncertainty | Cheng-Fu Yang, Haoyang Xu, Te-Lin Wu, Xiaofeng Gao et al. | [Abstract](https://arxiv.org/abs/2312.01097) · [PDF](https://arxiv.org/pdf/2312.01097) | rule-assigned |
 | 2023-11-29 | LLM-State: Open World State Representation for Long-horizon Task Planning with Large Language Model | Siwei Chen, Anxing Xiao, David Hsu | [Abstract](https://arxiv.org/abs/2311.17406) · [PDF](https://arxiv.org/pdf/2311.17406) | rule-assigned |
 | 2023-11-27 | Task Tree Retrieval For Robotic Cooking | Chakradhar Reddy Nallu | [Abstract](https://arxiv.org/abs/2312.09434) · [PDF](https://arxiv.org/pdf/2312.09434) | rule-assigned |
-| 2023-11-20 | GPT-4V(ision) for Robotics: Multimodal Task Planning from Human Demonstration | Naoki Wake, Atsushi Kanehira, Kazuhiro Sasabuchi, Jun Takamatsu et al. | [Abstract](https://arxiv.org/abs/2311.12015) · [PDF](https://arxiv.org/pdf/2311.12015) | rule-assigned |
 
 ---
 

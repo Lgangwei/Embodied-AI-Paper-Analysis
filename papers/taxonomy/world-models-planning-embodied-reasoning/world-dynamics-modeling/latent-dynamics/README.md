@@ -1,12 +1,12 @@
 # Latent Dynamics · 潜空间动力学
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=World%20%26%20Dynamics%20Modeling&specialty=Latent%20Dynamics#research-workbench)
 
-> 45 conference papers · 582 recent arXiv papers
+> 45 conference papers · 607 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -49,7 +49,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Multi-Stage Manipulation with Demonstration-Augmented Reward, Policy, and World Model Learning | ICML · Manipulation | [Paper](https://arxiv.org/abs/2503.01837) · [Index](https://dblp.org/rec/journals/corr/abs-2503-01837) | rule-assigned |
 | 2025 | SENSEI: Semantic Exploration Guided by Foundation Models to Learn Versatile World Models | ICML · Exploration | [Paper](https://arxiv.org/abs/2503.01584) · [Index](https://dblp.org/rec/conf/icml/SancaktarGZKM25) | rule-assigned |
 | 2025 | LIMT: Language-Informed Multi-Task Visual World Models | ICRA · World Model | [Paper](https://arxiv.org/pdf/2407.13466) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128817) | rule-assigned |
-| 2025 | LUMOS: Language-Conditioned Imitation Learning with World Models | ICRA · Language Conditioned | [Paper](https://arxiv.org/pdf/2503.10370) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127988) | rule-assigned |
+| 2025 | LUMOS: Language-Conditioned Imitation Learning with World Models | ICRA · Language Conditioned | [Paper](https://ora.ox.ac.uk/objects/uuid:121d6c46-74e3-48b4-9130-048a4e0a599d/files/s2b88qf54j) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127988) | rule-assigned |
 | 2025 | World Model-Based Perception for Visual Legged Locomotion | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2409.16784) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128762) | rule-assigned |
 | 2025 | ManiGaussian++: General Robotic Bimanual Manipulation with Hierarchical Gaussian World Model | IROS · Bimanual | [Paper](https://arxiv.org/pdf/2506.19842) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246564) | rule-assigned |
 | 2025 | World Models for Anomaly Detection during Model-Based Reinforcement Learning Inference | IROS · World Model | [Paper](https://arxiv.org/pdf/2503.02552) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245876) | rule-assigned |
@@ -60,7 +60,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Multi-Task Interactive Robot Fleet Learning with Visual World Models | CoRL · World Model | [Paper](https://arxiv.org/abs/2410.22689) · [Index](https://dblp.org/rec/journals/corr/abs-2410-22689) | rule-assigned |
 | 2024 | 3D-VLA: A 3D Vision-Language-Action Generative World Model | ICML · 3D world model | [Paper](https://arxiv.org/abs/2403.01288) · [Official](https://proceedings.mlr.press/v235/zhen24a.html) | rule-assigned |
 | 2024 | HarmonyDream: Task Harmonization Inside World Models | ICML · World Model | [Paper](https://arxiv.org/abs/2310.00344) · [Index](https://dblp.org/rec/conf/icml/Ma0FX0H0L24) | rule-assigned |
-| 2024 | TWIST: Teacher-Student World Model Distillation for Efficient Sim-to-Real Transfer | ICRA · Sim To Real | [Paper](https://arxiv.org/pdf/2311.03622) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610450) | rule-assigned |
+| 2024 | TWIST: Teacher-Student World Model Distillation for Efficient Sim-to-Real Transfer | ICRA · Sim To Real | [Paper](https://ora.ox.ac.uk/objects/uuid:60cf65aa-acc3-4362-8edf-216dc22c32a4/files/snv9355174) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610450) | rule-assigned |
 | 2024 | Model-based Policy Optimization using Symbolic World Model | IROS · World Model | [Paper](https://arxiv.org/pdf/2407.13518) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801405) | rule-assigned |
 | 2024 | PIVOT-R: Primitive-Driven Waypoint-Aware World Model for Robotic Manipulation | NeurIPS · Manipulation | [Paper](https://arxiv.org/abs/2410.10394) · [Index](https://dblp.org/rec/journals/corr/abs-2410-10394) | rule-assigned |
 | 2024 | Advancing Humanoid Locomotion: Mastering Challenging Terrains with Denoising World Model Learning | RSS · Humanoid | [Paper](https://arxiv.org/pdf/2408.14472) · [Publisher](https://doi.org/10.15607/rss.2024.xx.058) | rule-assigned |
@@ -70,13 +70,39 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | DayDreamer: World Models for Physical Robot Learning | CoRL · World Model | [Paper](https://arxiv.org/abs/2206.14176) · [Index](https://dblp.org/rec/conf/corl/WuEHAG22) | rule-assigned |
 | 2022 | DreamingV2: Reinforcement Learning with Discrete World Models without Reconstruction | IROS · World Model | [Paper](https://arxiv.org/pdf/2203.00494) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981405) | rule-assigned |
 
-## Recent arXiv papers (582)
+## Recent arXiv papers (607)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models | Ziyu Zhu, Shaowei Liu, Albert J. Zhai, Henry Che et al. | [Abstract](https://arxiv.org/abs/2611.25336) · [PDF](https://arxiv.org/pdf/2611.25336) | rule-assigned |
+| 2026-11-19 | Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models | John Won, Yonghoon Dong, Jinwoo Shin | [Abstract](https://arxiv.org/abs/2611.25980) · [PDF](https://arxiv.org/pdf/2611.25980) | rule-assigned |
+| 2026-11-19 | Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models | Yao Zhang, Bin Yu, Shijie Lian, Haishan Liu et al. | [Abstract](https://arxiv.org/abs/2611.25927) · [PDF](https://arxiv.org/pdf/2611.25927) | rule-assigned |
+| 2026-11-19 | CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control | Xu Pan, Chubin Zhang, Xingrui Yu, Runmin Lan et al. | [Abstract](https://arxiv.org/abs/2611.25667) · [PDF](https://arxiv.org/pdf/2611.25667) | reviewed |
+| 2026-11-18 | When to Refine: Selective Search for Frozen Visual World Models | Jingni Huang | [Abstract](https://arxiv.org/abs/2611.24470) · [PDF](https://arxiv.org/pdf/2611.24470) | rule-assigned |
+| 2026-11-18 | WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation | Qianzhong Chen, Muyuan Lin, Yuyin Sun, Mac Schwager et al. | [Abstract](https://arxiv.org/abs/2611.25251) · [PDF](https://arxiv.org/pdf/2611.25251) | rule-assigned |
+| 2026-11-18 | Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans | Chrisantus Eze, Christopher Crick | [Abstract](https://arxiv.org/abs/2611.25243) · [PDF](https://arxiv.org/pdf/2611.25243) | rule-assigned |
+| 2026-11-18 | SemPhys: Semantic-Physical Co-Learning for Humanoid Motion Generation via Differentiable World Models | Zejian Kang, Yeqiang Wang, Zekai Chen, Boyang Shen et al. | [Abstract](https://arxiv.org/abs/2611.24074) · [PDF](https://arxiv.org/pdf/2611.24074) | rule-assigned |
+| 2026-11-18 | Measuring the Conservatism of Latent Safety Filters for World Models | Johannes Mootz, Mani Amani, Reza Akhavian | [Abstract](https://arxiv.org/abs/2611.23685) · [PDF](https://arxiv.org/pdf/2611.23685) | rule-assigned |
+| 2026-11-18 | JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control | Xianhao Pan, Chi Li, Hanchao Li, Yunxin Liu et al. | [Abstract](https://arxiv.org/abs/2611.24062) · [PDF](https://arxiv.org/pdf/2611.24062) | rule-assigned |
+| 2026-11-18 | Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving | Binay Kumar Singh, Niels Da Vitoria Lobo | [Abstract](https://arxiv.org/abs/2611.24840) · [PDF](https://arxiv.org/pdf/2611.24840) | rule-assigned |
+| 2026-11-18 | DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play | Akshay L Chandra, Iman Nematollahi, Lingyue Zhao, Daria Kulikova et al. | [Abstract](https://arxiv.org/abs/2611.24836) · [PDF](https://arxiv.org/pdf/2611.24836) | rule-assigned |
+| 2026-11-18 | Counterfactual World Models: JEPAs That Reason About "What If" | Randall Balestriero, Yann LeCun, Kerda Varaku | [Abstract](https://arxiv.org/abs/2611.24778) · [PDF](https://arxiv.org/pdf/2611.24778) | rule-assigned |
+| 2026-11-18 | CommDreamer: Radio-Geometric World Models for Mapless Cellular-Connected UAV Trajectory Planning | Yuqi Ping, Tianhao Liang, Tingting Zhang | [Abstract](https://arxiv.org/abs/2611.24244) · [PDF](https://arxiv.org/pdf/2611.24244) | rule-assigned |
+| 2026-11-18 | $Z$-sight: Unifying Vision-Language-Action and Latent World Modeling | Junjie Ye, Yiqi Zhao, Muchen Xu, Celina Shiyu Wang et al. | [Abstract](https://arxiv.org/abs/2611.24940) · [PDF](https://arxiv.org/pdf/2611.24940) | reviewed |
+| 2026-11-17 | Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model | Jiaqi Wu, Yongqi Dong, Yijie Zhong, Maple Shao et al. | [Abstract](https://arxiv.org/abs/2611.22998) · [PDF](https://arxiv.org/pdf/2611.22998) | rule-assigned |
+| 2026-11-17 | Progress Predicts Policy | Licheng Zhong, Gim Hee Lee | [Abstract](https://arxiv.org/abs/2611.22491) · [PDF](https://arxiv.org/pdf/2611.22491) | rule-assigned |
+| 2026-11-17 | Perception into Imagination: Executable Memory for World Models | Xianyao Li, Ruitong Tian, Rui Min, Fang Xu et al. | [Abstract](https://arxiv.org/abs/2611.22294) · [PDF](https://arxiv.org/pdf/2611.22294) | rule-assigned |
+| 2026-11-17 | Making the World React Realistically: A Closed-Loop Interactive World Model for Autonomous Driving | Jia Hu, Yang Chang, Panqu Wang, Zhijun Fu et al. | [Abstract](https://arxiv.org/abs/2611.22691) · [PDF](https://arxiv.org/pdf/2611.22691) | rule-assigned |
+| 2026-11-17 | JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling | Tian Lyu, Yichen Jiang, Ziyuan Cheng, Yunda Yan et al. | [Abstract](https://arxiv.org/abs/2611.22543) · [PDF](https://arxiv.org/pdf/2611.22543) | rule-assigned |
+| 2026-11-17 | How Uncertain Is My Action? Self-Correcting Visual Planning with Frozen World Models | Siqing Li, Luming Yang, Yijia Jiao, Junze Deng et al. | [Abstract](https://arxiv.org/abs/2611.23620) · [PDF](https://arxiv.org/pdf/2611.23620) | rule-assigned |
+| 2026-11-16 | Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models | Itamar Mishani, Mukund Krishnakumar, Oren Salzman, Maxim Likhachev | [Abstract](https://arxiv.org/abs/2611.21517) · [PDF](https://arxiv.org/pdf/2611.21517) | rule-assigned |
+| 2026-11-16 | DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects | Yiming Dou, Botao He, Antonio Loquercio, Andrew Owens et al. | [Abstract](https://arxiv.org/abs/2611.22001) · [PDF](https://arxiv.org/pdf/2611.22001) | rule-assigned |
+| 2026-11-15 | JEPA4R: Embodied JEPA World Models with 4D Point Planning | Jiarui Dong, Zhiheng Liang, Yanjun Li, Zeyu Zhang et al. | [Abstract](https://arxiv.org/abs/2611.19771) · [PDF](https://arxiv.org/pdf/2611.19771) | rule-assigned |
+| 2026-11-14 | Successive Convexification in Learned World Models for Safe Offline Planning | Samuel Younger | [Abstract](https://arxiv.org/abs/2611.19466) · [PDF](https://arxiv.org/pdf/2611.19466) | rule-assigned |
 | 2026-11-11 | What World Model Does Active Object Search Need? A Study under Imperfect Detection | Kyeongryeol Go | [Abstract](https://arxiv.org/abs/2611.15689) · [PDF](https://arxiv.org/pdf/2611.15689) | rule-assigned |
 | 2026-11-11 | The Posterior-Prior Epistemic Gap: When World Model Imagination Fails to Carry Task-Relevant Signals | Jaerock Kwon, Elahe Delavari, Donghyun Kim, Haewoon Nam | [Abstract](https://arxiv.org/abs/2611.14955) · [PDF](https://arxiv.org/pdf/2611.14955) | rule-assigned |
-| 2026-11-11 | Fast Inference-Time Policy Refinement via Action-Affine World Models | Run Wang, Yilin Mo, Liang Wu | [Abstract](https://arxiv.org/abs/2611.15011) · [PDF](https://arxiv.org/pdf/2611.15011) | rule-assigned |
+| 2026-11-11 | Frame First, Decode Once: Object-Centric Coordinates and Single-Pass Decoding for System-1 World Models | Abu Anas Ibn Samad | [Abstract](https://arxiv.org/abs/2611.18761) · [PDF](https://arxiv.org/pdf/2611.18761) | rule-assigned |
+| 2026-11-11 | Fast Inference-Time Policy Refinement via Action-Affine World Models | Run Wang, Liang Wu, Ján Drgoňa, Yilin Mo | [Abstract](https://arxiv.org/abs/2611.15011) · [PDF](https://arxiv.org/pdf/2611.15011) | rule-assigned |
 | 2026-11-11 | Does Your World Model Know Actions Have Consequences? | Ayush Gaggar, Jared Berry, Todd D. Murphey | [Abstract](https://arxiv.org/abs/2611.15048) · [PDF](https://arxiv.org/pdf/2611.15048) | rule-assigned |
 | 2026-11-11 | AFTER: A World Model with Adaptive Fast--Slow Timescales for Error-Driven Retention | Haoyi Zhang, Qi Zhang, Yunfan Ren, Yi Bin et al. | [Abstract](https://arxiv.org/abs/2611.15215) · [PDF](https://arxiv.org/pdf/2611.15215) | rule-assigned |
 | 2026-11-10 | From Video Frames to Robot Meta-Frames: A Unified Latent Interface for World Action Models | Guoqiang Liang, Yiqi Lin, Yanzhe Chen, Kevin Yuchen Ma et al. | [Abstract](https://arxiv.org/abs/2611.14365) · [PDF](https://arxiv.org/pdf/2611.14365) | rule-assigned |
@@ -258,9 +284,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-28 | RoboPhys-3D: A Comprehensive Embodied World Model Evaluation via 3D Reconstruction | Tianyi Wang, Jiazhou Chen, Yiming Xu, Xiangyu Li et al. | [Abstract](https://arxiv.org/abs/2608.28718) · [PDF](https://arxiv.org/pdf/2608.28718) | rule-assigned |
 | 2026-08-26 | WALL-SS: Scaling Long-horizon World Models via Next-Scale Autoregression | Maeve Zhang, Rain Sun, Xiang Wang, Cyril Zhang et al. | [Abstract](https://arxiv.org/abs/2608.26239) · [PDF](https://arxiv.org/pdf/2608.26239) | rule-assigned |
 | 2026-08-24 | DreamLedger: Where to Refuse World-Model Imagination Using Execution-Settled Credit | Xianyao Li, Ruitong Tian, Rui Min, Fang Xu et al. | [Abstract](https://arxiv.org/abs/2608.23863) · [PDF](https://arxiv.org/pdf/2608.23863) | rule-assigned |
+| 2026-08-23 | Semantic Role-Structured World Model for Physical Interaction Planning | Juntao Cheng, Yijun Shen, Qunchao Jin, Xiansheng Chen et al. | [Abstract](https://arxiv.org/abs/2608.22294) · [PDF](https://arxiv.org/pdf/2608.22294) | rule-assigned |
 | 2026-08-23 | LD4WAM: Learning Latent Dynamics from Human Videos for World Action Models | Zhenhao Shen, Jiaqi Liang, Jasper Lu, Feng Jiang et al. | [Abstract](https://arxiv.org/abs/2608.22403) · [PDF](https://arxiv.org/pdf/2608.22403) | rule-assigned |
 | 2026-08-23 | DreamMimic: Learning Visuomotor Whole-Body Loco-Manipulation via World Model | Jie Yin, Xingyu Lai | [Abstract](https://arxiv.org/abs/2608.22278) · [PDF](https://arxiv.org/pdf/2608.22278) | rule-assigned |
-| 2026-08-23 | Beyond Instance Slots: Semantically Rich World Models for Physical Interaction Planning | Juntao Cheng, Jingkai Wang, Yijun Shen, Xiansheng Chen et al. | [Abstract](https://arxiv.org/abs/2608.22294) · [PDF](https://arxiv.org/pdf/2608.22294) | rule-assigned |
 | 2026-08-21 | Graph-Operator World Models for Morphology-Parameter Generalization in Continuous Control | Xu Yang, Yiqin Yang, Qianchuan Zhao | [Abstract](https://arxiv.org/abs/2608.20936) · [PDF](https://arxiv.org/pdf/2608.20936) | rule-assigned |
 | 2026-08-20 | Calibrated for Which Policy? Conformal Uncertainty for Fixed World Models Under Intervention | Ayush Mittal, Dhruv Gupta | [Abstract](https://arxiv.org/abs/2610.35877) · [PDF](https://arxiv.org/pdf/2610.35877) | rule-assigned |
 | 2026-08-19 | Progressive Experience Fusion for Multi-Task World Model Control in Endovascular Navigation | Harry Robertshaw, Maxence Boels, Nikola Fischer, Sebastien Ourselin et al. | [Abstract](https://arxiv.org/abs/2608.18647) · [PDF](https://arxiv.org/pdf/2608.18647) | rule-assigned |
@@ -369,7 +395,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-04 | PiL-World: A Chunk-Wise World Model for VLA Policy-in-the-Loop Evaluation | Chong Ma, Taiyi Su, Jian Zhu, Jianjun Zhang et al. | [Abstract](https://arxiv.org/abs/2606.05773) · [PDF](https://arxiv.org/pdf/2606.05773) | rule-assigned |
 | 2026-06-03 | OSCAR: Omni-Embodiment Action-Conditioned World Model for Robotics | Zhuoyuan Wu, Jun Gao | [Abstract](https://arxiv.org/abs/2606.04463) · [PDF](https://arxiv.org/pdf/2606.04463) | rule-assigned |
 | 2026-06-03 | MAD: Mapping-Aware World Models for Agile Quadrotor Flight | Xinhong Zhang, Runqing Wang, Yunfan Ren, Ding Yu et al. | [Abstract](https://arxiv.org/abs/2606.04534) · [PDF](https://arxiv.org/pdf/2606.04534) | rule-assigned |
-| 2026-06-03 | Generalization of World Models under Environmental Variability for Vision-based Quadrotor Navigation | Luca Zanatta, Grzegorz Malczyk, Kostas Alexis | [Abstract](https://arxiv.org/abs/2606.05015) · [PDF](https://arxiv.org/pdf/2606.05015) | rule-assigned |
+| 2026-06-03 | Flying on Imagination: DreamerV3-Style World Models under Environment Distribution Shift for Quadrotor Navigation | Luca Zanatta, Grzegorz Malczyk, Kostas Alexis | [Abstract](https://arxiv.org/abs/2606.05015) · [PDF](https://arxiv.org/pdf/2606.05015) | rule-assigned |
 | 2026-06-02 | NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation | Aarti Basant, Amlan Kar, Despoina Paschalidou, Fangyin Wei et al. | [Abstract](https://arxiv.org/abs/2606.03159) · [PDF](https://arxiv.org/pdf/2606.03159) | rule-assigned |
 | 2026-06-02 | CLAW: Continuous Latent Action World Models via Adversarial Regularization | Tewodros Ayalew, Samuel Wheeler, Matthew Jeung, Xiao Zhang et al. | [Abstract](https://arxiv.org/abs/2606.04130) · [PDF](https://arxiv.org/pdf/2606.04130) | rule-assigned |
 | 2026-06-02 | AirDreamer: Generalist Drone Navigation with World Models | Zian Liu, Andong Yang, Chunkai Yang, Ruidong An et al. | [Abstract](https://arxiv.org/abs/2606.03252) · [PDF](https://arxiv.org/pdf/2606.03252) | rule-assigned |
@@ -655,7 +681,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-11-29 | LanGWM: Language Grounded World Model | Rudra P. K. Poudel, Harit Pandya, Chao Zhang, Roberto Cipolla | [Abstract](https://arxiv.org/abs/2311.17593) · [PDF](https://arxiv.org/pdf/2311.17593) | rule-assigned |
 | 2023-11-27 | Learning Multimodal Latent Dynamics for Human-Robot Interaction | Vignesh Prasad, Lea Heitlinger, Dorothea Koert, Ruth Stock-Homburg et al. | [Abstract](https://arxiv.org/abs/2311.16380) · [PDF](https://arxiv.org/pdf/2311.16380) | rule-assigned |
 | 2023-11-22 | ADriver-I: A General World Model for Autonomous Driving | Fan Jia, Weixin Mao, Yingfei Liu, Yucheng Zhao et al. | [Abstract](https://arxiv.org/abs/2311.13549) · [PDF](https://arxiv.org/pdf/2311.13549) | rule-assigned |
-| 2023-11-20 | MUVO: A Multimodal Generative World Model for Autonomous Driving with Geometric Representations | Daniel Bogdoll, Yitian Yang, Tim Joseph, Melih Yazgan et al. | [Abstract](https://arxiv.org/abs/2311.11762) · [PDF](https://arxiv.org/pdf/2311.11762) | rule-assigned |
 
 ---
 

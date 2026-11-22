@@ -359,9 +359,10 @@ class ArxivRefreshReceiptTests(unittest.TestCase):
     def test_markdown_reports_limits_without_false_withdrawal_or_merge_claims(self):
         content = refresh.render_receipt(self.build())
         for text in ("API 声明", "2023-10-04", "2023-10-08", "2026-10-04", "窗口内未出现，原因未确认",
-                     "不表示撤稿", "人工全文精读", "PR 未合并期间", "Robot 2610.00001"):
+                     "不表示撤稿", "人工全文精读", "不会自动合并", "需另行核验 GitHub", "Robot 2610.00001"):
             self.assertIn(text, content)
         self.assertNotIn("已撤稿", content)
+        self.assertNotIn("PR #1", content)
         self.assertIn("catalog-refresh-2026-10-08.json", content)
 
     def test_existing_receipts_are_immutable_and_identical_content_is_idempotent(self):

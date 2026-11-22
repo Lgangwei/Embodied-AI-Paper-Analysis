@@ -1,12 +1,12 @@
 # Depth & Point Clouds · 深度与点云
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=Depth%20%26%20Point%20Clouds#research-workbench)
 
-> 16 conference papers · 454 recent arXiv papers
+> 16 conference papers · 455 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -41,10 +41,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Any2Policy: Learning Visuomotor Policy with Any-Modality | NeurIPS · Visuomotor | [Paper](https://doi.org/10.52202/079017-4244) · [Publisher](https://doi.org/10.52202/079017-4244) | rule-assigned |
 | 2022 | f-Cal: Aleatoric uncertainty quantification for robot perception via calibrated neural regression | ICRA · Robot Perception | [Paper](https://arxiv.org/pdf/2109.13913) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811903) | rule-assigned |
 
-## Recent arXiv papers (454)
+## Recent arXiv papers (455)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | MIR-Depth: Multi-Range Refinement for Single-View RGB-D Depth Completion of Transparent Objects | Xinzhe Fu, Qi Shao, Yuanfei Xie, Taoyu Wu et al. | [Abstract](https://arxiv.org/abs/2611.25417) · [PDF](https://arxiv.org/pdf/2611.25417) | rule-assigned |
+| 2026-11-17 | TRIDENT: Efficient Triple-Task Learning of Dehazing, Depth, and Uncertainty Estimation for Underwater 3-D Robot Visual Perception | Geonmo Yang, Younggun Cho | [Abstract](https://arxiv.org/abs/2611.22224) · [PDF](https://arxiv.org/pdf/2611.22224) | rule-assigned |
+| 2026-11-17 | The Multivariate Feedback Particle Filter for State-dependent Multiplicative Noises and Its Application to Attitude and Pose Estimations | Jingyao You, Xue Luo | [Abstract](https://arxiv.org/abs/2611.22518) · [PDF](https://arxiv.org/pdf/2611.22518) | rule-assigned |
 | 2026-11-11 | Adapting Monocular Depth Estimation in Novel Scenes through Disparity Refinement and Robot Ego-Motion | Dimitrios Chatziparaschis, Georgios Georgakis, Adnan I. Ansar, Shehryar Khattak et al. | [Abstract](https://arxiv.org/abs/2611.14958) · [PDF](https://arxiv.org/pdf/2611.14958) | rule-assigned |
 | 2026-11-10 | UGG: Unified Generative Geometry Model | Amani Kiruga, Zhiyi Li, Ruojin Cai, Hansen Lillemark et al. | [Abstract](https://arxiv.org/abs/2611.14440) · [PDF](https://arxiv.org/pdf/2611.14440) | rule-assigned |
 | 2026-11-09 | Rethinking Radar 3D Perception: Representation Learning from Raw Spectra | Miao Zhang, Mohamed Abdelsamad, Bin Yang, Sherif Abdulatif et al. | [Abstract](https://arxiv.org/abs/2611.12334) · [PDF](https://arxiv.org/pdf/2611.12334) | rule-assigned |
@@ -125,7 +128,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-25 | Learning Motion Feasibility from Point Clouds in Cluttered Environments | Sajid Ansari, Arthi, Girish Varma, Antony Thomas | [Abstract](https://arxiv.org/abs/2606.26700) · [PDF](https://arxiv.org/pdf/2606.26700) | rule-assigned |
 | 2026-06-23 | ArtiTwinSplat: Interactable Digital Twin Reconstruction via Gaussian Splatting from RGB-D videos | Pranjal Mishra, René Zurbrügg, Max Wilder-Smith, Marco Hutter et al. | [Abstract](https://arxiv.org/abs/2606.24628) · [PDF](https://arxiv.org/pdf/2606.24628) | rule-assigned |
 | 2026-06-22 | Can Single-View Mesh Reconstruction Generalize to Robot Camera Rotation? | Yu Zhan, Guangcheng Chen, Hanjing Ye, Zhiqin Cheng et al. | [Abstract](https://arxiv.org/abs/2606.22987) · [PDF](https://arxiv.org/pdf/2606.22987) | rule-assigned |
-| 2026-06-21 | Curvature-aware 3D length estimation of greenhouse cucumbers using RGB-D imaging and cubic spline arc-length integration | Manveen Kaur, Rajmeet Singh, Saeed Mozaffri, Shahpour Alirezaee | [Abstract](https://arxiv.org/abs/2606.22439) · [PDF](https://arxiv.org/pdf/2606.22439) | rule-assigned |
+| 2026-06-21 | Curvature-aware 3D length estimation of greenhouse cucumbers using RGB-D imaging and cubic spline arc-length integration | Manveen Kaur, Rajmeet Singh, Saeed Mozaffri, Majid Ahmadi et al. | [Abstract](https://arxiv.org/abs/2606.22439) · [PDF](https://arxiv.org/pdf/2606.22439) | rule-assigned |
 | 2026-06-19 | A UAV-Mounted Sensor Network for Close-Range Inspection of Wind Turbine Rotor Blades | Jost Wittmann, Ahmed Abdullahi Hassan, Nils Kömpe, Andreas Nüchter | [Abstract](https://arxiv.org/abs/2606.21220) · [PDF](https://arxiv.org/pdf/2606.21220) | rule-assigned |
 | 2026-06-18 | TIDY: Thermal Infrared Image Denoising via Wavelet Domain Entropy and Directional Stripe Index | Tai Hyoung Rhee, Dong-Guw Lee, Ayoung Kim | [Abstract](https://arxiv.org/abs/2606.19813) · [PDF](https://arxiv.org/pdf/2606.19813) | rule-assigned |
 | 2026-06-16 | GeneralVLA-2: Geometry-Aware Reconstruction and Governed Memory for Robot Planning | Haoyu Wang, Guoqing Ma, Zeyu Zhang, Yandong Guo et al. | [Abstract](https://arxiv.org/abs/2606.17480) · [PDF](https://arxiv.org/pdf/2606.17480) | rule-assigned |
@@ -497,8 +500,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-05 | MGTR: Multi-Granular Transformer for Motion Prediction with LiDAR | Yiqian Gan, Hao Xiao, Yizhe Zhao, Ethan Zhang et al. | [Abstract](https://arxiv.org/abs/2312.02409) · [PDF](https://arxiv.org/pdf/2312.02409) | rule-assigned |
 | 2023-12-04 | Unsupervised Change Detection for Space Habitats Using 3D Point Clouds | Jamie Santos, Holly Dinkel, Julia Di, Paulo V. K. Borges et al. | [Abstract](https://arxiv.org/abs/2312.02396) · [PDF](https://arxiv.org/pdf/2312.02396) | rule-assigned |
 | 2023-12-02 | Paved2Paradise: Cost-Effective and Scalable LiDAR Simulation by Factoring the Real World | Michael A. Alcorn, Noah Schwartz | [Abstract](https://arxiv.org/abs/2312.01117) · [PDF](https://arxiv.org/pdf/2312.01117) | rule-assigned |
-| 2023-11-21 | Robust Hole-Detection in Triangular Meshes Irrespective of the Presence of Singular Vertices | Mauhing Yip, Annette Stahl, Christian Schellewald | [Abstract](https://arxiv.org/abs/2311.12466) · [PDF](https://arxiv.org/pdf/2311.12466) | rule-assigned |
-| 2023-11-21 | Multi-Resolution Planar Region Extraction for Uneven Terrains | Yinghan Sun, Linfang Zheng, Hua Chen, Wei Zhang | [Abstract](https://arxiv.org/abs/2311.12562) · [PDF](https://arxiv.org/pdf/2311.12562) | rule-assigned |
 
 ---
 

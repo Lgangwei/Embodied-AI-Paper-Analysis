@@ -6,10 +6,19 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from sync_conference_census import online_links, fetch_venue
+from sync_conference_census import online_links, fetch_venue, venue_matches
 
 
 class ConferenceSourceTests(unittest.TestCase):
+    def test_host_conference_name_does_not_admit_a_workshop(self):
+        aliases = ("international conference on robotics and automation", "icra")
+        self.assertFalse(venue_matches(
+            "Proceedings of the 3rd Future of Construction Workshop at the "
+            "International Conference on Robotics and Automation (ICRA 2024)", aliases))
+        self.assertFalse(venue_matches("ICRA Workshops", aliases))
+        self.assertTrue(venue_matches(
+            "2024 IEEE International Conference on Robotics and Automation (ICRA)", aliases))
+
     def test_arxiv_doi_does_not_prove_publisher_acceptance(self):
         paper, source, tier = online_links({
             "externalIds": {"DOI": "10.48550/arXiv.2501.12345", "ArXiv": "2501.12345"},

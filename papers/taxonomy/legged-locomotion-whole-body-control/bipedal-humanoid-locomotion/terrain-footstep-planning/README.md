@@ -1,12 +1,12 @@
 # Terrain & Footstep Planning · 复杂地形与落脚规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Bipedal%20%26%20Humanoid%20Locomotion&specialty=Terrain%20%26%20Footstep%20Planning#research-workbench)
 
-> 12 conference papers · 42 recent arXiv papers
+> 12 conference papers · 43 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -37,10 +37,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Anisotropic-Stiffness Belt in Mono wheeled Flexible Track for Rough Terrain Locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS47612.2022.9981247) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981247) | rule-assigned |
 | 2022 | Elevation Mapping for Locomotion and Navigation using GPU | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2204.12876) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981507) | rule-assigned |
 
-## Recent arXiv papers (42)
+## Recent arXiv papers (43)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-15 | AlphaTruck: A Platform for High-Speed Off-Road Autonomy on Unstructured Terrain | Rwik Rana, Adam J. Thorpe, Jesse Quattrociocchi, William Ward et al. | [Abstract](https://arxiv.org/abs/2611.19730) · [PDF](https://arxiv.org/pdf/2611.19730) | rule-assigned |
 | 2026-11-08 | HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model | Ziwon Yoon, Seok Hwan Kim, Yiyu Chen, Quan Nguyen et al. | [Abstract](https://arxiv.org/abs/2611.11665) · [PDF](https://arxiv.org/pdf/2611.11665) | rule-assigned |
 | 2026-11-06 | Capturability-Aware Footstep Planning in Cluttered Environments: A Recursively Feasible Sequential MPC on Axis-Aligned Safe Corridors | Athanasios Kyriakopoulos, Shubham S. Kumbhar, Kunal S. Narkhede, Abhijeet M. Kulkarni et al. | [Abstract](https://arxiv.org/abs/2611.10169) · [PDF](https://arxiv.org/pdf/2611.10169) | rule-assigned |
 | 2026-10-27 | TACOS: Terrain-Aware COntact Supervision for Visual Footstep Planning | Jean-Michel Fortin, William Larrivée-Hardy, Gabriel Jeanson, Olivier Gamache et al. | [Abstract](https://arxiv.org/abs/2610.37806) · [PDF](https://arxiv.org/pdf/2610.37806) | rule-assigned |

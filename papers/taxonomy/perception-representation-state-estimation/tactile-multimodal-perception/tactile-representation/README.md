@@ -1,12 +1,12 @@
 # Tactile Representation · 触觉表征
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Tactile%20%26%20Multimodal%20Perception&specialty=Tactile%20Representation#research-workbench)
 
-> 64 conference papers · 137 recent arXiv papers
+> 64 conference papers · 140 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,11 +26,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2026 | AdaDexGrasp: Adaptive Dexterous Grasping via 3D Visuo-Tactile Representation Fusion | ECCV · Dexterous | [Paper](https://arxiv.org/pdf/2608.07600) · [Publisher](https://doi.org/10.1007/978-3-032-36969-7_13) | rule-assigned |
 | 2026 | AnyTouch 2: General Optical Tactile Representation Learning For Dynamic Tactile Perception | ICLR · Tactile | [Paper](https://arxiv.org/abs/2602.09617) · [Index](https://dblp.org/rec/journals/corr/abs-2602-09617) | rule-assigned |
-| 2026 | Constructing Contact Estimation Models for Barometric Tactile Sensors | ICRA · Tactile | [Paper](https://doi.org/10.1109/icra57385.2026.11697189) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697189) | rule-assigned |
+| 2026 | Constructing Contact Estimation Models for Barometric Tactile Sensors | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697189) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697189) | rule-assigned |
 | 2026 | How to Train your Tactile Model: Tactile Perception with Multi-fingered Robot Hands | ICRA · Multi Finger | [Paper](https://arxiv.org/pdf/2604.00744) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696942) | rule-assigned |
 | 2026 | MultiDiffSense: Diffusion-Based Multi-Modal Visuo-Tactile Image Generation Conditioned on Object Shape and Contact Pose | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2602.19348) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696419) | rule-assigned |
 | 2026 | Tactile Recognition of Both Shapes and Materials with Automatic Feature Optimization-Enabled Meta Learning | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2603.08423) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696120) | rule-assigned |
-| 2026 | Touch with Insight: Physics-Aware Data-Driven Learning for EIT-Based Tactile Sensing | ICRA · Tactile | [Paper](https://doi.org/10.1109/icra57385.2026.11696850) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696850) | rule-assigned |
+| 2026 | Touch with Insight: Physics-Aware Data-Driven Learning for EIT-Based Tactile Sensing | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696850) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696850) | rule-assigned |
 | 2025 | Sensor-Invariant Tactile Representation | ICLR · Tactile | [Paper](https://arxiv.org/abs/2502.19638) · [Index](https://dblp.org/rec/conf/iclr/GuptaMJ025) | rule-assigned |
 | 2025 | ACROSS: A Deformation-Based Cross-Modal Representation for Robotic Tactile Perception | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2411.08533) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127851) | rule-assigned |
 | 2025 | Enhancing Adaptivity of Two-Fingered Object Reorientation Using Tactile-Based Online Optimization of Deconstructed Actions | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2503.11041) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127901) | rule-assigned |
@@ -75,8 +75,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Attention for Robot Touch: Tactile Saliency Prediction for Robust Sim-to-Real Tactile Control | IROS · Sim To Real | [Paper](https://arxiv.org/pdf/2307.14510) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341888) | rule-assigned |
 | 2023 | Content Estimation Through Tactile Interactions with Deformable Containers | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS55552.2023.10342436) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342436) | rule-assigned |
 | 2023 | GelSight Svelte: A Human Finger-Shaped Single-Camera Tactile Robot Finger with Large Sensing Coverage and Proprioceptive Sensing | IROS · Tactile | [Paper](https://arxiv.org/pdf/2309.10885) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341646) | rule-assigned |
-| 2023 | Learn from Incomplete Tactile Data: Tactile Representation Learning with Masked Autoencoders | IROS · Tactile | [Paper](https://arxiv.org/pdf/2307.07358) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341788) | rule-assigned |
-| 2023 | Placing by Touching: An Empirical Study on the Importance of Tactile Sensing for Precise Object Placing | IROS · Tactile | [Paper](https://arxiv.org/pdf/2210.02054) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342340) | rule-assigned |
+| 2023 | Learn from Incomplete Tactile Data: Tactile Representation Learning with Masked Autoencoders | IROS · Tactile | [Paper](https://uwe-repository.worktribe.com/preview/14697028/insufficient_touch.pdf) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341788) | rule-assigned |
+| 2023 | Placing by Touching: An Empirical Study on the Importance of Tactile Sensing for Precise Object Placing | IROS · Tactile | [Paper](https://digital.csic.es/bitstream/10261/355082/1/IROS2023_Tactile_Placing.pdf) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342340) | rule-assigned |
 | 2023 | Push to Know! - Visuo-Tactile Based Active Object Parameter Inference with Dual Differentiable Filtering | IROS · Tactile | [Paper](https://arxiv.org/pdf/2308.01001) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341832) | rule-assigned |
 | 2023 | Re-Evaluating Parallel Finger-Tip Tactile Sensing for Inferring Object Adjectives: An Empirical Study | IROS · Tactile | [Paper](https://arxiv.org/pdf/2303.06656) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342262) | rule-assigned |
 | 2023 | Robotic Defect Inspection with Visual and Tactile Perception for Large-Scale Components | IROS · Tactile | [Paper](https://arxiv.org/pdf/2309.04590) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341590) | rule-assigned |
@@ -89,10 +89,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Play it by Ear: Learning Skills amidst Occlusion through Audio-Visual Imitation Learning | RSS · Imitation Learning | [Paper](https://arxiv.org/pdf/2205.14850) · [Index](https://dblp.org/rec/journals/corr/abs-2205-14850) | rule-assigned |
 | 2022 | Understanding Dynamic Tactile Sensing for Liquid Property Estimation | RSS · Tactile | [Paper](https://arxiv.org/pdf/2205.08771) · [Index](https://dblp.org/rec/journals/corr/abs-2205-08771) | rule-assigned |
 
-## Recent arXiv papers (137)
+## Recent arXiv papers (140)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | Physics-Informed Tactile-based Shape Estimation of Deformable Linear Objects | Rotem Atari, Stav Ashur, Avishai Sintov | [Abstract](https://arxiv.org/abs/2611.22990) · [PDF](https://arxiv.org/pdf/2611.22990) | rule-assigned |
+| 2026-11-16 | TaF-Foundation: Wrench-Grounded Cross-Sensor Tactile Representations | Jiaming Jiang, Yuzhe Huang, Baokun Yang, Hao Liang et al. | [Abstract](https://arxiv.org/abs/2611.20718) · [PDF](https://arxiv.org/pdf/2611.20718) | rule-assigned |
+| 2026-11-16 | TacBridge: Learning Unified Tactile Representations through Cross-Sensor Correspondence | Yongji Fu, Yijiong Lin, Yi Zhou, Yi Qi et al. | [Abstract](https://arxiv.org/abs/2611.20939) · [PDF](https://arxiv.org/pdf/2611.20939) | rule-assigned |
 | 2026-11-09 | Learning Heterogeneous Tactile Representation for General Dexterous Manipulation | Bing Han, Yichuan Peng, Haoyu Dong, Yuanmeng Hu et al. | [Abstract](https://arxiv.org/abs/2611.12806) · [PDF](https://arxiv.org/pdf/2611.12806) | rule-assigned |
 | 2026-11-06 | Robust Readout of Cross-Point Resistive Arrays via Time-Domain Optimization | Taro Tako, Hiroshi Kaminaga, Taisuke Kobayashi | [Abstract](https://arxiv.org/abs/2611.09059) · [PDF](https://arxiv.org/pdf/2611.09059) | rule-assigned |
 | 2026-11-06 | A wearable input/output interface learns personalized models of haptic perception | Wen Li, E. Magnus Adams, Zijie Xu, Jiawen Yao et al. | [Abstract](https://arxiv.org/abs/2611.09708) · [PDF](https://arxiv.org/pdf/2611.09708) | rule-assigned |

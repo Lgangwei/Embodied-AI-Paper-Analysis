@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation&specialty=Pending%20specialty%20review#research-workbench)
@@ -28,10 +28,10 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Design, Mapping, and Contact Anticipation with 3D-printed Whole-Body Tactile and Proximity Sensors | ICRA · Whole Body | [Paper](https://arxiv.org/pdf/2603.04714) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695936) | needs-review |
 | 2026 | EasyMimic: A Low-Cost Framework for Robot Imitation Learning from Human Videos | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2602.11464) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696502) | needs-review |
 | 2026 | Human-Centered Development of Guide Dog Robots: Quiet and Stable Locomotion Control | ICRA · Locomotion | [Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13663884/pdf/nihms-2202471.pdf) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696250) | needs-review |
-| 2026 | Investigation of Multiple Buoyancy Controller Equipped Underwater Glider Robot Modeling for Control System Development and Gliding Simulation | ICRA · Simulation | [Paper](https://doi.org/10.1109/icra57385.2026.11697088) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697088) | needs-review |
-| 2026 | Morphogenetic Assembly and Adaptive Control for Heterogeneous Modular Robots | ICRA · Assembly | [Paper](https://doi.org/10.1109/icra57385.2026.11697421) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697421) | needs-review |
-| 2026 | MultiHand: Design and Verification of a Dexterous Hand with Multi-modal Grasping Capabilities | ICRA · Dexterous | [Paper](https://doi.org/10.1109/icra57385.2026.11697015) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697015) | needs-review |
-| 2026 | Proactive Grasp Assistance in a Robotic Hand Exoskeleton Improves Performance and Preference in Challenging Tasks | ICRA · Robotic Hand | [Paper](https://doi.org/10.1109/icra57385.2026.11696073) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696073) | needs-review |
+| 2026 | Investigation of Multiple Buoyancy Controller Equipped Underwater Glider Robot Modeling for Control System Development and Gliding Simulation | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697088) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697088) | needs-review |
+| 2026 | Morphogenetic Assembly and Adaptive Control for Heterogeneous Modular Robots | ICRA · Assembly | [Paper](https://arxiv.org/pdf/2602.10561) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697421) | needs-review |
+| 2026 | MultiHand: Design and Verification of a Dexterous Hand with Multi-modal Grasping Capabilities | ICRA · Dexterous | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697015) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697015) | needs-review |
+| 2026 | Proactive Grasp Assistance in a Robotic Hand Exoskeleton Improves Performance and Preference in Challenging Tasks | ICRA · Robotic Hand | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696073) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696073) | needs-review |
 | 2026 | Underactuated multimodal jumping robot for extraterrestrial exploration | ICRA · Exploration | [Paper](https://arxiv.org/pdf/2603.06525) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697336) | needs-review |
 | 2025 | AnyTouch: Learning Unified Static-Dynamic Representation across Multiple Visuo-tactile Sensors | ICLR · Tactile | [Paper](https://arxiv.org/abs/2502.12191) · [Index](https://dblp.org/rec/journals/corr/abs-2502-12191) | needs-review |
 | 2025 | ReGen: Generative Robot Simulation via Inverse Design | ICLR · Simulation | [Paper](https://arxiv.org/abs/2511.04769) · [Index](https://dblp.org/rec/conf/iclr/NguyenWHASRKR25) | needs-review |
@@ -110,6 +110,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-18 | RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop | Ghadi Nehme, Dahyun Nam, Akshay Govind Srinivasan, Faez Ahmed | [Abstract](https://arxiv.org/abs/2611.23855) · [PDF](https://arxiv.org/pdf/2611.23855) | needs-review |
+| 2026-11-17 | HandUMI: A Modular Hand-Worn Parallel-Jaw Interface for Robot-Free Bimanual Data Capture | Brik Meza, Leonardo Perez, Alvaro Mendoza-Li, Aniela Ubillus et al. | [Abstract](https://arxiv.org/abs/2611.22146) · [PDF](https://arxiv.org/pdf/2611.22146) | needs-review |
 | 2026-11-06 | Agibot: An Open-Source Modular Swerve-Drive Robot Platform for Agricultural Robotics Research and Education | Moeen Ul Islam, Bishal Adhikari, Kori Edwards, Lorien Harvey et al. | [Abstract](https://arxiv.org/abs/2611.10235) · [PDF](https://arxiv.org/pdf/2611.10235) | needs-review |
 | 2026-10-30 | Does Validation Loss Predict Real-Robot Success? Evidence from Four Imitation-Learning Policies on a Low-Cost Arm | Simon Cowling | [Abstract](https://arxiv.org/abs/2611.00283) · [PDF](https://arxiv.org/pdf/2611.00283) | needs-review |
 | 2026-10-27 | VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning | Bojun Zou, Wenhao Yu, Jiaohao Li, Jiaxuan Lin et al. | [Abstract](https://arxiv.org/abs/2610.37378) · [PDF](https://arxiv.org/pdf/2610.37378) | needs-review |
@@ -123,7 +125,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-10 | Design and Evaluation of a Collaborative Teleoperation Interface for Multi-Operator Multi-Robot Systems in Challenging Environments | Alperen Kenan, Juan José García Cárdenas, Adriana Tapus, Paul Bremner et al. | [Abstract](https://arxiv.org/abs/2610.15001) · [PDF](https://arxiv.org/pdf/2610.15001) | needs-review |
 | 2026-10-08 | TACROSS: An Efficient and Low-Cost Scalable Human Touch System Across Heterogeneous Tactile Sensors for Dexterous Robot Learning | Bo Chen, Huanzhang Hu, Junyang Ma, Bo Yue et al. | [Abstract](https://arxiv.org/abs/2610.11945) · [PDF](https://arxiv.org/pdf/2610.11945) | needs-review |
 | 2026-10-06 | PhoneBot: A Low-Cost Open Humanoid Robot Platform Reusing Smartphones | Ruochen Hou, Quanyou Wang, Daniel Koh, Dennis W. Hong | [Abstract](https://arxiv.org/abs/2610.08737) · [PDF](https://arxiv.org/pdf/2610.08737) | needs-review |
-| 2026-10-01 | In CEM, a World Model Is Also a Proposal Mechanism | Oliver Obst, Frieder Stolzenburg | [Abstract](https://arxiv.org/abs/2610.00921) · [PDF](https://arxiv.org/pdf/2610.00921) | needs-review |
 | 2026-09-25 | Quadruped Obstacle Avoidance and Footstep Planning with Distributed Low-cost Time-of-Flight Sensors | Giammarco Caroleo, Timothée Mahamoodally, Matteo Manzardo, Jin Jin et al. | [Abstract](https://arxiv.org/abs/2609.31008) · [PDF](https://arxiv.org/pdf/2609.31008) | needs-review |
 | 2026-09-25 | Design and Characterization of a Variable-Length Continuum Mechanism with Force Locking | Katelyn King, Veronica Fish, Allison M. Okamura | [Abstract](https://arxiv.org/abs/2609.30759) · [PDF](https://arxiv.org/pdf/2609.30759) | needs-review |
 | 2026-09-25 | Co-design of trajectory and morphology for a vertical jump-climbing robot | Christopher Y. Xu, Elliot W. Hawkes | [Abstract](https://arxiv.org/abs/2609.31014) · [PDF](https://arxiv.org/pdf/2609.31014) | needs-review |
@@ -172,7 +173,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-10 | TiPToP: A Modular Open-Vocabulary Robot Manipulation System That Plans | William Shen, Nishanth Kumar, Sahit Chintalapudi, Ryan Lindeborg et al. | [Abstract](https://arxiv.org/abs/2603.09971) · [PDF](https://arxiv.org/pdf/2603.09971) | needs-review |
 | 2026-03-06 | Underactuated multimodal jumping robot for extraterrestrial exploration | Neil R. Wagner, Justin K. Yim | [Abstract](https://arxiv.org/abs/2603.06525) · [PDF](https://arxiv.org/pdf/2603.06525) | needs-review |
 | 2026-03-05 | Observer Design for Augmented Reality-based Teleoperation of Soft Robots | Jorge Francisco García-Samartín, Iago López Pérez, Emirhan Yolcu, Jaime del Cerro et al. | [Abstract](https://arxiv.org/abs/2603.05015) · [PDF](https://arxiv.org/pdf/2603.05015) | needs-review |
-| 2026-03-05 | Gait Generation Balancing Joint Load and Mobility for Legged Modular Robots with Easily Detachable Joints | Kennosuke Chihara, Takuya Kiyokawa, Kensuke Harada | [Abstract](https://arxiv.org/abs/2603.04757) · [PDF](https://arxiv.org/pdf/2603.04757) | needs-review |
+| 2026-03-05 | Gait Generation Balancing Joint Load and Mobility for Legged Modular Robots with Easily Detachable Joints | Kennosuke Chihara, Takuya Kiyokawa, Tetsuya Shitara, Kensuke Harada | [Abstract](https://arxiv.org/abs/2603.04757) · [PDF](https://arxiv.org/pdf/2603.04757) | needs-review |
 | 2026-03-05 | Design, Mapping, and Contact Anticipation with 3D-printed Whole-Body Tactile and Proximity Sensors | Carson Kohlbrenner, Anna Soukhovei, Caleb Escobedo, Nataliya Nechyporenko et al. | [Abstract](https://arxiv.org/abs/2603.04714) · [PDF](https://arxiv.org/pdf/2603.04714) | needs-review |
 | 2026-03-01 | Agent-Based Simulation of Trust Development in Human-Robot Teams: An Empirically-Validated Framework | Ravi Kalluri | [Abstract](https://arxiv.org/abs/2603.01189) · [PDF](https://arxiv.org/pdf/2603.01189) | needs-review |
 | 2026-02-24 | CableRobotGraphSim: A Graph Neural Network for Modeling Partially Observable Cable-Driven Robot Dynamics | Nelson Chen, William R. Johnson, Rebecca Kramer-Bottiglio, Kostas Bekris et al. | [Abstract](https://arxiv.org/abs/2602.21331) · [PDF](https://arxiv.org/pdf/2602.21331) | needs-review |
@@ -336,7 +337,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-02 | Swarm-GPT: Combining Large Language Models with Safe Motion Planning for Robot Choreography Design | Aoran Jiao, Tanmay P. Patel, Sanjmi Khurana, Anna-Mariya Korol et al. | [Abstract](https://arxiv.org/abs/2312.01059) · [PDF](https://arxiv.org/pdf/2312.01059) | needs-review |
 | 2023-11-28 | Integration of Robotics, Computer Vision, and Algorithm Design: A Chinese Poker Self-Playing Robot | Kuan-Huang Yu | [Abstract](https://arxiv.org/abs/2312.09455) · [PDF](https://arxiv.org/pdf/2312.09455) | needs-review |
 | 2023-11-28 | Design and trajectory tracking control of CuRobot: A Cubic Reversible Robot | Kai Yang, Jiahui Wang, Yuchen Weng, Baolei Wu et al. | [Abstract](https://arxiv.org/abs/2311.16809) · [PDF](https://arxiv.org/pdf/2311.16809) | needs-review |
-| 2023-11-20 | Design of Planar Collision-free Trochoidal Paths for a Multi-robot Swarm | Adil Shiyas, Sachit Rao | [Abstract](https://arxiv.org/abs/2311.11720) · [PDF](https://arxiv.org/pdf/2311.11720) | needs-review |
 
 ---
 

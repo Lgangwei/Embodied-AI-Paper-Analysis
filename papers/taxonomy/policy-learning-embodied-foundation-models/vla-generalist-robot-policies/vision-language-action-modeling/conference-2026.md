@@ -1,7 +1,7 @@
 # Vision-Language-Action Modeling · 视觉语言动作建模 · Conference 2026
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -47,12 +47,12 @@
 | 2026 | MAP-VLA: Memory-Augmented Prompting for Vision-Language-Action Model in Robotic Manipulation | ICRA · Vision Language Action | [Paper](https://arxiv.org/pdf/2511.09516) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697046) | rule-assigned |
 | 2026 | OmniVLA: An Omni-Modal Vision-Language-Action Model for Robot Navigation | ICRA · Vision Language Action | [Paper](https://arxiv.org/pdf/2509.19480) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697566) | rule-assigned |
 | 2026 | OmniVLA: Physically-Grounded Multimodal VLA with Unified Multi-Sensor Perception for Robotic Manipulation | ICRA · Vla | [Paper](https://arxiv.org/pdf/2511.01210) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695776) | rule-assigned |
-| 2026 | Open-World Object Manipulation with Vision-Language-Action Models via Synthetic Multi-Modal Data | ICRA · Vision Language Action | [Paper](https://doi.org/10.1109/icra57385.2026.11697248) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697248) | rule-assigned |
+| 2026 | Open-World Object Manipulation with Vision-Language-Action Models via Synthetic Multi-Modal Data | ICRA · Vision Language Action | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697248) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697248) | rule-assigned |
 | 2026 | RealMirror: A Comprehensive, Open-Source Vision-Language-Action Platform for Embodied AI | ICRA · Vision Language Action | [Paper](https://arxiv.org/pdf/2509.14687) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696718) | rule-assigned |
 | 2026 | RetoVLA: Reusing Register Tokens for Spatial Reasoning in Vision-Language-Action Models | ICRA · Vision Language Action | [Paper](https://arxiv.org/pdf/2509.21243) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696818) | rule-assigned |
 | 2026 | Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos | ICRA · Vision Language Action | [Paper](https://arxiv.org/pdf/2510.21571) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697552) | rule-assigned |
-| 2026 | Stream-to-Act: ROS 2 Native Token Streaming for Continuous Motion Execution of Vision-Language-Action Models | ICRA · Vision Language Action | [Paper](https://doi.org/10.1109/icra57385.2026.11697598) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697598) | rule-assigned |
-| 2026 | SVP: Improving Vision-Language-Action Models with Dual Stochastic Visual Prompting | ICRA · Vision Language Action | [Paper](https://doi.org/10.1109/icra57385.2026.11697157) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697157) | rule-assigned |
+| 2026 | Stream-to-Act: ROS 2 Native Token Streaming for Continuous Motion Execution of Vision-Language-Action Models | ICRA · Vision Language Action | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697598) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697598) | rule-assigned |
+| 2026 | SVP: Improving Vision-Language-Action Models with Dual Stochastic Visual Prompting | ICRA · Vision Language Action | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697157) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697157) | rule-assigned |
 | 2026 | The Better You Learn, The Smarter You Prune: Towards Efficient Vision-language-action Models via Differentiable Token Pruning | ICRA · Vision Language Action | [Paper](https://arxiv.org/pdf/2509.12594) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696503) | rule-assigned |
 | 2026 | TMR-VLA:Vision-Language-Action Model for Magnetic Motion Control of Tri-leg Silicone-based Soft Robot | ICRA · Vision Language Action | [Paper](https://arxiv.org/pdf/2603.00420) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695705) | rule-assigned |
 | 2026 | Toward Embodiment Equivariant Vision-Language-Action Policy | ICRA · Vision Language Action | [Paper](https://arxiv.org/pdf/2509.14630) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697130) | rule-assigned |

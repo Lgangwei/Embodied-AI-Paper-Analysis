@@ -1,7 +1,7 @@
 # Hierarchical & Mixture Policies · 分层策略与专家混合
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=VLA%20%26%20Generalist%20Robot%20Policies&specialty=Hierarchical%20%26%20Mixture%20Policies#research-workbench)
@@ -30,6 +30,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | Trajectory-Calibrated Merging of Embodied Policies | Wenshuo Chen, Honglei Jin, Le Yang, Jianfei Song et al. | [Abstract](https://arxiv.org/abs/2611.25575) · [PDF](https://arxiv.org/pdf/2611.25575) | rule-assigned |
 | 2026-11-13 | ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents | Yundi Cai, Zihan Wang, Chenxi Han, Yi Cheng et al. | [Abstract](https://arxiv.org/abs/2611.18176) · [PDF](https://arxiv.org/pdf/2611.18176) | reviewed |
 | 2026-11-09 | DeltaForge: A Post-hoc Mixture-of-Experts VLA for Multi-Domain Autonomous Driving | Bingzhang Wang, Mo Poorsartep, Yasaman Esfandiari | [Abstract](https://arxiv.org/abs/2611.11856) · [PDF](https://arxiv.org/pdf/2611.11856) | rule-assigned |
 | 2026-10-29 | PRIME W0: Physical Priors from World Models for Embodied Manipulation | Huabin Peng, Fagang Jin, Yancong Wei, Tengfei Ma et al. | [Abstract](https://arxiv.org/abs/2610.39528) · [PDF](https://arxiv.org/pdf/2610.39528) | reviewed |
@@ -44,7 +45,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-05-14 | HoloMotion-1 Technical Report | Maiyue Chen, Kaihui Wang, Bo Zhang, Xihan Ma et al. | [Abstract](https://arxiv.org/abs/2605.15336) · [PDF](https://arxiv.org/pdf/2605.15336) | rule-assigned |
 | 2026-05-09 | VECTOR-Drive: Tightly Coupled Vision-Language and Trajectory Expert Routing for End-to-End Autonomous Driving | Rui Zhao, Jianlin Yu, Zhenhai Gao, Jiaqiao Liu et al. | [Abstract](https://arxiv.org/abs/2605.08830) · [PDF](https://arxiv.org/pdf/2605.08830) | rule-assigned |
 | 2026-05-01 | PrefMoE: Robust Preference Modeling with Mixture-of-Experts Reward Learning | Ziqin Yuan, Ruiqi Wang, Dezhong Zhao, Baijian Yang et al. | [Abstract](https://arxiv.org/abs/2605.00384) · [PDF](https://arxiv.org/pdf/2605.00384) | rule-assigned |
-| 2026-04-27 | Agent-Centric Observation Adaptation for Robust Visual Control under Dynamic Perturbations | Zhengru Fang, Yu Guo, Fei Liu, Yuang Zhang et al. | [Abstract](https://arxiv.org/abs/2604.24661) · [PDF](https://arxiv.org/pdf/2604.24661) | rule-assigned |
 | 2026-04-06 | AnyUser: Translating Sketched User Intent into Domestic Robots | Songyuan Yang, Huibin Tan, Kailun Yang, Wenjing Yang et al. | [Abstract](https://arxiv.org/abs/2604.04811) · [PDF](https://arxiv.org/pdf/2604.04811) | rule-assigned |
 | 2026-03-13 | CarPLAN: Context-Adaptive and Robust Planning with Dynamic Scene Awareness for Autonomous Driving | Junyong Yun, Jungho Kim, ByungHyun Lee, Dongyoung Lee et al. | [Abstract](https://arxiv.org/abs/2603.12607) · [PDF](https://arxiv.org/pdf/2603.12607) | rule-assigned |
 | 2026-03-08 | AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots | Likui Zhang, Tao Tang, Zhihao Zhan, Xiuwei Chen et al. | [Abstract](https://arxiv.org/abs/2603.07648) · [PDF](https://arxiv.org/pdf/2603.07648) | rule-assigned |

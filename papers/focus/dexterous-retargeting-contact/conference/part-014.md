@@ -1,13 +1,14 @@
 # 会议来源 · 14
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 来源目录](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [Grasp Transfer for Deformable Objects by Functional Map Correspondence](https://arxiv.org/abs/2203.00776) | 2022 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
 | [HandoverSim: A Simulation Framework and Benchmark for Human-to-Robot Object Handovers](https://arxiv.org/pdf/2205.09747) | 2022 · ICRA | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成 |
 | [Hierarchical Learning and Control for In-Hand Micromanipulation Using Multiple Laser-Driven Micro-Tools](https://doi.org/10.1109/IROS47612.2022.9982033) | 2022 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC、灵巧操作与手内任务 |
 | [Hierarchical Reinforcement Learning for Precise Soccer Shooting Skills using a Quadrupedal Robot](https://arxiv.org/pdf/2208.01160) | 2022 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触 |
@@ -21,7 +22,7 @@
 | [Learning Agile Hybrid Whole-body Motor Skills for Thruster-Aided Humanoid Robots](https://doi.org/10.1109/IROS47612.2022.9981974) | 2022 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、足式与全身多接触 |
 | [Learning Diverse and Physically Feasible Dexterous Grasps with Generative Model and Bilevel Optimization](https://arxiv.org/abs/2207.00195) | 2022 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、灵巧操作与手内任务 |
 | [Learning Object Manipulation Skills from Video via Approximate Differentiable Physics](https://arxiv.org/pdf/2208.01960) | 2022 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Learning physics-informed simulation models for soft robotic manipulation: A case study with dielectric elastomer actuators](https://arxiv.org/pdf/2202.12977) | 2022 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、灵巧操作与手内任务 |
+| [Learning physics-informed simulation models for soft robotic manipulation: A case study with dielectric elastomer actuators](https://biblio.ugent.be/publication/8770984/file/8770988.pdf) | 2022 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、灵巧操作与手内任务 |
 | [Learning Symbolic Failure Detection for Grasping and Mobile Manipulation Tasks](https://doi.org/10.1109/IROS47612.2022.9982223) | 2022 · IROS | 宽范围待审候选 | 相关对照与范围待定 |
 | [Learning to Grasp the Ungraspable with Emergent Extrinsic Dexterity](https://arxiv.org/pdf/2211.01500) | 2022 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
 | [Learning to Pick by Digging: Data-Driven Dig-Grasping for Bin Picking from Clutter](https://doi.org/10.1109/icra46639.2022.9811736) | 2022 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
@@ -34,7 +35,7 @@
 | [Monte Carlo Tree Search Gait Planner for Non-Gaited Legged System Control](https://arxiv.org/pdf/2205.14277) | 2022 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触 |
 | [Multi-Object Grasping - Efficient Robotic Picking and Transferring Policy for Batch Picking](https://doi.org/10.1109/IROS47612.2022.9981799) | 2022 · IROS | 宽范围待审候选 | 灵巧操作与手内任务 |
 | [Multi-Object Grasping - Types and Taxonomy](https://arxiv.org/pdf/2205.15276) | 2022 · ICRA | 宽范围待审候选 | 灵巧操作与手内任务 |
-| [Nonlinear Model Predictive Control for Human-Robot Handover with Application to the Aerial Case](https://hal.science/hal-03716664) | 2022 · IROS | 宽范围待审候选 | 相关对照与范围待定 |
+| [Nonlinear Model Predictive Control for Human-Robot Handover with Application to the Aerial Case](https://research.utwente.nl/files/313957388/Nonlinear_Model_Predictive_Control_for_Human_Robot_Handover_with_Application_to_the_Aerial_Case.pdf) | 2022 · IROS | 宽范围待审候选 | 相关对照与范围待定 |
 | [Nonprehensile Object Transportation with a Legged Manipulator](https://doi.org/10.1109/icra46639.2022.9811810) | 2022 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、足式与全身多接触 |
 | [ObjectFolder 2.0: A Multisensory Object Dataset for Sim2Real Transfer](https://arxiv.org/pdf/2204.02389) | 2022 · CVPR | 宽范围待审候选 | 触觉、接触感知与交互重建、数据集、仿真与数据生成 |
 | [Omnidirectional walking of a quadruped robot enabled by compressible tendon-driven soft actuators](https://doi.org/10.1109/IROS47612.2022.9981314) | 2022 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、足式与全身多接触 |
@@ -69,6 +70,15 @@
 | [Visuotactile Affordances for Cloth Manipulation with Local Control](https://arxiv.org/abs/2212.05108) | 2022 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 
 ## 逐条纳入证据
+
+### Grasp Transfer for Deformable Objects by Functional Map Correspondence
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[ICRA / conference](https://dblp.org/rec/conf/icra/FariasTSM22)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, planner。
 
 ### HandoverSim: A Simulation Framework and Benchmark for Human-to-Robot Object Handovers
 

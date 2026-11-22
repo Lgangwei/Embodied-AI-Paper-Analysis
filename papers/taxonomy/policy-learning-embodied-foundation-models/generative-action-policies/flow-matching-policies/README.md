@@ -1,12 +1,12 @@
 # Flow-matching Policies · Flow Matching 策略
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generative%20Action%20Policies&specialty=Flow-matching%20Policies#research-workbench)
 
-> 4 conference papers · 138 recent arXiv papers
+> 4 conference papers · 141 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,12 +27,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Efficient Hybrid SE(3)-Equivariant Visuomotor Flow Policy via Spherical Harmonics for Robot Manipulation | CVPR · Manipulation | [Paper](https://arxiv.org/abs/2603.23227) · [Index](https://dblp.org/rec/conf/cvpr/ZhangCDFLL26) | rule-assigned |
 | 2026 | ABPolicy: Asynchronous B-Spline Flow Policy for Real-Time and Smooth Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2602.23901) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697047) | rule-assigned |
 | 2026 | Flow with the Force Field: Learning 3D Compliant Flow Matching Policies from Force and Demonstration-Guided Simulation Data | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2510.02738) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697008) | rule-assigned |
-| 2026 | Shifted Flow Policy: Uncertainty-aware Time Reparameterization for Visuomotor Learning | ICRA · Visuomotor | [Paper](https://doi.org/10.1109/icra57385.2026.11696791) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696791) | rule-assigned |
+| 2026 | Shifted Flow Policy: Uncertainty-aware Time Reparameterization for Visuomotor Learning | ICRA · Visuomotor | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696791) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696791) | rule-assigned |
 
-## Recent arXiv papers (138)
+## Recent arXiv papers (141)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | WAMotor: Accelerating World Action Models via Speculative Inference under Dual Nonuniform Denoising Dynamics | Zexun Lin, Yuan Feng, Xike Xie | [Abstract](https://arxiv.org/abs/2611.25413) · [PDF](https://arxiv.org/pdf/2611.25413) | rule-assigned |
+| 2026-11-17 | Task Convergent Flow Matching for Generative Robotics | Lorenzo Paiola, Maximilian Stölzle, Giorgio Grioli, Daniela Rus et al. | [Abstract](https://arxiv.org/abs/2611.22609) · [PDF](https://arxiv.org/pdf/2611.22609) | rule-assigned |
+| 2026-11-17 | Sideslip-Conditioned Drift Trajectory Planning with Flow Matching and Control Barrier Functions | Seokjun Lee, Seung-Hyun Kong | [Abstract](https://arxiv.org/abs/2611.22927) · [PDF](https://arxiv.org/pdf/2611.22927) | rule-assigned |
 | 2026-11-09 | Latent Barrier Steering: Hierarchical Safety for Generative Planning | Renhao Zhang, Mingzhe Li, Bruno Castro da Silva | [Abstract](https://arxiv.org/abs/2611.13227) · [PDF](https://arxiv.org/pdf/2611.13227) | rule-assigned |
 | 2026-11-08 | FlowEval: How Much Adaptation Does an Embodied Foundation Model Need at Deployment? | Zhang Xi-Jia, Roman Yakunin, Shivang Chopra, Chengyue Huang et al. | [Abstract](https://arxiv.org/abs/2611.11650) · [PDF](https://arxiv.org/pdf/2611.11650) | rule-assigned |
 | 2026-11-06 | EGT: Execution-Grounded Traversability through Learned Closed-Loop Trajectory Distributions | Chinmay Mundane, Amith Manoharan, Arun Kumar Singh | [Abstract](https://arxiv.org/abs/2611.09270) · [PDF](https://arxiv.org/pdf/2611.09270) | rule-assigned |
@@ -153,7 +156,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-10-01 | EgoTraj-Bench: Towards Robust Trajectory Prediction Under Ego-view Noisy Observations | Jiayi Liu, Jiaming Zhou, Ke Ye, Kun-Yu Lin et al. | [Abstract](https://arxiv.org/abs/2510.00405) · [PDF](https://arxiv.org/pdf/2510.00405) | rule-assigned |
 | 2025-09-29 | SafeFlowMatcher: Safe and Fast Planning using Flow Matching with Control Barrier Functions | Jeongyong Yang, Seunghwan Jang, SooJean Han | [Abstract](https://arxiv.org/abs/2509.24243) · [PDF](https://arxiv.org/pdf/2509.24243) | rule-assigned |
 | 2025-09-28 | DA-MMP: Learning Coordinated and Accurate Throwing with Dynamics-Aware Motion Manifold Primitives | Chi Chu, Huazhe Xu | [Abstract](https://arxiv.org/abs/2509.23721) · [PDF](https://arxiv.org/pdf/2509.23721) | rule-assigned |
-| 2025-09-26 | FlowDrive: moderated flow matching with data balancing for trajectory planning | Lingguang Wang, Ömer Şahin Taş, Marlon Steiner, Christoph Stiller | [Abstract](https://arxiv.org/abs/2509.21961) · [PDF](https://arxiv.org/pdf/2509.21961) | rule-assigned |
+| 2025-09-26 | FlowDrive: moderated flow matching with data balancing for trajectory planning | Lingguang Wang, Ömer Şahin Taş, Marlon Steiner, Nick Le Large et al. | [Abstract](https://arxiv.org/abs/2509.21961) · [PDF](https://arxiv.org/pdf/2509.21961) | rule-assigned |
 | 2025-09-24 | DynaFlow: Dynamics-embedded Flow Matching for Physically Consistent Motion Generation from State-only Demonstrations | Sowoo Lee, Dongyun Kang, Jaehyun Park, Hae-Won Park | [Abstract](https://arxiv.org/abs/2509.19804) · [PDF](https://arxiv.org/pdf/2509.19804) | rule-assigned |
 | 2025-09-19 | Dynamic Objects Relocalization in Changing Environments with Flow Matching | Francesco Argenziano, Miguel Saavedra-Ruiz, Sacha Morin, Daniele Nardi et al. | [Abstract](https://arxiv.org/abs/2509.16398) · [PDF](https://arxiv.org/pdf/2509.16398) | rule-assigned |
 | 2025-09-10 | PegasusFlow: Parallel Rolling-Denoising Score Sampling for Robot Diffusion Planner Flow Matching | Lei Ye, Haibo Gao, Peng Xu, Zhelin Zhang et al. | [Abstract](https://arxiv.org/abs/2509.08435) · [PDF](https://arxiv.org/pdf/2509.08435) | rule-assigned |

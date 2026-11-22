@@ -1,12 +1,12 @@
 # Balance & Contact Regulation · 平衡与接触调节
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Coordination%20%26%20Balance&specialty=Balance%20%26%20Contact%20Regulation#research-workbench)
 
-> 12 conference papers · 71 recent arXiv papers
+> 12 conference papers · 72 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -24,9 +24,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
-| 2026 | Adaptive Friction-based Inchworm-like Locomotion | ICRA · Locomotion | [Paper](https://doi.org/10.1109/icra57385.2026.11696680) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696680) | rule-assigned |
-| 2026 | COLA: Learning Human-Humanoid Coordination for Collaborative Object Carrying | ICRA · Humanoid | [Paper](https://doi.org/10.1109/icra57385.2026.11696713) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696713) | rule-assigned |
-| 2026 | Hydrodynamic Optimization of a Spherical Amphibious Robot’s Paddle-Wheel for Effective Water Surface Locomotion * | ICRA · Locomotion | [Paper](https://doi.org/10.1109/icra57385.2026.11696365) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696365) | rule-assigned |
+| 2026 | Adaptive Friction-based Inchworm-like Locomotion | ICRA · Locomotion | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696680) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696680) | rule-assigned |
+| 2026 | COLA: Learning Human-Humanoid Coordination for Collaborative Object Carrying | ICRA · Humanoid | [Paper](https://arxiv.org/abs/2510.14293) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696713) | rule-assigned |
+| 2026 | Hydrodynamic Optimization of a Spherical Amphibious Robot’s Paddle-Wheel for Effective Water Surface Locomotion * | ICRA · Locomotion | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696365) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696365) | rule-assigned |
 | 2026 | SCU-Hand with Integrated Single-Sheet Valve: A Funnel-Shaped Robotic Hand for Milligram-Scale Powder Handling | ICRA · Robotic Hand | [Paper](https://arxiv.org/pdf/2512.07091) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697543) | rule-assigned |
 | 2025 | Human-Robot Collaboration for the Remote Control of Mobile Humanoid Robots With Torso-Arm Coordination | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2505.05773) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128048) | rule-assigned |
 | 2025 | Humanoid Whole-Body Locomotion on Narrow Terrain via Dynamic Balance and Reinforcement Learning | IROS · Humanoid | [Paper](https://arxiv.org/abs/2502.17219) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246060) | rule-assigned |
@@ -37,10 +37,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Admittance Model Optimization for Gait Balance Assistance of a Robotic Walker: Passive Model-based Mechanical Assessment | ICRA · Gait | [Paper](https://doi.org/10.1109/icra46639.2022.9811594) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811594) | rule-assigned |
 | 2022 | Humanoid Arm Motion Planning for Improved Disturbance Recovery Using Model Hierarchy Predictive Control | ICRA · Humanoid | [Paper](https://doi.org/10.1109/icra46639.2022.9811878) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811878) | rule-assigned |
 
-## Recent arXiv papers (71)
+## Recent arXiv papers (72)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | DGF-Asym: Adaptive Peer Weighting for Collective Estimation under Noisy and Faulty Sensing | Mohammad Nomaan Husain, Tanja Katharina Kaiser | [Abstract](https://arxiv.org/abs/2611.22532) · [PDF](https://arxiv.org/pdf/2611.22532) | rule-assigned |
 | 2026-10-29 | Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids | Aoqian Zhang, Chunzheng Wang, Haoran Chen, Annan Tang et al. | [Abstract](https://arxiv.org/abs/2610.40003) · [PDF](https://arxiv.org/pdf/2610.40003) | rule-assigned |
 | 2026-10-26 | Networked Humanoid Intelligence: Communication, Coordination, Collaboration, and Social Interaction | Loc X. Nguyen, Huy Q. Le, Ji Su Yoon, Nguyen H. Tran et al. | [Abstract](https://arxiv.org/abs/2610.34740) · [PDF](https://arxiv.org/pdf/2610.34740) | rule-assigned |
 | 2026-10-19 | SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance | Zeji Yi, Guanqi He, Xiaofeng Guo, Guannan Qu et al. | [Abstract](https://arxiv.org/abs/2610.25711) · [PDF](https://arxiv.org/pdf/2610.25711) | rule-assigned |

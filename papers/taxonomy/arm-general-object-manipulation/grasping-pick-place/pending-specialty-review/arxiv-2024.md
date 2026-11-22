@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题 · arXiv 2024
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -193,7 +193,7 @@
 | 2024-07-10 | Decentralized Adaptive Aerospace Transportation of Unknown Loads Using A Team of Robots | Longsen Gao, Kevin Aubert, David Saldana, Claus Danielson et al. | [Abstract](https://arxiv.org/abs/2407.08084) · [PDF](https://arxiv.org/pdf/2407.08084) | needs-review |
 | 2024-07-10 | Adaptive Robotic Tool-Tip Control Learning Considering Online Changes in Grasping State | Kento Kawaharazuka, Kei Okada, Masayuki Inaba | [Abstract](https://arxiv.org/abs/2407.08052) · [PDF](https://arxiv.org/pdf/2407.08052) | needs-review |
 | 2024-07-09 | Quality Diversity for Robot Learning: Limitations and Future Directions | Sumeet Batra, Bryon Tjanaka, Stefanos Nikolaidis, Gaurav Sukhatme | [Abstract](https://arxiv.org/abs/2407.17515) · [PDF](https://arxiv.org/pdf/2407.17515) | needs-review |
-| 2024-07-08 | TARGO: Benchmarking Target-driven Object Grasping under Occlusions | Yan Xia, Ran Ding, Ziyuan Qin, Guanqi Zhan et al. | [Abstract](https://arxiv.org/abs/2407.06168) · [PDF](https://arxiv.org/pdf/2407.06168) | needs-review |
+| 2024-07-08 | TARGO and TARGO-Net: Benchmarking Target-driven Object Grasping under Occlusions | Yan Xia, Ran Ding, Ziyuan Qin, Guanqi Zhan et al. | [Abstract](https://arxiv.org/abs/2407.06168) · [PDF](https://arxiv.org/pdf/2407.06168) | needs-review |
 | 2024-07-08 | Integrated Grasping Controller Leveraging Optical Proximity Sensors for Simultaneous Contact, Impact Reduction, and Force Control | Shunsuke Tokiwa, Hikaru Arita, Yosuke Suzuki, Kenji Tahara | [Abstract](https://arxiv.org/abs/2407.05582) · [PDF](https://arxiv.org/pdf/2407.05582) | needs-review |
 | 2024-07-08 | Flying Calligrapher: Contact-Aware Motion and Force Planning and Control for Aerial Manipulation | Xiaofeng Guo, Guanqi He, Jiahe Xu, Mohammadreza Mousaei et al. | [Abstract](https://arxiv.org/abs/2407.05587) · [PDF](https://arxiv.org/pdf/2407.05587) | needs-review |
 | 2024-07-05 | DaDu-Corki: Algorithm-Architecture Co-Design for Embodied AI-powered Robotic Manipulation | Yiyang Huang, Yuhui Hao, Bo Yu, Feng Yan et al. | [Abstract](https://arxiv.org/abs/2407.04292) · [PDF](https://arxiv.org/pdf/2407.04292) | needs-review |

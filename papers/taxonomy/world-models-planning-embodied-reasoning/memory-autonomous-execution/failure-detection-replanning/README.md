@@ -1,12 +1,12 @@
 # Failure Detection & Replanning · 失败检测、纠错与重规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Memory%20%26%20Autonomous%20Execution&specialty=Failure%20Detection%20%26%20Replanning#research-workbench)
 
-> 11 conference papers · 165 recent arXiv papers
+> 11 conference papers · 168 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -25,7 +25,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | Self-Refining Vision Language Model for Robotic Failure Detection and Reasoning | ICLR · Language Model | [Paper](https://arxiv.org/abs/2602.12405) · [Index](https://dblp.org/rec/journals/corr/abs-2602-12405) | rule-assigned |
-| 2026 | CorrectManip: A Data-Driven Closed-Loop Framework for Autonomous Skill Learning with Failure Recovery | ICRA · Skill Learning | [Paper](https://doi.org/10.1109/icra57385.2026.11696724) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696724) | rule-assigned |
+| 2026 | CorrectManip: A Data-Driven Closed-Loop Framework for Autonomous Skill Learning with Failure Recovery | ICRA · Skill Learning | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696724) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696724) | rule-assigned |
 | 2026 | Failure Identification in Imitation Learning via Statistical and Semantic Filtering | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2604.13788) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696900) | rule-assigned |
 | 2026 | I-FailSense: Towards General Robotic Failure Detection with Vision-Language Models | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2509.16072) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695934) | rule-assigned |
 | 2026 | Seeing Farther and Smarter: Value-Guided Multi-Path Reflection for VLM Policy Optimization | ICRA · Vlm | [Paper](https://arxiv.org/pdf/2602.19372) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695749) | rule-assigned |
@@ -36,10 +36,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | VerifyLLM: LLM-Based Pre-Execution Task Plan Verification for Robots | IROS · Llm | [Paper](https://arxiv.org/pdf/2507.05118) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246320) | rule-assigned |
 | 2023 | BITS: Bi-level Imitation for Traffic Simulation | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2208.12403) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161167) | rule-assigned |
 
-## Recent arXiv papers (165)
+## Recent arXiv papers (168)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | RFW-S: Everyday Deformable Objects with Independent Simulation Verification | Jiarui Guo, Saining Zhang, Jiaying Wan, Jiawei Weng et al. | [Abstract](https://arxiv.org/abs/2611.23056) · [PDF](https://arxiv.org/pdf/2611.23056) | rule-assigned |
+| 2026-11-15 | Aerial Person Detection under Edge Constraints: Held-Out Evaluation and Edge-Ground Verification | Raghu Venkat, Tricha Anjali | [Abstract](https://arxiv.org/abs/2611.20127) · [PDF](https://arxiv.org/pdf/2611.20127) | rule-assigned |
+| 2026-11-14 | Refinement vs. Replanning: Inference Compute Allocation in Robot Policies | Alba Maria Tellez Fernandez | [Abstract](https://arxiv.org/abs/2611.19034) · [PDF](https://arxiv.org/pdf/2611.19034) | rule-assigned |
 | 2026-11-11 | Recover, Don't Just Continue: Learning from Feedback for Physical Failure Understanding and Correction | Miao Pan, Kaixiang Yao, Xiaohe Zhou, Xu Wang et al. | [Abstract](https://arxiv.org/abs/2611.15651) · [PDF](https://arxiv.org/pdf/2611.15651) | rule-assigned |
 | 2026-11-09 | SCALE: Small-Model-First Concept Abstraction with LLM-Guided Experience Internalization | Hong Su | [Abstract](https://arxiv.org/abs/2611.12120) · [PDF](https://arxiv.org/pdf/2611.12120) | rule-assigned |
 | 2026-11-09 | Correctness Boundaries of Typed Plans for Natural-Language Robot Fleet Control | Artem Tuzov, Dmitrii Vizitei, Evgenii Shlomov, Senya Belykh et al. | [Abstract](https://arxiv.org/abs/2611.12654) · [PDF](https://arxiv.org/pdf/2611.12654) | rule-assigned |

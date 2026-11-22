@@ -1,12 +1,12 @@
 # Tactile & Force Sensors · 触觉与力传感器
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Sensors%20%26%20Human%20Interfaces&specialty=Tactile%20%26%20Force%20Sensors#research-workbench)
 
-> 46 conference papers · 67 recent arXiv papers
+> 46 conference papers · 66 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -24,7 +24,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
-| 2026 | OcTac: An Octopus Sucker-Inspired Vision-Based Tactile Sensor with Self-Adaptive Adhesion | ICRA · Tactile | [Paper](https://doi.org/10.1109/icra57385.2026.11697372) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697372) | rule-assigned |
+| 2026 | OcTac: An Octopus Sucker-Inspired Vision-Based Tactile Sensor with Self-Adaptive Adhesion | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697372) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697372) | rule-assigned |
 | 2026 | Zero-shot Sim2Real Transfer for Magnet-Based Tactile Sensor on Insertion Tasks | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2505.02915) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696106) | rule-assigned |
 | 2025 | FeelAnyForce: Estimating Contact Force Feedback from Tactile Sensation for Vision-Based Tactile Sensors | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2410.02048) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127723) | rule-assigned |
 | 2025 | High-Resolution Reconstruction of Non-Planar Tactile Patterns From Low-Resolution Taxel-Based Tactile Sensors | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127544) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127544) | rule-assigned |
@@ -71,7 +71,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Load-sensitive Data Acquisition for a Tactile Sensor System of Multi-fingered Robotic Hands | ICRA · Multi Finger | [Paper](https://doi.org/10.1109/icra46639.2022.9812260) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812260) | rule-assigned |
 | 2022 | Slip Anticipation for Grasping Deformable Objects Using a Soft Force Sensor | IROS · Grasp | [Paper](https://infoscience.epfl.ch/bitstreams/47b1a145-38bb-433b-ae3b-66dc9a0765f9/download) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981174) | rule-assigned |
 
-## Recent arXiv papers (67)
+## Recent arXiv papers (66)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -141,7 +141,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-02 | MagicTac: A Novel High-Resolution 3D Multi-layer Grid-Based Tactile Sensor | Wen Fan, Haoran Li, Dandan Zhang | [Abstract](https://arxiv.org/abs/2402.01366) · [PDF](https://arxiv.org/pdf/2402.01366) | rule-assigned |
 | 2024-02-01 | SATac: A Thermoluminescence Enabled Tactile Sensor for Concurrent Perception of Temperature, Pressure, and Shear | Ziwu Song, Ran Yu, Xuan Zhang, Kit Wa Sou et al. | [Abstract](https://arxiv.org/abs/2402.00585) · [PDF](https://arxiv.org/pdf/2402.00585) | rule-assigned |
 | 2023-12-02 | Evetac: An Event-based Optical Tactile Sensor for Robotic Manipulation | Niklas Funk, Erik Helmut, Georgia Chalvatzaki, Roberto Calandra et al. | [Abstract](https://arxiv.org/abs/2312.01236) · [PDF](https://arxiv.org/pdf/2312.01236) | rule-assigned |
-| 2023-11-20 | Kitchen Artist: Precise Control of Liquid Dispensing for Gourmet Plating | Hung-Jui Huang, Jingyi Xiang, Wenzhen Yuan | [Abstract](https://arxiv.org/abs/2311.12185) · [PDF](https://arxiv.org/pdf/2311.12185) | rule-assigned |
 
 ---
 

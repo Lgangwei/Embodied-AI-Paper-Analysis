@@ -82,6 +82,7 @@
       ${paper.boundary_zh ? `<p class="df-paper-boundary">${escape(paper.boundary_zh)}</p>` : ''}
       <details><summary>查看筛选依据与来源（${sources.length} 条来源记录）</summary>
         ${paper.review_basis ? `<p class="df-paper-boundary">核查范围：${escape(reviewLabel(paper.review_basis))}。重点核查不等于实验复现或对全部结论背书。</p>` : ''}
+        ${paper.review_checked_on ? `<p class="df-paper-boundary">本条来源核查：${escape(paper.review_checked_on)}。页面同步日期与本条核查日期分别记录。</p>` : ''}
         ${evidence ? `<ul class="df-evidence">${evidence}</ul>` : ''}
         <div class="df-source">${sourcesHtml}</div>
         ${reviewLinks ? `<div class="df-source"><p>${reviewLinks}</p></div>` : ''}

@@ -1,12 +1,12 @@
 # Diffusion Policies · 扩散策略
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generative%20Action%20Policies&specialty=Diffusion%20Policies#research-workbench)
 
-> 25 conference papers · 243 recent arXiv papers
+> 25 conference papers · 245 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -25,10 +25,10 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | ADM-DP: Adaptive Dynamic Modality Diffusion Policy through Vision-Tactile-Graph Fusion for Multi-Agent Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2602.21622) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696800) | rule-assigned |
-| 2026 | M4Diffuser: Multi-View Diffusion Policy with Manipulability-Aware Control for Robust Mobile Manipulation | ICRA · Mobile Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11696010) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696010) | rule-assigned |
-| 2026 | MetaDP: Meta-manipulation Diffusion Policy for Robotic Manipulation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra57385.2026.11695724) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695724) | rule-assigned |
+| 2026 | M4Diffuser: Multi-View Diffusion Policy with Manipulability-Aware Control for Robust Mobile Manipulation | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/abs/2509.14980) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696010) | rule-assigned |
+| 2026 | MetaDP: Meta-manipulation Diffusion Policy for Robotic Manipulation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695724) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695724) | rule-assigned |
 | 2026 | MoE-DP: An MoE-Enhanced Diffusion Policy for Robust Long-Horizon Robotic Manipulation with Skill Decomposition and Failure Recovery | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2511.05007) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696770) | rule-assigned |
-| 2026 | Planning-Guided Diffusion Policy Learning for Contact-Rich Bimanual Object Reorientation | ICRA · Bimanual | [Paper](https://doi.org/10.1109/icra57385.2026.11697318) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697318) | rule-assigned |
+| 2026 | Planning-Guided Diffusion Policy Learning for Contact-Rich Bimanual Object Reorientation | ICRA · Bimanual | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697318) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697318) | rule-assigned |
 | 2026 | Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.13324) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695850) | rule-assigned |
 | 2026 | VO-DP: Semantic-Geometric Adaptive Diffusion Policy for Vision-Only Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.15530) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696763) | rule-assigned |
 | 2025 | AffordDP: Generalizable Diffusion Policy with Transferable Affordance | CVPR · Affordance | [Paper](https://arxiv.org/pdf/2412.03142) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.00654) | rule-assigned |
@@ -50,10 +50,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Consistency Policy: Accelerated Visuomotor Policies via Consistency Distillation | RSS · Visuomotor | [Paper](https://arxiv.org/abs/2405.07503) · [Index](https://dblp.org/rec/conf/rss/PrasadLWZB24) | rule-assigned |
 | 2023 | Diffusion Policy: Visuomotor Policy Learning via Action Diffusion | RSS · Diffusion policy | [Paper](https://arxiv.org/abs/2303.04137) · [Official](https://roboticsproceedings.org/rss19/p026.html) · [Code](https://github.com/real-stanford/diffusion_policy) | rule-assigned |
 
-## Recent arXiv papers (243)
+## Recent arXiv papers (245)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-17 | SPICE: Stochastic Policy for Interaction in Cluttered Environments | Nidhi Parayil, Benjamin Greenland, Thierry Peynot, Chris Lehnert | [Abstract](https://arxiv.org/abs/2611.23585) · [PDF](https://arxiv.org/pdf/2611.23585) | rule-assigned |
+| 2026-11-14 | Certify, Then Select: Viability-Aware Runtime Steering of Frozen Diffusion Policies | Angelo Moroncelli, Loris Roveda | [Abstract](https://arxiv.org/abs/2611.19047) · [PDF](https://arxiv.org/pdf/2611.19047) | rule-assigned |
 | 2026-11-13 | When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies | Zixuan Jiang | [Abstract](https://arxiv.org/abs/2611.17751) · [PDF](https://arxiv.org/pdf/2611.17751) | rule-assigned |
 | 2026-11-07 | Explicitly capturing demonstrator multi-modality for distillation into diffusion policies | Shao Yuan Chew Chia, Rebecca H. Jiang, Abhinav Agarwal, Andreas Hofmann et al. | [Abstract](https://arxiv.org/abs/2611.10949) · [PDF](https://arxiv.org/pdf/2611.10949) | rule-assigned |
 | 2026-11-06 | Horizon-Coupled Obstacle Guidance for Relative-Action Diffusion Policies | Guangyuan Wang, Haishan Xia, Zitao Zhang, Kejia Chen et al. | [Abstract](https://arxiv.org/abs/2611.09340) · [PDF](https://arxiv.org/pdf/2611.09340) | rule-assigned |
@@ -101,7 +103,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-07-29 | Temporally Centered SIGReg Improves LeWorldModel Representations for Robot Policy Learning | Chang Liu, Fei Suo, Yanzhou Jin, Zeyu Ping et al. | [Abstract](https://arxiv.org/abs/2607.26924) · [PDF](https://arxiv.org/pdf/2607.26924) | rule-assigned |
 | 2026-07-27 | PAC-DP: PAC-Bayesian Diffusion Policy Learning | Mohammad Hasan Yeganegi, Dian Yu, Andrea Del Prete, Majid Khadiv et al. | [Abstract](https://arxiv.org/abs/2607.24296) · [PDF](https://arxiv.org/pdf/2607.24296) | rule-assigned |
 | 2026-07-27 | LeapBot-WA: World-Anchor Action Models via Predictive Latent Alignments | Pei Liu, Nan Zheng, Lang Zhang, Daojie Peng et al. | [Abstract](https://arxiv.org/abs/2607.23969) · [PDF](https://arxiv.org/pdf/2607.23969) | rule-assigned |
-| 2026-07-22 | GRACE: Gradient-Free Robot Action Generation via Combined Diffusion-MPPI Posterior Mean Estimation | Leesai Park, Jiho HOng, Sanghyun Kim | [Abstract](https://arxiv.org/abs/2607.21661) · [PDF](https://arxiv.org/pdf/2607.21661) | rule-assigned |
+| 2026-07-22 | GRACE: Gradient-Free Robot Action Generation via Combined Diffusion-MPPI Posterior Mean Estimation | Leesai Park, Jiho Hong, Sanghyun Kim | [Abstract](https://arxiv.org/abs/2607.21661) · [PDF](https://arxiv.org/pdf/2607.21661) | rule-assigned |
 | 2026-07-19 | MATE: Asynchronous Multi-Rate Diffusion Policy Composition | Zihao He, Hongjie Fang, Shirun Tang, Cewu Lu et al. | [Abstract](https://arxiv.org/abs/2607.17257) · [PDF](https://arxiv.org/pdf/2607.17257) | rule-assigned |
 | 2026-07-14 | MAMMOTH: A Multi-Modal End-to-End Policy for Off-Road Mobility Robust to Missing Modality | Ahaan Kotian, Shivani Subramanyan, Suresh Sundaram | [Abstract](https://arxiv.org/abs/2607.12965) · [PDF](https://arxiv.org/pdf/2607.12965) | rule-assigned |
 | 2026-07-12 | A Single Diffusion-Policy Controller for Multi-Task Block Pushing with Zero-Shot Sim-to-Real Transfer | Haitong Ma, Haldun Balim, Yang Hu, Bo Dai et al. | [Abstract](https://arxiv.org/abs/2607.10892) · [PDF](https://arxiv.org/pdf/2607.10892) | rule-assigned |

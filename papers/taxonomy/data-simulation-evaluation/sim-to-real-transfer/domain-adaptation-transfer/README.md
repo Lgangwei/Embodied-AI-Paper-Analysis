@@ -1,12 +1,12 @@
 # Domain Adaptation & Transfer · 域适配与迁移
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Sim-to-real%20Transfer&specialty=Domain%20Adaptation%20%26%20Transfer#research-workbench)
 
-> 42 conference papers · 267 recent arXiv papers
+> 42 conference papers · 269 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -28,7 +28,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Bridging the Sim-to-Real Gap with multipanda_ros2: A Real-Time ROS 2 Framework for Multimanual Systems | ICRA · Sim To Real | [Paper](https://arxiv.org/pdf/2602.02269) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696149) | rule-assigned |
 | 2026 | Real-is-Sim: Bridging the Sim-to-Real Gap with a Dynamic Digital Twin | ICRA · Sim To Real | [Paper](https://arxiv.org/pdf/2504.03597) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697400) | rule-assigned |
 | 2026 | SCOOP’D: Learning Mixed-Liquid-Solid Scooping via Sim2Real Generative Policy | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2510.11566) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697332) | rule-assigned |
-| 2026 | Unsupervised Domain Adaptation for Robust Imitation Learning under Visual Perturbations | ICRA · Imitation Learning | [Paper](https://doi.org/10.1109/icra57385.2026.11696866) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696866) | rule-assigned |
+| 2026 | Unsupervised Domain Adaptation for Robust Imitation Learning under Visual Perturbations | ICRA · Imitation Learning | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696866) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696866) | rule-assigned |
 | 2025 | Data-Efficient Learning from Human Interventions for Mobile Robots | ICRA · Mobile Robot | [Paper](https://arxiv.org/abs/2503.04969) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128012) | rule-assigned |
 | 2025 | DemoStart: Demonstration-Led Auto-Curriculum Applied to Sim-to-Real with Multi-Fingered Robots | ICRA · Multi Finger | [Paper](https://arxiv.org/pdf/2409.06613) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127813) | rule-assigned |
 | 2025 | Visual-Based Forklift Learning System Enabling Zero-Shot Sim2Real Without Real-World Data | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2412.11503) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127682) | rule-assigned |
@@ -67,10 +67,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Towards Inclusive HRI: Using Sim2Real to Address Underrepresentation in Emotion Expression Recognition | IROS · Sim2Real | [Paper](https://arxiv.org/pdf/2208.07472) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982252) | rule-assigned |
 | 2022 | Transferring Multi-Agent Reinforcement Learning Policies for Autonomous Driving using Sim-to-Real | IROS · Sim To Real | [Paper](https://arxiv.org/pdf/2203.11653) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981319) | rule-assigned |
 
-## Recent arXiv papers (267)
+## Recent arXiv papers (269)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-14 | Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer | Mahdi Nobar, Alisa Rupenyan, John Lygeros, Jürg Keller | [Abstract](https://arxiv.org/abs/2611.19318) · [PDF](https://arxiv.org/pdf/2611.19318) | rule-assigned |
 | 2026-11-13 | Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders | Pierre-Jean Lorentz, Pascal Egli, Edo Jelavic, Cliff Li et al. | [Abstract](https://arxiv.org/abs/2611.18365) · [PDF](https://arxiv.org/pdf/2611.18365) | rule-assigned |
 | 2026-11-11 | Reading the Table: Sim-to-Real Game State Detection for the Chef's Hat Card Game | Connor Gäde, Matthias Kerzel, Hauke Bünning, Jan-Gerrit Habekost et al. | [Abstract](https://arxiv.org/abs/2611.15524) · [PDF](https://arxiv.org/pdf/2611.15524) | rule-assigned |
 | 2026-11-11 | Embedded Sim-to-Real Visual Servoing: Learned Reaching and Force-Guided Placement | Dezhi Sun, Duy Khang Banh, Kenan Niu | [Abstract](https://arxiv.org/abs/2611.15658) · [PDF](https://arxiv.org/pdf/2611.15658) | rule-assigned |
@@ -157,6 +158,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-04-29 | 3D Generation for Embodied AI and Robotic Simulation: A Survey | Tianwei Ye, Yifan Mao, Minwen Liao, Jian Liu et al. | [Abstract](https://arxiv.org/abs/2604.26509) · [PDF](https://arxiv.org/pdf/2604.26509) | rule-assigned |
 | 2026-04-27 | Betting for Sim-to-Real Performance Evaluation | Zaid Mahboob, Yujia Chen, Bowen Weng | [Abstract](https://arxiv.org/abs/2604.24018) · [PDF](https://arxiv.org/pdf/2604.24018) | rule-assigned |
 | 2026-04-19 | Fringe Projection Based Vision Pipeline for Autonomous Hard Drive Disassembly | Badrinath Balasubramaniam, Vignesh Suresh, Benjamin Metcalf, Beiwen Li | [Abstract](https://arxiv.org/abs/2604.17231) · [PDF](https://arxiv.org/pdf/2604.17231) | rule-assigned |
+| 2026-04-17 | WorldComposer: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation | Jasper Lu, Zhenhao Shen, Yuanfei Wang, Shugao Liu et al. | [Abstract](https://arxiv.org/abs/2604.15805) · [PDF](https://arxiv.org/pdf/2604.15805) | rule-assigned |
 | 2026-04-16 | Abstract Sim2Real through Approximate Information States | Yunfu Deng, Yuhao Li, Josiah P. Hanna | [Abstract](https://arxiv.org/abs/2604.15289) · [PDF](https://arxiv.org/pdf/2604.15289) | rule-assigned |
 | 2026-04-14 | E2E-Fly: An Integrated Training-to-Deployment System for End-to-End Quadrotor Autonomy | Fangyu Sun, Fanxing Li, Linzuo Zhang, Yu Hu et al. | [Abstract](https://arxiv.org/abs/2604.12916) · [PDF](https://arxiv.org/pdf/2604.12916) | rule-assigned |
 | 2026-04-13 | Simulator Adaptation for Sim-to-Real Learning of Legged Locomotion via Proprioceptive Distribution Matching | Jeremy Dao, Alan Fern | [Abstract](https://arxiv.org/abs/2604.11090) · [PDF](https://arxiv.org/pdf/2604.11090) | rule-assigned |

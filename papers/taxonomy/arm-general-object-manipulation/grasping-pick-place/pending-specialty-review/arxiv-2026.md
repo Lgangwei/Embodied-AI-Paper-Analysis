@@ -1,16 +1,29 @@
 # Pending specialty review · 待审专题 · arXiv 2026
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-16** · 顶会快照 / Conference: **2026-11-16** · arXiv 快照: **2026-11-16** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 653 papers · complete list for this taxonomy leaf
+> 666 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-19 | UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation | Zhengtu Liang, Qiwei Liang, Tao Lin, Shihang Weng et al. | [Abstract](https://arxiv.org/abs/2611.26103) · [PDF](https://arxiv.org/pdf/2611.26103) | needs-review |
+| 2026-11-19 | PhysVAM: Physics-oriented Future Value Action Model for Dynamic Object Manipulation | Yuxiang Yang, Jingbo Zhang, Jiaru Zhong, Junliang Chen et al. | [Abstract](https://arxiv.org/abs/2611.26105) · [PDF](https://arxiv.org/pdf/2611.26105) | needs-review |
+| 2026-11-19 | Close&Safe: Maximal Task Preservation for Redundant Manipulators via C-Space Boundary Detour | Abhigyan Singh, Manthan Goyal, Fares Abu-Dakka, Ravi Prakash | [Abstract](https://arxiv.org/abs/2611.26031) · [PDF](https://arxiv.org/pdf/2611.26031) | needs-review |
+| 2026-11-18 | WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation | Junlin Long, Xu Deng, Yiran Wang, Yue Yang et al. | [Abstract](https://arxiv.org/abs/2611.24011) · [PDF](https://arxiv.org/pdf/2611.24011) | needs-review |
+| 2026-11-17 | Zero-Shot Compositional Generalization for Embodied Manipulation | Baicheng Li, Wenkang Qin, Youqi Pan, Dongxiao Mao et al. | [Abstract](https://arxiv.org/abs/2611.22797) · [PDF](https://arxiv.org/pdf/2611.22797) | needs-review |
+| 2026-11-17 | TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation | Haosong Peng, Xiangyang Liu, Zhengshen Zhang, Yunfeng Fan et al. | [Abstract](https://arxiv.org/abs/2611.23143) · [PDF](https://arxiv.org/pdf/2611.23143) | needs-review |
+| 2026-11-17 | Panini- Feasible Grammar For Robot Designs | Mayukh Debnath, Manan Roy Choudhury | [Abstract](https://arxiv.org/abs/2611.23567) · [PDF](https://arxiv.org/pdf/2611.23567) | needs-review |
+| 2026-11-17 | CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation | Mehul Arora, Dhruv Agarwal, Ambuj Agrawal | [Abstract](https://arxiv.org/abs/2611.22395) · [PDF](https://arxiv.org/pdf/2611.22395) | needs-review |
+| 2026-11-16 | ReuseMem: One Memory, Multiple Goals in Robot Manipulation | Yoonseok Kang, Dayeon Jung, Seunghoon Jeon, Wonjib Kim et al. | [Abstract](https://arxiv.org/abs/2611.21115) · [PDF](https://arxiv.org/pdf/2611.21115) | needs-review |
+| 2026-11-16 | Multi-CONDOR: Learning Multistable Motion Primitives from Demonstration | Gabriele Giuseppe Di Marzo, Mariano Ramírez Montero, Maximilian Stölzle, Rodrigo Pérez-Dattari et al. | [Abstract](https://arxiv.org/abs/2611.21059) · [PDF](https://arxiv.org/pdf/2611.21059) | needs-review |
+| 2026-11-16 | ARMFUL: Learning Whole-Arm Grasp Configurations for Single-Arm Pickup of Large Objects | Xinyi Yu, Yunshuang Li, Daniel Seita, Gaurav S. Sukhatme | [Abstract](https://arxiv.org/abs/2611.20692) · [PDF](https://arxiv.org/pdf/2611.20692) | needs-review |
+| 2026-11-14 | Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations | Chen Liu, Nikolaus Correll | [Abstract](https://arxiv.org/abs/2611.19196) · [PDF](https://arxiv.org/pdf/2611.19196) | needs-review |
 | 2026-11-13 | When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners | Mohammad Khoshnazar, Mike Degany, Deyuan Qu, Qing Yang et al. | [Abstract](https://arxiv.org/abs/2611.18491) · [PDF](https://arxiv.org/pdf/2611.18491) | needs-review |
+| 2026-11-13 | Correcting Persistent Failures in Point-Cloud Grasping Policies using Human Demonstrations in Virtual Reality | Achyuthan Unni Krishnan, Karthik Rengarajan, Bharath Narasimhan, Chris von Csefalvay | [Abstract](https://arxiv.org/abs/2611.18919) · [PDF](https://arxiv.org/pdf/2611.18919) | needs-review |
 | 2026-11-12 | Input-output characterization of robotic grasping: Connecting design parameters to grasp behavior through the admittance | Julien Vanderheyden, Guillaume Drion, Pierre Sacré, Fulvio Forni | [Abstract](https://arxiv.org/abs/2611.16507) · [PDF](https://arxiv.org/pdf/2611.16507) | needs-review |
 | 2026-11-12 | EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming | Yaru Niu, Binghong Chen, Changwei Yao, Shangtao Li et al. | [Abstract](https://arxiv.org/abs/2611.16728) · [PDF](https://arxiv.org/pdf/2611.16728) | needs-review |
 | 2026-11-11 | Video-Action Models for Data-Efficient Industrial Manipulation | Eugenio Chisari, Stefanos Charalambous, Oliver Sanchez, Thomas Umbach et al. | [Abstract](https://arxiv.org/abs/2611.15974) · [PDF](https://arxiv.org/pdf/2611.15974) | needs-review |
@@ -62,6 +75,7 @@
 | 2026-10-27 | Learning Quality-Controllable Robot Policies with Iterative Hindsight Relabeling | Sinjae Kang, Dong Kyu Shin, Jaehong Kim, Kamin Lee et al. | [Abstract](https://arxiv.org/abs/2610.37393) · [PDF](https://arxiv.org/pdf/2610.37393) | needs-review |
 | 2026-10-27 | EgoThumb: A Vision-Driven Supernumerary Robotic Thumb for Autonomous Grasp and Holding Assistance | Jianyu Hou, Jiawei Fu, Weikang Wan, Minghui Jiang et al. | [Abstract](https://arxiv.org/abs/2610.37582) · [PDF](https://arxiv.org/pdf/2610.37582) | needs-review |
 | 2026-10-27 | ActiveAlign: Aligning Egocentric Manipulation via Active Perception | Ri-Zhao Qiu, Bowen Wen, Yifeng Jiang, Chen Tessler et al. | [Abstract](https://arxiv.org/abs/2610.36859) · [PDF](https://arxiv.org/pdf/2610.36859) | needs-review |
+| 2026-10-26 | EmbodiedLab: Beyond Manipulation, Benchmarking Embodied Agents That Act to Know | Hongcheng Gao, Zelin Zheng, Alex Zhou, Jay Zhu et al. | [Abstract](https://arxiv.org/abs/2610.35385) · [PDF](https://arxiv.org/pdf/2610.35385) | needs-review |
 | 2026-10-26 | cuArms: GPU-Accelerated Conflict-Based Planning for Multi-Arm Manipulation | Philip Huang, Fabio Ramos, Jiaoyang Li, Caelan Garrett et al. | [Abstract](https://arxiv.org/abs/2610.36250) · [PDF](https://arxiv.org/pdf/2610.36250) | needs-review |
 | 2026-10-26 | Closed-Loop Aware Planning via Imitation-Free Speed Scoring for End-to-End Autonomous Driving | Emad Aghajanzadeh, Thomas Schwarzfischer, Marc Kaufeld, Moritz Thoma et al. | [Abstract](https://arxiv.org/abs/2610.36079) · [PDF](https://arxiv.org/pdf/2610.36079) | needs-review |
 | 2026-10-25 | RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions | Haoyu Zhao, Xingyue Zhao, Zhian Su, Bohan Hou et al. | [Abstract](https://arxiv.org/abs/2610.34356) · [PDF](https://arxiv.org/pdf/2610.34356) | needs-review |
@@ -102,7 +116,6 @@
 | 2026-10-14 | MUCO: A Mani-Unit-Structured Manipulation Framework for Compositional Long-Horizon Robot Tasks | Xiangyi Wei, Hanzhe Yao, Jingwen Shang, Zhenhong Wu et al. | [Abstract](https://arxiv.org/abs/2610.19913) · [PDF](https://arxiv.org/pdf/2610.19913) | needs-review |
 | 2026-10-13 | RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks | Kaiyuan Chen, Shuangyu Xie, Uksang Yoo, Xinyue Zhu et al. | [Abstract](https://arxiv.org/abs/2610.18835) · [PDF](https://arxiv.org/pdf/2610.18835) | needs-review |
 | 2026-10-13 | Physics-Aware Object-Centric SE(3) Forecasting for Real-Time Proactive Dynamic Grasping | Yirui Zhou, Hongli Xu, Ying Zheng, Yi Wang et al. | [Abstract](https://arxiv.org/abs/2610.17843) · [PDF](https://arxiv.org/pdf/2610.17843) | needs-review |
-| 2026-10-13 | Let the Mind Conceive, Let the Hand Achieve: Following Multimodal Instructions for Long-Horizon Robotic Manipulation | Youpeng Wen, Gang Wang, Tianyu Huang, Weiwei Zhang et al. | [Abstract](https://arxiv.org/abs/2610.18352) · [PDF](https://arxiv.org/pdf/2610.18352) | needs-review |
 | 2026-10-13 | EgoExplorer: A Vision-Motion-Touch Observatory for Human Loco-Manipulation In Situ | Yunsong Zhou, Xuekun Jiang, Haiqi Shen, Hangxu Liu et al. | [Abstract](https://arxiv.org/abs/2610.18872) · [PDF](https://arxiv.org/pdf/2610.18872) | needs-review |
 | 2026-10-13 | Collective Learning for Unified Robotic Manipulation via Predictive Dynamics Adaptation | Shaocheng Liu, Yuan Meng, Zhenshan Bing, Alois Knoll | [Abstract](https://arxiv.org/abs/2610.19141) · [PDF](https://arxiv.org/pdf/2610.19141) | needs-review |
 | 2026-10-13 | CALM: Decentralized Control of Cooperative Aerial Manipulation with Multi-Agent Reinforcement Learning | Jiaxi Huo, Petre Ricioppo, Fausto Francesco Lizzio | [Abstract](https://arxiv.org/abs/2610.18425) · [PDF](https://arxiv.org/pdf/2610.18425) | needs-review |
@@ -258,7 +271,7 @@
 | 2026-09-03 | MINERVA: How Small Can a Manipulation Policy Be and Still Solve LIBERO? | Kohei Sendai, Tatsuya Matsushima, Yusuke Iwasawa | [Abstract](https://arxiv.org/abs/2609.03715) · [PDF](https://arxiv.org/pdf/2609.03715) | needs-review |
 | 2026-09-02 | Real-Time Dynamics-Based Torque-Sampling MPPI for Compliant and Force Aware Manipulation | Euncheol Im, Taehyun Kim, Yonghwan Oh, Myotaeg Lim et al. | [Abstract](https://arxiv.org/abs/2609.02020) · [PDF](https://arxiv.org/pdf/2609.02020) | needs-review |
 | 2026-09-02 | Pose accuracy is not grasp reliability: residual pose posteriors improve simulated robotic grasp planning | Md Selim Sarowar, Sungho Kim | [Abstract](https://arxiv.org/abs/2609.13235) · [PDF](https://arxiv.org/pdf/2609.13235) | needs-review |
-| 2026-09-02 | HINT: Human-Intent Inception for Long-Horizon Robot Manipulation | Mingyu Mei, Haojie Xu, Shihao Jin, Zibo Dai et al. | [Abstract](https://arxiv.org/abs/2609.02653) · [PDF](https://arxiv.org/pdf/2609.02653) | needs-review |
+| 2026-09-02 | HINT: Human-Intent Inception for Agentic Robot Manipulation | Mingyu Mei, Haojie Xu, Shihao Jin, Zibo Dai et al. | [Abstract](https://arxiv.org/abs/2609.02653) · [PDF](https://arxiv.org/pdf/2609.02653) | needs-review |
 | 2026-09-01 | One Demonstration, Many Objects: Generalizing Manipulation via Local Contact Geometry | Satvik Sharma, Samrat Sahoo, Huang Huang, Fei-Fei Li et al. | [Abstract](https://arxiv.org/abs/2609.01938) · [PDF](https://arxiv.org/pdf/2609.01938) | needs-review |
 | 2026-08-31 | Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation | Fu Chen, Xin Ding, Bingjia Huang, Xiangyu Li et al. | [Abstract](https://arxiv.org/abs/2608.30880) · [PDF](https://arxiv.org/pdf/2608.30880) | needs-review |
 | 2026-08-31 | Autonomously Acquiring Robot Manipulation Skills with Language-Driven Quality-Diversity | Émiland Garrabé, Mahdi Khoramshahi, Stéphane Doncieux | [Abstract](https://arxiv.org/abs/2608.30983) · [PDF](https://arxiv.org/pdf/2608.30983) | needs-review |
