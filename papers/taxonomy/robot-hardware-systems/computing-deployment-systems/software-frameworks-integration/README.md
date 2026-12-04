@@ -1,12 +1,12 @@
 # Software Frameworks & Integration · 软件框架与系统集成
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Computing%20%26%20Deployment%20Systems&specialty=Software%20Frameworks%20%26%20Integration#research-workbench)
 
-> 4 conference papers · 45 recent arXiv papers
+> 4 conference papers · 47 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Aggregating Single-Wheeled Mobile Robots for Omnidirectional Movements | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2308.03328) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341772) | rule-assigned |
 | 2023 | Development of the Whole-Body Waterproof Shell Applying and Removing System Using Phase-Change Paraffin and Grease for the Multi-DOF Robot | IROS · Whole Body | [Paper](https://doi.org/10.1109/IROS55552.2023.10341470) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341470) | rule-assigned |
 
-## Recent arXiv papers (45)
+## Recent arXiv papers (47)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-26 | Entropy-based coordination for maintenance tasks of an autonomous mobile robot system | Tapio Heikkilä, Eric Halbach, Jukka Koskinen, Janne Saukkoriipi | [Abstract](https://arxiv.org/abs/2611.36555) · [PDF](https://arxiv.org/pdf/2611.36555) | rule-assigned |
+| 2026-11-23 | Exteroceptive Sensor Faults in Autonomous Vehicles: A Cross-Modal Taxonomy and Fault Injection Toolkit | Davide Possenti, Daniele Cianca, Stefano Arrigoni, Francesco Braghini | [Abstract](https://arxiv.org/abs/2611.31667) · [PDF](https://arxiv.org/pdf/2611.31667) | rule-assigned |
 | 2026-11-09 | ExoStack: A Modular and Reconfigurable Software Framework for Wearable Robotics Using ROS 2 | Debadrata Sarkar, Upamanyu Ray, Soumen Sen, Aman Arora | [Abstract](https://arxiv.org/abs/2611.12306) · [PDF](https://arxiv.org/pdf/2611.12306) | rule-assigned |
 | 2026-11-02 | Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile Manipulation | Tony Tao, Jason Jingzhou Liu, Ruslan Salakhutdinov, Deepak Pathak | [Abstract](https://arxiv.org/abs/2611.03648) · [PDF](https://arxiv.org/pdf/2611.03648) | rule-assigned |
 | 2026-10-24 | Learning Functional Specialisation for Bimanual Robotic Control | Jingwen Li, Levin Kuhlmann, Jason Friedman, Gideon Kowadlo | [Abstract](https://arxiv.org/abs/2610.33947) · [PDF](https://arxiv.org/pdf/2610.33947) | rule-assigned |

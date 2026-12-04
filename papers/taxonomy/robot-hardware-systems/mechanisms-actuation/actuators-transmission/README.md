@@ -1,12 +1,12 @@
 # Actuators & Transmission · 执行器与传动
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation&specialty=Actuators%20%26%20Transmission#research-workbench)
 
-> 47 conference papers · 347 recent arXiv papers
+> 47 conference papers · 354 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -72,10 +72,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Agile Hybrid Whole-body Motor Skills for Thruster-Aided Humanoid Robots | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS47612.2022.9981974) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981974) | rule-assigned |
 | 2022 | Omnidirectional walking of a quadruped robot enabled by compressible tendon-driven soft actuators | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS47612.2022.9981314) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981314) | rule-assigned |
 
-## Recent arXiv papers (347)
+## Recent arXiv papers (354)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | PACR: Physics-Aware Constraint Regularization for Bridging the Planning-to-Execution Gap in End-to-End Autonomous Driving | Zhuding Liang, Tianyi Yan, Xingtai Gui, Jikai Wang et al. | [Abstract](https://arxiv.org/abs/2612.03194) · [PDF](https://arxiv.org/pdf/2612.03194) | rule-assigned |
+| 2026-12-02 | Flywheel Energy Storage for Marine Propulsion: A Simulation-Based Comparison of Electromechanical and Electrical Integration | Zonghao Yan, Ningwei Bai, Hanbo Ma, Bo Liu et al. | [Abstract](https://arxiv.org/abs/2612.04604) · [PDF](https://arxiv.org/pdf/2612.04604) | rule-assigned |
+| 2026-12-01 | Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion | Chaitanya Parate, Akash Kumar, Jagadeesh Kadiyam | [Abstract](https://arxiv.org/abs/2612.01882) · [PDF](https://arxiv.org/pdf/2612.01882) | rule-assigned |
+| 2026-12-01 | Bounded Reflexes Below the Policy: Robust Grasping with Less Motor Heat | Zhaohui Yang, Baoyi Huang | [Abstract](https://arxiv.org/abs/2612.00981) · [PDF](https://arxiv.org/pdf/2612.00981) | rule-assigned |
+| 2026-11-29 | Brick But Agile: A Compact, Modular Anthropomorphic LEGO Dexterous Hand for Education and Research | Renjun Gao, Cheng Li, Yuhang Hu, Xiaolei Ren et al. | [Abstract](https://arxiv.org/abs/2611.39594) · [PDF](https://arxiv.org/pdf/2611.39594) | rule-assigned |
+| 2026-11-27 | Where Do You Mean? Relational Belief Communication for Functional Robot Cooperation | Yina Jian | [Abstract](https://arxiv.org/abs/2611.37673) · [PDF](https://arxiv.org/pdf/2611.37673) | rule-assigned |
+| 2026-11-23 | The cyborg fly: reflexes survive engineered actuators, coordination needs stand-ins | Mauricio Muñoz Arias | [Abstract](https://arxiv.org/abs/2611.31644) · [PDF](https://arxiv.org/pdf/2611.31644) | rule-assigned |
 | 2026-11-18 | QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots | Kento Kawaharazuka, Yoshimoto Ribayashi, Takahiro Hattori, Shunnosuke Yoshimura et al. | [Abstract](https://arxiv.org/abs/2611.24279) · [PDF](https://arxiv.org/pdf/2611.24279) | rule-assigned |
 | 2026-11-18 | OmniFish: A Bioinspired, Modular, Reconfigurable Soft Robotic Fish Enabling Multi-Modal Swimming | Mathias Jensen, Saravana Prashanth Murali Babu | [Abstract](https://arxiv.org/abs/2611.24511) · [PDF](https://arxiv.org/pdf/2611.24511) | rule-assigned |
 | 2026-11-18 | High-Precision Docking of Differential-Drive Mobile Robots Through LiDAR and Vision Collaboration | Zaide Zhang, Zheyuan Zhang | [Abstract](https://arxiv.org/abs/2611.24191) · [PDF](https://arxiv.org/pdf/2611.24191) | rule-assigned |
@@ -86,6 +93,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-15 | Right Goal, Wrong Body: Re-grounding Frozen VLAs under Actuation Shift | Umer Siddique, Peilang Li, Yongcan Cao | [Abstract](https://arxiv.org/abs/2611.20244) · [PDF](https://arxiv.org/pdf/2611.20244) | rule-assigned |
 | 2026-11-13 | TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation | Yiting Chen, Kelin Yu, Sarthak Kaingade, Bryan Trinh et al. | [Abstract](https://arxiv.org/abs/2611.18976) · [PDF](https://arxiv.org/pdf/2611.18976) | rule-assigned |
 | 2026-11-13 | Per-Agent-Safe Navigation of Globally Driven Robot Collectives via Affine Field Design | Seunghwan Jang, Steven Ceron, Wei Xiao | [Abstract](https://arxiv.org/abs/2611.17859) · [PDF](https://arxiv.org/pdf/2611.17859) | rule-assigned |
+| 2026-11-11 | LeBox: A Self-Resetting, Self-Scoring Task Board for Low-Cost Real-World Evaluation of Robot Manipulation Policies | Simon Cowling | [Abstract](https://arxiv.org/abs/2612.02474) · [PDF](https://arxiv.org/pdf/2612.02474) | rule-assigned |
 | 2026-11-09 | HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks | Holiday Robotics, :, Jeongmin Lee, Taehyeon Kim et al. | [Abstract](https://arxiv.org/abs/2611.11789) · [PDF](https://arxiv.org/pdf/2611.11789) | rule-assigned |
 | 2026-11-09 | Design of a hybrid tendon-linkage finger with coupled and adaptive motion | Hyojae Kang, Giup Seo, Jae-Young Lee, Yeong Jae Park et al. | [Abstract](https://arxiv.org/abs/2611.11885) · [PDF](https://arxiv.org/pdf/2611.11885) | rule-assigned |
 | 2026-11-05 | SCALE: Real-Time Latent Communication for Cyber-Physical Agents | Shanghao Shi, Jian Xiao, Ching-Hsiang Chan, Sanjoy Baruah et al. | [Abstract](https://arxiv.org/abs/2611.08390) · [PDF](https://arxiv.org/pdf/2611.08390) | rule-assigned |
@@ -422,7 +430,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-29 | Adaptive Control Strategy for Quadruped Robots in Actuator Degradation Scenarios | Xinyuan Wu, Wentao Dong, Hang Lai, Yong Yu et al. | [Abstract](https://arxiv.org/abs/2312.17606) · [PDF](https://arxiv.org/pdf/2312.17606) | rule-assigned |
 | 2023-12-29 | Actuator-Constrained Reinforcement Learning for High-Speed Quadrupedal Locomotion | Young-Ha Shin, Tae-Gyu Song, Gwanghyeon Ji, Hae-Won Park | [Abstract](https://arxiv.org/abs/2312.17507) · [PDF](https://arxiv.org/pdf/2312.17507) | rule-assigned |
 | 2023-12-07 | Rapid Motor Adaptation for Robotic Manipulator Arms | Yichao Liang, Kevin Ellis, João Henriques | [Abstract](https://arxiv.org/abs/2312.04670) · [PDF](https://arxiv.org/pdf/2312.04670) | rule-assigned |
-| 2023-11-23 | Responsive Hydrogel-based Modular Microrobots for Multi-functional Micromanipulation | Liyuan Tan, David J. Cappelleri | [Abstract](https://arxiv.org/abs/2311.13809) · [PDF](https://arxiv.org/pdf/2311.13809) | rule-assigned |
 
 ---
 

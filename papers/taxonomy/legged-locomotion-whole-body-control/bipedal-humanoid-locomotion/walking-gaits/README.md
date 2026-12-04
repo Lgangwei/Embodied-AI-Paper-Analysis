@@ -1,12 +1,12 @@
 # Walking & Gaits · 行走与步态
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Bipedal%20%26%20Humanoid%20Locomotion&specialty=Walking%20%26%20Gaits#research-workbench)
 
-> 168 conference papers · 369 recent arXiv papers
+> 168 conference papers · 381 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -193,10 +193,23 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Simultaneous Contact-Rich Grasping and Locomotion via Distributed Optimization Enabling Free-Climbing for Multi-Limbed Robots | IROS · Grasp | [Paper](https://arxiv.org/pdf/2207.01418) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981579) | rule-assigned |
 | 2022 | Three-Dimensional Dynamic Running with a Point-Foot Biped based on Differentially Flat SLIP | IROS · Biped | [Paper](https://doi.org/10.1109/IROS47612.2022.9981516) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981516) | rule-assigned |
 
-## Recent arXiv papers (369)
+## Recent arXiv papers (381)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion | David Müller, Sammy Christen, Dario Mylonopoulos, Moritz Bächer | [Abstract](https://arxiv.org/abs/2612.06111) · [PDF](https://arxiv.org/pdf/2612.06111) | rule-assigned |
+| 2026-12-03 | Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion | Vaughn Gzenda, Robin Chhabra | [Abstract](https://arxiv.org/abs/2612.06272) · [PDF](https://arxiv.org/pdf/2612.06272) | rule-assigned |
+| 2026-12-02 | What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid | Ariel Bowen Hu, Ishneet Sukhvinder Singh, Jasshan Kumeresh, Zhi Yoong Lim et al. | [Abstract](https://arxiv.org/abs/2612.03747) · [PDF](https://arxiv.org/pdf/2612.03747) | rule-assigned |
+| 2026-12-02 | Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching | Owen M. Brook, Andrew Wynn, Urban Fasel | [Abstract](https://arxiv.org/abs/2612.03669) · [PDF](https://arxiv.org/pdf/2612.03669) | rule-assigned |
+| 2026-12-02 | BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments | Vignesh Rajagopal, Rohan Chandra | [Abstract](https://arxiv.org/abs/2612.03153) · [PDF](https://arxiv.org/pdf/2612.03153) | rule-assigned |
+| 2026-12-01 | SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion | Shivam Sood, Viswesh Nagaswamy Rajesh, Somnath Sendhil Kumar, Sangkyung Kwak et al. | [Abstract](https://arxiv.org/abs/2612.01397) · [PDF](https://arxiv.org/pdf/2612.01397) | rule-assigned |
+| 2026-12-01 | Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain | Seokju Lee, Jeonghyeok Lim, Jeongtae Lee, Byungwook Lee et al. | [Abstract](https://arxiv.org/abs/2612.02168) · [PDF](https://arxiv.org/pdf/2612.02168) | rule-assigned |
+| 2026-11-30 | TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots | Lurui Wang, Yilin Chen, Pengjie Xu, Zhaojun Deng | [Abstract](https://arxiv.org/abs/2611.40277) · [PDF](https://arxiv.org/pdf/2611.40277) | rule-assigned |
+| 2026-11-30 | FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion | Savio Williams, Siddhanth Ramesh, Daan Visser | [Abstract](https://arxiv.org/abs/2611.41600) · [PDF](https://arxiv.org/pdf/2611.41600) | rule-assigned |
+| 2026-11-29 | Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation | Rajmeet Singh, Bater Makhabel | [Abstract](https://arxiv.org/abs/2611.39991) · [PDF](https://arxiv.org/pdf/2611.39991) | rule-assigned |
+| 2026-11-25 | Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid | Rikuto Hidaka, Tsung-Yuan Chen, Kento Kawaharazuka | [Abstract](https://arxiv.org/abs/2611.33828) · [PDF](https://arxiv.org/pdf/2611.33828) | rule-assigned |
+| 2026-11-23 | Design of a Compact Cable-driven 4-DoF Salamander Robotic Limb with Large Range of Motion and High Load Capacity | Zhuowen Li, Qiyuan Fu, Auke Ijspeert | [Abstract](https://arxiv.org/abs/2611.30026) · [PDF](https://arxiv.org/pdf/2611.30026) | rule-assigned |
+| 2026-11-23 | Beyond Domain Randomization: Real-World Policy Adaptation in Learned Dynamics for Legged Robots | Rui Dai, Shunpeng Yang, Zhen Fu, Maolin Lei et al. | [Abstract](https://arxiv.org/abs/2611.30784) · [PDF](https://arxiv.org/pdf/2611.30784) | rule-assigned |
 | 2026-11-19 | Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning | Ganeshvar Soenessardien, Michael Przystupa, Kevin Sebastian Luck | [Abstract](https://arxiv.org/abs/2611.26054) · [PDF](https://arxiv.org/pdf/2611.26054) | rule-assigned |
 | 2026-11-19 | Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network | Fatima Atwi, Constant Roux, Christian Bergaud, Olivier Stasse | [Abstract](https://arxiv.org/abs/2611.26074) · [PDF](https://arxiv.org/pdf/2611.26074) | rule-assigned |
 | 2026-11-19 | Collision-Free Is Not Enough: Passage-Conditioned Navigation for Wheeled-Legged Robots | Wai Ka Sun, Waiyiu Pong, Bowen Wang | [Abstract](https://arxiv.org/abs/2611.25788) · [PDF](https://arxiv.org/pdf/2611.25788) | rule-assigned |
@@ -565,7 +578,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-15 | A wearable Gait Assessment Method for Lumbar Disc Herniation Based on Adaptive Kalman Filtering | Yongsong Wang, Zhixin Li, Zhaohui Guo, Yin Ding et al. | [Abstract](https://arxiv.org/abs/2312.09517) · [PDF](https://arxiv.org/pdf/2312.09517) | rule-assigned |
 | 2023-12-07 | Modeling and Numerical Analysis of Kangaroo Lower Body based on Constrained Dynamics of Hybrid Serial-Parallel Floating-Base Systems | Enrico Mingo Hoffman, Andrea Curti, Narcis Miguel, Sai Kishor Kothakota et al. | [Abstract](https://arxiv.org/abs/2312.04161) · [PDF](https://arxiv.org/pdf/2312.04161) | rule-assigned |
 | 2023-12-07 | A Cost-Effective Test Bench for Evaluating Safe Human-Robot Interaction in Mobile Robotics | Atefeh Fereydooni, Armin Azarakhsh, Ayda Shafiei, Hesam Zandi et al. | [Abstract](https://arxiv.org/abs/2312.04056) · [PDF](https://arxiv.org/pdf/2312.04056) | rule-assigned |
-| 2023-11-29 | Adaptive Hierarchical Origami Metastructures | Yanbin Li, Antonio Di Lallo, Junxi Zhu, Yinding Chi et al. | [Abstract](https://arxiv.org/abs/2311.18055) · [PDF](https://arxiv.org/pdf/2311.18055) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Point-goal & Image-goal Navigation · 点目标与图像目标导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation&specialty=Point-goal%20%26%20Image-goal%20Navigation#research-workbench)
 
-> 27 conference papers · 123 recent arXiv papers
+> 27 conference papers · 129 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -52,10 +52,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Topological Semantic Graph Memory for Image-Goal Navigation | CoRL · Navigation | [Paper](https://arxiv.org/abs/2209.08274) · [Index](https://dblp.org/rec/journals/corr/abs-2209-08274) | rule-assigned |
 | 2022 | ZSON: Zero-Shot Object-Goal Navigation using Multimodal Goal Embeddings | NeurIPS · Navigation | [Paper](https://arxiv.org/pdf/2206.12403) · [Index](https://dblp.org/rec/journals/corr/abs-2206-12403) | rule-assigned |
 
-## Recent arXiv papers (123)
+## Recent arXiv papers (129)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-01 | UAV-ON 2.0: Towards Realistic Aerial Object-Goal Navigation | Jianqiang Xiao, Haoxiang Shi, Guangyang Li, Xu Chen et al. | [Abstract](https://arxiv.org/abs/2612.01021) · [PDF](https://arxiv.org/pdf/2612.01021) | rule-assigned |
+| 2026-11-29 | UAV-CinePilot: Can Embodied Foundation Models Master Autonomous Aerial Cinematography? | Xiangdong Li, Jianli Sun, Sibing Wei, Siyao Liu et al. | [Abstract](https://arxiv.org/abs/2611.39384) · [PDF](https://arxiv.org/pdf/2611.39384) | rule-assigned |
+| 2026-11-27 | What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience | Jintao Kong, Yingnan Guo, Zedong Chu, Mu Xu et al. | [Abstract](https://arxiv.org/abs/2611.37301) · [PDF](https://arxiv.org/pdf/2611.37301) | rule-assigned |
+| 2026-11-27 | HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation | Pengna Li, Kangyi Wu, Yucheng Wang, Xiaolin Zhou et al. | [Abstract](https://arxiv.org/abs/2611.36834) · [PDF](https://arxiv.org/pdf/2611.36834) | rule-assigned |
+| 2026-11-25 | SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search | Giacomo Vianello, David Morilla-Cabello, Juan Dendarieta Serrano, Ruggero Carli et al. | [Abstract](https://arxiv.org/abs/2611.34485) · [PDF](https://arxiv.org/pdf/2611.34485) | rule-assigned |
+| 2026-11-25 | End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation | Simone Nascivera, Ismail Geles, Davide Scaramuzza | [Abstract](https://arxiv.org/abs/2611.34046) · [PDF](https://arxiv.org/pdf/2611.34046) | rule-assigned |
 | 2026-11-15 | Sim-to-Real Room-Mediated Object-Goal Navigation with ROS 2 and Nav2 | Matthew Chua, Adam Scicluna, Gavin Paul | [Abstract](https://arxiv.org/abs/2611.19720) · [PDF](https://arxiv.org/pdf/2611.19720) | rule-assigned |
 | 2026-11-13 | Evaluating Language Models as Spatial Priors for Object-Goal Navigation | Jun Miura | [Abstract](https://arxiv.org/abs/2611.18123) · [PDF](https://arxiv.org/pdf/2611.18123) | rule-assigned |
 | 2026-11-11 | DroneDiffusion: Uncertainty-Guided Diffusion Path Planner for UAV Navigation | Ivan Valuev, Iana Zhura, Valerii Serpiva, Miguel Altamirano Cabrera et al. | [Abstract](https://arxiv.org/abs/2611.15277) · [PDF](https://arxiv.org/pdf/2611.15277) | rule-assigned |

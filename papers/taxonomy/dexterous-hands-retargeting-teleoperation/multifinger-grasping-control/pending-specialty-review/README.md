@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Multifinger%20Grasping%20%26%20Control&specialty=Pending%20specialty%20review#research-workbench)
 
-> 65 conference papers · 234 recent arXiv papers
+> 65 conference papers · 245 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -90,10 +90,21 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Toward Dexterous Flapping Flight: Effective Large Yaw Torque Generation by $2\times 2$-Degrees-of-Freedom Flapping Wings | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS47612.2022.9981990) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981990) | needs-review |
 | 2022 | Towards Human-Level Bimanual Dexterous Manipulation with Reinforcement Learning | NeurIPS · Dexterous | [Paper](https://arxiv.org/abs/2206.08686) · [Index](https://dblp.org/rec/conf/nips/ChenWWFJLMDZY22) | needs-review |
 
-## Recent arXiv papers (234)
+## Recent arXiv papers (245)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | DexNDF: Object-Aware Geometric Dexterous Hand Priors | Zuhao Liu, Tolga Birdal | [Abstract](https://arxiv.org/abs/2612.06306) · [PDF](https://arxiv.org/pdf/2612.06306) | needs-review |
+| 2026-12-01 | SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation | Yangkun Zhu, Yifan Zhu, Chengyu Lin, Jiaqi Quan et al. | [Abstract](https://arxiv.org/abs/2612.02556) · [PDF](https://arxiv.org/pdf/2612.02556) | needs-review |
+| 2026-12-01 | DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation | Yuheng Zhao, Jianshu Hu, Zhiyuan Guan, Shujia Li et al. | [Abstract](https://arxiv.org/abs/2612.00916) · [PDF](https://arxiv.org/pdf/2612.00916) | needs-review |
+| 2026-11-30 | Experimental evaluation of verbal communications in collaborative human-robot transportation | Rosanna Coccaro, Enrico Ferrentino, Pasquale Chiacchio | [Abstract](https://arxiv.org/abs/2611.40909) · [PDF](https://arxiv.org/pdf/2611.40909) | needs-review |
+| 2026-11-29 | Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation | Zijian Xiao, Jinkun Hao, Yibin Liu, Zipeng Ye et al. | [Abstract](https://arxiv.org/abs/2611.39453) · [PDF](https://arxiv.org/pdf/2611.39453) | needs-review |
+| 2026-11-27 | Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation | Wensi Huang, Yangkun Zhu, Tutian Tang, Wanli Xing et al. | [Abstract](https://arxiv.org/abs/2611.38172) · [PDF](https://arxiv.org/pdf/2611.38172) | needs-review |
+| 2026-11-27 | COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields | Xiaoshen Han, Jiahang Cao, Xinghang Li, Tao Kong et al. | [Abstract](https://arxiv.org/abs/2611.37941) · [PDF](https://arxiv.org/pdf/2611.37941) | needs-review |
+| 2026-11-24 | Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation | Jin Yang, Youlin Wang, Ping Wei | [Abstract](https://arxiv.org/abs/2611.31782) · [PDF](https://arxiv.org/pdf/2611.31782) | needs-review |
+| 2026-11-24 | DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation | Hongjia Liu, Dacheng Zhou, Minghao Fu, Chuanjun Guo et al. | [Abstract](https://arxiv.org/abs/2611.32654) · [PDF](https://arxiv.org/pdf/2611.32654) | needs-review |
+| 2026-11-22 | Dr. Grasp-RL: Diverse and Robust Dexterous Grasping via Reinforcement Learning | Kunqi Xu, Xiaokang Sun, Xueyan Zou | [Abstract](https://arxiv.org/abs/2611.29610) · [PDF](https://arxiv.org/pdf/2611.29610) | needs-review |
+| 2026-11-19 | TipDex-VTLA: Learning to Refine Actions with Visual Reliability and Tactile Feedback for Dexterous Manipulation | Xudi Ge, Yepeng Liu, Haifeng Liu, Enze Shi et al. | [Abstract](https://arxiv.org/abs/2611.25683) · [PDF](https://arxiv.org/pdf/2611.25683) | needs-review |
 | 2026-11-15 | DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use | Beining Han, Jia Deng | [Abstract](https://arxiv.org/abs/2611.20202) · [PDF](https://arxiv.org/pdf/2611.20202) | needs-review |
 | 2026-11-12 | BWM-Forge: Agentic World Programming for Embodied Intelligence | BWM Team | [Abstract](https://arxiv.org/abs/2611.16221) · [PDF](https://arxiv.org/pdf/2611.16221) | needs-review |
 | 2026-11-09 | Grasp-Taxonomy Conditioning as a Mode Switch for Dexterous Grasping of Climbing Holds | Rumi Loghmani, Abraham George, Amir Barati Farimani | [Abstract](https://arxiv.org/abs/2611.12017) · [PDF](https://arxiv.org/pdf/2611.12017) | needs-review |

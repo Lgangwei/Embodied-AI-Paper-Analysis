@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=World%20%26%20Dynamics%20Modeling&specialty=Pending%20specialty%20review#research-workbench)
 
-> 17 conference papers · 89 recent arXiv papers
+> 17 conference papers · 100 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -42,10 +42,21 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Multi-View Masked World Models for Visual Robotic Manipulation | ICML · Multi-view world models | [Paper](https://proceedings.mlr.press/v202/seo23a.html) · [Official](https://proceedings.mlr.press/v202/seo23a.html) | needs-review |
 | 2022 | Masked World Models for Visual Control | CoRL · Visual world models | [Paper](https://proceedings.mlr.press/v205/seo23a.html) · [Official](https://proceedings.mlr.press/v205/seo23a.html) | needs-review |
 
-## Recent arXiv papers (89)
+## Recent arXiv papers (100)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-01 | Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation | Mohsen Kaboli | [Abstract](https://arxiv.org/abs/2612.00636) · [PDF](https://arxiv.org/pdf/2612.00636) | needs-review |
+| 2026-11-30 | WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation | Chengzhi Wang, Yuke Zhao, Zanyang Huang, Zeyu Zhang et al. | [Abstract](https://arxiv.org/abs/2611.41757) · [PDF](https://arxiv.org/pdf/2611.41757) | needs-review |
+| 2026-11-30 | Interpreting Driving World Models with Spatial Block-Sparse Features | Yide Tao, Yichen Liu, Weize Cai, Maple Shao et al. | [Abstract](https://arxiv.org/abs/2611.41523) · [PDF](https://arxiv.org/pdf/2611.41523) | needs-review |
+| 2026-11-28 | DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models | Xinyi Chen, Bin Wang, Zhongxi Chen, Haotian Liang et al. | [Abstract](https://arxiv.org/abs/2611.38699) · [PDF](https://arxiv.org/pdf/2611.38699) | needs-review |
+| 2026-11-25 | Can Visual World Models See Force? | Felix Tristram, Benjamin D. Killeen, Nassir Navab | [Abstract](https://arxiv.org/abs/2611.34422) · [PDF](https://arxiv.org/pdf/2611.34422) | needs-review |
+| 2026-11-25 | Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures | Zhiyue Zhao, Mingyu Liu, Bolin Zhang, Liyang Li et al. | [Abstract](https://arxiv.org/abs/2611.33925) · [PDF](https://arxiv.org/pdf/2611.33925) | needs-review |
+| 2026-11-24 | RoboProbe: Benchmarking Physical Plausibility of Robot World Models | Zhuoying Yang, Jiachen Ni, Yichen Guo, Xiaoshan Wu et al. | [Abstract](https://arxiv.org/abs/2611.32152) · [PDF](https://arxiv.org/pdf/2611.32152) | needs-review |
+| 2026-11-23 | How Latent Transition Geometry Matters for Planning in World Models | Xuanya Zhu, Da Li, Xiatian Zhu | [Abstract](https://arxiv.org/abs/2611.30064) · [PDF](https://arxiv.org/pdf/2611.30064) | needs-review |
+| 2026-11-22 | Dynamics Forcing: Mitigating Error Accumulation in Causal Video World Models | Xin Zhou, Cong Miao | [Abstract](https://arxiv.org/abs/2611.29839) · [PDF](https://arxiv.org/pdf/2611.29839) | needs-review |
+| 2026-11-21 | World Models for Ocean Engineering: A Critical Review of Maritime Autonomy, Adaptive Latent Prediction, Digital Twins, and Biodiversity Monitoring | Basma Dokkara, Esteban W. G. Cluab, Luiz M. G. Goncalves, Paolo Spagnolo et al. | [Abstract](https://arxiv.org/abs/2611.28978) · [PDF](https://arxiv.org/pdf/2611.28978) | needs-review |
+| 2026-11-20 | Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation | Kangyi Wu, Pengna Li, Yucheng Wang, Yance Fang et al. | [Abstract](https://arxiv.org/abs/2611.27418) · [PDF](https://arxiv.org/pdf/2611.27418) | needs-review |
 | 2026-11-09 | Incorporating World Models in Decision Making for Next Best View Selection in Active Sensing | Nikita Sarawgi, Omey M. Manyar, Satyandra K. Gupta | [Abstract](https://arxiv.org/abs/2611.13229) · [PDF](https://arxiv.org/pdf/2611.13229) | needs-review |
 | 2026-11-09 | Action Representation for Spatial Generalization in Robot World Models | Yuhang Sun | [Abstract](https://arxiv.org/abs/2611.11869) · [PDF](https://arxiv.org/pdf/2611.11869) | needs-review |
 | 2026-11-07 | Multi-Objective Adaptation After Deployment: A Position on World Models for Remote Robot Teams | Jamie Santos, Kagan Tumer | [Abstract](https://arxiv.org/abs/2611.10435) · [PDF](https://arxiv.org/pdf/2611.10435) | needs-review |
@@ -73,7 +84,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-25 | Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning | Sixiang Chen, Jiaming Liu, Jixian Wu, Yichen Guo et al. | [Abstract](https://arxiv.org/abs/2608.24885) · [PDF](https://arxiv.org/pdf/2608.24885) | needs-review |
 | 2026-08-13 | H2R-Bench: Benchmarking Human-to-Robot Manipulation Video Generation in World Models | Dingyi Rong, Yue Shi, Chaofan Ma, Jiezhang Cao et al. | [Abstract](https://arxiv.org/abs/2608.13049) · [PDF](https://arxiv.org/pdf/2608.13049) | needs-review |
 | 2026-08-06 | XEWorld: Can Action-Conditioned World Models Generalize to Unseen Robot Embodiments? | Yixiang Chen, Jiabing Yang, Yuan Xu, Qisen Ma et al. | [Abstract](https://arxiv.org/abs/2608.05799) · [PDF](https://arxiv.org/pdf/2608.05799) | needs-review |
-| 2026-07-28 | Learning Implicit Causal World Models from Multi-Agent Demonstrations | Jasorsi Ghosh | [Abstract](https://arxiv.org/abs/2607.26336) · [PDF](https://arxiv.org/pdf/2607.26336) | needs-review |
+| 2026-07-28 | Learning Implicit Causal World Models from Multi-Agent Demonstrations | Jasorsi Ghosh, Rohan Paleja, Joseph Campbell | [Abstract](https://arxiv.org/abs/2607.26336) · [PDF](https://arxiv.org/pdf/2607.26336) | needs-review |
 | 2026-07-10 | Causally Debiased Latent Action Model for Embodied Action-Conditioned World Models | Yufan Wei, Kun Zhou, Lingjun Mao, Ziming Xu et al. | [Abstract](https://arxiv.org/abs/2607.09185) · [PDF](https://arxiv.org/pdf/2607.09185) | needs-review |
 | 2026-07-02 | ACID: Action Consistency via Inverse Dynamics for Planning with World Models | Gawon Seo, Dongwon Kim, Suha Kwak | [Abstract](https://arxiv.org/abs/2607.02403) · [PDF](https://arxiv.org/pdf/2607.02403) | needs-review |
 | 2026-07-01 | From World Models to World Action Models: A Concise Tutorial for Robotics | Xiaoxiong Zhang, Xiong Zeng, Wei Zhang | [Abstract](https://arxiv.org/abs/2607.00836) · [PDF](https://arxiv.org/pdf/2607.00836) | needs-review |

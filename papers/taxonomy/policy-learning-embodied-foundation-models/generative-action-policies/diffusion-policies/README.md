@@ -1,12 +1,12 @@
 # Diffusion Policies · 扩散策略
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generative%20Action%20Policies&specialty=Diffusion%20Policies#research-workbench)
 
-> 25 conference papers · 245 recent arXiv papers
+> 25 conference papers · 254 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -50,10 +50,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Consistency Policy: Accelerated Visuomotor Policies via Consistency Distillation | RSS · Visuomotor | [Paper](https://arxiv.org/abs/2405.07503) · [Index](https://dblp.org/rec/conf/rss/PrasadLWZB24) | rule-assigned |
 | 2023 | Diffusion Policy: Visuomotor Policy Learning via Action Diffusion | RSS · Diffusion policy | [Paper](https://arxiv.org/abs/2303.04137) · [Official](https://roboticsproceedings.org/rss19/p026.html) · [Code](https://github.com/real-stanford/diffusion_policy) | rule-assigned |
 
-## Recent arXiv papers (245)
+## Recent arXiv papers (254)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT | Aniello Raffaele Patrone | [Abstract](https://arxiv.org/abs/2612.05650) · [PDF](https://arxiv.org/pdf/2612.05650) | rule-assigned |
+| 2026-12-03 | What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control | Junyang Shu, Yongtao Wang | [Abstract](https://arxiv.org/abs/2612.05151) · [PDF](https://arxiv.org/pdf/2612.05151) | rule-assigned |
+| 2026-12-01 | TickTac: Long-Context Tactile Diffusion Policy | Rahul Krishna, Cosima du Pasquier | [Abstract](https://arxiv.org/abs/2612.00926) · [PDF](https://arxiv.org/pdf/2612.00926) | rule-assigned |
+| 2026-12-01 | Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies | Rui Zhu, Gaoyuan Du, Ivy Liang, Ruixuan Liu et al. | [Abstract](https://arxiv.org/abs/2612.02664) · [PDF](https://arxiv.org/pdf/2612.02664) | rule-assigned |
+| 2026-11-26 | Interactive Diffusion Policy: Safe Reactive Avoidance through Proximity Sensing in Human-Robot Shared Environments | Yeong Gwang Son, Hyunchang Kang, Youngbin Song, Hyunjoon Cho et al. | [Abstract](https://arxiv.org/abs/2611.36128) · [PDF](https://arxiv.org/pdf/2611.36128) | rule-assigned |
+| 2026-11-26 | Color Equivariant Representations Enable Illumination Robust Diffusion Policies | Yulong Yang, Fan Wu, Christine Allen-Blanchette, Amit Chakraborty | [Abstract](https://arxiv.org/abs/2611.35860) · [PDF](https://arxiv.org/pdf/2611.35860) | rule-assigned |
+| 2026-11-25 | Hetero-Associative Visuomotor Memory: Soft Recall as a Base for Learned Residuals in Few-Demonstration Imitation | Runcong Wang | [Abstract](https://arxiv.org/abs/2611.34014) · [PDF](https://arxiv.org/pdf/2611.34014) | rule-assigned |
+| 2026-11-24 | RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments | Zheng Sun, Zhuo Li, Zhihao Li, Hengyi Sim et al. | [Abstract](https://arxiv.org/abs/2611.31894) · [PDF](https://arxiv.org/pdf/2611.31894) | rule-assigned |
+| 2026-11-23 | Skill-Adaptive Noise Scheduling for Diffusion Policies | Woo Kyung Kim, Gwangpyo Yoo, Eunyoung Park, Honguk Woo | [Abstract](https://arxiv.org/abs/2611.30264) · [PDF](https://arxiv.org/pdf/2611.30264) | rule-assigned |
 | 2026-11-17 | SPICE: Stochastic Policy for Interaction in Cluttered Environments | Nidhi Parayil, Benjamin Greenland, Thierry Peynot, Chris Lehnert | [Abstract](https://arxiv.org/abs/2611.23585) · [PDF](https://arxiv.org/pdf/2611.23585) | rule-assigned |
 | 2026-11-14 | Certify, Then Select: Viability-Aware Runtime Steering of Frozen Diffusion Policies | Angelo Moroncelli, Loris Roveda | [Abstract](https://arxiv.org/abs/2611.19047) · [PDF](https://arxiv.org/pdf/2611.19047) | rule-assigned |
 | 2026-11-13 | When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies | Zixuan Jiang | [Abstract](https://arxiv.org/abs/2611.17751) · [PDF](https://arxiv.org/pdf/2611.17751) | rule-assigned |

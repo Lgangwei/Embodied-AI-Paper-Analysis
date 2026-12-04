@@ -1,12 +1,12 @@
 # Gaits & Locomotion Control · 步态与运动控制
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Quadruped%20%26%20Multilegged%20Locomotion&specialty=Gaits%20%26%20Locomotion%20Control#research-workbench)
 
-> 234 conference papers · 500 recent arXiv papers
+> 234 conference papers · 507 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -259,10 +259,20 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Zero-Shot Retargeting of Learned Quadruped Locomotion Policies Using Hybrid Kinodynamic Model Predictive Control | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2209.14123) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981967) | rule-assigned |
 | 2022 | Learning Forward Dynamics Model and Informed Trajectory Sampler for Safe Quadruped Navigation | RSS · Quadruped | [Paper](https://arxiv.org/abs/2204.08647) · [Index](https://dblp.org/rec/journals/corr/abs-2204-08647) | rule-assigned |
 
-## Recent arXiv papers (500)
+## Recent arXiv papers (507)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | CoKIO: Command-Conditioned Kinematic-Inertial Odometry with Visual Fusion for Quadruped Robots | Yang Ren, Nianjin Ye, Haipeng Li, Bo Yang et al. | [Abstract](https://arxiv.org/abs/2612.04854) · [PDF](https://arxiv.org/pdf/2612.04854) | rule-assigned |
+| 2026-12-03 | A Scoping Review of State-of-the-Art Industrial Use Cases, Hardware Platforms, and Reproducibility of Quadruped Robots | Panna Zsoldos, Zsombor Zrubka, Péter Galambos | [Abstract](https://arxiv.org/abs/2612.05736) · [PDF](https://arxiv.org/pdf/2612.05736) | rule-assigned |
+| 2026-11-30 | Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity | Akash Kumar, Jagadeesh Kadiyam | [Abstract](https://arxiv.org/abs/2611.41707) · [PDF](https://arxiv.org/pdf/2611.41707) | rule-assigned |
+| 2026-11-27 | Seeing Through the Feet: Vision-Supervised Proprioceptive Terrain Physics Under Occlusion | Fatemeh Alvankarian, Samarth Chopra, Juan Esteban Carlier Blanco, Owen M. Hoffman et al. | [Abstract](https://arxiv.org/abs/2611.36777) · [PDF](https://arxiv.org/pdf/2611.36777) | rule-assigned |
+| 2026-11-27 | Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots | Haihong Hao, Hui Zhu, Tingda Zhuang, Wenwen Luo et al. | [Abstract](https://arxiv.org/abs/2611.37799) · [PDF](https://arxiv.org/pdf/2611.37799) | rule-assigned |
+| 2026-11-26 | LocoSusp: Learning Virtual Suspension for Stable Wheeled-Legged Mobile Platforms | Yongen Zhao, Xuanli Zhao, Jinyu Gao, Wenzhi Lu et al. | [Abstract](https://arxiv.org/abs/2611.35623) · [PDF](https://arxiv.org/pdf/2611.35623) | rule-assigned |
+| 2026-11-25 | CoTAMP: Cooperative Task and Motion Planning for Quadruped Robots with Large Language Models | Woojin Kim, Jemin Hwangbo | [Abstract](https://arxiv.org/abs/2611.33911) · [PDF](https://arxiv.org/pdf/2611.33911) | rule-assigned |
+| 2026-11-25 | Autonomous Vineyard Exploration using LiDAR Sensing: A Field Evaluation on Legged-Wheeled Quadruped Robot | Spencer Sweeney, Hongbo Li, Michael Ziegltrum, Dimitra Koumoutsou et al. | [Abstract](https://arxiv.org/abs/2611.34246) · [PDF](https://arxiv.org/pdf/2611.34246) | rule-assigned |
+| 2026-11-24 | Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? An Exploratory Simulation Study | Barnabas Juhasz, Rolf Pfister | [Abstract](https://arxiv.org/abs/2611.32381) · [PDF](https://arxiv.org/pdf/2611.32381) | rule-assigned |
+| 2026-11-20 | PACE: Policy Augmentation and Compensation With Explicit Disturbance Estimation for Robust Locomotion | Shixuan Han, Yuyang Wang, Jingting Jia, Zeshuai Chen et al. | [Abstract](https://arxiv.org/abs/2611.27061) · [PDF](https://arxiv.org/pdf/2611.27061) | rule-assigned |
 | 2026-11-19 | Learning optimal gaits and styles for terrain-adaptive quadruped locomotion | Guillaume Bellegarda, Auke Ijspeert | [Abstract](https://arxiv.org/abs/2611.25958) · [PDF](https://arxiv.org/pdf/2611.25958) | rule-assigned |
 | 2026-11-18 | Effects of Locomotion and Viewpoint Control on Immersive Robot Telepresence for Navigation and Inspection | Ammaar Zaman, Neven ElSayed, Oliver Prentner, Mohamed Ellethy et al. | [Abstract](https://arxiv.org/abs/2611.23939) · [PDF](https://arxiv.org/pdf/2611.23939) | rule-assigned |
 | 2026-11-17 | Learning Accurate End-Effector Trajectory Tracking with Inertial Feedback for a Quadruped Manipulator | Dohyeon Kim, Seungyong Han, Yeongtae Jung | [Abstract](https://arxiv.org/abs/2611.22695) · [PDF](https://arxiv.org/pdf/2611.22695) | rule-assigned |
@@ -500,7 +510,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-09-29 | Trajectory Prediction via Bayesian Intention Inference under Unknown Goals and Kinematics | Shunan Yin, Zehui Lu, Shaoshuai Mou | [Abstract](https://arxiv.org/abs/2509.24928) · [PDF](https://arxiv.org/pdf/2509.24928) | rule-assigned |
 | 2025-09-28 | KiVi: Kinesthetic-Visuospatial Integration for Dynamic and Safe Egocentric Legged Locomotion | Peizhuo Li, Hongyi Li, Yuxuan Ma, Linnan Chang et al. | [Abstract](https://arxiv.org/abs/2509.23650) · [PDF](https://arxiv.org/pdf/2509.23650) | rule-assigned |
 | 2025-09-27 | SAC-Loco: Safe and Adjustable Compliant Quadrupedal Locomotion | Aoqian Zhang, Zixuan Zhuang, Chunzheng Wang, Shuzhi Sam Ge et al. | [Abstract](https://arxiv.org/abs/2509.23223) · [PDF](https://arxiv.org/pdf/2509.23223) | rule-assigned |
-| 2025-09-26 | Teleoperator-Aware and Safety-Critical Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots | Ruturaj Sambhus, Muneeb Ahmad, Basit Muhammad Imran, Sujith Vijayan et al. | [Abstract](https://arxiv.org/abs/2509.22815) · [PDF](https://arxiv.org/pdf/2509.22815) | rule-assigned |
+| 2025-09-26 | Teleoperator-Aware and CBF-Based Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots | Ruturaj Sambhus, Muneeb Ahmad, Basit Muhammad Imran, Sujith Vijayan et al. | [Abstract](https://arxiv.org/abs/2509.22815) · [PDF](https://arxiv.org/pdf/2509.22815) | rule-assigned |
 | 2025-09-26 | Learning Multi-Skill Legged Locomotion Using Conditional Adversarial Motion Priors | Ning Huang, Zhentao Xie, Qinchuan Li | [Abstract](https://arxiv.org/abs/2509.21810) · [PDF](https://arxiv.org/pdf/2509.21810) | rule-assigned |
 | 2025-09-25 | Autonomous UAV-Quadruped Docking in Complex Terrains via Active Posture Alignment and Constraint-Aware Control | Haozhe Xu, Cheng Cheng, Hongrui Sang, Zhipeng Wang et al. | [Abstract](https://arxiv.org/abs/2509.21571) · [PDF](https://arxiv.org/pdf/2509.21571) | rule-assigned |
 | 2025-09-24 | Action-Informed Estimation and Planning: Clearing Clutter on Staircases via Quadrupedal Pedipulation | Prasanna Sriganesh, Barath Satheeshkumar, Anushree Sabnis, Matthew Travers | [Abstract](https://arxiv.org/abs/2509.20516) · [PDF](https://arxiv.org/pdf/2509.20516) | rule-assigned |
@@ -760,9 +770,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-12 | Dynamics Harmonic Analysis of Robotic Systems: Application in Data-Driven Koopman Modelling | Daniel Ordoñez-Apraez, Vladimir Kostic, Giulio Turrisi, Pietro Novelli et al. | [Abstract](https://arxiv.org/abs/2312.07457) · [PDF](https://arxiv.org/pdf/2312.07457) | rule-assigned |
 | 2023-12-11 | A Balanced Positional Control Architecture for a 12-DoF Quadruped Robot through Simulation-validation and Hardware Testing | Abid Shahriar | [Abstract](https://arxiv.org/abs/2312.06365) · [PDF](https://arxiv.org/pdf/2312.06365) | rule-assigned |
 | 2023-12-08 | SCALER: Versatile Multi-Limbed Robot for Free-Climbing in Extreme Terrains | Yusuke Tanaka, Yuki Shirai, Alexander Schperberg, Xuan Lin et al. | [Abstract](https://arxiv.org/abs/2312.04856) · [PDF](https://arxiv.org/pdf/2312.04856) | rule-assigned |
-| 2023-11-30 | HMAS: enabling seamless collaboration between drones, quadruped robots, and human operators with efficient spatial awareness | Amaury Saint-Jore, Ye-Qiong Song, Laurent Ciarletta | [Abstract](https://arxiv.org/abs/2311.18394) · [PDF](https://arxiv.org/pdf/2311.18394) | rule-assigned |
-| 2023-11-30 | Efficient, Responsive, and Robust Hopping on Deformable Terrain | Daniel J. Lynch, Jason L. Pusey, Sean W. Gart, Paul B. Umbanhowar et al. | [Abstract](https://arxiv.org/abs/2311.18685) · [PDF](https://arxiv.org/pdf/2311.18685) | rule-assigned |
-| 2023-11-26 | Ultra-Range Gesture Recognition using a Web-Camera in Human-Robot Interaction | Eran Bamani, Eden Nissinman, Inbar Meir, Lisa Koenigsberg et al. | [Abstract](https://arxiv.org/abs/2311.15361) · [PDF](https://arxiv.org/pdf/2311.15361) | rule-assigned |
 
 ---
 

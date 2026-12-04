@@ -1,12 +1,12 @@
 # Safety Tests & Constraint Verification · 安全测试与约束验证
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Safety%20%26%20Reliability%20Evaluation&specialty=Safety%20Tests%20%26%20Constraint%20Verification#research-workbench)
 
-> 2 conference papers · 80 recent arXiv papers
+> 2 conference papers · 82 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,10 +27,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | As You Wish: Mission Planning with Formal Verification using LLMs in Precision Agriculture | ICRA · Llm | [Paper](https://arxiv.org/pdf/2606.18519) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697380) | rule-assigned |
 | 2024 | Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents | ICRA · Llm | [Paper](https://arxiv.org/pdf/2309.09919) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611447) | rule-assigned |
 
-## Recent arXiv papers (80)
+## Recent arXiv papers (82)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | Prediction-Conditioned Reach-Avoid Control Barrier Value Functions | Hyeontae Sung, Zeyuan Feng, Somil Bansal, Jason J. Choi | [Abstract](https://arxiv.org/abs/2612.03432) · [PDF](https://arxiv.org/pdf/2612.03432) | rule-assigned |
+| 2026-11-30 | ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions | Tzu-Yuan Huang, Yi Yue, Dai-Jie Wu, Stefan Sosnowski et al. | [Abstract](https://arxiv.org/abs/2611.41794) · [PDF](https://arxiv.org/pdf/2611.41794) | rule-assigned |
+| 2026-11-28 | RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis, Alan John Varghese, Shanqing Liu, Paris Perdikaris et al. | [Abstract](https://arxiv.org/abs/2611.38428) · [PDF](https://arxiv.org/pdf/2611.38428) | rule-assigned |
 | 2026-11-17 | Sim2CBF: From Forward Simulations to Implicit Control Barrier Function Safety Filtering without Model Derivatives | Luzia Knoedler, Yihan Liu, Shaohang Han, Yifei Dong et al. | [Abstract](https://arxiv.org/abs/2611.22954) · [PDF](https://arxiv.org/pdf/2611.22954) | rule-assigned |
 | 2026-11-10 | LEASH: Stay Safe in Agentic Robotics | Qinfeng Zhu, Weiguang Zhao, Ke Sun, Xihao Guo et al. | [Abstract](https://arxiv.org/abs/2611.14115) · [PDF](https://arxiv.org/pdf/2611.14115) | rule-assigned |
 | 2026-11-06 | Safe Circumnavigation on Heterogeneous Orbits: A Range-Only HOCBF-QP Framework for Nonholonomic Multi-Agent Systems | Shubham Singh, Anand Singh, Anjali Tiwari, Lara Briñón-Arranz et al. | [Abstract](https://arxiv.org/abs/2611.09112) · [PDF](https://arxiv.org/pdf/2611.09112) | rule-assigned |
@@ -71,7 +74,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-11-23 | How to Train Your Latent Control Barrier Function: Smooth Safety Filtering Under Hard-to-Model Constraints | Kensuke Nakamura, Arun L. Bishop, Steven Man, Aaron M. Johnson et al. | [Abstract](https://arxiv.org/abs/2511.18606) · [PDF](https://arxiv.org/pdf/2511.18606) | rule-assigned |
 | 2025-09-24 | Formal Safety Verification and Refinement for Generative Motion Planners via Certified Local Stabilization | Devesh Nath, Haoran Yin, Glen Chou | [Abstract](https://arxiv.org/abs/2509.19688) · [PDF](https://arxiv.org/pdf/2509.19688) | rule-assigned |
 | 2025-08-07 | GPU-Accelerated Barrier-Rate Guided MPPI Control for Tractor-Trailer Systems | Keyvan Majd, Hardik Parwana, Bardh Hoxha, Steven Hong et al. | [Abstract](https://arxiv.org/abs/2508.05773) · [PDF](https://arxiv.org/pdf/2508.05773) | rule-assigned |
-| 2025-07-18 | Fixed time convergence guarantees for Higher Order Control Barrier Functions | Janani S K, Shishir Kolathaya | [Abstract](https://arxiv.org/abs/2507.13888) · [PDF](https://arxiv.org/pdf/2507.13888) | rule-assigned |
 | 2025-06-14 | Constrained Diffusers for Safe Planning and Control | Jichen Zhang, Liqun Zhao, Antonis Papachristodoulou, Jack Umenberger | [Abstract](https://arxiv.org/abs/2506.12544) · [PDF](https://arxiv.org/pdf/2506.12544) | rule-assigned |
 | 2025-06-10 | Towards Full-Scenario Safety Evaluation of Automated Vehicles: A Volume-Based Method | Hang Zhou, Chengyuan Ma, Shiyu Shen, Zhaohui Liang et al. | [Abstract](https://arxiv.org/abs/2506.09182) · [PDF](https://arxiv.org/pdf/2506.09182) | rule-assigned |
 | 2025-06-09 | Deep Equivariant Multi-Agent Control Barrier Functions | Nikolaos Bousias, Lars Lindemann, George Pappas | [Abstract](https://arxiv.org/abs/2506.07755) · [PDF](https://arxiv.org/pdf/2506.07755) | rule-assigned |

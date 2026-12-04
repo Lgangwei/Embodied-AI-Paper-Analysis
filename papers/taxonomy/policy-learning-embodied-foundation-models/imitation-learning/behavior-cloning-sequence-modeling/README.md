@@ -1,12 +1,12 @@
 # Behavior Cloning & Sequence Modeling · 行为克隆与序列建模
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Imitation%20Learning&specialty=Behavior%20Cloning%20%26%20Sequence%20Modeling#research-workbench)
 
-> 14 conference papers · 135 recent arXiv papers
+> 14 conference papers · 143 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -39,10 +39,18 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Render and Diffuse: Aligning Image and Action Spaces for Diffusion-based Behaviour Cloning | RSS · Behaviour Cloning | [Paper](https://arxiv.org/abs/2405.18196) · [Index](https://dblp.org/rec/conf/rss/VosyliusSUJ24) | rule-assigned |
 | 2023 | A Framework for Few-Shot Policy Transfer Through Observation Mapping and Behavior Cloning | IROS · Behavior Cloning | [Paper](https://arxiv.org/pdf/2310.08836) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342477) | rule-assigned |
 
-## Recent arXiv papers (135)
+## Recent arXiv papers (143)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Learning Reusable Actions from Demonstrations via Sparse Coding | Yeonwoo Seo, Jeongsol Kim, Yoojin Oh, Jong Chul Ye | [Abstract](https://arxiv.org/abs/2612.05023) · [PDF](https://arxiv.org/pdf/2612.05023) | rule-assigned |
+| 2026-12-01 | A Policy That Has Never Seen Its Robot: Action Fields for Visuomotor Imitation | Qilin Zhong, Xuji Zhang, Zichen Zhang, Jian Di et al. | [Abstract](https://arxiv.org/abs/2612.01430) · [PDF](https://arxiv.org/pdf/2612.01430) | rule-assigned |
+| 2026-11-30 | AirwayView: Learning to Improve and Hold Decision-Sufficient Views at Airway Junctions | Chi Kit Ng, Lintao Song, Jinsong Lin, Xinxin Liu et al. | [Abstract](https://arxiv.org/abs/2611.41256) · [PDF](https://arxiv.org/pdf/2611.41256) | rule-assigned |
+| 2026-11-28 | ProgressFlip: Learning Frame-Level Relative Progress for Long-Horizon Tasks from Human Interventions | Qiuyi Gu, Zhipeng Hu, Jinyang Xiao, Feng Gao et al. | [Abstract](https://arxiv.org/abs/2611.38804) · [PDF](https://arxiv.org/pdf/2611.38804) | rule-assigned |
+| 2026-11-27 | Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation | Zeyu Wang, Xian Wang, Yuxuan Li, Pengbin Feng et al. | [Abstract](https://arxiv.org/abs/2611.36868) · [PDF](https://arxiv.org/pdf/2611.36868) | rule-assigned |
+| 2026-11-23 | ABI: Actor-Free Behavior-Induced Representations for Zero-Shot Test-Time Guidance | Yifei Yao, Yude Zou, Guanbo Jiao, Jianming Ma et al. | [Abstract](https://arxiv.org/abs/2611.30636) · [PDF](https://arxiv.org/pdf/2611.30636) | rule-assigned |
+| 2026-11-21 | Fast World Planner: Advantage-Aware Action-Chunk Policy for Online Planning | Jiangtao Kong, Yuchen Wang, Yandong Luo, Rongchao Xu et al. | [Abstract](https://arxiv.org/abs/2611.28616) · [PDF](https://arxiv.org/pdf/2611.28616) | rule-assigned |
+| 2026-11-20 | GenPA: Image Generators as Efficient Robot Policies | Zian Deng, Tianyi Zhang, Zilong Zheng, Ziyu Liu et al. | [Abstract](https://arxiv.org/abs/2611.27446) · [PDF](https://arxiv.org/pdf/2611.27446) | rule-assigned |
 | 2026-11-18 | TacPilot: Does Touch Need to Be Everywhere? | Yunzhen Zhang, Yuxiao Zhu, Jie Yang, Yufeng Miao et al. | [Abstract](https://arxiv.org/abs/2611.23804) · [PDF](https://arxiv.org/pdf/2611.23804) | reviewed |
 | 2026-11-16 | ThinkWAM: Rethinking Latent Futures for Action Refinement | Haoyun Tang, Baqiao Deng, Enjin Zhou, Songwen Tian et al. | [Abstract](https://arxiv.org/abs/2611.21258) · [PDF](https://arxiv.org/pdf/2611.21258) | rule-assigned |
 | 2026-11-16 | ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations | Xu Su, Shunlong Xiao, Qintao Yi, Mingkuan Zhao et al. | [Abstract](https://arxiv.org/abs/2611.20465) · [PDF](https://arxiv.org/pdf/2611.20465) | reviewed |

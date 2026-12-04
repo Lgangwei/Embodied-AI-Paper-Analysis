@@ -1,7 +1,7 @@
 # Global Path Planning · 全局路径规划 · arXiv 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -238,7 +238,7 @@
 | 2025-07-07 | Monte Carlo Tree Search with Tensor Factorization for Optimization Problems in Robotics | Teng Xue, Yan Zhang, Amirreza Razmjoo, Sylvain Calinon | [Abstract](https://arxiv.org/abs/2507.04949) · [PDF](https://arxiv.org/pdf/2507.04949) | rule-assigned |
 | 2025-07-05 | DK-RRT: Deep Koopman RRT for Collision-Aware Motion Planning of Space Manipulators in Dynamic Debris Environments | Qi Chen, Rui Liu, Kangtong Mo, Boli Zhang et al. | [Abstract](https://arxiv.org/abs/2507.03878) · [PDF](https://arxiv.org/pdf/2507.03878) | rule-assigned |
 | 2025-07-03 | Path Planning using a One-shot-sampling Skeleton Map | Gabriel O. Flores-Aquino, Octavio Gutierrez-Frias, Juan Irving Vasquez | [Abstract](https://arxiv.org/abs/2507.02328) · [PDF](https://arxiv.org/pdf/2507.02328) | rule-assigned |
-| 2025-07-03 | Integrating path-planning and control for robotic unicycles | Máté B. Vizi, Dénes Tákács, Gábor Stépán, Gábor Orosz | [Abstract](https://arxiv.org/abs/2507.02700) · [PDF](https://arxiv.org/pdf/2507.02700) | rule-assigned |
+| 2025-07-03 | Modeling, planning and control of robotic unicycles | Máté B. Vizi, Dénes Tákács, Gábor Stépán, Gábor Orosz | [Abstract](https://arxiv.org/abs/2507.02700) · [PDF](https://arxiv.org/pdf/2507.02700) | rule-assigned |
 | 2025-07-02 | Quantum-Assisted Automatic Path-Planning for Robotic Quality Inspection in Industry 4.0 | Eneko Osaba, Estibaliz Garrote, Pablo Miranda-Rodriguez, Alessia Ciacco et al. | [Abstract](https://arxiv.org/abs/2507.01462) · [PDF](https://arxiv.org/pdf/2507.01462) | rule-assigned |
 | 2025-07-02 | Efficient Collision Detection for Long and Slender Robotic Links in Euclidean Distance Fields: Application to a Forestry Crane | Marc-Philip Ecker, Bernhard Bischof, Minh Nhat Vu, Christoph Fröhlich et al. | [Abstract](https://arxiv.org/abs/2507.01705) · [PDF](https://arxiv.org/pdf/2507.01705) | rule-assigned |
 | 2025-07-02 | An RRT* algorithm based on Riemannian metric model for optimal path planning | Yu Zhang, Qi Zhou, Xiao-Song Yang | [Abstract](https://arxiv.org/abs/2507.01697) · [PDF](https://arxiv.org/pdf/2507.01697) | rule-assigned |
@@ -418,7 +418,7 @@
 | 2025-02-26 | Image-Based Roadmaps for Vision-Only Planning and Control of Robotic Manipulators | Sreejani Chatterjee, Abhinav Gandhi, Berk Calli, Constantinos Chamzas | [Abstract](https://arxiv.org/abs/2502.19617) · [PDF](https://arxiv.org/pdf/2502.19617) | rule-assigned |
 | 2025-02-26 | Hybrid Robot Learning for Automatic Robot Motion Planning in Manufacturing | Siddharth Singh, Tian Yu, Qing Chang, John Karigiannis et al. | [Abstract](https://arxiv.org/abs/2502.19340) · [PDF](https://arxiv.org/pdf/2502.19340) | rule-assigned |
 | 2025-02-26 | Hierarchically Accelerated Coverage Path Planning for Redundant Manipulators | Yeping Wang, Michael Gleicher | [Abstract](https://arxiv.org/abs/2502.19591) · [PDF](https://arxiv.org/pdf/2502.19591) | rule-assigned |
-| 2025-02-26 | ARENA: Adaptive Risk-aware and Energy-efficient NAvigation for Multi-Objective 3D Infrastructure Inspection with a UAV | David-Alexandre Poissant, Alexis Lussier Desbiens, François Ferland, Louis Petit | [Abstract](https://arxiv.org/abs/2502.19401) · [PDF](https://arxiv.org/pdf/2502.19401) | rule-assigned |
+| 2025-02-26 | ARENA: Adaptive Risk-aware Navigation for Autonomous Aerial Inspection | David-Alexandre Poissant, Alexis Lussier Desbiens, François Ferland, Louis Petit | [Abstract](https://arxiv.org/abs/2502.19401) · [PDF](https://arxiv.org/pdf/2502.19401) | rule-assigned |
 | 2025-02-25 | Hybrid Voting-Based Task Assignment in Role-Playing Games | Daniel Weiner, Raj Korpan | [Abstract](https://arxiv.org/abs/2502.18690) · [PDF](https://arxiv.org/pdf/2502.18690) | rule-assigned |
 | 2025-02-23 | Path Planning using Instruction-Guided Probabilistic Roadmaps | Jiaqi Bao, Ryo Yonetani | [Abstract](https://arxiv.org/abs/2502.16515) · [PDF](https://arxiv.org/pdf/2502.16515) | rule-assigned |
 | 2025-02-22 | A neural signed configuration distance function for path planning of picking manipulators | Bernhard Wullt, Mikael Norrlöf, Per Mattsson, Thomas B. Schön | [Abstract](https://arxiv.org/abs/2502.16205) · [PDF](https://arxiv.org/pdf/2502.16205) | rule-assigned |

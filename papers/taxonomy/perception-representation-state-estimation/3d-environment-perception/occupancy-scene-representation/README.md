@@ -1,12 +1,12 @@
 # Occupancy & Scene Representation · 占据与场景表达
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=Occupancy%20%26%20Scene%20Representation#research-workbench)
 
-> 35 conference papers · 344 recent arXiv papers
+> 35 conference papers · 353 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -60,12 +60,23 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Semantic Abstraction: Open-World 3D Scene Understanding from 2D Vision-Language Models | CoRL · Language Model | [Paper](https://arxiv.org/pdf/2207.11514) · [Index](https://dblp.org/rec/conf/corl/HaS22) | rule-assigned |
 | 2022 | Hydra: A Real-time Spatial Perception System for 3D Scene Graph Construction and Optimization | RSS · 3D Scene | [Paper](https://arxiv.org/pdf/2201.13360) · [Publisher](https://doi.org/10.15607/rss.2022.xviii.050) | rule-assigned |
 
-## Recent arXiv papers (344)
+## Recent arXiv papers (353)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | Complete3D: Unified 3D Scene Reconstruction and Completion | Zirui Wang, Weikai Huang, Jieyu Zhang, Xiang Li et al. | [Abstract](https://arxiv.org/abs/2612.03578) · [PDF](https://arxiv.org/pdf/2612.03578) | rule-assigned |
+| 2026-12-01 | WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image | Lifu Wei, Songhe Wang, Shixun Huang, Siyuan Chen et al. | [Abstract](https://arxiv.org/abs/2612.00969) · [PDF](https://arxiv.org/pdf/2612.00969) | rule-assigned |
+| 2026-12-01 | AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling | Jianqiang Xiao, Zhengyang Han, Xiang Deng, Zhekai Zhang et al. | [Abstract](https://arxiv.org/abs/2612.01672) · [PDF](https://arxiv.org/pdf/2612.01672) | rule-assigned |
+| 2026-11-29 | GAMMA: Gaussian Mixture Model Autoencoder for LiDAR Reconstruction | Davide Possenti, Stefano Arrigoni, Jia Hu, Francesco Braghin | [Abstract](https://arxiv.org/abs/2611.40139) · [PDF](https://arxiv.org/pdf/2611.40139) | rule-assigned |
+| 2026-11-29 | FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances | Ruogu Li, Xiang Fei, Jiting Cai, Hyeokjoon Kwon et al. | [Abstract](https://arxiv.org/abs/2611.39478) · [PDF](https://arxiv.org/pdf/2611.39478) | rule-assigned |
+| 2026-11-25 | FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images | Shenxing Wei, Jinxi Li, Zihui Zhang, Ajay Kumar et al. | [Abstract](https://arxiv.org/abs/2611.34128) · [PDF](https://arxiv.org/pdf/2611.34128) | rule-assigned |
+| 2026-11-25 | CHASE: Curiosity-Guided Skill Acquisition for Embodied Task Execution | Zixuan Wang, Wei Zhang, Chenlei Zhu, Naiyu Chen et al. | [Abstract](https://arxiv.org/abs/2611.34416) · [PDF](https://arxiv.org/pdf/2611.34416) | rule-assigned |
+| 2026-11-23 | RadarOSV: Unified 3D Scene and Motion Perception from mmWave Radars | Yuan Fang, Long Zhuang, Xijia Wei, Jingqi Jiang et al. | [Abstract](https://arxiv.org/abs/2611.30078) · [PDF](https://arxiv.org/pdf/2611.30078) | rule-assigned |
+| 2026-11-22 | SparQ4D: Learning to Act through Sparse 4D Queries | Siyuan Xie, Jinxi Xiao, Ran Ji, Yikai Liu et al. | [Abstract](https://arxiv.org/abs/2611.29682) · [PDF](https://arxiv.org/pdf/2611.29682) | rule-assigned |
+| 2026-11-22 | RSLaA: Self-Reconfiguring Roadside LiDARs as Agents for 3D Traffic Perception | Yang Ma, Yichen Sun, Yubing Zheng, Zhongxiang Feng et al. | [Abstract](https://arxiv.org/abs/2611.29294) · [PDF](https://arxiv.org/pdf/2611.29294) | rule-assigned |
 | 2026-11-18 | Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback | Yao Zhang, Zhuchenyang Liu, Yu Xiao | [Abstract](https://arxiv.org/abs/2611.25005) · [PDF](https://arxiv.org/pdf/2611.25005) | rule-assigned |
 | 2026-11-16 | VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling | Mengfei Duan, Yuheng Zhang, Guoqiang Zhao, Yuanfan Zheng et al. | [Abstract](https://arxiv.org/abs/2611.20507) · [PDF](https://arxiv.org/pdf/2611.20507) | rule-assigned |
+| 2026-11-16 | Vision-Language Truck Driving Advisories Grounded in Provincial Rules and Forecast Risks | Xintong Jiang, Shucheng Huang, Qiaoxuan Zhang, Jincheng Xu et al. | [Abstract](https://arxiv.org/abs/2611.28079) · [PDF](https://arxiv.org/pdf/2611.28079) | rule-assigned |
 | 2026-11-11 | Imitating the Imperfect: Offline-to-Online Robust Imitation Learning from Heterogeneous Demonstrators | Cheng Pan, Nan Lu, Kai Arulkumaran, Josie Hughes | [Abstract](https://arxiv.org/abs/2611.16020) · [PDF](https://arxiv.org/pdf/2611.16020) | rule-assigned |
 | 2026-11-10 | Route-Time Conflict Maps for Cooperative End-to-End Autonomous Driving | Haohua Que, Mingkai Liu, Tianle Zhu, Zhipeng Bao et al. | [Abstract](https://arxiv.org/abs/2611.13494) · [PDF](https://arxiv.org/pdf/2611.13494) | rule-assigned |
 | 2026-11-10 | Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs | Kim Alexander Christensen, Dina Zimmermann, Martin Steinert, Eleni Kelasidi | [Abstract](https://arxiv.org/abs/2611.13903) · [PDF](https://arxiv.org/pdf/2611.13903) | rule-assigned |
@@ -174,7 +185,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-17 | OGScene3D: Incremental Open-Vocabulary 3D Gaussian Scene Graph Mapping for Scene Understanding | Siting Zhu, Ziyun Lu, Guangming Wang, Chenguang Huang et al. | [Abstract](https://arxiv.org/abs/2603.16301) · [PDF](https://arxiv.org/pdf/2603.16301) | rule-assigned |
 | 2026-03-17 | MessyKitchens: Contact-rich object-level 3D scene reconstruction | Junaid Ahmed Ansari, Ran Ding, Fabio Pizzati, Ivan Laptev | [Abstract](https://arxiv.org/abs/2603.16868) · [PDF](https://arxiv.org/pdf/2603.16868) | rule-assigned |
 | 2026-03-14 | Pixel-level Scene Understanding in One Token: Visual States Need What-is-Where Composition | Seokmin Lee, Yunghee Lee, Byeonghyun Pak, Byeongju Woo | [Abstract](https://arxiv.org/abs/2603.13904) · [PDF](https://arxiv.org/pdf/2603.13904) | rule-assigned |
-| 2026-03-12 | O3N: Omnidirectional Open-Vocabulary Occupancy Prediction for Embodied Intelligent Robotics | Mengfei Duan, Hao Shi, Fei Teng, Guoqiang Zhao et al. | [Abstract](https://arxiv.org/abs/2603.12144) · [PDF](https://arxiv.org/pdf/2603.12144) | rule-assigned |
+| 2026-03-12 | O3N: Omnidirectional Open-Vocabulary Occupancy Prediction | Mengfei Duan, Hao Shi, Fei Teng, Guoqiang Zhao et al. | [Abstract](https://arxiv.org/abs/2603.12144) · [PDF](https://arxiv.org/pdf/2603.12144) | rule-assigned |
 | 2026-03-12 | MANSION: Multi-floor lANguage-to-3D Scene generatIOn for loNg-horizon tasks | Lirong Che, Shuo Wen, Shan Huang, Chuang Wang et al. | [Abstract](https://arxiv.org/abs/2603.11554) · [PDF](https://arxiv.org/pdf/2603.11554) | rule-assigned |
 | 2026-03-12 | Contextual Graph Representations for Task-Driven 3D Perception and Planning | Christopher Agia | [Abstract](https://arxiv.org/abs/2603.26685) · [PDF](https://arxiv.org/pdf/2603.26685) | rule-assigned |
 | 2026-03-10 | $M^2$-Occ: Resilient 3D Semantic Occupancy Prediction for Autonomous Driving with Incomplete Camera Inputs | Kaixin Lin, Kunyu Peng, Di Wen, Yufan Chen et al. | [Abstract](https://arxiv.org/abs/2603.09737) · [PDF](https://arxiv.org/pdf/2603.09737) | rule-assigned |
@@ -406,8 +417,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-11 | NVFi: Neural Velocity Fields for 3D Physics Learning from Dynamic Videos | Jinxi Li, Ziyang Song, Bo Yang | [Abstract](https://arxiv.org/abs/2312.06398) · [PDF](https://arxiv.org/pdf/2312.06398) | rule-assigned |
 | 2023-12-08 | Prospective Role of Foundation Models in Advancing Autonomous Vehicles | Jianhua Wu, Bingzhao Gao, Jincheng Gao, Jianhao Yu et al. | [Abstract](https://arxiv.org/abs/2405.02288) · [PDF](https://arxiv.org/pdf/2405.02288) | rule-assigned |
 | 2023-12-08 | An Autonomous Driving Model Integrated with BEV-V2X Perception, Fusion Prediction of Motion and Occupancy, and Driving Planning, in Complex Traffic Intersections | Fukang Li, Wenlin Ou, Kunpeng Gao, Yuwen Pang et al. | [Abstract](https://arxiv.org/abs/2312.05104) · [PDF](https://arxiv.org/pdf/2312.05104) | rule-assigned |
-| 2023-12-03 | A Review and A Robust Framework of Data-Efficient 3D Scene Parsing with Traditional/Learned 3D Descriptors | Kangcheng Liu | [Abstract](https://arxiv.org/abs/2312.01262) · [PDF](https://arxiv.org/pdf/2312.01262) | rule-assigned |
-| 2023-12-01 | Generalized Robot 3D Vision-Language Model with Fast Rendering and Pre-Training Vision-Language Alignment | Kangcheng Liu, Yong-Jin Liu, Baoquan Chen | [Abstract](https://arxiv.org/abs/2312.00663) · [PDF](https://arxiv.org/pdf/2312.00663) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Bipedal%20%26%20Humanoid%20Locomotion&specialty=Pending%20specialty%20review#research-workbench)
 
-> 165 conference papers · 539 recent arXiv papers
+> 165 conference papers · 557 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -190,10 +190,28 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Torque-Actuated Multimodal Locomotion of Ferrofluid Robot With Environment and Task Adaptability | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS47612.2022.9981041) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981041) | needs-review |
 | 2022 | Rapid locomotion via reinforcement learning | RSS · Locomotion | [Paper](https://arxiv.org/pdf/2205.02824) · [Publisher](https://doi.org/10.1177/02783649231224053) | needs-review |
 
-## Recent arXiv papers (539)
+## Recent arXiv papers (557)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots | Kenya Mori, Shoichi Matsuda, Taiki Ishigaki, Mehdi Benallegue et al. | [Abstract](https://arxiv.org/abs/2612.03166) · [PDF](https://arxiv.org/pdf/2612.03166) | needs-review |
+| 2026-12-02 | SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain | Aneesh Chavan, Claudia Castagna, Rohan Chandra | [Abstract](https://arxiv.org/abs/2612.03074) · [PDF](https://arxiv.org/pdf/2612.03074) | needs-review |
+| 2026-12-02 | Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control | Chenhao Liu, Ningyuan Tian, Leyun Jiang, Kairan Yao et al. | [Abstract](https://arxiv.org/abs/2612.03794) · [PDF](https://arxiv.org/pdf/2612.03794) | needs-review |
+| 2026-12-01 | TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields | Jinwoo Jang, Jaewon Lee, Mangyu Kong, Minsu Jeon et al. | [Abstract](https://arxiv.org/abs/2612.01924) · [PDF](https://arxiv.org/pdf/2612.01924) | needs-review |
+| 2026-12-01 | Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data | Zhuo Chen, Yuyu Yang, Heyang Zhang, Chengkun Li et al. | [Abstract](https://arxiv.org/abs/2612.01632) · [PDF](https://arxiv.org/pdf/2612.01632) | needs-review |
+| 2026-12-01 | Artificial Personality for robots and agents: Behaviora | Gote Nyman | [Abstract](https://arxiv.org/abs/2612.01743) · [PDF](https://arxiv.org/pdf/2612.01743) | needs-review |
+| 2026-11-30 | RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation | Yu Bai, Ziyi Bai, Ming-Ming Yu, Chaojie Li et al. | [Abstract](https://arxiv.org/abs/2611.41507) · [PDF](https://arxiv.org/pdf/2611.41507) | needs-review |
+| 2026-11-30 | Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors | Hang Ye, Yuan Xu, Baiting Zhan, Jinlu Zhang et al. | [Abstract](https://arxiv.org/abs/2611.41803) · [PDF](https://arxiv.org/pdf/2611.41803) | needs-review |
+| 2026-11-29 | LoGo: Look-to-Go via Task-Aware Active Perception for End-to-End Legged Mobility | Dapeng Jia, LI Peizhuo, Hongyi Li, Yujie Chen et al. | [Abstract](https://arxiv.org/abs/2611.39475) · [PDF](https://arxiv.org/pdf/2611.39475) | needs-review |
+| 2026-11-29 | A Multi-Level Multimodal Dialogue System for Humanoid Robots | Yifan Shen, Xiaoyu Mo, Peifeng Wu, Bertram E. Shi | [Abstract](https://arxiv.org/abs/2611.39407) · [PDF](https://arxiv.org/pdf/2611.39407) | needs-review |
+| 2026-11-27 | Who and Where Am I? Embodied Cognition-Aware Humanoid Agents | Fan Lu, Wentao Zhu, Kwan-Yee Lin, Wayne Wu et al. | [Abstract](https://arxiv.org/abs/2611.37012) · [PDF](https://arxiv.org/pdf/2611.37012) | needs-review |
+| 2026-11-27 | TEOD-Planner: Tracking-Error-Aware Whole-Body Planning for USVs in Narrow Waterways | Tianren Liu, Xufei Cui, Jiankun Yang, Shaobo Zhou et al. | [Abstract](https://arxiv.org/abs/2611.37054) · [PDF](https://arxiv.org/pdf/2611.37054) | needs-review |
+| 2026-11-27 | PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching | Jiahui Zhang, Zeren Luo, Yimin Han, Yeke Chen et al. | [Abstract](https://arxiv.org/abs/2611.37622) · [PDF](https://arxiv.org/pdf/2611.37622) | needs-review |
+| 2026-11-26 | Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability | Junyi Li | [Abstract](https://arxiv.org/abs/2611.36684) · [PDF](https://arxiv.org/pdf/2611.36684) | needs-review |
+| 2026-11-25 | VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction | Jinxian Zhou, Lin Wu, Xiangyu Huang, Yifan Sun et al. | [Abstract](https://arxiv.org/abs/2611.35328) · [PDF](https://arxiv.org/pdf/2611.35328) | needs-review |
+| 2026-11-20 | Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers | S K Swaminathan, Shivam Sood, Shreyansh Kansal, Chengyang He et al. | [Abstract](https://arxiv.org/abs/2611.27338) · [PDF](https://arxiv.org/pdf/2611.27338) | needs-review |
+| 2026-11-20 | HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots | Jinlin Gan, Mingzhe Li, Junsheng Zhang, Zhibo Zhou et al. | [Abstract](https://arxiv.org/abs/2611.27181) · [PDF](https://arxiv.org/pdf/2611.27181) | needs-review |
+| 2026-11-20 | Humanoid robots for safety-critical electrical switching: A perception-informed runtime constraint filter | Songyang Liu, Yu Hou, Yuqing Hu, Shuai Li | [Abstract](https://arxiv.org/abs/2611.27845) · [PDF](https://arxiv.org/pdf/2611.27845) | needs-review |
 | 2026-11-19 | Differentiable Hydrodynamics for Whole-Body MPC of Underwater Robots | Hefan Wang, Yvan Petillot, Carlos Mastalli | [Abstract](https://arxiv.org/abs/2611.25373) · [PDF](https://arxiv.org/pdf/2611.25373) | needs-review |
 | 2026-11-13 | Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints | Sol Choi, Mingon Kim, Seokin Seo, Jongeun Choi et al. | [Abstract](https://arxiv.org/abs/2611.18003) · [PDF](https://arxiv.org/pdf/2611.18003) | needs-review |
 | 2026-11-11 | Can I join you? Extended Social Force Based Model with Predictive Control and Barrier Functions for Humanoid Group Repositioning Amidst Obstacles | Chuxuan Zhang, Niloofar Jahanshahi, Yasaman Etesam, Mo Chen et al. | [Abstract](https://arxiv.org/abs/2611.14853) · [PDF](https://arxiv.org/pdf/2611.14853) | needs-review |
@@ -250,7 +268,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-05 | Virtual model control for compliant reaching under uncertainties | Yi Zhang, Daniel Larby, Fumiya Iida, Fulvio Forni | [Abstract](https://arxiv.org/abs/2610.05695) · [PDF](https://arxiv.org/pdf/2610.05695) | needs-review |
 | 2026-10-05 | Talk, Render, Act: Integrating Social Gesture and Digital Face with Synchronized Speech for Conversational Humanoid Robot | Jin Jiang, Kun Li, Jiancong Ma, Shengcai Liao | [Abstract](https://arxiv.org/abs/2610.06153) · [PDF](https://arxiv.org/pdf/2610.06153) | needs-review |
 | 2026-10-04 | CoDance: Learning Reactive and Compliant Human-Humanoid Interaction from Video | Zhuoqun Chen, Shucheng Jia, Boyuan Chen | [Abstract](https://arxiv.org/abs/2610.05324) · [PDF](https://arxiv.org/pdf/2610.05324) | needs-review |
-| 2026-10-03 | Continual Humanoid Motion Learning | Zhewen He, Hao Huang, Geeta Chandra Raju Bethala, Chong Yu et al. | [Abstract](https://arxiv.org/abs/2610.04231) · [PDF](https://arxiv.org/pdf/2610.04231) | needs-review |
+| 2026-10-03 | Continual Humanoid Motion Learning | Zhewen He, Hao Huang, Geeta Chandra Raju Bethala, Anthony Tzes et al. | [Abstract](https://arxiv.org/abs/2610.04231) · [PDF](https://arxiv.org/pdf/2610.04231) | needs-review |
 | 2026-10-02 | Terrain-Dependent Intra-Cycle Leg Timing for Effective Locomotion on Granular Slopes | Long Zhao, Xingjue Liao, Feifei Qian | [Abstract](https://arxiv.org/abs/2610.04144) · [PDF](https://arxiv.org/pdf/2610.04144) | needs-review |
 | 2026-10-01 | HumanoidToolBench: Benchmarking Humanoid Tool Use from Selection to Mobile Execution | Kyochul Jang, Seohyeon Park, Ohchul Kwon, Sangjun Park et al. | [Abstract](https://arxiv.org/abs/2610.02089) · [PDF](https://arxiv.org/pdf/2610.02089) | needs-review |
 | 2026-09-30 | Whole-Body Aerial Grasping and Lifting via Partial Visual Observations | Jiaye Jin, Rui Jin, Xinhang Xu, Haotian Jin et al. | [Abstract](https://arxiv.org/abs/2610.00404) · [PDF](https://arxiv.org/pdf/2610.00404) | needs-review |
@@ -279,6 +297,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-14 | Learning to Exploit Passive Dynamics for Energy-Efficient Target Hopping of a Spring-Legged Quadcopter | Ruigang Chen, Qi Zhang, Zhicheng Zhong, Zhuorui Yun et al. | [Abstract](https://arxiv.org/abs/2609.15447) · [PDF](https://arxiv.org/pdf/2609.15447) | needs-review |
 | 2026-09-13 | Skill Composition for Legged Robot Reinforcement Learning | Daniel Gigliotti, Flavio Maiorana, Fabio Patrizi, Luca Iocchi | [Abstract](https://arxiv.org/abs/2609.14647) · [PDF](https://arxiv.org/pdf/2609.14647) | needs-review |
 | 2026-09-11 | Understanding Whole-Body Robot Teleoperation Strategies Under Diverse Task Objectives and Constraints | Tsung-Chi Lin, Juo-Tung Chen, Chien-Ming Huang | [Abstract](https://arxiv.org/abs/2609.12384) · [PDF](https://arxiv.org/pdf/2609.12384) | needs-review |
+| 2026-09-11 | CHOREO: From Single Skill to Continuous Humanoid Execution | Ziyi Sun, Jingwen Chen, Yuxi Wang, Xiuze Xia et al. | [Abstract](https://arxiv.org/abs/2609.22274) · [PDF](https://arxiv.org/pdf/2609.22274) | needs-review |
 | 2026-09-10 | GeoTrussRover: Morphological Computation with Contact-Semantic Control Primitives | Muyuan Ma, Yi Zhang, Yang Yang, Xuanyan Zheng et al. | [Abstract](https://arxiv.org/abs/2609.11361) · [PDF](https://arxiv.org/pdf/2609.11361) | needs-review |
 | 2026-09-10 | CAP: Continuously Adaptive Perception-Blind Humanoid Locomotion via Learned Denoising | Hongjin Chen, Zijun Xu, Shihao Ma, Yi Zhao et al. | [Abstract](https://arxiv.org/abs/2609.11553) · [PDF](https://arxiv.org/pdf/2609.11553) | needs-review |
 | 2026-09-09 | SwingBot: Learning Whole-Body Brachiation for Humanoid Robots | Yujie Xiong, Peng Zhai, Taixian Hou, Quancheng Qian et al. | [Abstract](https://arxiv.org/abs/2609.10283) · [PDF](https://arxiv.org/pdf/2609.10283) | needs-review |
@@ -732,7 +751,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-10 | Explosive Legged Robotic Hopping: Energy Accumulation and Power Amplification via Pneumatic Augmentation | Yifei Chen, Arturo Gamboa-Gonzalez, Michael Wehner, Xiaobin Xiong | [Abstract](https://arxiv.org/abs/2312.05773) · [PDF](https://arxiv.org/pdf/2312.05773) | needs-review |
 | 2023-12-07 | PhysHOI: Physics-Based Imitation of Dynamic Human-Object Interaction | Yinhuai Wang, Jing Lin, Ailing Zeng, Zhengyi Luo et al. | [Abstract](https://arxiv.org/abs/2312.04393) · [PDF](https://arxiv.org/pdf/2312.04393) | needs-review |
 | 2023-12-05 | HARMONIOUS -- Human-like reactive motion control and multimodal perception for humanoid robots | Jakub Rozlivek, Alessandro Roncone, Ugo Pattacini, Matej Hoffmann | [Abstract](https://arxiv.org/abs/2312.02711) · [PDF](https://arxiv.org/pdf/2312.02711) | needs-review |
-| 2023-11-30 | Whole-body Dynamic Collision Avoidance with Time-varying Control Barrier Functions | Jihao Huang, Xuemin Chi, Zhitao Liu, Hongye Su | [Abstract](https://arxiv.org/abs/2311.18212) · [PDF](https://arxiv.org/pdf/2311.18212) | needs-review |
 
 ---
 

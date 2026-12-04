@@ -1,12 +1,12 @@
 # Visual, LiDAR & Multisensor SLAM · 视觉／激光／多传感器 SLAM
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Localization%20%26%20Mapping&specialty=Visual%2C%20LiDAR%20%26%20Multisensor%20SLAM#research-workbench)
 
-> 14 conference papers · 561 recent arXiv papers
+> 14 conference papers · 577 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -39,17 +39,34 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | 3D Lidar Reconstruction with Probabilistic Depth Completion for Robotic Navigation | IROS · Navigation | [Paper](https://ora.ox.ac.uk/objects/uuid:88ae8904-2b4a-422c-9957-556de62ca8a9/files/sqr46r211q) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981531) | rule-assigned |
 | 2022 | Visual Confined-Space Navigation Using an Efficient Learned Bilinear Optic Flow Approximation for Insect-scale Robots | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981585) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981585) | rule-assigned |
 
-## Recent arXiv papers (561)
+## Recent arXiv papers (577)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions | Weisheng Gong, Chen He, Z. Jane Wang | [Abstract](https://arxiv.org/abs/2612.05393) · [PDF](https://arxiv.org/pdf/2612.05393) | rule-assigned |
+| 2026-12-03 | Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes | Gaia Borghi, João Carlos Virgolino Soares, Claudio Semini | [Abstract](https://arxiv.org/abs/2612.06255) · [PDF](https://arxiv.org/pdf/2612.06255) | rule-assigned |
+| 2026-12-01 | WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads | Hayoung Kang, Sujin Park, Seonghwan Park, Taesoo Kim et al. | [Abstract](https://arxiv.org/abs/2612.00754) · [PDF](https://arxiv.org/pdf/2612.00754) | rule-assigned |
+| 2026-12-01 | Metrically Biased, Visually Consistent: The Error Structure of Depth-Lifted Dynamic Points in Monocular-Inertial SLAM | Marco Giberna, Miguel Fernandez-Cortizas, Jose Luis Sanchez-Lopez, Holger Voos | [Abstract](https://arxiv.org/abs/2612.01853) · [PDF](https://arxiv.org/pdf/2612.01853) | rule-assigned |
+| 2026-11-30 | ELite++: Efficient Lifelong LiDAR Mapping via Window-Based Registration and Voxel Ratio Maps | Geonhui Lee, Hyeonjae Gil, Ayoung Kim, Minwoo Jung | [Abstract](https://arxiv.org/abs/2611.40365) · [PDF](https://arxiv.org/pdf/2611.40365) | rule-assigned |
+| 2026-11-27 | SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM | Yingyu Wang, Tiancheng Li, Lan Wu, Liang Zhao et al. | [Abstract](https://arxiv.org/abs/2611.38137) · [PDF](https://arxiv.org/pdf/2611.38137) | rule-assigned |
+| 2026-11-27 | Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM | Phuc Nguyen Xuan, Xiem HoangVan, Huu-Hung Nguyen | [Abstract](https://arxiv.org/abs/2611.37444) · [PDF](https://arxiv.org/pdf/2611.37444) | rule-assigned |
+| 2026-11-26 | Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot | Junyao He, Zaide Zhang | [Abstract](https://arxiv.org/abs/2611.35826) · [PDF](https://arxiv.org/pdf/2611.35826) | rule-assigned |
+| 2026-11-25 | $S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM | Karthik Shaji, Zelin Zhao, Yongxin Chen | [Abstract](https://arxiv.org/abs/2611.35174) · [PDF](https://arxiv.org/pdf/2611.35174) | rule-assigned |
+| 2026-11-24 | Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation | Itai Mizlish, Boaz Ben-Moshe | [Abstract](https://arxiv.org/abs/2611.32718) · [PDF](https://arxiv.org/pdf/2611.32718) | rule-assigned |
+| 2026-11-24 | GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM | Weicong Zhang, Yuan Huang, Yu Zheng, Lin Chenxiao et al. | [Abstract](https://arxiv.org/abs/2611.32335) · [PDF](https://arxiv.org/pdf/2611.32335) | rule-assigned |
+| 2026-11-24 | AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System | Kuan Xu, Tianxin Hu, Ruofei Bai, Ruimeng Liu et al. | [Abstract](https://arxiv.org/abs/2611.32523) · [PDF](https://arxiv.org/pdf/2611.32523) | rule-assigned |
+| 2026-11-23 | OmniSLAM: Evidence-Authorized Revision of Persistent Object Maps | Haoxiang Jie, Yaoyuan Yan, Zhiyou Heng, Liang Li et al. | [Abstract](https://arxiv.org/abs/2611.30184) · [PDF](https://arxiv.org/pdf/2611.30184) | rule-assigned |
+| 2026-11-23 | Confidently Lost: Silent Failure and Edge Deployment of Dense Visual SLAM under Photon Starvation | Shrikrishna Bhagirath Rajule, Srinath Neelamagam, Aniket Bera | [Abstract](https://arxiv.org/abs/2611.30173) · [PDF](https://arxiv.org/pdf/2611.30173) | rule-assigned |
+| 2026-11-21 | BO-COMM: Bidirectional Optical System for Simultaneous Localization and Communication in Swarm Robotics | Cheng Hu, Haotian Wu, Qi Lin, Manrui Zheng et al. | [Abstract](https://arxiv.org/abs/2611.29044) · [PDF](https://arxiv.org/pdf/2611.29044) | rule-assigned |
+| 2026-11-20 | BRINA: Bottom-Referenced Inertial Navigation with AKAZE, a Sonar SLAM for Autonomous Marine Vehicles | Adolfo Damiano Cafaro, Patrizio Mariani, Roberto Galeazzi | [Abstract](https://arxiv.org/abs/2611.27817) · [PDF](https://arxiv.org/pdf/2611.27817) | rule-assigned |
 | 2026-11-18 | Facet-SLAM: Real-Time Triangle Splatting SLAM | Edward Beng Wai Tan, Siew-Kei Lam | [Abstract](https://arxiv.org/abs/2611.23935) · [PDF](https://arxiv.org/pdf/2611.23935) | rule-assigned |
 | 2026-11-17 | Pressure Drop: Gravity Vector Estimation from a Distributed Barometric Pressure Sensor Array | William Dubois, Nicolas Lauzon, Johann Laconte, François Pomerleau | [Abstract](https://arxiv.org/abs/2611.23120) · [PDF](https://arxiv.org/pdf/2611.23120) | rule-assigned |
 | 2026-11-16 | sqrtVINS-Based 360 Visual-Inertial SLAM Systems: Hilti-Trimble SLAM Challenge 2026 Entry | Jungwoo Lee, Hogyun Kim, Jiwon Choi, Jinyong Jeong et al. | [Abstract](https://arxiv.org/abs/2611.20568) · [PDF](https://arxiv.org/pdf/2611.20568) | rule-assigned |
 | 2026-11-12 | RGB-D SLAM on the Edge: Benchmarking and Profiling RTAB-Map and ORB-SLAM3 on the Raspberry Pi 5 | Himanshu Patil, Jaideep Joshi, Rohit Saluja, Ganesh Ramakrishnan | [Abstract](https://arxiv.org/abs/2611.16472) · [PDF](https://arxiv.org/pdf/2611.16472) | rule-assigned |
-| 2026-11-10 | GEMOR-GS: Global Extrinsic-calibration-refined Mapping and Online Relocalization for 3D Gaussian-Splatting SLAM | Yuchen Yang, Ming Ding, Xinyu Wu, Hesheng Wang | [Abstract](https://arxiv.org/abs/2611.13528) · [PDF](https://arxiv.org/pdf/2611.13528) | rule-assigned |
+| 2026-11-10 | GEMOR-GS: Global Extrinsic-calibration-refined Mapping and Online Relocalization for 3D Gaussian-Splatting SLAM | Ming Ding, Yuchen Yang, Xinyu Wu, Wei Wang et al. | [Abstract](https://arxiv.org/abs/2611.13528) · [PDF](https://arxiv.org/pdf/2611.13528) | rule-assigned |
 | 2026-11-09 | V3DSAM: Semantic-Geometric Loop Verification and Geometry-Anchored Persistent Instance Mapping for Feed-Forward Dense SLAM | Maolin Ye, Dongqing Zhao, Linyang Li, Shuai Xue et al. | [Abstract](https://arxiv.org/abs/2611.12452) · [PDF](https://arxiv.org/pdf/2611.12452) | rule-assigned |
 | 2026-11-09 | DPGS-SLAM: Diffusion-Prior and Provenance-Aware Monocular Gaussian Splatting SLAM for Dynamic Visual Sensing | Yifan Luo, Takafumi Matsumaru, Vibekananda Dutta, Xin He | [Abstract](https://arxiv.org/abs/2611.12038) · [PDF](https://arxiv.org/pdf/2611.12038) | rule-assigned |
+| 2026-11-07 | Recursive Bayesian Monitoring of SLAM Failures for LiDAR-Based UAV Navigation | Mingqiao Han, Qigeng Duan, Xuchen Liu, Jinqiang Cui et al. | [Abstract](https://arxiv.org/abs/2611.10566) · [PDF](https://arxiv.org/pdf/2611.10566) | rule-assigned |
 | 2026-11-06 | DASH-SLAM: Calibration-Free Metric Monocular SLAM via Depth Scale Propagation | Otavio Ribas, Jacopo Panerati, Pierre-Yves Lajoie | [Abstract](https://arxiv.org/abs/2611.10239) · [PDF](https://arxiv.org/pdf/2611.10239) | rule-assigned |
 | 2026-11-05 | An Integrated Open-Source Stack for Vision-Based Autonomous Navigation of Wheeled Rovers | Iaroslav Kolomiets, Iaroslav Sheipak, Mikhail Reppo, Vsevolod Egorov et al. | [Abstract](https://arxiv.org/abs/2611.08100) · [PDF](https://arxiv.org/pdf/2611.08100) | rule-assigned |
 | 2026-11-02 | CoReMatch: Recurrent Continuous Coordinate Refinement for Real-Time Robotic Feature Matching | Robert J. Wang, Charles Ling, Boyu Wang | [Abstract](https://arxiv.org/abs/2611.03932) · [PDF](https://arxiv.org/pdf/2611.03932) | rule-assigned |
@@ -110,6 +127,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-14 | Accelerating Large-scale Bundle Adjustment for LiDAR Mapping via Parallel Computing | Yixi Cai, Rundong Li, Yuhan Xie, Qingwen Zhang et al. | [Abstract](https://arxiv.org/abs/2608.14266) · [PDF](https://arxiv.org/pdf/2608.14266) | rule-assigned |
 | 2026-08-10 | A Semantic Communication Approach to Fiducial Marker Processing in 5G-Enabled Edge SLAM | Boris Radovanovic, Vukan Ninkovic, Katarina Vidojevic, Buda Bajic Papuga et al. | [Abstract](https://arxiv.org/abs/2608.09620) · [PDF](https://arxiv.org/pdf/2608.09620) | rule-assigned |
 | 2026-08-04 | SLAMFormer-$\infty$: Infinite SLAM Transformer for Unbounded Frontend and Backend Processing | Zhijian Fang, Weicheng Zheng, Yijun Yuan, Weibang Wang et al. | [Abstract](https://arxiv.org/abs/2608.03429) · [PDF](https://arxiv.org/pdf/2608.03429) | rule-assigned |
+| 2026-08-02 | Stipple: Real-Time Photometric 3DGS with Visual-Inertial SLAM | Kilian Northoff, Mateo de Mayo, Daniel Cremers | [Abstract](https://arxiv.org/abs/2608.00931) · [PDF](https://arxiv.org/pdf/2608.00931) | rule-assigned |
 | 2026-07-31 | Implementation of Tightly-Coupled SLAM Fusion of GPS, IMU, and LiDAR for Autonomous Vehicles | Amr O. Elmehrath, Farah Khaled, Rana Nahas, Catherine M. Elias | [Abstract](https://arxiv.org/abs/2609.20321) · [PDF](https://arxiv.org/pdf/2609.20321) | rule-assigned |
 | 2026-07-29 | VidMap: Exploiting Temporal Structure for Video-Based Structure-from-Motion | Zador Pataki, Paul-Edouard Sarlin, Marc Pollefeys | [Abstract](https://arxiv.org/abs/2607.27194) · [PDF](https://arxiv.org/pdf/2607.27194) | rule-assigned |
 | 2026-07-28 | HOME: Robust Hough-space Matching Method for Structured and Textureless Videos | Masaki Satoh | [Abstract](https://arxiv.org/abs/2607.25389) · [PDF](https://arxiv.org/pdf/2607.25389) | rule-assigned |
@@ -602,8 +620,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-05 | DeepPointMap: Advancing LiDAR SLAM with Unified Neural Descriptors | Xiaze Zhang, Ziheng Ding, Qi Jing, Yuejie Zhang et al. | [Abstract](https://arxiv.org/abs/2312.02684) · [PDF](https://arxiv.org/pdf/2312.02684) | rule-assigned |
 | 2023-12-04 | SplaTAM: Splat, Track & Map 3D Gaussians for Dense RGB-D SLAM | Nikhil Keetha, Jay Karhade, Krishna Murthy Jatavallabhula, Gengshan Yang et al. | [Abstract](https://arxiv.org/abs/2312.02126) · [PDF](https://arxiv.org/pdf/2312.02126) | rule-assigned |
 | 2023-12-04 | Efficient 2D Graph SLAM for Sparse Sensing | Hanzhi Zhou, Zichao Hu, Sihang Liu, Samira Khan | [Abstract](https://arxiv.org/abs/2312.02353) · [PDF](https://arxiv.org/pdf/2312.02353) | rule-assigned |
-| 2023-11-29 | GLiDR: Topologically Regularized Graph Generative Network for Sparse LiDAR Point Clouds | Prashant Kumar, Kshitij Madhav Bhat, Vedang Bhupesh Shenvi Nadkarni, Prem Kalra | [Abstract](https://arxiv.org/abs/2312.00068) · [PDF](https://arxiv.org/pdf/2312.00068) | rule-assigned |
-| 2023-11-25 | UWB Radar SLAM: an Anchorless Approach in Vision Denied Indoor Environments | H. A. G. C. Premachandra, Ran Liu, Chau Yuen, U-Xuan Tan | [Abstract](https://arxiv.org/abs/2311.14970) · [PDF](https://arxiv.org/pdf/2311.14970) | rule-assigned |
 
 ---
 

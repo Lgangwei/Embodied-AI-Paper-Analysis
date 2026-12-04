@@ -1,7 +1,7 @@
 # Fall Prevention & Recovery · 跌倒预防与恢复
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Coordination%20%26%20Balance&specialty=Fall%20Prevention%20%26%20Recovery#research-workbench)
@@ -37,6 +37,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-28 | Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids | Jeonghyeon Kim, Jaesang Kim, Shinsuk Park | [Abstract](https://arxiv.org/abs/2611.38538) · [PDF](https://arxiv.org/pdf/2611.38538) | rule-assigned |
 | 2026-11-18 | ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors | Lequn Fu, Yufeng Hu, Yijun Zhong, Jie Zhang et al. | [Abstract](https://arxiv.org/abs/2611.23916) · [PDF](https://arxiv.org/pdf/2611.23916) | rule-assigned |
 | 2026-10-30 | ROOF: Learning Humanoid Fall Recovery under Overhead Constraints | Yidan Lu, Jiayuan Yu, Zongrui Cai, Jingwen Sun et al. | [Abstract](https://arxiv.org/abs/2610.42097) · [PDF](https://arxiv.org/pdf/2610.42097) | rule-assigned |
 | 2026-10-21 | Test-Time Motion Steering for Perceptive Humanoid Fall Recovery | Osher Azulay, Cheng-Lin Hsieh, Stella X. Yu | [Abstract](https://arxiv.org/abs/2610.30061) · [PDF](https://arxiv.org/pdf/2610.30061) | rule-assigned |
@@ -46,7 +47,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-15 | Fingers as Legs: Learning Self-Supported Locomotion and Manipulation with an Anthropomorphic Hand | Amirhossein Kazemipour, Hehui Zheng, Robert Katzschmann | [Abstract](https://arxiv.org/abs/2609.17172) · [PDF](https://arxiv.org/pdf/2609.17172) | rule-assigned |
 | 2026-07-31 | Developing Combined Manipulation and Locomotion Skills with Interaction Representation and Skill Composition | Fanxing Meng, Jing Xiao | [Abstract](https://arxiv.org/abs/2608.00208) · [PDF](https://arxiv.org/pdf/2608.00208) | rule-assigned |
 | 2026-06-12 | Robust Fall Recovery for Armless Bipedal-Wheeled Robots Via Force-Guided Learning | Haidong Hou, Zhangguo Yu, Tao Han, Hengbo Qi et al. | [Abstract](https://arxiv.org/abs/2606.14270) · [PDF](https://arxiv.org/pdf/2606.14270) | rule-assigned |
-| 2026-06-11 | Stubborn: A Streamlined and Unified Reinforcement Learning Framework for Robust Motion Tracking and Fall Recovery for Humanoids | Xiao Ren, Yuhui Yang, Zongbiao Weng, Zhijie Liu et al. | [Abstract](https://arxiv.org/abs/2606.12814) · [PDF](https://arxiv.org/pdf/2606.12814) | rule-assigned |
+| 2026-06-11 | Stubborn: A Streamlined and Unified Reinforcement Learning Framework for Robust Motion Tracking and Fall Recovery for Humanoids | Yuhui Yang, Xiao Ren, Zongbiao Weng, Zhijie Liu et al. | [Abstract](https://arxiv.org/abs/2606.12814) · [PDF](https://arxiv.org/pdf/2606.12814) | rule-assigned |
 | 2026-06-09 | EM-Fall: Embodied mmWave Sensing for Day-and-Night Fall Detection on Humanoid Robots | Yanshuo Lu, Yuxuan Hu, Shenghai Yuan, Xinyu Zhou et al. | [Abstract](https://arxiv.org/abs/2606.11109) · [PDF](https://arxiv.org/pdf/2606.11109) | rule-assigned |
 | 2026-06-08 | UniReLo: Learning a Unified Humanoid Policy from Fall Recovery to Locomotion across Diverse Terrains | Xiaoyu Xu, Zhiming Chen, Yuenan Zhao, Ran Song et al. | [Abstract](https://arxiv.org/abs/2606.08922) · [PDF](https://arxiv.org/pdf/2606.08922) | rule-assigned |
 | 2026-06-05 | Predictive Style Matching: Natural and Robust Humanoid Locomotion | Simeon Nedelchev, Ekaterina Chaikovskaia, Egor Davydenko, Eduard Zaliaev et al. | [Abstract](https://arxiv.org/abs/2606.07083) · [PDF](https://arxiv.org/pdf/2606.07083) | rule-assigned |
@@ -71,7 +72,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-10-11 | FRASA: An End-to-End Reinforcement Learning Agent for Fall Recovery and Stand Up of Humanoid Robots | Clément Gaspard, Marc Duclusaud, Grégoire Passault, Mélodie Daniel et al. | [Abstract](https://arxiv.org/abs/2410.08655) · [PDF](https://arxiv.org/pdf/2410.08655) | rule-assigned |
 | 2024-09-22 | Adapting Gait Frequency for Posture-regulating Humanoid Push-recovery via Hierarchical Model Predictive Control | Junheng Li, Zhanhao Le, Junchao Ma, Quan Nguyen | [Abstract](https://arxiv.org/abs/2409.14342) · [PDF](https://arxiv.org/pdf/2409.14342) | rule-assigned |
 | 2024-08-02 | The NING Humanoid: The Concurrent Design and Development of a Dynamic and Agile Platform | Yan Ning, Song Liu, Taiwen Yang, Liang Zheng et al. | [Abstract](https://arxiv.org/abs/2408.01056) · [PDF](https://arxiv.org/pdf/2408.01056) | rule-assigned |
-| 2023-12-03 | Smart safety watch for elderly people and pregnant women | Balachandra D S, Maithreyee M S, Saipavan B M, Shashank S et al. | [Abstract](https://arxiv.org/abs/2312.01302) · [PDF](https://arxiv.org/pdf/2312.01302) | rule-assigned |
 
 ---
 

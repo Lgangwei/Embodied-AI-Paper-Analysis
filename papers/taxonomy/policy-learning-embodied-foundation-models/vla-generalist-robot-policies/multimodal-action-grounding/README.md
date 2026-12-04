@@ -1,12 +1,12 @@
 # Multimodal Action Grounding · 多模态动作对齐
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=VLA%20%26%20Generalist%20Robot%20Policies&specialty=Multimodal%20Action%20Grounding#research-workbench)
 
-> 10 conference papers · 47 recent arXiv papers
+> 10 conference papers · 52 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -35,11 +35,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Robotic Skill Acquisition via Instruction Augmentation with Vision-Language Models | RSS · Language Model | [Paper](https://arxiv.org/abs/2211.11736) · [Index](https://dblp.org/rec/conf/rss/XiaoCSWBHLT23) | rule-assigned |
 | 2022 | Embodied Concept Learner: Self-supervised Learning of Concepts and Mapping through Instruction Following | CoRL · Instruction Following | [Paper](https://arxiv.org/abs/2304.03767) · [Index](https://dblp.org/rec/conf/corl/DingXCC0TG22) | rule-assigned |
 
-## Recent arXiv papers (47)
+## Recent arXiv papers (52)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
-| 2026-11-19 | TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation | Xudi Ge, Yepeng Liu, Haifeng Liu, Enze Shi et al. | [Abstract](https://arxiv.org/abs/2611.25683) · [PDF](https://arxiv.org/pdf/2611.25683) | reviewed |
+| 2026-12-03 | SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation | Libo Long, Rui Hu, Dejie Yang, Xibo Ding et al. | [Abstract](https://arxiv.org/abs/2612.04911) · [PDF](https://arxiv.org/pdf/2612.04911) | rule-assigned |
+| 2026-12-03 | SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning | Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu et al. | [Abstract](https://arxiv.org/abs/2612.06090) · [PDF](https://arxiv.org/pdf/2612.06090) | rule-assigned |
+| 2026-12-01 | ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration | Sreehari Rajan, Kunal Bhosikar, Charu Sharma, Nikos Athanasiou | [Abstract](https://arxiv.org/abs/2612.02234) · [PDF](https://arxiv.org/pdf/2612.02234) | rule-assigned |
+| 2026-11-27 | RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation | Xingyu Ji, Tutian Tang, Wanli Xing, Wensi Huang et al. | [Abstract](https://arxiv.org/abs/2611.38170) · [PDF](https://arxiv.org/pdf/2611.38170) | reviewed |
+| 2026-11-27 | MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation | Wen Xiao, Shihao Zhou, Jian Qiao, Wenyuan Sheng et al. | [Abstract](https://arxiv.org/abs/2611.37034) · [PDF](https://arxiv.org/pdf/2611.37034) | reviewed |
+| 2026-11-23 | LeadVLA: Learning Follower-Aware Route Execution for Robot Leading | Tianle Zeng, Hanjing Ye, Bingyi Xia, Yuchen Zhou et al. | [Abstract](https://arxiv.org/abs/2611.30149) · [PDF](https://arxiv.org/pdf/2611.30149) | rule-assigned |
+| 2026-11-20 | RoboColiseum: Co-evolution of Simulation, Evaluation, and Models | Chenghao Yin, Da Huang, Di Yang, Jichao Wang et al. | [Abstract](https://arxiv.org/abs/2611.27042) · [PDF](https://arxiv.org/pdf/2611.27042) | rule-assigned |
 | 2026-11-19 | TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action | Weile Li, Yunfan Lou, Muqing Shi, Zihao Zhang et al. | [Abstract](https://arxiv.org/abs/2611.26405) · [PDF](https://arxiv.org/pdf/2611.26405) | reviewed |
 | 2026-11-18 | CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training | Chengye Song, Rui Song, Shengqi Wang, Jiawei Zhang et al. | [Abstract](https://arxiv.org/abs/2611.23963) · [PDF](https://arxiv.org/pdf/2611.23963) | reviewed |
 | 2026-11-18 | 3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation | Xin Zhang, Shiqi Zhang, Siyuan Cao, Juncheng Cai et al. | [Abstract](https://arxiv.org/abs/2611.23961) · [PDF](https://arxiv.org/pdf/2611.23961) | reviewed |
@@ -49,7 +55,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-12 | Same Goal, Different Words: Spatial Instruction Sensitivity in World-Action Models | Ali-Adeeb Abbas, Esmaeil Seraj, Behrad Toghi, Taşkın Padır | [Abstract](https://arxiv.org/abs/2610.16242) · [PDF](https://arxiv.org/pdf/2610.16242) | rule-assigned |
 | 2026-10-09 | JoyInside-VLM-Agent: Product-Conditioned Multimodal Policy Learning for Embodied Agents | Gangyi Li, LuYao Wang, Jingfu Sun, Jingyi Yuan et al. | [Abstract](https://arxiv.org/abs/2610.12957) · [PDF](https://arxiv.org/pdf/2610.12957) | rule-assigned |
 | 2026-09-22 | RoboFollow: Unveiling the Instruction Following Mirage in Embodied Agents | Chang Guo, Yukun Xie, Bohan Tan, Zheng Chang et al. | [Abstract](https://arxiv.org/abs/2609.25636) · [PDF](https://arxiv.org/pdf/2609.25636) | rule-assigned |
-| 2026-08-06 | Hijacking Robots with a Piece of Paper: A Systematic Study of Physical Prompt Injection in VLM-Controlled Robots | S. M . Bhagya P. Samarakoon, M. A. Viraj J. Muthugala, W. K. R. Sachinthana, Mohan Rajesh Elara | [Abstract](https://arxiv.org/abs/2608.05715) · [PDF](https://arxiv.org/pdf/2608.05715) | rule-assigned |
 | 2026-07-21 | WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning | Haisheng Su, Zongdai Liu, Xin Jin, Haoxuan Dou et al. | [Abstract](https://arxiv.org/abs/2607.18840) · [PDF](https://arxiv.org/pdf/2607.18840) | rule-assigned |
 | 2026-07-05 | Agent-driven Long-tail Simulation for Autonomous Driving | Junru Gu, Lijin Yang, Jianing Huang, Shu Liu et al. | [Abstract](https://arxiv.org/abs/2607.04331) · [PDF](https://arxiv.org/pdf/2607.04331) | rule-assigned |
 | 2026-06-09 | Embodied-R1.5: Evolving Physical Intelligence via Embodied Foundation Models | Yifu Yuan, Yaoting Huang, Xianze Yao, Yutong Li et al. | [Abstract](https://arxiv.org/abs/2606.11324) · [PDF](https://arxiv.org/pdf/2606.11324) | rule-assigned |

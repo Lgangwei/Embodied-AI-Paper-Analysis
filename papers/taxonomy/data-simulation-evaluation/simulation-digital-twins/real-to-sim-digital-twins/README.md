@@ -1,12 +1,12 @@
 # Real-to-sim & Digital Twins · 现实场景重建与数字孪生
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Real-to-sim%20%26%20Digital%20Twins#research-workbench)
 
-> 6 conference papers · 132 recent arXiv papers
+> 6 conference papers · 134 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -31,12 +31,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Neuro-Adaptive Dynamic Control with Edge-Computing for Collaborative Digital Twin of an Industrial Robotic Manipulator | ICRA · Digital Twin | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161113) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161113) | rule-assigned |
 | 2022 | Dynamic Modeling and Digital Twin of a Harmonic Drive Based Collaborative Robot Joint | ICRA · Digital Twin | [Paper](https://doi.org/10.1109/icra46639.2022.9812458) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812458) | rule-assigned |
 
-## Recent arXiv papers (132)
+## Recent arXiv papers (134)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-23 | RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments | Jinkun Liu, Yingze Wang, Situ Wang, Deyao Hong et al. | [Abstract](https://arxiv.org/abs/2611.31002) · [PDF](https://arxiv.org/pdf/2611.31002) | rule-assigned |
+| 2026-11-22 | Implementation and Software-in-the-Loop Evaluation of a Trans-Domain Digital Twin Architecture for Autonomous Guidance of the Phoenix VTOL UAV Without Online GNSS | Mansoorali Amiri | [Abstract](https://arxiv.org/abs/2611.29158) · [PDF](https://arxiv.org/pdf/2611.29158) | rule-assigned |
+| 2026-11-20 | Adesktop learning factory for smart and resilient manufacturing based on digital twin and AI | Wenxuan Hu, Zhuoxuan Cao, Achraf El Messaoudi, Peilin Li et al. | [Abstract](https://arxiv.org/abs/2611.27579) · [PDF](https://arxiv.org/pdf/2611.27579) | rule-assigned |
 | 2026-11-19 | Fast and Accurate Body Estimation in Pixels, World Space and Scenes | Jinkun Cao | [Abstract](https://arxiv.org/abs/2611.25801) · [PDF](https://arxiv.org/pdf/2611.25801) | rule-assigned |
 | 2026-11-18 | Conceptual full-vehicle modeling of a modular all-wheel-drive robotic ADS test platform as a foundation for a digital twin architecture | Felix Florian Schwald, Martin Meiners, Michael Viehof, Erik Hultman et al. | [Abstract](https://arxiv.org/abs/2611.24646) · [PDF](https://arxiv.org/pdf/2611.24646) | rule-assigned |
+| 2026-11-04 | 5G NR Sensing of Robotic Arm Motion in Indoor Factory Environments | Neeraj Varshney, Anuraag Bodi, Steve Blandino, Jian Wang et al. | [Abstract](https://arxiv.org/abs/2611.28053) · [PDF](https://arxiv.org/pdf/2611.28053) | rule-assigned |
 | 2026-10-29 | ScheduleGen: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning | Neel Jawale, Stephan Pleines, Soha Pouya, Yuke Zhu et al. | [Abstract](https://arxiv.org/abs/2610.39429) · [PDF](https://arxiv.org/pdf/2610.39429) | rule-assigned |
 | 2026-10-27 | AuRaSim: A Ray-Tracing Based Automotive FMCW Radar Simulator for Dynamic Scenarios | Zhaoze Wang, Changxu Zhang, Tai Fei, Christopher Grimm et al. | [Abstract](https://arxiv.org/abs/2610.37403) · [PDF](https://arxiv.org/pdf/2610.37403) | rule-assigned |
 | 2026-10-23 | Semantic Representation for Agentic Self-Play in Automated Laboratories | Yves Delley, John Coller, Zachary Cutts, Alexander Daryin et al. | [Abstract](https://arxiv.org/abs/2610.32755) · [PDF](https://arxiv.org/pdf/2610.32755) | rule-assigned |
@@ -72,7 +76,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-23 | Enabling Robust Cloth Manipulation via Inference-Time Simulator-in-the-Loop Refinement | Xin Liu, Yulin Li, Ziming Li, Pengyu Jing et al. | [Abstract](https://arxiv.org/abs/2606.24552) · [PDF](https://arxiv.org/pdf/2606.24552) | rule-assigned |
 | 2026-06-18 | When to Personalize Household Object Search: A Rigidity-Gated Hybrid Policy | Xianyao Li, Yuhai Wang, Hu Xiao, Kaleb Smith et al. | [Abstract](https://arxiv.org/abs/2607.00022) · [PDF](https://arxiv.org/pdf/2607.00022) | rule-assigned |
 | 2026-06-17 | A Digital Twin Framework for Traffic-Aware UAV Pavement Monitoring in Open-Traffic Conditions | Yamil Uchani, Grace Luna, Edwin Salcedo, Mauricio Figueroa | [Abstract](https://arxiv.org/abs/2606.20742) · [PDF](https://arxiv.org/pdf/2606.20742) | rule-assigned |
-| 2026-06-15 | EgoPhys: Learning Generalizable Physics Models of Deformable Objects from Egocentric Video | Hyunjin Kim, Ri-Zhao Qiu, Guangqi Jiang, Xiaolong Wang | [Abstract](https://arxiv.org/abs/2606.16202) · [PDF](https://arxiv.org/pdf/2606.16202) | rule-assigned |
 | 2026-06-15 | Automated Digital Twin Construction for Highway Scenarios Using LiDAR Point Clouds and OpenStreetMap | Yongqi Zhao, Dong Bi, Paul Kovacevic, Tomislav Mihalj et al. | [Abstract](https://arxiv.org/abs/2606.16570) · [PDF](https://arxiv.org/pdf/2606.16570) | rule-assigned |
 | 2026-06-15 | A Deployment Case Study in Robotic Apparel Automation: Digital Twin Integration, Interoperability, and Workforce Enablement | Gokul Narayanan, Abhiroop Ajith, Jonathan Zornow, Carlos Calle et al. | [Abstract](https://arxiv.org/abs/2606.16078) · [PDF](https://arxiv.org/pdf/2606.16078) | rule-assigned |
 | 2026-06-10 | Traceable Virtual Sea Trials in the Marine Robotics Unity Simulator for Manoeuvring Assessment of Unmanned Surface Vehicles | Paria Rezayan | [Abstract](https://arxiv.org/abs/2606.12349) · [PDF](https://arxiv.org/pdf/2606.12349) | rule-assigned |
@@ -166,7 +169,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-31 | AI-enabled Cyber-Physical In-Orbit Factory -- AI approaches based on digital twin technology for robotic small satellite production | Florian Leutert, David Bohlig, Florian Kempf, Klaus Schilling et al. | [Abstract](https://arxiv.org/abs/2401.17799) · [PDF](https://arxiv.org/pdf/2401.17799) | rule-assigned |
 | 2024-01-16 | Reinforcement-learning robotic sailboats: simulator and preliminary results | Eduardo Charles Vasconcellos, Ronald M Sampaio, André P D Araújo, Esteban Walter Gonzales Clua et al. | [Abstract](https://arxiv.org/abs/2402.03337) · [PDF](https://arxiv.org/pdf/2402.03337) | rule-assigned |
 | 2023-12-25 | Smart Mobility Digital Twin for Automated Driving: Design and Proof-of-Concept | Kui Wang, Zongdian Li, Tao Yu, Kei Sakaguchi | [Abstract](https://arxiv.org/abs/2401.08654) · [PDF](https://arxiv.org/pdf/2401.08654) | rule-assigned |
-| 2023-11-24 | Digital Twin Technology Enabled Proactive Safety Application for Vulnerable Road Users: A Real-World Case Study | Erik Rua, Kazi Hasan Shakib, Sagar Dasgupta, Mizanur Rahman et al. | [Abstract](https://arxiv.org/abs/2312.10041) · [PDF](https://arxiv.org/pdf/2312.10041) | rule-assigned |
 
 ---
 

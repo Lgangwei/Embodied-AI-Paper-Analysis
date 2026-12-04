@@ -1,12 +1,12 @@
 # Human Video & Motion Data · 人类视频与动作数据
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Datasets%20%26%20Data%20Engineering&specialty=Human%20Video%20%26%20Motion%20Data#research-workbench)
 
-> 2 conference papers · 32 recent arXiv papers
+> 2 conference papers · 33 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,10 +27,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Hoi! - A Multimodal Dataset for Force-Grounded, Cross-View Articulated Manipulation | CVPR · Dataset | [Paper](https://arxiv.org/abs/2512.04884) · [Index](https://dblp.org/rec/journals/corr/abs-2512-04884) | rule-assigned |
 | 2024 | RP1M: A Large-Scale Motion Dataset for Piano Playing with Bi-Manual Dexterous Robot Hands | CoRL · Dexterous | [Paper](https://arxiv.org/abs/2408.11048) · [Index](https://dblp.org/rec/conf/corl/ZhaoCSGKSPB24) | rule-assigned |
 
-## Recent arXiv papers (32)
+## Recent arXiv papers (33)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-29 | DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation | Leiyao Cui, Lifang Liang, Lecheng Ruan, Zihang Zhao | [Abstract](https://arxiv.org/abs/2611.39826) · [PDF](https://arxiv.org/pdf/2611.39826) | reviewed |
 | 2026-07-28 | Pictura: Perspective-View Self-Play at Scale for Driving | Yuan Yin, Elias Ramzi, Marc Lafon, Valentin Charraut et al. | [Abstract](https://arxiv.org/abs/2607.26005) · [PDF](https://arxiv.org/pdf/2607.26005) | rule-assigned |
 | 2026-07-02 | Controllable Sim Agents with Behavior Latents | Juanwu Lu, Junyu Zhu, Ziran Wang | [Abstract](https://arxiv.org/abs/2607.02496) · [PDF](https://arxiv.org/pdf/2607.02496) | rule-assigned |
 | 2026-07-01 | Towards Metric-Agnostic Trajectory Forecasting | Markus Knoche, Daan de Geus, Bastian Leibe | [Abstract](https://arxiv.org/abs/2607.01133) · [PDF](https://arxiv.org/pdf/2607.01133) | rule-assigned |

@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题 · arXiv 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 451 papers · complete list for this taxonomy leaf
+> 450 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -46,7 +46,6 @@
 | 2025-12-03 | AdaPower: Specializing World Foundation Models for Predictive Manipulation | Yuhang Huang, Shilong Zou, Jiazhao Zhang, Xinwang Liu et al. | [Abstract](https://arxiv.org/abs/2512.03538) · [PDF](https://arxiv.org/pdf/2512.03538) | needs-review |
 | 2025-12-02 | SAM2Grasp: Resolve Multi-modal Grasping via Prompt-conditioned Temporal Action Prediction | Shengkai Wu, Jinrong Yang, Wenqiu Luo, Linfeng Gao et al. | [Abstract](https://arxiv.org/abs/2512.02609) · [PDF](https://arxiv.org/pdf/2512.02609) | needs-review |
 | 2025-12-02 | Diagnose, Correct, and Learn from Manipulation Failures via Visual Symbols | Xianchao Zeng, Xinyu Zhou, Youcheng Li, Jiayou Shi et al. | [Abstract](https://arxiv.org/abs/2512.02787) · [PDF](https://arxiv.org/pdf/2512.02787) | needs-review |
-| 2025-12-01 | Modality-Augmented Fine-Tuning of Foundation Robot Policies for Cross-Embodiment Manipulation on GR1 and G1 | Junsung Park, Hogun Kee, Songhwai Oh | [Abstract](https://arxiv.org/abs/2512.01358) · [PDF](https://arxiv.org/pdf/2512.01358) | needs-review |
 | 2025-12-01 | Guardian: Detecting Robotic Manipulation Failures with Vision-Language Models | Paul Pacaud, Ricardo Garcia, Shizhe Chen, Cordelia Schmid | [Abstract](https://arxiv.org/abs/2512.01946) · [PDF](https://arxiv.org/pdf/2512.01946) | needs-review |
 | 2025-12-01 | $\mathbf{M^3A}$ Policy: Mutable Material Manipulation Augmentation Policy through Photometric Re-rendering | Jiayi Li, Yuxuan Hu, Haoran Geng, Xiangyu Chen et al. | [Abstract](https://arxiv.org/abs/2512.01446) · [PDF](https://arxiv.org/pdf/2512.01446) | needs-review |
 | 2025-11-30 | SAGAS: Semantic-Aware Graph-Assisted Stitching for Offline Temporal Logic Planning | Ruijia Liu, Ancheng Hou, Xiang Yin | [Abstract](https://arxiv.org/abs/2512.00775) · [PDF](https://arxiv.org/pdf/2512.00775) | needs-review |
@@ -66,7 +65,7 @@
 | 2025-11-21 | H-GAR: A Hierarchical Interaction Framework via Goal-Driven Observation-Action Refinement for Robotic Manipulation | Yijie Zhu, Rui Shao, Ziyang Liu, Jie He et al. | [Abstract](https://arxiv.org/abs/2511.17079) · [PDF](https://arxiv.org/pdf/2511.17079) | needs-review |
 | 2025-11-20 | Dexterity from Smart Lenses: Multi-Fingered Robot Manipulation with In-the-Wild Human Demonstrations | Irmak Guzey, Haozhi Qi, Julen Urain, Changhao Wang et al. | [Abstract](https://arxiv.org/abs/2511.16661) · [PDF](https://arxiv.org/pdf/2511.16661) | needs-review |
 | 2025-11-19 | In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data | Xiongyi Cai, Ri-Zhao Qiu, Geng Chen, Lai Wei et al. | [Abstract](https://arxiv.org/abs/2511.15704) · [PDF](https://arxiv.org/pdf/2511.15704) | needs-review |
-| 2025-11-19 | Eq.Bot: Enhance Robotic Manipulation Learning via Group Equivariant Canonicalization | Jian Deng, Yuandong Wang, Yangfu Zhu, Tao Feng et al. | [Abstract](https://arxiv.org/abs/2511.15194) · [PDF](https://arxiv.org/pdf/2511.15194) | needs-review |
+| 2025-11-19 | Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation | Jian Deng, Yuandong Wang, Yangfu Zhu, Tao Feng et al. | [Abstract](https://arxiv.org/abs/2511.15194) · [PDF](https://arxiv.org/pdf/2511.15194) | needs-review |
 | 2025-11-19 | An Alignment-Based Approach to Learning Motions from Demonstrations | Alex Cuellar, Christopher K Fourie, Julie A Shah | [Abstract](https://arxiv.org/abs/2511.14988) · [PDF](https://arxiv.org/pdf/2511.14988) | needs-review |
 | 2025-11-17 | EL3DD: Extended Latent 3D Diffusion for Language Conditioned Multitask Manipulation | Jonas Bode, Raphael Memmesheimer, Sven Behnke | [Abstract](https://arxiv.org/abs/2511.13312) · [PDF](https://arxiv.org/pdf/2511.13312) | needs-review |
 | 2025-11-17 | DiffuDepGrasp: Diffusion-based Depth Noise Modeling Empowers Sim2Real Robotic Grasping | Yingting Zhou, Wenbo Cui, Weiheng Liu, Guixing Chen et al. | [Abstract](https://arxiv.org/abs/2511.12912) · [PDF](https://arxiv.org/pdf/2511.12912) | needs-review |

@@ -1,12 +1,12 @@
 # Pretraining & Scaling Laws · 预训练与规模化规律
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generalization%20%26%20Adaptation&specialty=Pretraining%20%26%20Scaling%20Laws#research-workbench)
 
-> 1 conference papers · 25 recent arXiv papers
+> 1 conference papers · 29 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,10 +26,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2025 | DexScale: Automating Data Scaling for Sim2Real Generalizable Robot Control | ICML · Sim2Real | [Paper](https://www.semanticscholar.org/paper/cc19b3dda0e6774626918571bd5d47524e3c084c) · [Index](https://dblp.org/rec/conf/icml/LiuDZ0CCXTJ25) | rule-assigned |
 
-## Recent arXiv papers (25)
+## Recent arXiv papers (29)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Agentic Policies: A Tutorial | Benjamin A. Christie, Simon Stepputtis, Dylan P. Losey | [Abstract](https://arxiv.org/abs/2612.06301) · [PDF](https://arxiv.org/pdf/2612.06301) | rule-assigned |
+| 2026-11-30 | Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models | Junming Zhao, Shi Sheng, Jiacheng You, Chenxi Li et al. | [Abstract](https://arxiv.org/abs/2611.41351) · [PDF](https://arxiv.org/pdf/2611.41351) | rule-assigned |
+| 2026-11-30 | DLO-Anything: Towards a Foundation Model for Deformable Linear Objects | Ludwig Streloke, Matthias Lang, Christopher Straub, Lukas Zeh et al. | [Abstract](https://arxiv.org/abs/2611.40763) · [PDF](https://arxiv.org/pdf/2611.40763) | rule-assigned |
+| 2026-11-24 | Exploratory Midtraining for Robot Policies | Kshitiz, Zheyuan Hu, Robyn Wu, Yizhou Li et al. | [Abstract](https://arxiv.org/abs/2611.33130) · [PDF](https://arxiv.org/pdf/2611.33130) | rule-assigned |
 | 2026-11-19 | LoopedWAM: Looped World Action Models for Elastic Inference | Anh Dao, Xinxin Liu, Hang Yu, Jeffrey A Chan Santiago et al. | [Abstract](https://arxiv.org/abs/2611.25595) · [PDF](https://arxiv.org/pdf/2611.25595) | rule-assigned |
 | 2026-11-16 | Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models | Yiyuan Ge, Changxing Ding, Ziyu Hao, Zijie Zheng et al. | [Abstract](https://arxiv.org/abs/2611.20481) · [PDF](https://arxiv.org/pdf/2611.20481) | rule-assigned |
 | 2026-11-16 | HubEgo-100K: In-the-Wild Egocentric Video of Skilled Work for Robot Learning | Javad Amirian, Armin Kiani, Loïc Schaeffer, Tim Sprecher et al. | [Abstract](https://arxiv.org/abs/2611.21938) · [PDF](https://arxiv.org/pdf/2611.21938) | rule-assigned |

@@ -1,12 +1,12 @@
 # Cross-robot Transfer · 跨机器人迁移
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generalization%20%26%20Adaptation&specialty=Cross-robot%20Transfer#research-workbench)
 
-> 2 conference papers · 72 recent arXiv papers
+> 2 conference papers · 74 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,10 +27,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | TraceGen: World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos | CVPR · World Model | [Paper](https://arxiv.org/abs/2511.21690) · [Index](https://dblp.org/rec/journals/corr/abs-2511-21690) | rule-assigned |
 | 2025 | Universal Actions for Enhanced Embodied Foundation Models | CVPR · Foundation Model | [Paper](https://arxiv.org/pdf/2501.10105) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.02096) | rule-assigned |
 
-## Recent arXiv papers (72)
+## Recent arXiv papers (74)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning | Zhihao Sun, Xinjiang Wang, Yujian Hu, Liu Liu et al. | [Abstract](https://arxiv.org/abs/2612.06185) · [PDF](https://arxiv.org/pdf/2612.06185) | rule-assigned |
+| 2026-11-25 | X-World: Transferring Video Priors to Cross-Embodiment Robot Control | Chun Gu, Xiaofei Wei, Yiming Chen, Juntong Zhang et al. | [Abstract](https://arxiv.org/abs/2611.33914) · [PDF](https://arxiv.org/pdf/2611.33914) | rule-assigned |
 | 2026-11-18 | RoboMorpher: Scaling Robot Morphology Representations for Cross-Embodiment Action Prediction | Wenwei Lin, Yan Qin, Weiliang Deng, Zixuan Li et al. | [Abstract](https://arxiv.org/abs/2611.24816) · [PDF](https://arxiv.org/pdf/2611.24816) | rule-assigned |
 | 2026-11-18 | Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models | Yupeng Zheng, Chaoyue Li, Linbo Wang, Xiang Li et al. | [Abstract](https://arxiv.org/abs/2611.24938) · [PDF](https://arxiv.org/pdf/2611.24938) | rule-assigned |
 | 2026-11-12 | SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models | Jiachun Jin, Zetong Zhou, Haonan Wang, Zhijie Deng | [Abstract](https://arxiv.org/abs/2611.17110) · [PDF](https://arxiv.org/pdf/2611.17110) | rule-assigned |

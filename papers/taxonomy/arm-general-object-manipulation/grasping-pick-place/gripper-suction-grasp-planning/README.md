@@ -1,7 +1,7 @@
 # Gripper & Suction Grasp Planning · 夹爪与吸盘抓取规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Grasping%20%26%20Pick-place&specialty=Gripper%20%26%20Suction%20Grasp%20Planning#research-workbench)
@@ -119,6 +119,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms | Alessandro Tarsi, Mohamed Amine Marnissi, Mahdi Khoramshahi, Stephane Doncieux | [Abstract](https://arxiv.org/abs/2612.04702) · [PDF](https://arxiv.org/pdf/2612.04702) | rule-assigned |
+| 2026-11-27 | Hand2Robot: An End-user Friendly Demonstration Collection Framework to Facilitate Home Deployment of Imitation Learning | Moniruzzaman Akash, Sujosh Nag, Sajay Arthanat, Momotaz Begum | [Abstract](https://arxiv.org/abs/2611.36978) · [PDF](https://arxiv.org/pdf/2611.36978) | rule-assigned |
 | 2026-11-18 | LAGR: Language-Aware Grasp Re-Ranking for Task Oriented Grasping | Manav Kulshrestha, Shreyans Jain, Apoorva Vashisth, Ankush Gupta et al. | [Abstract](https://arxiv.org/abs/2611.23858) · [PDF](https://arxiv.org/pdf/2611.23858) | rule-assigned |
 | 2026-11-11 | GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors | Jibao Yuan, Zixiang Zhao, Wensong Xu, Siqi Lu et al. | [Abstract](https://arxiv.org/abs/2611.15659) · [PDF](https://arxiv.org/pdf/2611.15659) | rule-assigned |
 | 2026-11-02 | Exploring Proximity and Tactile Sensing for Robotic Manipulation | Eric T. Chang, Bianca Aumann, Zhanpeng He, Mohamed Elnoor et al. | [Abstract](https://arxiv.org/abs/2611.03489) · [PDF](https://arxiv.org/pdf/2611.03489) | rule-assigned |
@@ -150,7 +152,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-19 | Pose-Agnostic Robotic Functional Grasping via Observation-Action Canonicalization | Le Qiu, Cole Harrison, Jiankai Sun, Yao Liu et al. | [Abstract](https://arxiv.org/abs/2606.21148) · [PDF](https://arxiv.org/pdf/2606.21148) | rule-assigned |
 | 2026-06-16 | EAGG: Embodiment-Aligned Grasp Generation via Geometry-Aware Graph Conditioning | Wanhao Niu, Qiyan Ke, Yuan Sun, Hao Sun et al. | [Abstract](https://arxiv.org/abs/2606.18092) · [PDF](https://arxiv.org/pdf/2606.18092) | rule-assigned |
 | 2026-06-16 | A Hybrid Optimization Framework for Grasp Synthesis under Partial Observations | Wenzheng Zhang, Fahira Afzal Maken, Tin Lai, Fabio Ramos | [Abstract](https://arxiv.org/abs/2606.18053) · [PDF](https://arxiv.org/pdf/2606.18053) | rule-assigned |
-| 2026-06-07 | GraspFoM: Towards Reconstruction-Driven Robotic Grasping with 3D Foundation Priors | Dongli Wu, Xiaobao Wei, Hao Wang, Qiaochu Dong et al. | [Abstract](https://arxiv.org/abs/2606.08440) · [PDF](https://arxiv.org/pdf/2606.08440) | rule-assigned |
 | 2026-06-05 | A Cross-view Fusion Framework for Robust 6-DoF Grasp Pose Estimation | Kangjian Zhu, Haobo Jiang, Jianjun Qian, Jin Xie | [Abstract](https://arxiv.org/abs/2606.06878) · [PDF](https://arxiv.org/pdf/2606.06878) | rule-assigned |
 | 2026-05-30 | ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement | Zijian An, Augustus Sroka, Ran Yang, Bill Cai et al. | [Abstract](https://arxiv.org/abs/2606.00449) · [PDF](https://arxiv.org/pdf/2606.00449) | rule-assigned |
 | 2026-05-29 | Two Degree-of-Freedom Vibratory Transport in a Grasp | C. L. Yako, Shenli Yuan, Kenneth Salisbury | [Abstract](https://arxiv.org/abs/2605.30780) · [PDF](https://arxiv.org/pdf/2605.30780) | rule-assigned |
@@ -197,7 +198,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-04-15 | ZeroGrasp: Zero-Shot Shape Reconstruction Enabled Robotic Grasping | Shun Iwase, Zubair Irshad, Katherine Liu, Vitor Guizilini et al. | [Abstract](https://arxiv.org/abs/2504.10857) · [PDF](https://arxiv.org/pdf/2504.10857) | rule-assigned |
 | 2025-04-08 | Experimental Evaluation of Precise Placement of the Hollow Object with Asymmetric Pivot Manipulation | Jinseong Park, Jeong-Jung Kim, Doo-Yeol Koh | [Abstract](https://arxiv.org/abs/2504.05665) · [PDF](https://arxiv.org/pdf/2504.05665) | rule-assigned |
 | 2025-04-07 | Embodied Perception for Test-time Grasping Detection Adaptation with Knowledge Infusion | Jin Liu, Jialong Xie, Leibing Xiao, Chaoqun Wang et al. | [Abstract](https://arxiv.org/abs/2504.04795) · [PDF](https://arxiv.org/pdf/2504.04795) | rule-assigned |
-| 2025-04-02 | Corner-Grasp: Multi-Action Grasp Detection and Active Gripper Adaptation for Grasping in Cluttered Environments | Yeong Gwang Son, Seunghwan Um, Juyong Hong, Tat Hieu Bui et al. | [Abstract](https://arxiv.org/abs/2504.01861) · [PDF](https://arxiv.org/pdf/2504.01861) | rule-assigned |
+| 2025-04-02 | Corner-Grasp: Multi-Action Grasp Detection and Active Gripper Adaptation for Grasping in Cluttered Environments | Yeong Gwang Son, Seunghwan Um, Juyong Hong, Hyouk Ryeol Choi | [Abstract](https://arxiv.org/abs/2504.01861) · [PDF](https://arxiv.org/pdf/2504.01861) | rule-assigned |
 | 2025-03-20 | GraspCoT: Integrating Physical Property Reasoning for 6-DoF Grasping under Flexible Language Instructions | Xiaomeng Chu, Jiajun Deng, Guoliang You, Wei Liu et al. | [Abstract](https://arxiv.org/abs/2503.16013) · [PDF](https://arxiv.org/pdf/2503.16013) | rule-assigned |
 | 2025-03-05 | NeuGrasp: Generalizable Neural Surface Reconstruction with Background Priors for Material-Agnostic Object Grasp Detection | Qingyu Fan, Yinghao Cai, Chao Li, Wenzhe He et al. | [Abstract](https://arxiv.org/abs/2503.03511) · [PDF](https://arxiv.org/pdf/2503.03511) | rule-assigned |
 | 2025-03-05 | Generative Artificial Intelligence in Robotic Manipulation: A Survey | Kun Zhang, Peng Yun, Jun Cen, Junhao Cai et al. | [Abstract](https://arxiv.org/abs/2503.03464) · [PDF](https://arxiv.org/pdf/2503.03464) | rule-assigned |
@@ -268,7 +269,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-18 | GraspLDM: Generative 6-DoF Grasp Synthesis using Latent Diffusion Models | Kuldeep R Barad, Andrej Orsula, Antoine Richard, Jan Dentler et al. | [Abstract](https://arxiv.org/abs/2312.11243) · [PDF](https://arxiv.org/pdf/2312.11243) | rule-assigned |
 | 2023-12-13 | CenterGrasp: Object-Aware Implicit Representation Learning for Simultaneous Shape Reconstruction and 6-DoF Grasp Estimation | Eugenio Chisari, Nick Heppert, Tim Welschehold, Wolfram Burgard et al. | [Abstract](https://arxiv.org/abs/2312.08240) · [PDF](https://arxiv.org/pdf/2312.08240) | rule-assigned |
 | 2023-12-06 | GraNet: A Multi-Level Graph Network for 6-DoF Grasp Pose Generation in Cluttered Scenes | Haowen Wang, Wanhao Niu, Chungang Zhuang | [Abstract](https://arxiv.org/abs/2312.03345) · [PDF](https://arxiv.org/pdf/2312.03345) | rule-assigned |
-| 2023-11-28 | UGG: Unified Generative Grasping | Jiaxin Lu, Hao Kang, Haoxiang Li, Bo Liu et al. | [Abstract](https://arxiv.org/abs/2311.16917) · [PDF](https://arxiv.org/pdf/2311.16917) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Human-aware & Social Navigation · 人群交互与社会规范导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Multi-robot%20%26%20Social%20Navigation&specialty=Human-aware%20%26%20Social%20Navigation#research-workbench)
 
-> 56 conference papers · 183 recent arXiv papers
+> 56 conference papers · 181 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -81,10 +81,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Watch out! There may be a Human. Addressing Invisible Humans in Social Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2211.12216) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982186) | rule-assigned |
 | 2022 | You Are In My Way: Non-verbal Social Cues for Legible Robot Navigation Behaviors | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981754) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981754) | rule-assigned |
 
-## Recent arXiv papers (183)
+## Recent arXiv papers (181)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos | Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, Alperen Degirmenci et al. | [Abstract](https://arxiv.org/abs/2612.06297) · [PDF](https://arxiv.org/pdf/2612.06297) | rule-assigned |
 | 2026-11-12 | Safe and Efficient Navigation Considering Texting Pedestrians via Attention-Aware Cost-map Tuning | Shunya Tadano, Yusuke Tamura, Ankit A. Ravankar, Yasuhisa Hirata | [Abstract](https://arxiv.org/abs/2611.16725) · [PDF](https://arxiv.org/pdf/2611.16725) | rule-assigned |
 | 2026-11-11 | Prediction-Error-Tightened MPC for Socially Compliant Crowd Navigation | Alessandro Febbraro, Federico Rollo, Marcello Farina, Luca Bascetta et al. | [Abstract](https://arxiv.org/abs/2611.15781) · [PDF](https://arxiv.org/pdf/2611.15781) | rule-assigned |
 | 2026-11-02 | RESONATE: a Real Social Navigation Testbed for Autonomous Service Robots | Stefano Trepella, Andrea Ostuni, Mauro Martini, Irene Borgini et al. | [Abstract](https://arxiv.org/abs/2611.02937) · [PDF](https://arxiv.org/pdf/2611.02937) | rule-assigned |
@@ -116,7 +117,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-07-31 | LLM-Guided Transformation of Non-Critical Driving Scenes into Safety-Critical Scenarios Using Augmented Reality | Noura Fady, Farah Khaled, Catherine M. Elias | [Abstract](https://arxiv.org/abs/2609.20318) · [PDF](https://arxiv.org/pdf/2609.20318) | rule-assigned |
 | 2026-07-30 | Learning Social Robot Navigation By Sensing Human Legs | Alberto Vaglio, Andrea Garulli, Antonio Giannitrapani, Renato Quartullo et al. | [Abstract](https://arxiv.org/abs/2607.27922) · [PDF](https://arxiv.org/pdf/2607.27922) | rule-assigned |
 | 2026-07-22 | SOPD-SocialNav: Selective On-Policy Distillation for Vision-Language Social Navigation | Xinyu Zhang, Zishuo Wang, Ling Xiao | [Abstract](https://arxiv.org/abs/2607.19850) · [PDF](https://arxiv.org/pdf/2607.19850) | rule-assigned |
-| 2026-07-21 | Stochastic Multi-Objective Kinodynamic Planning Against Adversaries | Thomas Marshall Vielmetti, Daniel Cherenson, Dimitra Panagou | [Abstract](https://arxiv.org/abs/2607.19284) · [PDF](https://arxiv.org/pdf/2607.19284) | rule-assigned |
 | 2026-07-20 | Stability and Comfort in Mobile Robot-Pedestrian Interactions | Alireza Jafari, Hong-Son Nguyen, Yen-Chen Liu | [Abstract](https://arxiv.org/abs/2607.17604) · [PDF](https://arxiv.org/pdf/2607.17604) | rule-assigned |
 | 2026-07-18 | G2-Nav: Grounded and Guarded Vision-Language Costmaps for Robot Social Navigation | Yuwen Liao, Yihang Lan, Yizhuo Yang, Ruimeng Liu et al. | [Abstract](https://arxiv.org/abs/2607.16956) · [PDF](https://arxiv.org/pdf/2607.16956) | rule-assigned |
 | 2026-07-13 | Think When It Matters: Conditional VLM Reasoning for Social Navigation with RL Policies | Ali Ahmadi, Hamed Rahimi, Adrien Jacquet Cretides, Marie Samson et al. | [Abstract](https://arxiv.org/abs/2607.10991) · [PDF](https://arxiv.org/pdf/2607.10991) | rule-assigned |
@@ -266,8 +266,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-28 | Minimally-intrusive Navigation in Dense Crowds with Integrated Macro and Micro-level Dynamics | Tong Zhou, Senmao Qi, Guangdu Cen, Ziqi Zha et al. | [Abstract](https://arxiv.org/abs/2312.17076) · [PDF](https://arxiv.org/pdf/2312.17076) | rule-assigned |
 | 2023-12-18 | Robot Crowd Navigation in Dynamic Environment with Offline Reinforcement Learning | Shuai Zhou, Hao Fu, Haodong He, Wei Liu | [Abstract](https://arxiv.org/abs/2312.11032) · [PDF](https://arxiv.org/pdf/2312.11032) | rule-assigned |
 | 2023-12-06 | Cooperative Probabilistic Trajectory Forecasting under Occlusion | Anshul Nayak, Azim Eskandarian | [Abstract](https://arxiv.org/abs/2312.03296) · [PDF](https://arxiv.org/pdf/2312.03296) | rule-assigned |
-| 2023-11-30 | PEOPLEx: PEdestrian Opportunistic Positioning LEveraging IMU, UWB, BLE and WiFi | Pierre-Yves Lajoie, Bobak Hamed Baghi, Sachini Herath, Francois Hogan et al. | [Abstract](https://arxiv.org/abs/2311.18182) · [PDF](https://arxiv.org/pdf/2311.18182) | rule-assigned |
-| 2023-11-24 | GPT-4V Takes the Wheel: Promises and Challenges for Pedestrian Behavior Prediction | Jia Huang, Peng Jiang, Alvika Gautam, Srikanth Saripalli | [Abstract](https://arxiv.org/abs/2311.14786) · [PDF](https://arxiv.org/pdf/2311.14786) | rule-assigned |
 
 ---
 

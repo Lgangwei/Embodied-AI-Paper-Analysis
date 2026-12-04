@@ -1,19 +1,34 @@
 # Global Path Planning · 全局路径规划 · arXiv 2026
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 397 papers · complete list for this taxonomy leaf
+> 412 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | A Principled Methodology for Motion Planning of Novel Robots: A Case Study on the Multi-Stable Robot | Eyal Weiss, Yoav Harpaz, Lior Salem, Oren Salzman | [Abstract](https://arxiv.org/abs/2612.03681) · [PDF](https://arxiv.org/pdf/2612.03681) | rule-assigned |
+| 2026-11-30 | Trajectory-Optimization Proximal Guidance for ADMM-Decoupled Motion Planning Diffusion | Tianyu Liu, Yoshihiko Nakamura, Anqing Duan | [Abstract](https://arxiv.org/abs/2611.41140) · [PDF](https://arxiv.org/pdf/2611.41140) | rule-assigned |
+| 2026-11-30 | Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene | Aoxiang Gu, Wenlong Dong, Chao Tang, Dehao Huang et al. | [Abstract](https://arxiv.org/abs/2612.00289) · [PDF](https://arxiv.org/pdf/2612.00289) | rule-assigned |
+| 2026-11-30 | Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges | Emre Ugur, Alper Ahmetoglu, Yukie Nagai, Tadahiro Taniguchi et al. | [Abstract](https://arxiv.org/abs/2612.00082) · [PDF](https://arxiv.org/pdf/2612.00082) | rule-assigned |
+| 2026-11-29 | Sequential Path Planning with a Multi-Vehicle Team Through Uncertain Risk Regions | Artur Wolek, Dipankar Maity, Alexander Von Moll, Satyanarayana Manyam et al. | [Abstract](https://arxiv.org/abs/2611.39236) · [PDF](https://arxiv.org/pdf/2611.39236) | rule-assigned |
+| 2026-11-25 | Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation | Xiang Wang, Scott Piersall, Zihang Zou, Liqiang Wang et al. | [Abstract](https://arxiv.org/abs/2611.35065) · [PDF](https://arxiv.org/pdf/2611.35065) | rule-assigned |
+| 2026-11-25 | Combining Admissible Velocity Propagation with Atlas-RRT for Kinodynamic Motion Planning on Constraint Manifolds | Maximilian Dio, Knut Graichen, Andreas Völz | [Abstract](https://arxiv.org/abs/2611.35232) · [PDF](https://arxiv.org/pdf/2611.35232) | rule-assigned |
+| 2026-11-24 | Self-supervised quality evaluation of grid maps without ground truth | Unal Artan, Manuel Castellano-Quero, Johannes A. Stork, Martin Magnusson | [Abstract](https://arxiv.org/abs/2611.32550) · [PDF](https://arxiv.org/pdf/2611.32550) | rule-assigned |
+| 2026-11-24 | Risk-Informed Path Planning: Collision and Grounding Avoidance Application for Autonomous Surface Vessels | Emir Cem Gezer, Ozan Kaya, Ingrid B. Utne, Roger Skjetne | [Abstract](https://arxiv.org/abs/2611.32760) · [PDF](https://arxiv.org/pdf/2611.32760) | rule-assigned |
+| 2026-11-23 | MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators | Adam Kan, Jason Jingzhou Liu, Jiahui Yang, Kenneth Shaw et al. | [Abstract](https://arxiv.org/abs/2611.29913) · [PDF](https://arxiv.org/pdf/2611.29913) | rule-assigned |
+| 2026-11-22 | Real-Time Kinodynamic Multi-Agent Motion Planning | Jiarui Li, Runyu Zhang, Gioele Zardini | [Abstract](https://arxiv.org/abs/2611.29548) · [PDF](https://arxiv.org/pdf/2611.29548) | rule-assigned |
+| 2026-11-20 | GeoSDF-Diff: Geometry-Aware Diffusion Planning for Collision-Free Trajectories | Yueming Li, Zhanjiang Yang, Yang Shen, Meng Li et al. | [Abstract](https://arxiv.org/abs/2611.27373) · [PDF](https://arxiv.org/pdf/2611.27373) | rule-assigned |
+| 2026-11-20 | Frontier Voltage Boost Laplacian Path Planning | Vinay Pritamani, Rishabh Jain, Jack Lowry, Joshua Smith | [Abstract](https://arxiv.org/abs/2611.27308) · [PDF](https://arxiv.org/pdf/2611.27308) | rule-assigned |
+| 2026-11-20 | A Hybrid Multi-Goal Path Planning Framework for Powered Wheelchairs in Dynamic Environments: From Simulation to Real-World Validation | Damla Leblebicioğlu, Ege Özgül, Taşkın Padır | [Abstract](https://arxiv.org/abs/2611.28394) · [PDF](https://arxiv.org/pdf/2611.28394) | rule-assigned |
 | 2026-11-19 | Spatially Conditioned Trajectory Diffusion | Yefim Nudelman, Dor Atzmon, Tom Tirer | [Abstract](https://arxiv.org/abs/2611.26127) · [PDF](https://arxiv.org/pdf/2611.26127) | rule-assigned |
+| 2026-11-19 | Search-Informed MPPI for Kinodynamic Motion Planning via Monte Carlo Tree Expansion | Ihab S. Mohamed, Lantao Liu | [Abstract](https://arxiv.org/abs/2611.26763) · [PDF](https://arxiv.org/pdf/2611.26763) | rule-assigned |
 | 2026-11-19 | Exposure-Aware Informative Path Planning Using Deep Reinforcement Learning | Muzaffar Qureshi, Yihui Mao, James W. Cross, Kyle Volle et al. | [Abstract](https://arxiv.org/abs/2611.26302) · [PDF](https://arxiv.org/pdf/2611.26302) | rule-assigned |
 | 2026-11-16 | Hybrid Optimization-Generative Motion Planning for Multiagent Affine Formations | Zhonggang Li, Hongyu Zhou, Raj Thilak Rajan | [Abstract](https://arxiv.org/abs/2611.21264) · [PDF](https://arxiv.org/pdf/2611.21264) | rule-assigned |
-| 2026-11-16 | Better Calibrated, Better Planned: Uncertainty-Aware Multi-ASV Informative Path Planning for Oil Spill Monitoring | Alejandro Casado-Pérez, Marija Popović, Daniel Gutiérrez-Reina, Sergio L. Toral. et al. | [Abstract](https://arxiv.org/abs/2611.21783) · [PDF](https://arxiv.org/pdf/2611.21783) | rule-assigned |
+| 2026-11-16 | Better Calibrated, Better Planned: Uncertainty-Aware Multi-ASV Informative Path Planning for Oil Spill Monitoring | Alejandro Casado-Pérez, Marija Popović, Daniel Gutiérrez-Reina, Sergio L. Toral et al. | [Abstract](https://arxiv.org/abs/2611.21783) · [PDF](https://arxiv.org/pdf/2611.21783) | rule-assigned |
 | 2026-11-14 | Depth-Aware Path Planning and Collision Avoidance for Robotic Nursing Assistants Using Real-Time 3D Vision | Peeyush Thakur, Dharmendra Sharma, Archit Sharma, Sandeep Gupta et al. | [Abstract](https://arxiv.org/abs/2611.19534) · [PDF](https://arxiv.org/pdf/2611.19534) | rule-assigned |
 | 2026-11-13 | PoliMop: Policy-in-the-Loop Motion Planning in 3D Spaces for Mobile Robots | Yael Fassbind, Valentin N. Hartmann, Huang Su, Yijiang Huang et al. | [Abstract](https://arxiv.org/abs/2611.18110) · [PDF](https://arxiv.org/pdf/2611.18110) | rule-assigned |
 | 2026-11-11 | DIVAL: Diffeomorphic Vector-Field Alignment for Nonholonomic Motion Planning | Yike Qiao, Xiaodong He, An Zhuo, Zhiyong Sun et al. | [Abstract](https://arxiv.org/abs/2611.14918) · [PDF](https://arxiv.org/pdf/2611.14918) | rule-assigned |
@@ -151,7 +166,7 @@
 | 2026-08-07 | Hölder Signed Distance: A Differentiable, Signed, Parallelizable Metric for Robotics | Felipe Bartelt, Ali Umut Kaypak, Anthony Tzes, Farshad Khorrami et al. | [Abstract](https://arxiv.org/abs/2608.07707) · [PDF](https://arxiv.org/pdf/2608.07707) | rule-assigned |
 | 2026-08-07 | Drone-Assisted UAV-UGV Collaboration for Autonomous Navigation in Snow-Covered Terrain | Shreyam Gupta, P. Agrawal, Priyam Gupta, R. Gautam | [Abstract](https://arxiv.org/abs/2608.07797) · [PDF](https://arxiv.org/pdf/2608.07797) | rule-assigned |
 | 2026-08-05 | SCOPE: Field-of-View-Aware Path Planning in Unknown Space via Safety-Volume Certification | Junbin Yuan, Muqing Cao, Yunwoo Lee, Brady Moon et al. | [Abstract](https://arxiv.org/abs/2608.04420) · [PDF](https://arxiv.org/pdf/2608.04420) | rule-assigned |
-| 2026-08-04 | Flying over The Uncertain Nature (FORTUNE): Intelligent and Humanistic 3D Path Planning for Low-Altitude Collaboration | Minghui Liwang, Wenhan Jia, Xinlei Yi, Wenbo Zhu et al. | [Abstract](https://arxiv.org/abs/2608.03408) · [PDF](https://arxiv.org/pdf/2608.03408) | rule-assigned |
+| 2026-08-04 | Flying over The Uncertain Nature (FORTUNE): Intelligent and Humanistic 3D Path Planning for Low-Altitude Collaboration | Wenbo Zhu, Wenhan Jia, Minghui Liwang, Yiguang Hong et al. | [Abstract](https://arxiv.org/abs/2608.03408) · [PDF](https://arxiv.org/pdf/2608.03408) | rule-assigned |
 | 2026-08-02 | PRISM: Privileged Probabilistic Latent Supervision for End-to-End Autonomous Driving Motion Planning | Volodymyr Havrylov, Faris Janjoš, Andreas Look, Jürgen Mathes et al. | [Abstract](https://arxiv.org/abs/2608.01201) · [PDF](https://arxiv.org/pdf/2608.01201) | rule-assigned |
 | 2026-08-02 | Complete Motion Planning using Workspace-Fibered Decomposition for nR-Planar Manipulator | Aayush Rath, Antony Thomas | [Abstract](https://arxiv.org/abs/2608.01172) · [PDF](https://arxiv.org/pdf/2608.01172) | rule-assigned |
 | 2026-08-01 | StochSIPP: Safe Interval Path Planning in Stochastic Dynamic Environments | Ajith Kemisetti, Shahaf S. Shperberg, Yoonchang Sung | [Abstract](https://arxiv.org/abs/2608.00792) · [PDF](https://arxiv.org/pdf/2608.00792) | rule-assigned |
@@ -196,7 +211,7 @@
 | 2026-07-01 | SE(2) Navigation Mesh | Shuyang Shi, Kaixian Qu, Changan Chen, Ines Kast et al. | [Abstract](https://arxiv.org/abs/2607.01454) · [PDF](https://arxiv.org/pdf/2607.01454) | rule-assigned |
 | 2026-07-01 | NeHMO: Neural Hamilton-Jacobi Reachability Learning for Decentralized Safe Multi-Arm Motion Planning | Qingyi Chen, Zachary Kingston, Ahmed H. Qureshi | [Abstract](https://arxiv.org/abs/2607.00326) · [PDF](https://arxiv.org/pdf/2607.00326) | rule-assigned |
 | 2026-07-01 | From Prediction Uncertainty to Conformalized Distance Fields for Safe Motion Planning | Jaeuk Shin, Yoonseok Ra, Insoon Yang | [Abstract](https://arxiv.org/abs/2607.00776) · [PDF](https://arxiv.org/pdf/2607.00776) | rule-assigned |
-| 2026-06-30 | Solution Space Path Planning: A Real-Time Human-Centered Path Planning Algorithm for En-Route Air Traffic Control | Yiyuan Zou, Wenying Lyu, Clark Borst | [Abstract](https://arxiv.org/abs/2607.00064) · [PDF](https://arxiv.org/pdf/2607.00064) | rule-assigned |
+| 2026-06-30 | Solution space path planning: A real-time human-centered path planning algorithm for en-route air traffic control | Yiyuan Zou, Wenying Lyu, Clark Borst | [Abstract](https://arxiv.org/abs/2607.00064) · [PDF](https://arxiv.org/pdf/2607.00064) | rule-assigned |
 | 2026-06-30 | RRT-Rope: A deterministic shortening approach for fast near-optimal path planning in large-scale uncluttered 3D environments | Louis Petit, Alexis Lussier Desbiens | [Abstract](https://arxiv.org/abs/2606.31948) · [PDF](https://arxiv.org/pdf/2606.31948) | rule-assigned |
 | 2026-06-30 | Optimal any-angle path planning in static and dynamic environments | Yiyuan Zou, Clark Borst | [Abstract](https://arxiv.org/abs/2607.00065) · [PDF](https://arxiv.org/pdf/2607.00065) | rule-assigned |
 | 2026-06-30 | ELMP: Efficient Learning for Motion Planning via Analytical Policy Gradients | Yixiao Li, Tifanny Portela, Jordis Herrmann, René Zurbrügg et al. | [Abstract](https://arxiv.org/abs/2607.00215) · [PDF](https://arxiv.org/pdf/2607.00215) | rule-assigned |

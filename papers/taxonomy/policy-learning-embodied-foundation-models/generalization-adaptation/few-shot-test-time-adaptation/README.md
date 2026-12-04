@@ -1,12 +1,12 @@
 # Few-shot & Test-time Adaptation · 少样本与测试时适配
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generalization%20%26%20Adaptation&specialty=Few-shot%20%26%20Test-time%20Adaptation#research-workbench)
 
-> 24 conference papers · 289 recent arXiv papers
+> 24 conference papers · 310 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -49,12 +49,35 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | TidyBot: Personalized Robot Assistance with Large Language Models | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2305.05658) · [Publisher](https://doi.org/10.1007/s10514-023-10139-z) | rule-assigned |
 | 2023 | Where2Explore: Few-shot Affordance Learning for Unseen Novel Categories of Articulated Objects | NeurIPS · Affordance | [Paper](https://arxiv.org/pdf/2309.07473) · [Index](https://dblp.org/rec/journals/corr/abs-2309-07473) | rule-assigned |
 
-## Recent arXiv papers (289)
+## Recent arXiv papers (310)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Point Clustering Encoders | Evangelos Chatzipantazis, Guillem Brasó, Cristiano Saltori, Sérgio Agostinho et al. | [Abstract](https://arxiv.org/abs/2612.06017) · [PDF](https://arxiv.org/pdf/2612.06017) | rule-assigned |
+| 2026-12-02 | On-Policy Distillation for Compact VLM Planners in Physical Harnesses | Junhong Li, Yifan Niu, Han Xiao, Dongyi Liu et al. | [Abstract](https://arxiv.org/abs/2612.03077) · [PDF](https://arxiv.org/pdf/2612.03077) | rule-assigned |
+| 2026-12-02 | LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps | Michal Lewkowicz, Aryan Naveen, Nick Walker, Nicholas Roy et al. | [Abstract](https://arxiv.org/abs/2612.04646) · [PDF](https://arxiv.org/pdf/2612.04646) | rule-assigned |
+| 2026-12-02 | ConVeRT: Verifying Offline VLM Constraints for Weather-Aware Driving Policy Fine-Tuning | Hao Cheng, Zhouqiao Zhao, Zijin Wang, Xishun Liao | [Abstract](https://arxiv.org/abs/2612.04460) · [PDF](https://arxiv.org/pdf/2612.04460) | rule-assigned |
+| 2026-11-30 | RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling | Chi Zhang, Shumin Meng, Yingge Xie, Xiao Long et al. | [Abstract](https://arxiv.org/abs/2611.40946) · [PDF](https://arxiv.org/pdf/2611.40946) | rule-assigned |
+| 2026-11-30 | ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation | Yuan Fang, Han Xue, Cewu Lu, Chuan Wen | [Abstract](https://arxiv.org/abs/2612.00146) · [PDF](https://arxiv.org/pdf/2612.00146) | rule-assigned |
+| 2026-11-29 | Video models are in-context learners | Andreas Hochlehnert, Thaddäus Wiedemer, Paul Hayes, Thomas Kipf et al. | [Abstract](https://arxiv.org/abs/2611.40122) · [PDF](https://arxiv.org/pdf/2611.40122) | rule-assigned |
+| 2026-11-29 | Textual Scene Mapper: Continual Scene Change Identification Under Image Disposal | Phalguna Reddy Baddam, Kanji Tanaka | [Abstract](https://arxiv.org/abs/2611.39220) · [PDF](https://arxiv.org/pdf/2611.39220) | rule-assigned |
+| 2026-11-28 | Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models | Geewook Kim | [Abstract](https://arxiv.org/abs/2611.38866) · [PDF](https://arxiv.org/pdf/2611.38866) | rule-assigned |
+| 2026-11-28 | Pre-trained Image Generators for Adaptive Robot Simulation | Jiong Lin, Yihong Liu, Judah Goldfeder, Hod Lipson | [Abstract](https://arxiv.org/abs/2611.38420) · [PDF](https://arxiv.org/pdf/2611.38420) | rule-assigned |
+| 2026-11-27 | Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models | Songyao Jin, Kun Zhou, Xinyue Wang, Lukun He et al. | [Abstract](https://arxiv.org/abs/2611.37247) · [PDF](https://arxiv.org/pdf/2611.37247) | rule-assigned |
+| 2026-11-26 | LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures? | Yuxiang Xie, Chenyu Zhang, Ho-Jui Fang, Enqiao Lu et al. | [Abstract](https://arxiv.org/abs/2611.36670) · [PDF](https://arxiv.org/pdf/2611.36670) | rule-assigned |
+| 2026-11-25 | Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform | Zilin Huang, Zhengyang Wan, Zihao Sheng, Boyue Wang et al. | [Abstract](https://arxiv.org/abs/2611.33772) · [PDF](https://arxiv.org/pdf/2611.33772) | rule-assigned |
+| 2026-11-25 | Targeted Adaptation of World-Action Models via Interaction and Motion Heads | Yuze Zhu, Jacky Li, Yusen Luo, Ken Jiankun Zheng et al. | [Abstract](https://arxiv.org/abs/2611.33963) · [PDF](https://arxiv.org/pdf/2611.33963) | rule-assigned |
+| 2026-11-25 | FeaXDrive2: Body-Scene Spatial Grounding for Feasibility-Aware Generative Driving | Bo Leng, Baoyun Wang, Wenxin Wen, Ming Liu et al. | [Abstract](https://arxiv.org/abs/2611.34658) · [PDF](https://arxiv.org/pdf/2611.34658) | rule-assigned |
+| 2026-11-24 | LaWanle: Why Can't Leading Driving Models Make a Simple Turn? | Chengzhi Gao, Junzhe Gao, Yongzhi Liu, Weichao Zhuang et al. | [Abstract](https://arxiv.org/abs/2611.32650) · [PDF](https://arxiv.org/pdf/2611.32650) | rule-assigned |
+| 2026-11-24 | EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation | Yang Zhao, Xubo Yang | [Abstract](https://arxiv.org/abs/2611.32534) · [PDF](https://arxiv.org/pdf/2611.32534) | rule-assigned |
+| 2026-11-24 | Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations | Ziang Ren, Zifan Wang, Zhuoyang Li, Benhao Qin et al. | [Abstract](https://arxiv.org/abs/2611.32353) · [PDF](https://arxiv.org/pdf/2611.32353) | rule-assigned |
+| 2026-11-23 | Tabular Foundation Models Are Surprisingly Effective In-Context Robot Learners | Zhen Xu, Hao-Run Cai, Heng-Zhuang Li, Si-Yang Liu et al. | [Abstract](https://arxiv.org/abs/2611.30889) · [PDF](https://arxiv.org/pdf/2611.30889) | rule-assigned |
+| 2026-11-23 | Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing? | Cheng-Ru Chou, Shih-Yu Lai, Pei-Lin Chiang, Shou-Po Tsai et al. | [Abstract](https://arxiv.org/abs/2611.30836) · [PDF](https://arxiv.org/pdf/2611.30836) | rule-assigned |
+| 2026-11-22 | Generating Safety-Critical Driving Scenarios from Role-Typed Signal Temporal Logic Specifications Drafted by Large Language Models | Zifan Zeng, Qunli Zhang, Peng Wang, Shiming Liu et al. | [Abstract](https://arxiv.org/abs/2611.29800) · [PDF](https://arxiv.org/pdf/2611.29800) | rule-assigned |
+| 2026-11-20 | Seeing Is Not Steering: Where Verifiable Reasoning Can Enter an End-to-End Driving Planner | Gautam Kumar Jain, Atharva Mahindrakar, Shubham Phoolari, Ignacio Alvarez et al. | [Abstract](https://arxiv.org/abs/2611.27638) · [PDF](https://arxiv.org/pdf/2611.27638) | rule-assigned |
+| 2026-11-20 | Neural Fidelity Calibration: Turning Field Anomalies into Simulation Fine-Tuning | Youwei Yu, Lantao Liu | [Abstract](https://arxiv.org/abs/2611.28260) · [PDF](https://arxiv.org/pdf/2611.28260) | rule-assigned |
 | 2026-11-19 | Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation | Chengyang Dong, Ze Chen, Kai Ye, Chutian Wang et al. | [Abstract](https://arxiv.org/abs/2611.25400) · [PDF](https://arxiv.org/pdf/2611.25400) | rule-assigned |
-| 2026-11-19 | A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery | Chenyuan Zhou, Chaoyi Huang, Zibo Wang, Zhiyuan Li et al. | [Abstract](https://arxiv.org/abs/2611.25656) · [PDF](https://arxiv.org/pdf/2611.25656) | reviewed |
+| 2026-11-19 | A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery | Chenyuan Zhou, Zibo Wang, Chaoyi Huang, Zhiyuan Li et al. | [Abstract](https://arxiv.org/abs/2611.25656) · [PDF](https://arxiv.org/pdf/2611.25656) | reviewed |
 | 2026-11-18 | VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions | Arthur Bucker, Pramod Anantharam, Jonathan Francis, Jean Oh | [Abstract](https://arxiv.org/abs/2611.25199) · [PDF](https://arxiv.org/pdf/2611.25199) | rule-assigned |
 | 2026-11-18 | TrajWAM: Trajectory-Conditioned Future Learning for Vision-Language Driving | Xuerui Fang, Gulimila Kezierbieke, Chen Wangxing, Hui Li | [Abstract](https://arxiv.org/abs/2611.24192) · [PDF](https://arxiv.org/pdf/2611.24192) | rule-assigned |
 | 2026-11-18 | Teaching VLMs What to Say, Not How to Reason: Rethinking Counterfactual Reasoning in Autonomous Driving | Hayeon Oh, Donghwan Lee | [Abstract](https://arxiv.org/abs/2611.24376) · [PDF](https://arxiv.org/pdf/2611.24376) | rule-assigned |
@@ -62,7 +85,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-18 | Navigating Robots from Unknown and Uncalibrated Exocentric Cameras via Map Estimation | Raul Steinmetz, Raphael Druon, Yusuke Yoshiyasu, Akihisa Ohya et al. | [Abstract](https://arxiv.org/abs/2611.23894) · [PDF](https://arxiv.org/pdf/2611.23894) | rule-assigned |
 | 2026-11-18 | CoT-WAM: Collaborative Training of Vision-Language Models and World-Action Models via Plan Latents | Jinhao Zhang, Yushen Zuo, Ke Rui, Weitao Zhou et al. | [Abstract](https://arxiv.org/abs/2611.23803) · [PDF](https://arxiv.org/pdf/2611.23803) | rule-assigned |
 | 2026-11-13 | A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space | Xianxu Wu, Shang-Ching Liu, Zhaocong Liang, Hengxiang Chen et al. | [Abstract](https://arxiv.org/abs/2611.18026) · [PDF](https://arxiv.org/pdf/2611.18026) | rule-assigned |
-| 2026-11-10 | Game-Enhanced Embodied Learning with Event and Foresight Pretraining | Lianlei Shan, Han Jin, Yaunchao Ma, Xinpeng Chen et al. | [Abstract](https://arxiv.org/abs/2611.13819) · [PDF](https://arxiv.org/pdf/2611.13819) | rule-assigned |
+| 2026-11-10 | Game-Enhanced Embodied Learning with Event and Foresight Pretraining | Linhao Zhou, Lianlei Shan, Han Jin, Yaunchao Ma et al. | [Abstract](https://arxiv.org/abs/2611.13819) · [PDF](https://arxiv.org/pdf/2611.13819) | rule-assigned |
 | 2026-11-09 | Library of Hands: Fix the Hands, Not the World Model | Hasaan Ahmad, Qizhen Ying, Yuxuan Sun, Tianjin Huang et al. | [Abstract](https://arxiv.org/abs/2611.12678) · [PDF](https://arxiv.org/pdf/2611.12678) | reviewed |
 | 2026-11-09 | GAP: Generalized Adaptation Prior for Dexterous Piano Playing | Jinyi Chen, Hongyi Li, Lei Jiang, Xianwei Liu et al. | [Abstract](https://arxiv.org/abs/2611.12111) · [PDF](https://arxiv.org/pdf/2611.12111) | reviewed |
 | 2026-11-05 | Generate-then-Rank: Learning Symbolic Goal Interpretation for Embodied Agents | Jisen Lei, Huizhi Liang | [Abstract](https://arxiv.org/abs/2611.07825) · [PDF](https://arxiv.org/pdf/2611.07825) | rule-assigned |
@@ -132,6 +155,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-15 | Unified Motion-Action Modeling for Heterogeneous Robot Learning | Yunhao Cao, Shitong Liu, Chao Feng, Meryl Zhang et al. | [Abstract](https://arxiv.org/abs/2606.16917) · [PDF](https://arxiv.org/pdf/2606.16917) | rule-assigned |
 | 2026-06-12 | Optimality-Preserving Decomposition for Scalable QAOA in Natural-Language-Guided Multi-Drone Assignment | Junyeop Bang, Byongho Lee, Dohyun An, Hwangnam Kim | [Abstract](https://arxiv.org/abs/2606.14252) · [PDF](https://arxiv.org/pdf/2606.14252) | rule-assigned |
 | 2026-06-05 | Robotic Policy Adaptation via Weight-Space Meta-Learning | Christian Bianchi, Siamak Yousefi, Alessio Sampieri, Andrea Roberti et al. | [Abstract](https://arxiv.org/abs/2606.07217) · [PDF](https://arxiv.org/pdf/2606.07217) | rule-assigned |
+| 2026-06-05 | Dash2Sim: Driving Simulation from in-the-wild Dashcam Videos in Work Zones | Anurag Ghosh, Francesco Pittaluga, Khiem Vuong, Angela Chen et al. | [Abstract](https://arxiv.org/abs/2606.07366) · [PDF](https://arxiv.org/pdf/2606.07366) | rule-assigned |
 | 2026-06-04 | Flow-based Policy Adaptation without Policy Updates | Luzhe Sun, Jingtian Ji, Haoran Chen, Jiawei Zhou et al. | [Abstract](https://arxiv.org/abs/2606.06461) · [PDF](https://arxiv.org/pdf/2606.06461) | rule-assigned |
 | 2026-06-04 | A Novel Method with Encoder-Decoder for Cross-Sensor Adaptation in Surface Shape Sensing with Sparse Strain Sensors | Shuo Wang, Heng Luo, Dian Jin, Xiaoming Tao | [Abstract](https://arxiv.org/abs/2606.05903) · [PDF](https://arxiv.org/pdf/2606.05903) | rule-assigned |
 | 2026-06-03 | VASO: Formally Verifiable Self-Evolving Skills for Physical AI Agents | Yunhao Yang, Neel P. Bhatt, Kevin Wang, Samuel Tetteh et al. | [Abstract](https://arxiv.org/abs/2606.05395) · [PDF](https://arxiv.org/pdf/2606.05395) | rule-assigned |
@@ -339,9 +363,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-21 | Domain-Specific Fine-Tuning of Large Language Models for Interactive Robot Programming | Benjamin Alt, Urs Keßner, Aleksandar Taranovic, Darko Katic et al. | [Abstract](https://arxiv.org/abs/2312.13905) · [PDF](https://arxiv.org/pdf/2312.13905) | rule-assigned |
 | 2023-12-14 | LLM-MARS: Large Language Model for Behavior Tree Generation and NLP-enhanced Dialogue in Multi-Agent Robot Systems | Artem Lykov, Maria Dronova, Nikolay Naglov, Mikhail Litvinov et al. | [Abstract](https://arxiv.org/abs/2312.09348) · [PDF](https://arxiv.org/pdf/2312.09348) | rule-assigned |
 | 2023-12-04 | LLM A*: Human in the Loop Large Language Models Enabled A* Search for Robotics | Hengjia Xiao, Peng Wang, Mingzhe Yu, Mattia Robbiani | [Abstract](https://arxiv.org/abs/2312.01797) · [PDF](https://arxiv.org/pdf/2312.01797) | rule-assigned |
-| 2023-11-28 | ROSO: Improving Robotic Policy Inference via Synthetic Observations | Yusuke Miyashita, Dimitris Gahtidis, Colin La, Jeremy Rabinowicz et al. | [Abstract](https://arxiv.org/abs/2311.16680) · [PDF](https://arxiv.org/pdf/2311.16680) | rule-assigned |
-| 2023-11-27 | RoboGPT: an intelligent agent of making embodied long-term decisions for daily instruction tasks | Yaran Chen, Wenbo Cui, Yuanwen Chen, Mining Tan et al. | [Abstract](https://arxiv.org/abs/2311.15649) · [PDF](https://arxiv.org/pdf/2311.15649) | rule-assigned |
-| 2023-11-22 | Robot at the Mirror: Learning to Imitate via Associating Self-supervised Models | Andrej Lucny, Kristina Malinovska, Igor Farkas | [Abstract](https://arxiv.org/abs/2311.13226) · [PDF](https://arxiv.org/pdf/2311.13226) | rule-assigned |
 
 ---
 

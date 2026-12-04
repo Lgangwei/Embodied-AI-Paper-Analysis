@@ -1,12 +1,12 @@
 # Global Path Planning · 全局路径规划 · arXiv 2023
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 24 papers · complete list for this taxonomy leaf
+> 19 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -29,8 +29,3 @@
 | 2023-12-06 | Hierarchical RL-Guided Large-scale Navigation of a Snake Robot | Shuo Jiang, Adarsh Salagame, Alireza Ramezani, Lawson Wong | [Abstract](https://arxiv.org/abs/2312.03223) · [PDF](https://arxiv.org/pdf/2312.03223) | rule-assigned |
 | 2023-12-05 | Automatic Robot Path Planning for Visual Inspection from Object Shape | O. Tasneem, R. Pieters | [Abstract](https://arxiv.org/abs/2312.02603) · [PDF](https://arxiv.org/pdf/2312.02603) | rule-assigned |
 | 2023-12-04 | Efficient Collision Detection Oriented Motion Primitives for Path Planning | Fabio DallaLibera, Shinya Abe, Takeshi Ando | [Abstract](https://arxiv.org/abs/2312.01583) · [PDF](https://arxiv.org/pdf/2312.01583) | rule-assigned |
-| 2023-12-01 | WATonoBus: Field-Tested All-Weather Autonomous Shuttle Technology | Neel P. Bhatt, Ruihe Zhang, Minghao Ning, Ahmad Reza Alghooneh et al. | [Abstract](https://arxiv.org/abs/2312.00938) · [PDF](https://arxiv.org/pdf/2312.00938) | rule-assigned |
-| 2023-12-01 | A bilevel optimal motion planning (BOMP) model with application to autonomous parking | Shenglei Shi, Youlun Xiong, Jiankui Chen, Caihua Xiong | [Abstract](https://arxiv.org/abs/2312.00314) · [PDF](https://arxiv.org/pdf/2312.00314) | rule-assigned |
-| 2023-11-24 | Receding Horizon Optimization with PPUM: An Approach for Autonomous Robot Path Planning in Uncertain Environments | Zijian Ge, Jingjing Jiang, Matthew Coombes, Liang Sun | [Abstract](https://arxiv.org/abs/2311.14411) · [PDF](https://arxiv.org/pdf/2311.14411) | rule-assigned |
-| 2023-11-23 | Multi-Agent Motion Planning with Bézier Curve Optimization under Kinodynamic Constraints | Jingtian Yan, Jiaoyang Li | [Abstract](https://arxiv.org/abs/2311.14145) · [PDF](https://arxiv.org/pdf/2311.14145) | rule-assigned |
-| 2023-11-23 | MonoNav: MAV Navigation via Monocular Depth Estimation and Reconstruction | Nathaniel Simon, Anirudha Majumdar | [Abstract](https://arxiv.org/abs/2311.14100) · [PDF](https://arxiv.org/pdf/2311.14100) | rule-assigned |

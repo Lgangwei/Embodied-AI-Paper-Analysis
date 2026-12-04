@@ -1,12 +1,12 @@
 # Generative Data Augmentation · 生成模型辅助数据
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Synthetic%20%26%20Augmented%20Data&specialty=Generative%20Data%20Augmentation#research-workbench)
 
-> 13 conference papers · 113 recent arXiv papers
+> 13 conference papers · 115 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -38,10 +38,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | GenAug: Retargeting behaviors to unseen situations via Generative Augmentation | RSS · Retargeting | [Paper](https://arxiv.org/abs/2302.06671) · [Index](https://dblp.org/rec/journals/corr/abs-2302-06671) | rule-assigned |
 | 2022 | Learning-based Ellipse Detection for Robotic Grasps of Cylinders and Ellipsoids | ICRA · Grasp | [Paper](https://doi.org/10.1109/icra46639.2022.9812363) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812363) | rule-assigned |
 
-## Recent arXiv papers (113)
+## Recent arXiv papers (115)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance | Bin Han, Zhexin Zhang, Zhixin Wu, Yangyang Xu et al. | [Abstract](https://arxiv.org/abs/2612.04926) · [PDF](https://arxiv.org/pdf/2612.04926) | rule-assigned |
+| 2026-11-28 | BioAgent-World: Interactive Digital Twins for Scalable Robot Skill Learning | Gaojing Zhang, Changwen Chen, Zichen Luo, Yuhan Wang et al. | [Abstract](https://arxiv.org/abs/2611.38930) · [PDF](https://arxiv.org/pdf/2611.38930) | rule-assigned |
+| 2026-11-24 | RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization | Yushi Long, Juzhan Xu, Haibin Huang, Chi Zhang et al. | [Abstract](https://arxiv.org/abs/2611.32622) · [PDF](https://arxiv.org/pdf/2611.32622) | rule-assigned |
 | 2026-11-17 | VTT: Reading Vehicle Size and Powertrain Type from Motion Trajectory Across Unseen Car Models | Yuhang Wang, Yuechen Guo, Jingxin Yang, Chuheng Wei et al. | [Abstract](https://arxiv.org/abs/2611.22109) · [PDF](https://arxiv.org/pdf/2611.22109) | rule-assigned |
 | 2026-10-30 | CausalWAM: Learning the Causes of Actions in World Action Models | Juntao Cheng, Jinzhou Tang, Fan Feng, Henrik I. Christensen et al. | [Abstract](https://arxiv.org/abs/2610.42096) · [PDF](https://arxiv.org/pdf/2610.42096) | rule-assigned |
 | 2026-10-22 | Learning Robot Behavior Priors from Non-Robotic Synthetic Data | Mateusz Odrowaz-Sypniewski, Michael Amir, Jasmine Bayrooti, Ajay Shankar et al. | [Abstract](https://arxiv.org/abs/2610.31275) · [PDF](https://arxiv.org/pdf/2610.31275) | rule-assigned |
@@ -154,7 +157,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-18 | WindSeer: Real-time volumetric wind prediction over complex terrain aboard a small UAV | Florian Achermann, Thomas Stastny, Bogdan Danciu, Andrey Kolobov et al. | [Abstract](https://arxiv.org/abs/2401.09944) · [PDF](https://arxiv.org/pdf/2401.09944) | rule-assigned |
 | 2024-01-16 | A Study on Training and Developing Large Language Models for Behavior Tree Generation | Fu Li, Xueying Wang, Bin Li, Yunlong Wu et al. | [Abstract](https://arxiv.org/abs/2401.08089) · [PDF](https://arxiv.org/pdf/2401.08089) | rule-assigned |
 | 2023-12-04 | Using human and robot synthetic data for training smart hand tools | Jose Bendana, Sundar Sripada V. S., Carlos D. Salazar, Sandeep Chinchali et al. | [Abstract](https://arxiv.org/abs/2312.01550) · [PDF](https://arxiv.org/pdf/2312.01550) | rule-assigned |
-| 2023-11-23 | Tube-NeRF: Efficient Imitation Learning of Visuomotor Policies from MPC using Tube-Guided Data Augmentation and NeRFs | Andrea Tagliabue, Jonathan P. How | [Abstract](https://arxiv.org/abs/2311.14153) · [PDF](https://arxiv.org/pdf/2311.14153) | rule-assigned |
 
 ---
 

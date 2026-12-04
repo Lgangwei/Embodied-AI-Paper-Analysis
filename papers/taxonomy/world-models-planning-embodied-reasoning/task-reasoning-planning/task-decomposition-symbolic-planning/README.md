@@ -1,12 +1,12 @@
 # Task Decomposition & Symbolic Planning · 任务分解与符号规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Task%20Reasoning%20%26%20Planning&specialty=Task%20Decomposition%20%26%20Symbolic%20Planning#research-workbench)
 
-> 49 conference papers · 232 recent arXiv papers
+> 49 conference papers · 231 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -74,15 +74,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Robot Skill Learning with Identification of Preconditions and Postconditions via Level Set Estimation | IROS · Skill Learning | [Paper](https://doi.org/10.1109/IROS47612.2022.9981933) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981933) | rule-assigned |
 | 2022 | Toward Efficient Task Planning for Dual-Arm Tabletop Object Rearrangement | IROS · Object Rearrangement | [Paper](https://arxiv.org/pdf/2207.08078) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981715) | rule-assigned |
 
-## Recent arXiv papers (232)
+## Recent arXiv papers (231)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-01 | From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction | Haoyi Zheng, Daniel Sliwowski, Dongheui Lee | [Abstract](https://arxiv.org/abs/2612.01741) · [PDF](https://arxiv.org/pdf/2612.01741) | rule-assigned |
+| 2026-11-27 | Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments | Anqi Li, Yijia Weng, Yang You, Yining Hong et al. | [Abstract](https://arxiv.org/abs/2611.37955) · [PDF](https://arxiv.org/pdf/2611.37955) | rule-assigned |
 | 2026-11-16 | WTR-Drive: World-Task Decomposition with Structured Risk Supervision for End-to-End Driving | Haoyu Xing, Shaobing Ding, Guanglei Zhao, Guanhua Zhao et al. | [Abstract](https://arxiv.org/abs/2611.20510) · [PDF](https://arxiv.org/pdf/2611.20510) | rule-assigned |
 | 2026-11-12 | NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning | Xincheng Tan, Ke Wang, Yining Di, Minfeng Zhu | [Abstract](https://arxiv.org/abs/2611.16671) · [PDF](https://arxiv.org/pdf/2611.16671) | rule-assigned |
 | 2026-11-09 | Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation | Emanuele Cuzzocrea, Giuseppina Iannotti, Luca Rossini, Arturo Laurenzi et al. | [Abstract](https://arxiv.org/abs/2611.12409) · [PDF](https://arxiv.org/pdf/2611.12409) | rule-assigned |
 | 2026-10-29 | ProLoop: Progress-Aware Closed-Loop Framework via Structured State Relations for Long-Horizon Robotic Task Planning | Runxin Zou, Qingmiao Liang, Jiatao Zhang, Xinyan Lv et al. | [Abstract](https://arxiv.org/abs/2610.39319) · [PDF](https://arxiv.org/pdf/2610.39319) | rule-assigned |
-| 2026-10-29 | Kairos: A Unified PDDL Planner for Robots: Plans in Milliseconds, with a Guarantee for Every Answer | Francisco Martín Rico, Esther Aguado González, Francisco Miguel Moreno Olivo, Rodrigo Pérez Rodríguez et al. | [Abstract](https://arxiv.org/abs/2610.39454) · [PDF](https://arxiv.org/pdf/2610.39454) | rule-assigned |
+| 2026-10-29 | Kairos: Fast and Reliable Symbolic Task Planning for Autonomous Robots | Francisco Martín Rico, Esther Aguado González, Francisco Miguel Moreno Olivo, Rodrigo Pérez Rodríguez et al. | [Abstract](https://arxiv.org/abs/2610.39454) · [PDF](https://arxiv.org/pdf/2610.39454) | rule-assigned |
 | 2026-10-29 | EmbodiExp: Compositional Experience Transfer for Embodied Agents | Zhifeng Gu, Ying Chen, Rui Jiang, Lei Yi et al. | [Abstract](https://arxiv.org/abs/2610.39180) · [PDF](https://arxiv.org/pdf/2610.39180) | rule-assigned |
 | 2026-10-26 | FISRF: Flexible Instructional Scaffolding Reflection Framework for Robotics Task Planning with Large Language Model | Qingmiao Liang, Jiatao Zhang, Runxin Zou, Yufan Song et al. | [Abstract](https://arxiv.org/abs/2610.35686) · [PDF](https://arxiv.org/pdf/2610.35686) | rule-assigned |
 | 2026-10-20 | SLoSa: Small, Low-Power, and Safe Foundation Models for Robotic Task Planning | Weizhe Xu, Jialiang Fan, Essien Taylor, Zijun Wang et al. | [Abstract](https://arxiv.org/abs/2610.28955) · [PDF](https://arxiv.org/pdf/2610.28955) | rule-assigned |
@@ -307,9 +309,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-20 | Task Planning for Multiple Item Insertion using ADMM | Gavin Zheng | [Abstract](https://arxiv.org/abs/2312.13472) · [PDF](https://arxiv.org/pdf/2312.13472) | rule-assigned |
 | 2023-12-18 | SkillDiffuser: Interpretable Hierarchical Planning via Skill Abstractions in Diffusion-Based Task Execution | Zhixuan Liang, Yao Mu, Hengbo Ma, Masayoshi Tomizuka et al. | [Abstract](https://arxiv.org/abs/2312.11598) · [PDF](https://arxiv.org/pdf/2312.11598) | rule-assigned |
 | 2023-12-14 | How to Raise a Robot -- A Case for Neuro-Symbolic AI in Constrained Task Planning for Humanoid Assistive Robots | Niklas Hemken, Florian Jacob, Fabian Peller-Konrad, Rainer Kartmann et al. | [Abstract](https://arxiv.org/abs/2312.08820) · [PDF](https://arxiv.org/pdf/2312.08820) | rule-assigned |
-| 2023-12-02 | Planning as In-Painting: A Diffusion-Based Embodied Task Planning Framework for Environments under Uncertainty | Cheng-Fu Yang, Haoyang Xu, Te-Lin Wu, Xiaofeng Gao et al. | [Abstract](https://arxiv.org/abs/2312.01097) · [PDF](https://arxiv.org/pdf/2312.01097) | rule-assigned |
-| 2023-11-29 | LLM-State: Open World State Representation for Long-horizon Task Planning with Large Language Model | Siwei Chen, Anxing Xiao, David Hsu | [Abstract](https://arxiv.org/abs/2311.17406) · [PDF](https://arxiv.org/pdf/2311.17406) | rule-assigned |
-| 2023-11-27 | Task Tree Retrieval For Robotic Cooking | Chakradhar Reddy Nallu | [Abstract](https://arxiv.org/abs/2312.09434) · [PDF](https://arxiv.org/pdf/2312.09434) | rule-assigned |
 
 ---
 

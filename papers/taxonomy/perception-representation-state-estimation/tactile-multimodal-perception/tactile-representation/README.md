@@ -1,12 +1,12 @@
 # Tactile Representation · 触觉表征
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Tactile%20%26%20Multimodal%20Perception&specialty=Tactile%20Representation#research-workbench)
 
-> 64 conference papers · 140 recent arXiv papers
+> 64 conference papers · 143 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -89,10 +89,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Play it by Ear: Learning Skills amidst Occlusion through Audio-Visual Imitation Learning | RSS · Imitation Learning | [Paper](https://arxiv.org/pdf/2205.14850) · [Index](https://dblp.org/rec/journals/corr/abs-2205-14850) | rule-assigned |
 | 2022 | Understanding Dynamic Tactile Sensing for Liquid Property Estimation | RSS · Tactile | [Paper](https://arxiv.org/pdf/2205.08771) · [Index](https://dblp.org/rec/journals/corr/abs-2205-08771) | rule-assigned |
 
-## Recent arXiv papers (140)
+## Recent arXiv papers (143)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement | Shengqi Xu, Guojin Zhong, Yutao Fan, Tianyi Lu et al. | [Abstract](https://arxiv.org/abs/2612.05631) · [PDF](https://arxiv.org/pdf/2612.05631) | rule-assigned |
+| 2026-12-02 | Learning from kinodynamic demonstrations for robotic selective fruit harvesting | Alejandro Velasquez, Cindy Grimm, Joseph R. Davidson | [Abstract](https://arxiv.org/abs/2612.04687) · [PDF](https://arxiv.org/pdf/2612.04687) | rule-assigned |
+| 2026-12-01 | TouchMem: Improving Embodied Coding Agents with Tactile Memory | Jizhong Li, Mufan Shi, Nan Min, DaLi Zhou et al. | [Abstract](https://arxiv.org/abs/2612.01109) · [PDF](https://arxiv.org/pdf/2612.01109) | rule-assigned |
 | 2026-11-17 | Physics-Informed Tactile-based Shape Estimation of Deformable Linear Objects | Rotem Atari, Stav Ashur, Avishai Sintov | [Abstract](https://arxiv.org/abs/2611.22990) · [PDF](https://arxiv.org/pdf/2611.22990) | rule-assigned |
 | 2026-11-16 | TaF-Foundation: Wrench-Grounded Cross-Sensor Tactile Representations | Jiaming Jiang, Yuzhe Huang, Baokun Yang, Hao Liang et al. | [Abstract](https://arxiv.org/abs/2611.20718) · [PDF](https://arxiv.org/pdf/2611.20718) | rule-assigned |
 | 2026-11-16 | TacBridge: Learning Unified Tactile Representations through Cross-Sensor Correspondence | Yongji Fu, Yijiong Lin, Yi Zhou, Yi Qi et al. | [Abstract](https://arxiv.org/abs/2611.20939) · [PDF](https://arxiv.org/pdf/2611.20939) | rule-assigned |

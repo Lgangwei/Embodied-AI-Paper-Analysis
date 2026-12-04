@@ -1,12 +1,12 @@
 # Depth & Point Clouds · 深度与点云
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=Depth%20%26%20Point%20Clouds#research-workbench)
 
-> 16 conference papers · 455 recent arXiv papers
+> 16 conference papers · 469 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -41,10 +41,22 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Any2Policy: Learning Visuomotor Policy with Any-Modality | NeurIPS · Visuomotor | [Paper](https://doi.org/10.52202/079017-4244) · [Publisher](https://doi.org/10.52202/079017-4244) | rule-assigned |
 | 2022 | f-Cal: Aleatoric uncertainty quantification for robot perception via calibrated neural regression | ICRA · Robot Perception | [Paper](https://arxiv.org/pdf/2109.13913) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811903) | rule-assigned |
 
-## Recent arXiv papers (455)
+## Recent arXiv papers (469)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects | Junhyeok Lee, Yuseong Cheon, Sangwoo Han, Chihun Yu et al. | [Abstract](https://arxiv.org/abs/2612.02921) · [PDF](https://arxiv.org/pdf/2612.02921) | rule-assigned |
+| 2026-12-02 | OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements | Junshan Huang, Xiyu Ke, Jintong Li, Litao Liu et al. | [Abstract](https://arxiv.org/abs/2612.04581) · [PDF](https://arxiv.org/pdf/2612.04581) | rule-assigned |
+| 2026-12-02 | Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios | Zhichao Gou, Mingyuan Wang, Fangtai Guo, Wenwu Lu et al. | [Abstract](https://arxiv.org/abs/2612.03804) · [PDF](https://arxiv.org/pdf/2612.03804) | rule-assigned |
+| 2026-12-01 | RILLE: Contact-Qualified Simulation of 4,096 Lunar Rover Worlds at 20 Hz | Leonidas Askianakis, Siddarth Ramasubramanian, Aditya Abhijeet Kothari | [Abstract](https://arxiv.org/abs/2612.01146) · [PDF](https://arxiv.org/pdf/2612.01146) | rule-assigned |
+| 2026-11-27 | The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars | Holger Caesar | [Abstract](https://arxiv.org/abs/2611.37689) · [PDF](https://arxiv.org/pdf/2611.37689) | rule-assigned |
+| 2026-11-27 | Same Scene, Different Story: Evaluating Robot Perception Across Scene Phases in the Wild | Jishnu Jaykumar P, Itay Kadosh, Narendhiran Vijayakumar, Srinanditha Kamath et al. | [Abstract](https://arxiv.org/abs/2611.38184) · [PDF](https://arxiv.org/pdf/2611.38184) | rule-assigned |
+| 2026-11-24 | BendGS: Observation-Conditioned Gaussian Self-Modeling for Continuum Robots | Jeong Woon Lee, Doungjun Kim, Namho Kim, Seungheon Chae et al. | [Abstract](https://arxiv.org/abs/2611.31844) · [PDF](https://arxiv.org/pdf/2611.31844) | rule-assigned |
+| 2026-11-23 | Place-Revisit Consistency Evaluation of Reference Poses | Jianzhu Huai, Yujia Zhang, Grzegorz Jozkow | [Abstract](https://arxiv.org/abs/2611.30741) · [PDF](https://arxiv.org/pdf/2611.30741) | rule-assigned |
+| 2026-11-22 | A ROS2 based Human-In-The-Loop Framework for UAV Search and Rescue Operations | Anubhav Pandey, Harshit Nagpal, Aditya Agarwal, Tejasvi Alladi et al. | [Abstract](https://arxiv.org/abs/2611.29507) · [PDF](https://arxiv.org/pdf/2611.29507) | rule-assigned |
+| 2026-11-20 | Geo-Force: A Theory of Force Sensing from Object Geometry | Abdullah Ayad | [Abstract](https://arxiv.org/abs/2611.26992) · [PDF](https://arxiv.org/pdf/2611.26992) | rule-assigned |
+| 2026-11-20 | Ego2Ego: Generative Visual Perspective Taking Across Collaborators | Chuhan Jiao, John Gideon, Anshul Gupta, Guy Rosman et al. | [Abstract](https://arxiv.org/abs/2611.27459) · [PDF](https://arxiv.org/pdf/2611.27459) | rule-assigned |
+| 2026-11-20 | ADEPT: Adaptive Monocular Depth Estimation via Model-In-The-Loop Photometric Tuning with Capture Risk Prediction | GiHyun Kim, JinMo Yang, Hyung-Sin Kim | [Abstract](https://arxiv.org/abs/2611.27423) · [PDF](https://arxiv.org/pdf/2611.27423) | rule-assigned |
 | 2026-11-19 | MIR-Depth: Multi-Range Refinement for Single-View RGB-D Depth Completion of Transparent Objects | Xinzhe Fu, Qi Shao, Yuanfei Xie, Taoyu Wu et al. | [Abstract](https://arxiv.org/abs/2611.25417) · [PDF](https://arxiv.org/pdf/2611.25417) | rule-assigned |
 | 2026-11-17 | TRIDENT: Efficient Triple-Task Learning of Dehazing, Depth, and Uncertainty Estimation for Underwater 3-D Robot Visual Perception | Geonmo Yang, Younggun Cho | [Abstract](https://arxiv.org/abs/2611.22224) · [PDF](https://arxiv.org/pdf/2611.22224) | rule-assigned |
 | 2026-11-17 | The Multivariate Feedback Particle Filter for State-dependent Multiplicative Noises and Its Application to Attitude and Pose Estimations | Jingyao You, Xue Luo | [Abstract](https://arxiv.org/abs/2611.22518) · [PDF](https://arxiv.org/pdf/2611.22518) | rule-assigned |
@@ -104,7 +116,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-03 | RoughSense: Lightweight Terrain-Induced Rover Vibration Prediction Using Point Clouds and IMU Feedback | Gabriel Manuel Garcia, Stephanie Aravecchia, Miguel Angel Olivares-Mendez | [Abstract](https://arxiv.org/abs/2609.03720) · [PDF](https://arxiv.org/pdf/2609.03720) | rule-assigned |
 | 2026-09-02 | Advancing Accessible Underwater Robotics: The Mini-Girona I-AUV at RAMI 2025 | Taqi Hamoda, Bilal Ahmed, Deborah Ele-Ojo, Thi Tran Ha Bao et al. | [Abstract](https://arxiv.org/abs/2609.02605) · [PDF](https://arxiv.org/pdf/2609.02605) | rule-assigned |
 | 2026-09-01 | Adaptive Depth-Map-Guided Bundle Adjustment for Correspondence-Free Multi-View Point Cloud Registration | Yiran Zhou, Yingyu Wang, Shoudong Huang, Liang Zhao | [Abstract](https://arxiv.org/abs/2609.01089) · [PDF](https://arxiv.org/pdf/2609.01089) | rule-assigned |
-| 2026-08-20 | CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration | Eunsoo Im, Junghun Suh, Gyeonggwan Lee, Seunghwan Hong | [Abstract](https://arxiv.org/abs/2608.19536) · [PDF](https://arxiv.org/pdf/2608.19536) | rule-assigned |
+| 2026-08-20 | CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration | Eunsoo Im, Gyeonggwan Lee, Seunghwan Hong, Junghun Suh | [Abstract](https://arxiv.org/abs/2608.19536) · [PDF](https://arxiv.org/pdf/2608.19536) | rule-assigned |
 | 2026-08-17 | Cyclops: LiDAR as a Camera That Dreams in Color | Wei Gao, Jian Shu, Mingle Zhao, Maani Ghaffari et al. | [Abstract](https://arxiv.org/abs/2608.16264) · [PDF](https://arxiv.org/pdf/2608.16264) | rule-assigned |
 | 2026-08-13 | Attention from Action, for Action: Emergent Visual Bottlenecks for Policy Learning | Zheyu Zhuang, Ruiyu Wang, Nick Heppert, Johannes Fabian Hahn et al. | [Abstract](https://arxiv.org/abs/2608.13422) · [PDF](https://arxiv.org/pdf/2608.13422) | rule-assigned |
 | 2026-08-12 | Repurposing RGB-based Foundation Model for Depth Estimation on Thermal Images Using Hierarchical Supervision | Jie Hong, Tingtian Li, Xuesong Li, Xiao Li | [Abstract](https://arxiv.org/abs/2608.11564) · [PDF](https://arxiv.org/pdf/2608.11564) | rule-assigned |
@@ -173,6 +185,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-09 | Real-Time Monocular Scene Analysis for UAV in Outdoor Environments | Yara AlaaEldin | [Abstract](https://arxiv.org/abs/2603.13368) · [PDF](https://arxiv.org/pdf/2603.13368) | rule-assigned |
 | 2026-03-08 | SLNet: A Super-Lightweight Geometry-Adaptive Network for 3D Point Cloud Recognition | Mohammad Saeid, Amir Salarpour, Pedram MohajerAnsari, Mert D. Pesé | [Abstract](https://arxiv.org/abs/2603.07454) · [PDF](https://arxiv.org/pdf/2603.07454) | rule-assigned |
 | 2026-03-08 | AeroPlace-Flow: Language-Grounded Object Placement for Aerial Manipulators via Visual Foresight and Object Flow | Sarthak Mishra, Rishabh Dev Yadav, Naveen Nair, Wei Pan et al. | [Abstract](https://arxiv.org/abs/2603.07744) · [PDF](https://arxiv.org/pdf/2603.07744) | rule-assigned |
+| 2026-02-23 | UNILARN: Latent Action Pretraining with Dedicated RGB, Depth, and Unified RGB-Depth Supervision | Manish Kumar Govind, Dominick Reilly, Pu Wang, Hieu Le et al. | [Abstract](https://arxiv.org/abs/2602.20231) · [PDF](https://arxiv.org/pdf/2602.20231) | rule-assigned |
 | 2026-02-22 | Understanding Fire Through Thermal Radiation Fields for Mobile Robots | Anton R. Wagner, Madhan Balaji Rao, Xuesu Xiao, Sören Pirk | [Abstract](https://arxiv.org/abs/2602.19108) · [PDF](https://arxiv.org/pdf/2602.19108) | rule-assigned |
 | 2026-02-20 | RoEL: Robust Event-based 3D Line Reconstruction | Gwangtak Bae, Jaeho Shin, Seunggu Kang, Junho Kim et al. | [Abstract](https://arxiv.org/abs/2602.18258) · [PDF](https://arxiv.org/pdf/2602.18258) | rule-assigned |
 | 2026-02-11 | End-to-End LiDAR optimization for 3D point cloud registration | Siddhant Katyan, Marc-André Gardner, Jean-François Lalonde | [Abstract](https://arxiv.org/abs/2602.10492) · [PDF](https://arxiv.org/pdf/2602.10492) | rule-assigned |
@@ -185,6 +198,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-01-27 | Towards Gold-Standard Depth Estimation for Tree Branches in UAV Forestry: Benchmarking Deep Stereo Matching Methods | Yida Lin, Bing Xue, Mengjie Zhang, Sam Schofield et al. | [Abstract](https://arxiv.org/abs/2601.19461) · [PDF](https://arxiv.org/pdf/2601.19461) | rule-assigned |
 | 2026-01-25 | Masked Depth Modeling for Spatial Perception | Bin Tan, Changjiang Sun, Xiage Qin, Hanat Adai et al. | [Abstract](https://arxiv.org/abs/2601.17895) · [PDF](https://arxiv.org/pdf/2601.17895) | rule-assigned |
 | 2026-01-24 | EquiForm: Noise-Robust SE(3)-Equivariant Policy Learning from 3D Point Clouds | Zhiyuan Zhang, Yu She | [Abstract](https://arxiv.org/abs/2601.17486) · [PDF](https://arxiv.org/pdf/2601.17486) | rule-assigned |
+| 2026-01-20 | Highly Deformable Proprioceptive Membrane for Real-Time 3D Shape Reconstruction | Guanyu Xu, Jiaqi Wang, Dezhong Tong, Xiaonan Huang | [Abstract](https://arxiv.org/abs/2601.13574) · [PDF](https://arxiv.org/pdf/2601.13574) | rule-assigned |
 | 2026-01-07 | Bayesian Monocular Depth Refinement via Neural Radiance Fields | Arun Muthukkumar | [Abstract](https://arxiv.org/abs/2601.03869) · [PDF](https://arxiv.org/pdf/2601.03869) | rule-assigned |
 | 2026-01-06 | Toward Zero-Shot Point Cloud Registration Across Diverse Scales, Scenes, and Sensor Setups | Hyungtae Lim, Minkyun Seo, Luca Carlone, Jaesik Park | [Abstract](https://arxiv.org/abs/2601.02759) · [PDF](https://arxiv.org/pdf/2601.02759) | rule-assigned |
 | 2026-01-03 | Real-Time LiDAR Point Cloud Densification for Low-Latency Spatial Data Transmission | Kazuhiko Murasaki, Shunsuke Konagai, Masakatsu Aoki, Taiga Yoshida et al. | [Abstract](https://arxiv.org/abs/2601.01210) · [PDF](https://arxiv.org/pdf/2601.01210) | rule-assigned |
@@ -270,7 +284,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-06-23 | TopoRec: Point Cloud Recognition Using Topological Data Analysis | Anirban Ghosh, Iliya Kulbaka, Ian Dahlin, Ayan Dutta | [Abstract](https://arxiv.org/abs/2506.18725) · [PDF](https://arxiv.org/pdf/2506.18725) | rule-assigned |
 | 2025-06-20 | SDDiff: Boost Radar Perception via Spatial-Doppler Diffusion | Shengpeng Wang, Xin Luo, Yulong Xie, Wei Wang | [Abstract](https://arxiv.org/abs/2506.16936) · [PDF](https://arxiv.org/pdf/2506.16936) | rule-assigned |
 | 2025-06-19 | Dense 3D Displacement Estimation for Landslide Monitoring via Fusion of TLS Point Clouds and Embedded RGB Images | Zhaoyi Wang, Jemil Avers Butt, Shengyu Huang, Tomislav Medic et al. | [Abstract](https://arxiv.org/abs/2506.16265) · [PDF](https://arxiv.org/pdf/2506.16265) | rule-assigned |
-| 2025-06-18 | RaCalNet: Radar Calibration Network for Sparse-Supervised Metric Depth Estimation | Xingrui Qin, Wentao Zhao, Chuan Cao, Yihe Niu et al. | [Abstract](https://arxiv.org/abs/2506.15560) · [PDF](https://arxiv.org/pdf/2506.15560) | rule-assigned |
+| 2025-06-18 | RaCalNet: Radar Calibration Network for Sparse-Supervised Metric Depth Estimation | Wentao Zhao, Xingrui Qin, Chuan Cao, Yihe Niu et al. | [Abstract](https://arxiv.org/abs/2506.15560) · [PDF](https://arxiv.org/pdf/2506.15560) | rule-assigned |
 | 2025-06-18 | Correspondence-Free Multiview Point Cloud Registration via Depth-Guided Joint Optimisation | Yiran Zhou, Yingyu Wang, Shoudong Huang, Liang Zhao | [Abstract](https://arxiv.org/abs/2506.18922) · [PDF](https://arxiv.org/pdf/2506.18922) | rule-assigned |
 | 2025-06-17 | DiFuse-Net: RGB and Dual-Pixel Depth Estimation using Window Bi-directional Parallax Attention and Cross-modal Transfer Learning | Kunal Swami, Debtanu Gupta, Amrit Kumar Muduli, Chirag Jaiswal et al. | [Abstract](https://arxiv.org/abs/2506.14709) · [PDF](https://arxiv.org/pdf/2506.14709) | rule-assigned |
 | 2025-06-12 | A Novel Feedforward Youla Parameterization Method for Avoiding Local Minima in Stereo Image Based Visual Servoing Control | Rongfei Li, Francis Assadian | [Abstract](https://arxiv.org/abs/2506.10252) · [PDF](https://arxiv.org/pdf/2506.10252) | rule-assigned |
@@ -357,6 +371,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-12-02 | The Bare Necessities: Designing Simple, Effective Open-Vocabulary Scene Graphs | Christina Kassab, Matías Mattamala, Sacha Morin, Martin Büchner et al. | [Abstract](https://arxiv.org/abs/2412.01539) · [PDF](https://arxiv.org/pdf/2412.01539) | rule-assigned |
 | 2024-11-29 | MonoPP: Metric-Scaled Self-Supervised Monocular Depth Estimation by Planar-Parallax Geometry in Automotive Applications | Gasser Elazab, Torben Gräber, Michael Unterreiner, Olaf Hellwich | [Abstract](https://arxiv.org/abs/2411.19717) · [PDF](https://arxiv.org/pdf/2411.19717) | rule-assigned |
 | 2024-11-26 | Spatially Visual Perception for End-to-End Robotic Learning | Travis Davies, Jiahuan Yan, Xiang Chen, Yu Tian et al. | [Abstract](https://arxiv.org/abs/2411.17458) · [PDF](https://arxiv.org/pdf/2411.17458) | rule-assigned |
+| 2024-11-24 | Robustifying Long-term Human-Robot Collaboration through an Intent- and Progress-Aware Framework | Peiqi Yu, Yuner Zhang, Abulikemu Abuduweili, Jianlin Dou et al. | [Abstract](https://arxiv.org/abs/2411.15711) · [PDF](https://arxiv.org/pdf/2411.15711) | rule-assigned |
 | 2024-11-22 | Time is on my sight: scene graph filtering for dynamic environment perception in an LLM-driven robot | Simone Colombani, Luca Brini, Dimitri Ognibene, Giuseppe Boccignone | [Abstract](https://arxiv.org/abs/2411.15027) · [PDF](https://arxiv.org/pdf/2411.15027) | rule-assigned |
 | 2024-11-17 | PickScan: Object discovery and reconstruction from handheld interactions | Vincent van der Brugge, Marc Pollefeys, Joshua B. Tenenbaum, Ayush Tewari et al. | [Abstract](https://arxiv.org/abs/2411.11196) · [PDF](https://arxiv.org/pdf/2411.11196) | rule-assigned |
 | 2024-11-16 | MetricGold: Leveraging Text-To-Image Latent Diffusion Models for Metric Depth Estimation | Ansh Shah, K Madhava Krishna | [Abstract](https://arxiv.org/abs/2411.10886) · [PDF](https://arxiv.org/pdf/2411.10886) | rule-assigned |
@@ -499,7 +514,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-07 | Camera Height Doesn't Change: Unsupervised Training for Metric Monocular Road-Scene Depth Estimation | Genki Kinoshita, Ko Nishino | [Abstract](https://arxiv.org/abs/2312.04530) · [PDF](https://arxiv.org/pdf/2312.04530) | rule-assigned |
 | 2023-12-05 | MGTR: Multi-Granular Transformer for Motion Prediction with LiDAR | Yiqian Gan, Hao Xiao, Yizhe Zhao, Ethan Zhang et al. | [Abstract](https://arxiv.org/abs/2312.02409) · [PDF](https://arxiv.org/pdf/2312.02409) | rule-assigned |
 | 2023-12-04 | Unsupervised Change Detection for Space Habitats Using 3D Point Clouds | Jamie Santos, Holly Dinkel, Julia Di, Paulo V. K. Borges et al. | [Abstract](https://arxiv.org/abs/2312.02396) · [PDF](https://arxiv.org/pdf/2312.02396) | rule-assigned |
-| 2023-12-02 | Paved2Paradise: Cost-Effective and Scalable LiDAR Simulation by Factoring the Real World | Michael A. Alcorn, Noah Schwartz | [Abstract](https://arxiv.org/abs/2312.01117) · [PDF](https://arxiv.org/pdf/2312.01117) | rule-assigned |
 
 ---
 

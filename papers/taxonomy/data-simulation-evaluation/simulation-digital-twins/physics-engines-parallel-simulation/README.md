@@ -1,12 +1,12 @@
 # Physics Engines & Parallel Simulation · 物理引擎与并行仿真
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Physics%20Engines%20%26%20Parallel%20Simulation#research-workbench)
 
-> 16 conference papers · 137 recent arXiv papers
+> 16 conference papers · 143 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -41,10 +41,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Out-of-Dynamics Imitation Learning from Multimodal Demonstrations | CoRL · Imitation Learning | [Paper](https://arxiv.org/abs/2211.06839) · [Index](https://dblp.org/rec/conf/corl/Qiu0CL22) | rule-assigned |
 | 2022 | Gazebo Fluids: SPH-based simulation of fluid interaction with articulated rigid body dynamics | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982036) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982036) | rule-assigned |
 
-## Recent arXiv papers (137)
+## Recent arXiv papers (143)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling and Robot-Centric Streaming | Shimin Yu, Can Xue, Changhong He, Kesuan Gong et al. | [Abstract](https://arxiv.org/abs/2612.05073) · [PDF](https://arxiv.org/pdf/2612.05073) | rule-assigned |
+| 2026-11-30 | RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds? | Junhao Wu, Haoyun Yang, Yixiao Huo, Alex Zhou et al. | [Abstract](https://arxiv.org/abs/2611.41314) · [PDF](https://arxiv.org/pdf/2611.41314) | rule-assigned |
+| 2026-11-29 | $\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients | Weyl Lu, Gao Zhu, Weijie Lai, Zaishuo Xia et al. | [Abstract](https://arxiv.org/abs/2611.39503) · [PDF](https://arxiv.org/pdf/2611.39503) | rule-assigned |
+| 2026-11-22 | TASC: Time-to-Collision Anticipation and Selective Crowd Attention for Non-Holonomic Service Robots | Mohammadhossein Malmir, Mohammadali Rahmati, Mohammad Reza Kolani, Alois Knoll | [Abstract](https://arxiv.org/abs/2611.29637) · [PDF](https://arxiv.org/pdf/2611.29637) | rule-assigned |
+| 2026-11-21 | SBTenv: A Literature-Validated Split-Belt Treadmill Simulation Environment | Philip Byrne, John Drazan, Nidhi Seethapathi | [Abstract](https://arxiv.org/abs/2611.28547) · [PDF](https://arxiv.org/pdf/2611.28547) | rule-assigned |
+| 2026-11-19 | One Behavior, Out of Order: Deterministic Execution and Parallel Simulation of ROS 2 Applications | Chengzi Huang, Behnam Khodabandeloo, Duc Anh Nguyen, Chuanchao Gao et al. | [Abstract](https://arxiv.org/abs/2611.26676) · [PDF](https://arxiv.org/pdf/2611.26676) | rule-assigned |
 | 2026-11-17 | Arboreus: A Realistic Boreal Forest Simulator with Topographic Terrain and Satellite-Informed Parametric Tree Distributions | F. Labra Caso, A. Saradagi, A. Koval, G. Nikolakopoulos | [Abstract](https://arxiv.org/abs/2611.22908) · [PDF](https://arxiv.org/pdf/2611.22908) | rule-assigned |
 | 2026-11-16 | ASTRA: ASV Simulator for Transferable Realistic Autonomy | Tsimafei Lazouski, Cody Sheltraw, Alan Papalia, Maani Ghaffari | [Abstract](https://arxiv.org/abs/2611.21789) · [PDF](https://arxiv.org/pdf/2611.21789) | rule-assigned |
 | 2026-11-14 | Physics-Informed Causal Reasoning for Nonstationary Robot Dynamics | Jungjin Lee, Se Jin Kim, Sung Kwon On, Insoon Yang | [Abstract](https://arxiv.org/abs/2611.19251) · [PDF](https://arxiv.org/pdf/2611.19251) | rule-assigned |

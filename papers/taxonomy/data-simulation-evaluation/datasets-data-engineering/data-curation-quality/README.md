@@ -1,12 +1,12 @@
 # Data Curation & Quality · 数据清洗、标注与质量评估
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Datasets%20%26%20Data%20Engineering&specialty=Data%20Curation%20%26%20Quality#research-workbench)
 
-> 13 conference papers · 97 recent arXiv papers
+> 13 conference papers · 98 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -38,10 +38,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | On Human Grasping and Manipulation in Kitchens: Automated Annotation, Insights, and Metrics for Effective Data Collection | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161171) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161171) | rule-assigned |
 | 2023 | HANDAL: A Dataset of Real-World Manipulable Object Categories with Pose Annotations, Affordances, and Reconstructions | IROS · Dataset | [Paper](https://arxiv.org/pdf/2308.01477) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341672) | rule-assigned |
 
-## Recent arXiv papers (97)
+## Recent arXiv papers (98)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates | Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo et al. | [Abstract](https://arxiv.org/abs/2612.06252) · [PDF](https://arxiv.org/pdf/2612.06252) | rule-assigned |
+| 2026-11-30 | RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success | Zaruhi Navasardyan, Tatul Danielyan, Mark Hamazaspyan, Hrant Davtyan | [Abstract](https://arxiv.org/abs/2611.40931) · [PDF](https://arxiv.org/pdf/2611.40931) | rule-assigned |
+| 2026-11-28 | InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving | Mengjie Tian, Xinrui Zhang, Peizhi Zhang, Guirong Zhuo et al. | [Abstract](https://arxiv.org/abs/2611.38619) · [PDF](https://arxiv.org/pdf/2611.38619) | rule-assigned |
 | 2026-11-17 | DOCK: Dual-Stream-Inspired Self-Supervised Object-Centric Representations Grounded in Robot Kinematics | Pengju Liu, Caiwen Ding | [Abstract](https://arxiv.org/abs/2611.23578) · [PDF](https://arxiv.org/pdf/2611.23578) | rule-assigned |
 | 2026-11-09 | SWAM: Scaling World Action Models with Cross-Modal Alignment | Yu Zhou, Xinyuan Xia, Xuankun Yang, Yinghao Yang et al. | [Abstract](https://arxiv.org/abs/2611.12870) · [PDF](https://arxiv.org/pdf/2611.12870) | rule-assigned |
 | 2026-11-08 | ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset | Haonan Chen, Sicheng Isabella Lu, Haitian Li, Jiajin Wu et al. | [Abstract](https://arxiv.org/abs/2611.11085) · [PDF](https://arxiv.org/pdf/2611.11085) | rule-assigned |
@@ -137,8 +140,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-03-14 | InfoCon: Concept Discovery with Generative and Discriminative Informativeness | Ruizhe Liu, Qian Luo, Yanchao Yang | [Abstract](https://arxiv.org/abs/2404.10606) · [PDF](https://arxiv.org/pdf/2404.10606) | rule-assigned |
 | 2024-01-31 | Development and Adaptation of Robotic Vision in the Real-World: the Challenge of Door Detection | Michele Antonazzi, Matteo Luperto, N. Alberto Borghese, Nicola Basilico | [Abstract](https://arxiv.org/abs/2401.17996) · [PDF](https://arxiv.org/pdf/2401.17996) | rule-assigned |
 | 2024-01-28 | Towards a large-scale fused and labeled dataset of human pose while interacting with robots in shared urban areas | E. Sherafat, B. Farooq | [Abstract](https://arxiv.org/abs/2402.10077) · [PDF](https://arxiv.org/pdf/2402.10077) | rule-assigned |
-| 2023-11-30 | Multi-label Annotation for Visual Multi-Task Learning Models | G. Sharma, A. Angleraud, R. Pieters | [Abstract](https://arxiv.org/abs/2311.18300) · [PDF](https://arxiv.org/pdf/2311.18300) | rule-assigned |
-| 2023-11-23 | Constraint-Guided Online Data Selection for Scalable Data-Driven Safety Filters in Uncertain Robotic Systems | Jason J. Choi, Fernando Castañeda, Wonsuhk Jung, Bike Zhang et al. | [Abstract](https://arxiv.org/abs/2311.13824) · [PDF](https://arxiv.org/pdf/2311.13824) | rule-assigned |
 
 ---
 

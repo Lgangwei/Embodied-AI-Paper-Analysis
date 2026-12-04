@@ -1,7 +1,7 @@
 # Language-model Planning · 语言模型辅助规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Task%20Reasoning%20%26%20Planning&specialty=Language-model%20Planning#research-workbench)
@@ -33,6 +33,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-29 | STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World | Zhi Cao, Zesen Zhao, Zixuan Lu, Yining Hong et al. | [Abstract](https://arxiv.org/abs/2611.39251) · [PDF](https://arxiv.org/pdf/2611.39251) | rule-assigned |
 | 2026-11-01 | Democratizing Robot-Use Agents: A Unified Harness with Open Models | Jiarui Yuan, Yuxin Zuo, Xiaoyu Huang, Wenbo Zhang et al. | [Abstract](https://arxiv.org/abs/2611.01560) · [PDF](https://arxiv.org/pdf/2611.01560) | rule-assigned |
 | 2026-10-23 | UAV-SwarmAgent: Scalable Multi-UAV Reconnaissance and Task Allocation via Code Generation and Vision-Language Reasoning | Oleg Sautenkov, Yasheerah Yaqoot, Muhammad Ahsan Mustafa, Grigorii Kalinin et al. | [Abstract](https://arxiv.org/abs/2610.32559) · [PDF](https://arxiv.org/pdf/2610.32559) | rule-assigned |
 | 2026-10-07 | iAm.md: Robot Skill Self-Assessment through Agentic Introspection for Unknown Open-Vocabulary Domains | Vincenzo Guarino, Emanuele Musumeci, Vincenzo Suriani, Daniele Nardi | [Abstract](https://arxiv.org/abs/2610.10962) · [PDF](https://arxiv.org/pdf/2610.10962) | rule-assigned |
@@ -73,7 +74,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-09 | LLMs for Coding and Robotics Education | Peng Shu, Huaqin Zhao, Hanqi Jiang, Yiwei Li et al. | [Abstract](https://arxiv.org/abs/2402.06116) · [PDF](https://arxiv.org/pdf/2402.06116) | rule-assigned |
 | 2024-02-06 | Automatic Robotic Development through Collaborative Framework by Large Language Models | Zhirong Luan, Yujun Lai, Rundong Huang, Xiaruiqi Lan et al. | [Abstract](https://arxiv.org/abs/2402.03699) · [PDF](https://arxiv.org/pdf/2402.03699) | rule-assigned |
 | 2024-01-24 | Design, Development, and Deployment of Context-Adaptive AI Systems for Enhanced End-User Adoption | Christine P Lee | [Abstract](https://arxiv.org/abs/2401.13643) · [PDF](https://arxiv.org/pdf/2401.13643) | rule-assigned |
-| 2023-11-29 | Look Before You Leap: Unveiling the Power of GPT-4V in Robotic Vision-Language Planning | Yingdong Hu, Fanqi Lin, Tong Zhang, Li Yi et al. | [Abstract](https://arxiv.org/abs/2311.17842) · [PDF](https://arxiv.org/pdf/2311.17842) | rule-assigned |
 
 ---
 

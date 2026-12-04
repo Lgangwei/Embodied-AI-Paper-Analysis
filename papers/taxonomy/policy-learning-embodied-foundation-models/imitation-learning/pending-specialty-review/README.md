@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Imitation%20Learning&specialty=Pending%20specialty%20review#research-workbench)
 
-> 66 conference papers · 514 recent arXiv papers
+> 66 conference papers · 539 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -91,12 +91,33 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning and Retrieval from Prior Data for Skill-based Imitation Learning | CoRL · Imitation Learning | [Paper](https://arxiv.org/pdf/2210.11435) · [Index](https://dblp.org/rec/journals/corr/abs-2210-11435) | needs-review |
 | 2022 | Divide & Conquer Imitation Learning | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2204.07404) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982020) | needs-review |
 
-## Recent arXiv papers (514)
+## Recent arXiv papers (539)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Robots Should Not Start Over | Zeyu Lou, Yanhong Zeng, Shaohan Yu, Yong Wang et al. | [Abstract](https://arxiv.org/abs/2612.05284) · [PDF](https://arxiv.org/pdf/2612.05284) | needs-review |
+| 2026-12-03 | QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams | Arsh Verma, Tejus Gupta, Jeff Schneider | [Abstract](https://arxiv.org/abs/2612.04948) · [PDF](https://arxiv.org/pdf/2612.04948) | needs-review |
+| 2026-12-02 | Flexible Language-Guided Event Detection for Multirobot Supervision | Richard Attfield, Elizabeth Croft, Kavindie Katuwandeniya, Hashini Senaratne et al. | [Abstract](https://arxiv.org/abs/2612.03151) · [PDF](https://arxiv.org/pdf/2612.03151) | needs-review |
+| 2026-12-01 | Judging the Robot Arena: Cheap Video-Language Models versus Human A/B Votes | Soovadeep Bakshi, Apurba Bose | [Abstract](https://arxiv.org/abs/2612.02846) · [PDF](https://arxiv.org/pdf/2612.02846) | needs-review |
+| 2026-12-01 | CliffStop: How many steps do WAMs need? | Hepeng Fan, Xifeng Xue, Yue Ma, Guolei Sun et al. | [Abstract](https://arxiv.org/abs/2612.02072) · [PDF](https://arxiv.org/pdf/2612.02072) | needs-review |
+| 2026-11-30 | Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study | Haoran Ding, Wen Yang, Tianyu Liu, Dong An et al. | [Abstract](https://arxiv.org/abs/2611.41666) · [PDF](https://arxiv.org/pdf/2611.41666) | needs-review |
+| 2026-11-30 | Streaming Visual Memory for Generative World-Action Models | Shizhuo Zhang, Jiajun Wen, Yuanpeng He, Hao Tang et al. | [Abstract](https://arxiv.org/abs/2611.40433) · [PDF](https://arxiv.org/pdf/2611.40433) | needs-review |
+| 2026-11-30 | Model Completed Anchored Q Iteration: Value Iteration on a Learned Local Model for Input Constrained Control | Dhruv Singh Kushwaha, Zoleikha Abdollahi Biron | [Abstract](https://arxiv.org/abs/2612.00448) · [PDF](https://arxiv.org/pdf/2612.00448) | needs-review |
+| 2026-11-29 | Agentic Robotics: A Functional Perspective | Shaoli Hu, Kaichen Zhou, Xuan Qi, Yuhong Zhao et al. | [Abstract](https://arxiv.org/abs/2611.39572) · [PDF](https://arxiv.org/pdf/2611.39572) | needs-review |
+| 2026-11-27 | Structuring Robotic Harnesses Through Adversarial and Collaborative Play | Hanjun Yoo, Kelvin Li, Kian Hosseinkhani, Kaito Suzuki et al. | [Abstract](https://arxiv.org/abs/2611.37676) · [PDF](https://arxiv.org/pdf/2611.37676) | needs-review |
+| 2026-11-27 | SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models | Hang Yu, Wenrui Bao, Kunyang Li, Anh Dao et al. | [Abstract](https://arxiv.org/abs/2611.36798) · [PDF](https://arxiv.org/pdf/2611.36798) | needs-review |
+| 2026-11-25 | HOG-WAM: Improving Visual Robustness through Future Gradient Prediction | Boxuan Dong, Yupeng Qian, Ying Wu, Heshuai Li et al. | [Abstract](https://arxiv.org/abs/2611.34811) · [PDF](https://arxiv.org/pdf/2611.34811) | needs-review |
+| 2026-11-25 | ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking | Jasper Gerigk, Yang Xu, Nicholas Rhinehart, Igor Gilitschenski | [Abstract](https://arxiv.org/abs/2611.34741) · [PDF](https://arxiv.org/pdf/2611.34741) | needs-review |
+| 2026-11-25 | Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models | Ziqiang Li, Shisheng Chen, Yunnan Wang, Wenyao Zhang et al. | [Abstract](https://arxiv.org/abs/2611.33799) · [PDF](https://arxiv.org/pdf/2611.33799) | needs-review |
+| 2026-11-24 | VLG-Drive: Unifying Vision-Language and Geometric Priors for Autonomous Driving | Junge Zhang, Jie Zhu, Yanqi Jia, Xiangyu Xu et al. | [Abstract](https://arxiv.org/abs/2611.31952) · [PDF](https://arxiv.org/pdf/2611.31952) | needs-review |
+| 2026-11-23 | FlexWAM: Learning Flexible Visual Routing for World Action Models | Mingyu Mei, Haojie Xu, Zibo Dai, Hongjie Fang et al. | [Abstract](https://arxiv.org/abs/2611.30024) · [PDF](https://arxiv.org/pdf/2611.30024) | needs-review |
+| 2026-11-21 | Selective ROM Weight Storage for Responsive LLM Control on Edge Robots | Boxiang Song, Zhihong Chen, Xiaoyu Hao, Jinhong Huang et al. | [Abstract](https://arxiv.org/abs/2611.28563) · [PDF](https://arxiv.org/pdf/2611.28563) | needs-review |
+| 2026-11-20 | Efficient Natural Language to Temporal Logic Translation for Real-Time Physical AI | Oliver Schön, Adrien Banse, John Lygeros, Lars Lindemann | [Abstract](https://arxiv.org/abs/2611.27489) · [PDF](https://arxiv.org/pdf/2611.27489) | needs-review |
+| 2026-11-19 | Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs | Qiang Zhou, Jianing Deng, Siyan Dong, Jingxian Chen et al. | [Abstract](https://arxiv.org/abs/2611.26902) · [PDF](https://arxiv.org/pdf/2611.26902) | needs-review |
+| 2026-11-19 | LoCo-WAM: Test-Time Training as Long Context for World-Action Models | Sheng Cheng, Deqian Kong | [Abstract](https://arxiv.org/abs/2611.26853) · [PDF](https://arxiv.org/pdf/2611.26853) | needs-review |
 | 2026-11-19 | Dynamic Human-Robot Role Allocation through Entropy-Based Monitoring and LLM Reasoning | Elena Merlo, Marta Lagomarsino, Hamidreza Raei, Arash Ajoudani | [Abstract](https://arxiv.org/abs/2611.26090) · [PDF](https://arxiv.org/pdf/2611.26090) | needs-review |
 | 2026-11-19 | Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience | Ziyue Wang, Yaopeng Yang, Liyi Zhou | [Abstract](https://arxiv.org/abs/2611.26376) · [PDF](https://arxiv.org/pdf/2611.26376) | needs-review |
+| 2026-11-19 | Acoustic Markers of Engagement in Children with Autism Spectrum Disorder and Their Caregivers | Young Suh Hong, Kaleen Shrestha, Austin Joel Dympep, Maja Matarić | [Abstract](https://arxiv.org/abs/2611.26810) · [PDF](https://arxiv.org/pdf/2611.26810) | needs-review |
 | 2026-11-18 | ZERITH V2.5: From Predictive Power to Policy Learnability | Chenxi Han, Ruby, Epoch, Orion et al. | [Abstract](https://arxiv.org/abs/2611.23746) · [PDF](https://arxiv.org/pdf/2611.23746) | needs-review |
 | 2026-11-18 | Lost Between Mind, Model Collaboration, and Motion: Understanding and Measuring Cross-Model Action Misalignment in Commercial Robots | Yuhang Huang, Junchao Li, Boyang Ma, Minghui Xu et al. | [Abstract](https://arxiv.org/abs/2611.24100) · [PDF](https://arxiv.org/pdf/2611.24100) | needs-review |
 | 2026-11-17 | VLM-guided Grounding Expert for Generalised Referring Expression Comprehension | Mingcheng Zhu, Wentian Xu, Tao Lin, Shiying Duan et al. | [Abstract](https://arxiv.org/abs/2611.22625) · [PDF](https://arxiv.org/pdf/2611.22625) | needs-review |
@@ -135,7 +156,10 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-02 | OmniAct3D: Leveraging Foundation Geometry and Evidence-Grounded Reasoning for Panoramic 3D Detection | Runtong Wu, Fei Teng, Di Wen, Guoqiang Zhao et al. | [Abstract](https://arxiv.org/abs/2610.03015) · [PDF](https://arxiv.org/pdf/2610.03015) | needs-review |
 | 2026-10-01 | Building Trustworthy Household Robots through Open-World Safety | Yu-Lin Tsai, Muxi Lyu, Roei Herzig, Koushik Sen et al. | [Abstract](https://arxiv.org/abs/2610.14034) · [PDF](https://arxiv.org/pdf/2610.14034) | needs-review |
 | 2026-09-30 | Toward Controlling Biology with Language: Offline Learning of Prompt-Conditioned Interventions for Cells, Organoids, and Biobots | Nam H. Le, Douglas Blackiston, Michael Levin, Josh Bongard | [Abstract](https://arxiv.org/abs/2610.02247) · [PDF](https://arxiv.org/pdf/2610.02247) | needs-review |
+| 2026-09-30 | Robot Operator: Social Robot Based on Large Language Model and Machine Learning for Real-time Phone Fraud Prevention | Chen-jun Liu, Bo-wei Hsu, Yi-cheng Liu, Guan-ru Lai et al. | [Abstract](https://arxiv.org/abs/2611.37973) · [PDF](https://arxiv.org/pdf/2611.37973) | needs-review |
+| 2026-09-29 | RoboHarness: Minimal Coding Harness, General Robot Agents | Bince Qu, Xiyan Jiang, Zheng Liu, Wei Chen et al. | [Abstract](https://arxiv.org/abs/2610.14018) · [PDF](https://arxiv.org/pdf/2610.14018) | needs-review |
 | 2026-09-29 | Learning Expressive and Compositional Motion Representation via Spectral Skills | Feiyang Wu, Chenxiao Gao, Chen Yang, Ye Zhao et al. | [Abstract](https://arxiv.org/abs/2609.37677) · [PDF](https://arxiv.org/pdf/2609.37677) | needs-review |
+| 2026-09-28 | WAMachine: Rethinking World-Action Models through State Continuity | Zhinnan Liu, Haozhi Han, Ruge Zhang, Sa Wang et al. | [Abstract](https://arxiv.org/abs/2609.34608) · [PDF](https://arxiv.org/pdf/2609.34608) | needs-review |
 | 2026-09-28 | WAM-OPD: Sharpening World Action Models via On-Policy Distillation | Panjun Liu, Xiaohan Lei, Shiqi Zhang, Yikun Wang et al. | [Abstract](https://arxiv.org/abs/2609.34250) · [PDF](https://arxiv.org/pdf/2609.34250) | needs-review |
 | 2026-09-28 | FutureDuet: Decoupling Observation Access from Future Supervision in World Action Models | Jie Wu, Yuzhi Huang, Junqi Liu, Weichen Zhang et al. | [Abstract](https://arxiv.org/abs/2609.34362) · [PDF](https://arxiv.org/pdf/2609.34362) | needs-review |
 | 2026-09-28 | Action Sequence Transfer via LLMs for Heterogeneous Environments | Choongho Chung, DongHwan Shin, Sung-Hee Lee | [Abstract](https://arxiv.org/abs/2609.34730) · [PDF](https://arxiv.org/pdf/2609.34730) | needs-review |
@@ -176,6 +200,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-14 | SkillComposer: Learning Reusable Skills for Natural-Language Robot Programming | John Woods, Hasti Seifi | [Abstract](https://arxiv.org/abs/2608.14944) · [PDF](https://arxiv.org/pdf/2608.14944) | needs-review |
 | 2026-08-14 | Evaluating Human and LLM-Generated Thematic Analysis in HRI for Vulnerable Populations: A Comparative and Ethical Analysis | Alva Markelius, Fethiye Irmak Dogan, Julie Bailey, Hatice Gunes | [Abstract](https://arxiv.org/abs/2608.21420) · [PDF](https://arxiv.org/pdf/2608.21420) | needs-review |
 | 2026-08-13 | Simulation-Aware In-Context Policy Improvement for LLM-Aided Analog Layout Refinement | Bingyang Liu, Ziming Wei, Xiaohan Gao, David Z. Pan | [Abstract](https://arxiv.org/abs/2608.13767) · [PDF](https://arxiv.org/pdf/2608.13767) | needs-review |
+| 2026-08-12 | Video2Track: Steerable Adversarial Scenario Generation from Real-World Interaction Videos to Proving Grounds for Automated Driving System Testing | Mengjie Tian, Xinrui Zhang, Tianyu Li, Peizhi Zhang et al. | [Abstract](https://arxiv.org/abs/2608.11592) · [PDF](https://arxiv.org/pdf/2608.11592) | needs-review |
 | 2026-08-09 | SHRIMP: Iterative Refinement of Robot Task Plans | Mya Schroder, Yuna Hwang, Callie Y. Kim, Leqian Cheng et al. | [Abstract](https://arxiv.org/abs/2608.08884) · [PDF](https://arxiv.org/pdf/2608.08884) | needs-review |
 | 2026-08-08 | Multi-modal Interactive Control of Robotic Arm based on Offline Large Language Models | Hanxiao Chen | [Abstract](https://arxiv.org/abs/2608.08183) · [PDF](https://arxiv.org/pdf/2608.08183) | needs-review |
 | 2026-08-08 | Action- and Language-Conditioned Video Assessment for Embodied Control | Hwanhee Kim, Jaehyun Jang, Seungmin Cha, Hyeonseo Yun et al. | [Abstract](https://arxiv.org/abs/2608.08273) · [PDF](https://arxiv.org/pdf/2608.08273) | needs-review |
@@ -226,6 +251,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-05-15 | Hybrid LLM-based Intelligent Framework for Robot Task Scheduling | Swayamjit Saha, Subhabrata Das, Haonan Duan, Xiao-Yang Liu | [Abstract](https://arxiv.org/abs/2605.15486) · [PDF](https://arxiv.org/pdf/2605.15486) | needs-review |
 | 2026-05-13 | NIMO Controller: a self-driving laboratory orchestrator based on the Model Context Protocol | Naruki Yoshikawa, Ryo Tamura | [Abstract](https://arxiv.org/abs/2605.15227) · [PDF](https://arxiv.org/pdf/2605.15227) | needs-review |
 | 2026-05-11 | VISOR: A Vision-Language Model-based Test Oracle for Testing Robots | Prasun Saurabh, Pablo Valle, Aitor Arrieta, Shaukat Ali et al. | [Abstract](https://arxiv.org/abs/2605.10408) · [PDF](https://arxiv.org/pdf/2605.10408) | needs-review |
+| 2026-05-11 | More Camera Frames, Better Driving? Within-Scene Information Scaling in Autonomous Driving | Yumao Liu, Rui Qian, Qiang Huang, Jiahao Wei et al. | [Abstract](https://arxiv.org/abs/2605.10388) · [PDF](https://arxiv.org/pdf/2605.10388) | needs-review |
 | 2026-05-10 | NEXUS: Learning Safety Constraints and Action Models for Safe and Robust Embodied Planning | Tiehan Cui, Peipei Liu, Yanxu Mao, Gaosheng Wang et al. | [Abstract](https://arxiv.org/abs/2605.09387) · [PDF](https://arxiv.org/pdf/2605.09387) | needs-review |
 | 2026-05-05 | Evaluating Generative Models as Interactive Emergent Representations of Human-Like Collaborative Behavior | Shinas Shaji, Teena Chakkalayil Hassan, Sebastian Houben, Alex Mitrevski | [Abstract](https://arxiv.org/abs/2605.03855) · [PDF](https://arxiv.org/pdf/2605.03855) | needs-review |
 | 2026-05-04 | Human-in-the-Loop Uncertainty Analysis in Self-Adaptive Robots Using LLMs | Hassan Sartaj, Jalil Boudjadar, Mirgita Frasheri, Shaukat Ali et al. | [Abstract](https://arxiv.org/abs/2605.02983) · [PDF](https://arxiv.org/pdf/2605.02983) | needs-review |
@@ -249,6 +275,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-19 | MERGE: Guided Vision-Language Models for Multi-Actor Event Reasoning and Grounding in Human-Robot Interaction | Joerg Deigmoeller, Nakul Agarwal, Stephan Hasler, Daniel Tanneberg et al. | [Abstract](https://arxiv.org/abs/2603.18988) · [PDF](https://arxiv.org/pdf/2603.18988) | needs-review |
 | 2026-03-18 | Specification-Aware Distribution Shaping for Robotics Foundation Models | Sadık Bera Yüksel, Derya Aksaray | [Abstract](https://arxiv.org/abs/2603.17969) · [PDF](https://arxiv.org/pdf/2603.17969) | needs-review |
 | 2026-03-17 | PanguMotion: Continuous Driving Motion Forecasting with Pangu Transformers | Quanhao Ren, Yicheng Li, Nan Song | [Abstract](https://arxiv.org/abs/2603.16196) · [PDF](https://arxiv.org/pdf/2603.16196) | needs-review |
+| 2026-03-17 | Asymmetric Nash Seeking via Best Response Maps: Global Linear Convergence and Robustness to Inexact Reaction Models | Mahdis Rabbani, Navid Mojahed, Shima Nazari | [Abstract](https://arxiv.org/abs/2603.17058) · [PDF](https://arxiv.org/pdf/2603.17058) | needs-review |
 | 2026-03-11 | General-purpose LLMs as Models of Human Driver Behavior: The Case of Simplified Merging | Samir H. A. Mohammad, Wouter Mooi, Arkady Zgonnikov | [Abstract](https://arxiv.org/abs/2604.09609) · [PDF](https://arxiv.org/pdf/2604.09609) | needs-review |
 | 2026-03-11 | A Survey of Reasoning in Autonomous Driving Systems: Open Challenges and Emerging Paradigms | Kejin Yu, Yuhan Sun, Taiqiang Wu, Ruixu Zhang et al. | [Abstract](https://arxiv.org/abs/2603.11093) · [PDF](https://arxiv.org/pdf/2603.11093) | needs-review |
 | 2026-03-05 | RACAS: Controlling Diverse Robots With a Single Agentic System | Dylan R. Ashley, Jan Przepióra, Yimeng Chen, Ali Abualsaud et al. | [Abstract](https://arxiv.org/abs/2603.05621) · [PDF](https://arxiv.org/pdf/2603.05621) | needs-review |
@@ -270,6 +297,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-01-27 | HARMONI: Multimodal Personalization of Multi-User Human-Robot Interactions with LLMs | Jeanne Malécot, Hamed Rahimi, Jeanne Cattoni, Marie Samson et al. | [Abstract](https://arxiv.org/abs/2601.19839) · [PDF](https://arxiv.org/pdf/2601.19839) | needs-review |
 | 2026-01-26 | SG-CADVLM: A Context-Aware Decoding Powered Vision Language Model for Safety-Critical Scenario Generation | Hongyi Zhao, Shuo Wang, Qijie He, Ziyuan Pu | [Abstract](https://arxiv.org/abs/2601.18442) · [PDF](https://arxiv.org/pdf/2601.18442) | needs-review |
 | 2026-01-26 | Advances and Innovations in the Multi-Agent Robotic System (MARS) Challenge | Li Kang, Heng Zhou, Xiufeng Song, Rui Li et al. | [Abstract](https://arxiv.org/abs/2601.18733) · [PDF](https://arxiv.org/pdf/2601.18733) | needs-review |
+| 2026-01-21 | Agentic Harness for Drone Command and Control | Javier Noé Ramos Silva, Peter J. Burke | [Abstract](https://arxiv.org/abs/2601.15486) · [PDF](https://arxiv.org/pdf/2601.15486) | needs-review |
 | 2026-01-20 | HoverAI: An Embodied Aerial Agent for Natural Human-Drone Interaction | Yuhua Jin, Nikita Kuzmin, Georgii Demianchuk, Mariya Lezina et al. | [Abstract](https://arxiv.org/abs/2601.13801) · [PDF](https://arxiv.org/pdf/2601.13801) | needs-review |
 | 2026-01-18 | UAVGENT: A Language-Guided Distributed Control Framework | Ziyi Zhang, Xiyu Deng, Guannan Qu, Yorie Nakahira | [Abstract](https://arxiv.org/abs/2602.13212) · [PDF](https://arxiv.org/pdf/2602.13212) | needs-review |
 | 2026-01-18 | From Prompts to Pavement: LMMs-based Agentic Behavior-Tree Generation Framework for Autonomous Vehicles | Omar Y. Goba, Ahmed Y. Gado, Catherine M. Elias, Ahmed Hussein | [Abstract](https://arxiv.org/abs/2601.12358) · [PDF](https://arxiv.org/pdf/2601.12358) | needs-review |
@@ -606,9 +634,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-08 | Vision-based Learning for Drones: A Survey | Jiaping Xiao, Rangya Zhang, Yuhang Zhang, Mir Feroskhan | [Abstract](https://arxiv.org/abs/2312.05019) · [PDF](https://arxiv.org/pdf/2312.05019) | needs-review |
 | 2023-12-08 | TypeFly: Flying Drones with Large Language Model | Guojun Chen, Xiaojing Yu, Neiwen Ling, Lin Zhong | [Abstract](https://arxiv.org/abs/2312.14950) · [PDF](https://arxiv.org/pdf/2312.14950) | needs-review |
 | 2023-12-07 | Chain of Code: Reasoning with a Language Model-Augmented Code Emulator | Chengshu Li, Jacky Liang, Andy Zeng, Xinyun Chen et al. | [Abstract](https://arxiv.org/abs/2312.04474) · [PDF](https://arxiv.org/pdf/2312.04474) | needs-review |
-| 2023-11-30 | Categorical Traffic Transformer: Interpretable and Diverse Behavior Prediction with Tokenized Latent | Yuxiao Chen, Sander Tonkens, Marco Pavone | [Abstract](https://arxiv.org/abs/2311.18307) · [PDF](https://arxiv.org/pdf/2311.18307) | needs-review |
-| 2023-11-29 | LEAP: LLM-Generation of Egocentric Action Programs | Eadom Dessalene, Michael Maynord, Cornelia Fermüller, Yiannis Aloimonos | [Abstract](https://arxiv.org/abs/2312.00055) · [PDF](https://arxiv.org/pdf/2312.00055) | needs-review |
-| 2023-11-24 | Robot Learning in the Era of Foundation Models: A Survey | Xuan Xiao, Jiahang Liu, Zhipeng Wang, Yanmin Zhou et al. | [Abstract](https://arxiv.org/abs/2311.14379) · [PDF](https://arxiv.org/pdf/2311.14379) | needs-review |
 
 ---
 

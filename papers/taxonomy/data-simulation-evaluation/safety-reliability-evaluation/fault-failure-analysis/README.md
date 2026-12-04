@@ -1,12 +1,12 @@
 # Fault & Failure Analysis · 故障与失效分析
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Safety%20%26%20Reliability%20Evaluation&specialty=Fault%20%26%20Failure%20Analysis#research-workbench)
 
-> 3 conference papers · 112 recent arXiv papers
+> 3 conference papers · 113 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -28,10 +28,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Pseudocode-Guided Structured Reasoning for Automating Reliable Inference in Vision-Language Models | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2605.19663) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697384) | rule-assigned |
 | 2025 | On the Vulnerability of LLM/VLM-Controlled Robotics | IROS · Llm | [Paper](https://arxiv.org/pdf/2402.10340) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246863) | rule-assigned |
 
-## Recent arXiv papers (112)
+## Recent arXiv papers (113)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-23 | Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution | Wenhao Li, Yu Han, Xiu Su, Dehao Wu et al. | [Abstract](https://arxiv.org/abs/2611.30188) · [PDF](https://arxiv.org/pdf/2611.30188) | rule-assigned |
 | 2026-11-13 | Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran, Ali Taheri Garakani, Mandana Shabanzadeh Nasrollah-Abadi, Yousef Ashrafi et al. | [Abstract](https://arxiv.org/abs/2611.18855) · [PDF](https://arxiv.org/pdf/2611.18855) | rule-assigned |
 | 2026-11-12 | Maximizing LLM Utility While Managing LLM Fallibility | Ekta U. Samani, Christopher G. Atkeson | [Abstract](https://arxiv.org/abs/2611.17020) · [PDF](https://arxiv.org/pdf/2611.17020) | rule-assigned |
 | 2026-11-04 | A Layered View of LLM Support in Underwater Robotics | Federico Celi, Leonardo Zacchini, Gabriele Ferri | [Abstract](https://arxiv.org/abs/2611.06162) · [PDF](https://arxiv.org/pdf/2611.06162) | rule-assigned |

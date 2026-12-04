@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题 · arXiv 2024
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -55,7 +55,7 @@
 | 2024-11-19 | VMGNet: A Low Computational Complexity Robotic Grasping Network Based on VMamba with Multi-Scale Feature Fusion | Yuhao Jin, Qizhong Gao, Xiaohui Zhu, Yong Yue et al. | [Abstract](https://arxiv.org/abs/2411.12520) · [PDF](https://arxiv.org/pdf/2411.12520) | needs-review |
 | 2024-11-19 | ManiSkill-ViTac 2025: Challenge on Manipulation Skill Learning With Vision and Tactile Sensing | Chuanyu Li, Renjun Dang, Xiang Li, Zhiyuan Wu et al. | [Abstract](https://arxiv.org/abs/2411.12503) · [PDF](https://arxiv.org/pdf/2411.12503) | needs-review |
 | 2024-11-19 | GLOVER: Generalizable Open-Vocabulary Affordance Reasoning for Task-Oriented Grasping | Teli Ma, Zifan Wang, Jiaming Zhou, Mengmeng Wang et al. | [Abstract](https://arxiv.org/abs/2411.12286) · [PDF](https://arxiv.org/pdf/2411.12286) | needs-review |
-| 2024-11-18 | Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation | Xianlong Wang, Hewen Pan, Hangtao Zhang, Minghui Li et al. | [Abstract](https://arxiv.org/abs/2411.11683) · [PDF](https://arxiv.org/pdf/2411.11683) | needs-review |
+| 2024-11-18 | Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation | Xianlong Wang, Hewen Pan, Hangtao Zhang, Ziqi Zhou et al. | [Abstract](https://arxiv.org/abs/2411.11683) · [PDF](https://arxiv.org/pdf/2411.11683) | needs-review |
 | 2024-11-18 | Bridging the Resource Gap: Deploying Advanced Imitation Learning Models onto Affordable Embedded Platforms | Haizhou Ge, Ruixiang Wang, Zhu-ang Xu, Hongrui Zhu et al. | [Abstract](https://arxiv.org/abs/2411.11406) · [PDF](https://arxiv.org/pdf/2411.11406) | needs-review |
 | 2024-11-17 | Motion Analysis of Upper Limb and Hand in a Haptic Rotation Task | Kathrin Krieger, Yuri De Pra, Helge Ritter, Alexandra Moringen | [Abstract](https://arxiv.org/abs/2411.12765) · [PDF](https://arxiv.org/pdf/2411.12765) | needs-review |
 | 2024-11-16 | Hierarchical Adaptive Motion Planning with Nonlinear Model Predictive Control for Safety-Critical Collaborative Loco-Manipulation | Mohsen Sombolestan, Quan Nguyen | [Abstract](https://arxiv.org/abs/2411.10699) · [PDF](https://arxiv.org/pdf/2411.10699) | needs-review |

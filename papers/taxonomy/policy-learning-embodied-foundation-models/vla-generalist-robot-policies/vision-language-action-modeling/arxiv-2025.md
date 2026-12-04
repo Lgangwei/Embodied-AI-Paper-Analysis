@@ -1,12 +1,12 @@
 # Vision-Language-Action Modeling · 视觉语言动作建模 · arXiv 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 350 papers · complete list for this taxonomy leaf
+> 351 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@
 | 2025-12-02 | Steering Vision-Language-Action Models as Anti-Exploration: A Test-Time Scaling Approach | Siyuan Yang, Yang Zhang, Haoran He, Ling Pan et al. | [Abstract](https://arxiv.org/abs/2512.02834) · [PDF](https://arxiv.org/pdf/2512.02834) | rule-assigned |
 | 2025-12-01 | Transport Discrepancy as a Reliability Signal for Vision-Language-Action Models | Wanpeng Zhang, Ye Wang, Hao Luo, Haoqi Yuan et al. | [Abstract](https://arxiv.org/abs/2512.01715) · [PDF](https://arxiv.org/pdf/2512.01715) | rule-assigned |
 | 2025-12-01 | ManualVLA: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation | Chenyang Gu, Jiaming Liu, Hao Chen, Runzhong Huang et al. | [Abstract](https://arxiv.org/abs/2512.02013) · [PDF](https://arxiv.org/pdf/2512.02013) | rule-assigned |
+| 2025-12-01 | Contact-Aware Modality Augmentation for Fine-Tuning Robot Foundation Policies | Junsung Park, Hogun Kee, Songhwai Oh | [Abstract](https://arxiv.org/abs/2512.01358) · [PDF](https://arxiv.org/pdf/2512.01358) | rule-assigned |
 | 2025-11-30 | VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference | Jiaming Tang, Yufei Sun, Yilong Zhao, Shang Yang et al. | [Abstract](https://arxiv.org/abs/2512.01031) · [PDF](https://arxiv.org/pdf/2512.01031) | rule-assigned |
 | 2025-11-30 | Transforming Monolithic Foundation Models into Embodied Multi-Agent Architectures for Human-Robot Collaboration | Nan Sun, Bo Mao, Yongchang Li, Chenxu Wang et al. | [Abstract](https://arxiv.org/abs/2512.00797) · [PDF](https://arxiv.org/pdf/2512.00797) | rule-assigned |
 | 2025-11-30 | SwiftVLA: Unlocking Spatiotemporal Dynamics for Lightweight VLA Models at Minimal Overhead | Chaojun Ni, Cheng Chen, Xiaofeng Wang, Zheng Zhu et al. | [Abstract](https://arxiv.org/abs/2512.00903) · [PDF](https://arxiv.org/pdf/2512.00903) | rule-assigned |

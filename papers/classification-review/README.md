@@ -1,7 +1,7 @@
 # Classification review queue · 分类待审清单
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [Classification guide](../../docs/taxonomy-guide.md) · [Taxonomy](../taxonomy/README.md)
@@ -24,7 +24,7 @@ Status counts: {'rule-assigned': 3070, 'needs-review': 1456, 'reviewed': 9}
 
 ## arxiv
 
-Status counts: {'needs-review': 5682, 'rule-assigned': 21494, 'reviewed': 115}
+Status counts: {'needs-review': 5892, 'rule-assigned': 22305, 'reviewed': 129}
 
 - [Records 1–200](arxiv-001.md)
 - [Records 201–400](arxiv-002.md)
@@ -54,4 +54,5 @@ Status counts: {'needs-review': 5682, 'rule-assigned': 21494, 'reviewed': 115}
 - [Records 5001–5200](arxiv-026.md)
 - [Records 5201–5400](arxiv-027.md)
 - [Records 5401–5600](arxiv-028.md)
-- [Records 5601–5682](arxiv-029.md)
+- [Records 5601–5800](arxiv-029.md)
+- [Records 5801–5892](arxiv-030.md)

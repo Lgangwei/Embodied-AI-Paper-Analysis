@@ -1,12 +1,12 @@
 # Insertion & Assembly · 插入与装配
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Contact-rich%20Manipulation&specialty=Insertion%20%26%20Assembly#research-workbench)
 
-> 125 conference papers · 374 recent arXiv papers
+> 125 conference papers · 381 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -150,13 +150,23 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Tactile-Sensitive NewtonianVAE for High-Accuracy Industrial Connector Insertion | IROS · Tactile | [Paper](https://arxiv.org/pdf/2203.05955) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981610) | rule-assigned |
 | 2022 | Factory: Fast Contact for Robotic Assembly | RSS · Assembly | [Paper](https://arxiv.org/abs/2205.03532) · [Index](https://dblp.org/rec/journals/corr/abs-2205-03532) | rule-assigned |
 
-## Recent arXiv papers (374)
+## Recent arXiv papers (381)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval | Takuma Tsukakoshi, Yang-Sen Lin, Toshihiko Fukushima, Masashi Hamaya et al. | [Abstract](https://arxiv.org/abs/2612.05625) · [PDF](https://arxiv.org/pdf/2612.05625) | rule-assigned |
+| 2026-12-02 | An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution | Anton Kim, Chang Shu, Aigerim Nurbayeva, Shinkyu Park | [Abstract](https://arxiv.org/abs/2612.04597) · [PDF](https://arxiv.org/pdf/2612.04597) | rule-assigned |
+| 2026-11-30 | Where Does the Symmetry Break? Retrofitting a Sim-Trained RL Insertion Policy to Tilted Holes | Yi Huang, Xianming Liu, Zizhe Wang, Yao Zhu et al. | [Abstract](https://arxiv.org/abs/2611.40898) · [PDF](https://arxiv.org/pdf/2611.40898) | rule-assigned |
+| 2026-11-29 | Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware | Yida Yang, Ao Zhou, Wei He, Guang Chen | [Abstract](https://arxiv.org/abs/2611.39816) · [PDF](https://arxiv.org/pdf/2611.39816) | rule-assigned |
+| 2026-11-29 | Pose Estimation for Peg Insertion from Proprioceptive and Haptic Feedback via Learned Contact-Conditional Measurement Models | Zongyao Yi, Joachim Hertzberg, Martin Atzmueller | [Abstract](https://arxiv.org/abs/2611.39633) · [PDF](https://arxiv.org/pdf/2611.39633) | rule-assigned |
+| 2026-11-27 | Tactile-Based Jamming-Preventive Precision Peg-in-Hole Assembly | Yijia Lei, Qiyin Huang, Tiemin Li, Yao Jiang | [Abstract](https://arxiv.org/abs/2611.37232) · [PDF](https://arxiv.org/pdf/2611.37232) | rule-assigned |
+| 2026-11-26 | Models Matter: Physical Interaction Effects Reveal the Necessary Model Structure for Reliable Contact-Rich Manipulation Learning | Florian Voigt, Sami Haddadin | [Abstract](https://arxiv.org/abs/2611.35929) · [PDF](https://arxiv.org/pdf/2611.35929) | reviewed |
+| 2026-11-24 | CAPER: PartGround and PlanRefine for Reliable Manual-Guided Robotic Assembly Planning | Hanzhao Xi, Zhonghao Li, Suxuan Liu, Shanghan Zhou et al. | [Abstract](https://arxiv.org/abs/2611.32986) · [PDF](https://arxiv.org/pdf/2611.32986) | rule-assigned |
+| 2026-11-22 | Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation | Shilin Shan, Yuxuan Hu, Chuhao Zhou, Yimeng Dong et al. | [Abstract](https://arxiv.org/abs/2611.29377) · [PDF](https://arxiv.org/pdf/2611.29377) | rule-assigned |
+| 2026-11-21 | DUO Policy: Bridging Human Video Coverage and Robot Precision for Fine-Grained Manipulation | Mingxi Jia, Patton Jiyang Yin, Haojie Huang, Ivy Xiao He et al. | [Abstract](https://arxiv.org/abs/2611.29101) · [PDF](https://arxiv.org/pdf/2611.29101) | rule-assigned |
 | 2026-11-17 | Recoverability, Not Invariance: Certified Safety for Robots at the Limits of Performance | Thomas A. Berrueta, Joshua D. Ibrahim, Gilchrist X. Johnson, John Lathrop et al. | [Abstract](https://arxiv.org/abs/2611.23589) · [PDF](https://arxiv.org/pdf/2611.23589) | rule-assigned |
 | 2026-11-17 | DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions | Hang Zhang, Qijian Tian, Yuan Xie, Xuhong Wang et al. | [Abstract](https://arxiv.org/abs/2611.22132) · [PDF](https://arxiv.org/pdf/2611.22132) | rule-assigned |
-| 2026-11-16 | ALOHA Lightning: Learning Fast and Precise Manipulation | John Hua Yao. Qi Wu, Yihuai Gao, Chelsea Finn, Zipeng Fu | [Abstract](https://arxiv.org/abs/2611.21919) · [PDF](https://arxiv.org/pdf/2611.21919) | rule-assigned |
+| 2026-11-16 | Flash ALOHA: Learning Fast and Precise Manipulation | John Hua Yao, Qi Wu, Yihuai Gao, Chelsea Finn et al. | [Abstract](https://arxiv.org/abs/2611.21919) · [PDF](https://arxiv.org/pdf/2611.21919) | rule-assigned |
 | 2026-11-14 | MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation | Zequan Zeng, Junqin Yang, Kai Wang | [Abstract](https://arxiv.org/abs/2611.19324) · [PDF](https://arxiv.org/pdf/2611.19324) | rule-assigned |
 | 2026-11-10 | TanCRAFT: Context-Reasoned Anticipatory Feedback for Assembly Tasks | Sassan Mokhtar, Lars Doorenbos, Marius Bock, Sina Mokhtar et al. | [Abstract](https://arxiv.org/abs/2611.14470) · [PDF](https://arxiv.org/pdf/2611.14470) | rule-assigned |
 | 2026-11-09 | Fastener-centric acquisition and AND/OR graph representation of state-dependent disassembly knowledge from CAD-derived virtual assemblies | Shiki Iwase | [Abstract](https://arxiv.org/abs/2611.13379) · [PDF](https://arxiv.org/pdf/2611.13379) | rule-assigned |
@@ -298,7 +308,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-25 | Switchable-Polarity Electropermanent Magnet: Reconfigurable Magnetic Fields for Scalable Fluidic Control | Bingchao Wang, Jonah Mack, Francesco Giorgio-Serchi, Adam A. Stokes | [Abstract](https://arxiv.org/abs/2603.24811) · [PDF](https://arxiv.org/pdf/2603.24811) | rule-assigned |
 | 2026-03-23 | A Framework for Closed-Loop Robotic Assembly, Alignment and Self-Recovery of Precision Optical Systems | Seou Choi, Sachin Vaidya, Caio Silva, Shiekh Zia Uddin et al. | [Abstract](https://arxiv.org/abs/2603.21496) · [PDF](https://arxiv.org/pdf/2603.21496) | rule-assigned |
 | 2026-03-19 | TiBCLaG: Hybrid design approach for a trigger-induced bistable compliant laparoscopic grasper | Joel J Nellikkunnel, Prabhat Kumar | [Abstract](https://arxiv.org/abs/2603.18559) · [PDF](https://arxiv.org/pdf/2603.18559) | rule-assigned |
-| 2026-03-19 | OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation | Yuhang Zheng, Songen Gu, Yupeng Zheng, Weize Li et al. | [Abstract](https://arxiv.org/abs/2603.19201) · [PDF](https://arxiv.org/pdf/2603.19201) | rule-assigned |
+| 2026-03-19 | OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation | Yuhang Zheng, Yujie Zang, Yupeng Zheng, Weize Li et al. | [Abstract](https://arxiv.org/abs/2603.19201) · [PDF](https://arxiv.org/pdf/2603.19201) | rule-assigned |
 | 2026-03-19 | ATG-MoE: Autoregressive trajectory generation with mixture-of-experts for assembly skill learning | Weihang Huang, Chaoran Zhang, Xiaoxin Deng, Hao Zhou et al. | [Abstract](https://arxiv.org/abs/2603.19029) · [PDF](https://arxiv.org/pdf/2603.19029) | rule-assigned |
 | 2026-03-18 | Huddle: Parallel Shape Assembly using Decentralized, Minimalistic Robots | Khai Yi Chin, Tingwei Meng, Zhe Chen, Daniel Bassett et al. | [Abstract](https://arxiv.org/abs/2603.17768) · [PDF](https://arxiv.org/pdf/2603.17768) | rule-assigned |
 | 2026-03-18 | A Single-Fiber Optical Frequency Domain Reflectometry (OFDR)-Based Shape Sensing of Concentric Tube Steerable Drilling Robots | Yash Kulkarni, Mobina Tavangarifard, Daniyal Maroufi, Mohsen Khadem et al. | [Abstract](https://arxiv.org/abs/2603.17990) · [PDF](https://arxiv.org/pdf/2603.17990) | rule-assigned |
@@ -525,9 +535,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-11 | Gaze Detection and Analysis for Initiating Joint Activity in Industrial Human-Robot Collaboration | Pooja Prajod, Matteo Lavit Nicora, Marta Mondellini, Giovanni Tauro et al. | [Abstract](https://arxiv.org/abs/2312.06643) · [PDF](https://arxiv.org/pdf/2312.06643) | rule-assigned |
 | 2023-12-05 | PolyFit: A Peg-in-hole Assembly Framework for Unseen Polygon Shapes via Sim-to-real Adaptation | Geonhyup Lee, Joosoon Lee, Sangjun Noh, Minhwan Ko et al. | [Abstract](https://arxiv.org/abs/2312.02531) · [PDF](https://arxiv.org/pdf/2312.02531) | rule-assigned |
 | 2023-12-05 | 6D Assembly Pose Estimation by Point Cloud Registration for Robot Manipulation | K. Samarawickrama, G. Sharma, A. Angleraud, R. Pieters | [Abstract](https://arxiv.org/abs/2312.02593) · [PDF](https://arxiv.org/pdf/2312.02593) | rule-assigned |
-| 2023-12-02 | STREAM: Software Tool for Routing Efficiently Advanced Macrofluidics | Lehong Wang, Savita V. Kendre, Haotian Liu, Markus P. Nemitz | [Abstract](https://arxiv.org/abs/2312.01130) · [PDF](https://arxiv.org/pdf/2312.01130) | rule-assigned |
-| 2023-11-30 | CLS-CAD: Synthesizing CAD Assemblies in Fusion 360 | Constantin Chaumet, Jakob Rehof | [Abstract](https://arxiv.org/abs/2311.18492) · [PDF](https://arxiv.org/pdf/2311.18492) | rule-assigned |
-| 2023-11-26 | A Quick Response Algorithm for Dynamic Autonomous Mobile Robot Routing Problem with Time Windows | Lulu Cheng, Ning Zhao, Mengge Yuan, Kan Wu | [Abstract](https://arxiv.org/abs/2311.15302) · [PDF](https://arxiv.org/pdf/2311.15302) | rule-assigned |
 
 ---
 

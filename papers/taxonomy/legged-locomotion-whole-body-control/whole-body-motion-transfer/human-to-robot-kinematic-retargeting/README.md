@@ -1,12 +1,12 @@
 # Human-to-robot Kinematic Retargeting · 人体到机器人运动学重定向
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Motion%20Transfer&specialty=Human-to-robot%20Kinematic%20Retargeting#research-workbench)
 
-> 6 conference papers · 38 recent arXiv papers
+> 6 conference papers · 39 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -31,13 +31,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Redefining Data Pairing for Motion Retargeting Leveraging a Human Body Prior | IROS · Retargeting | [Paper](https://arxiv.org/pdf/2409.13208) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801789) | rule-assigned |
 | 2023 | Robust Real-Time Motion Retargeting via Neural Latent Prediction | IROS · Retargeting | [Paper](https://doi.org/10.1109/IROS55552.2023.10342022) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342022) | rule-assigned |
 
-## Recent arXiv papers (38)
+## Recent arXiv papers (39)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands | Zuxing Lu, Jinyi Sun, Han Zhou, Changyin Sun et al. | [Abstract](https://arxiv.org/abs/2612.03948) · [PDF](https://arxiv.org/pdf/2612.03948) | reviewed |
 | 2026-10-30 | Geometry-Aware Humanoid Retargeting via Manifold ODEs | Pengyu Zhu, Heye Wang, Xi Wang, Xuyang Wu et al. | [Abstract](https://arxiv.org/abs/2610.41349) · [PDF](https://arxiv.org/pdf/2610.41349) | rule-assigned |
 | 2026-10-27 | An Empirical Study of Wrist-Target Construction and Joint-Angle Limits in Humanoid Arm Retargeting | MinJun Chang | [Abstract](https://arxiv.org/abs/2610.37801) · [PDF](https://arxiv.org/pdf/2610.37801) | rule-assigned |
-| 2026-10-21 | SMR: Learning streaming motion retargeting for humanoids from human semantic | Chun Gu, Juntong Zhang, Jingyu Li, Li Zhang | [Abstract](https://arxiv.org/abs/2610.29169) · [PDF](https://arxiv.org/pdf/2610.29169) | rule-assigned |
+| 2026-10-21 | SMR: Learning Streaming Motion Retargeting from Human Motion Semantics | Chun Gu, Juntong Zhang, Jingyu Li, Li Zhang | [Abstract](https://arxiv.org/abs/2610.29169) · [PDF](https://arxiv.org/pdf/2610.29169) | rule-assigned |
 | 2026-10-21 | Motion Retargeting with Spatiotemporal Preferences for Humanoid Loco-Manipulation | Xiongbo Shi, Shihang Du, Zongyou Yu, Ziyu Lin et al. | [Abstract](https://arxiv.org/abs/2610.30540) · [PDF](https://arxiv.org/pdf/2610.30540) | rule-assigned |
 | 2026-10-20 | Fast Motion Retargeting Pipeline for Scalable Humanoid Robot Learning | Daniel Marew, Sangjun Park, Nisal Perera, Donghyun Kim | [Abstract](https://arxiv.org/abs/2610.28470) · [PDF](https://arxiv.org/pdf/2610.28470) | rule-assigned |
 | 2026-10-11 | Embodiment-Aware Inference-Time Search for Human Reaction Selection in Humanoid Retargeting | Yongpeng Cao, Masahiro Hirano, Yuji Yamakawa | [Abstract](https://arxiv.org/abs/2610.15274) · [PDF](https://arxiv.org/pdf/2610.15274) | rule-assigned |

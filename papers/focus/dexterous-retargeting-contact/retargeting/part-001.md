@@ -1,7 +1,7 @@
 # 重定向与示教迁移 · 1
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 分组入口](README.md) · [专题总览](../README.md)
@@ -12,20 +12,29 @@
 | [AnyDexRT: Calibration-Efficient Dexterous Hand Retargeting with Few-Shot Human Guidance](https://arxiv.org/abs/2607.08341) | 2026 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建 |
 | [C2Dex: Contact-Consistent Reconstruction and Retargeting for Dexterous Manipulation from Monocular Video](https://arxiv.org/abs/2608.07045) | 2026 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务 |
 | [CARD: Contact-Anchored Retargeting for Dexterous Manipulation](https://arxiv.org/abs/2610.36539) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
+| [DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations](https://arxiv.org/abs/2611.30495) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
+| [DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data](https://arxiv.org/abs/2611.33579) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、残差方法与执行修正、灵巧操作与手内任务 |
+| [DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification](https://arxiv.org/abs/2612.01407) | 2026 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [DexForge: High-Fidelity Physics-Informed Dexterous Retargeting](https://arxiv.org/abs/2610.06331) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、接触规划、优化与 MPC、灵巧操作与手内任务 |
+| [Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model](https://arxiv.org/abs/2611.41056) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务 |
 | [DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation](https://proceedings.mlr.press/v306/mandi26a.html) | 2026 · ICML | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务 |
+| [DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations](https://arxiv.org/abs/2611.39288) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [DexOAK: Object-Aware Kinematic Retargeting](https://arxiv.org/abs/2610.26762) | 2026 · arXiv | 已核查 | 重定向与示教迁移、灵巧操作与手内任务 |
 | [DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning](https://arxiv.org/abs/2611.14092) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting and Residual Policy Learning](https://arxiv.org/abs/2609.24093) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务 |
 | [DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations](https://arxiv.org/abs/2610.29997) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [EgoCPT: Learning Dexterous Manipulation from a Single Ego-Centric Video with Contact-Aware Optimization](https://arxiv.org/abs/2610.17572) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触规划、优化与 MPC、灵巧操作与手内任务 |
+| [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触规划、优化与 MPC、足式与全身多接触、灵巧操作与手内任务 |
 | [FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting](https://arxiv.org/abs/2610.01849) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务 |
 | [From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors](https://arxiv.org/abs/2611.21908) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务、相关对照与范围待定 |
+| [Functional Force-Aware Retargeting from Virtual Human Demos to Soft Robot Policies](https://arxiv.org/abs/2604.01224) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting](https://arxiv.org/abs/2611.05754) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、接触规划、优化与 MPC、灵巧操作与手内任务 |
 | [Kinematic-Tactile Aligned Dexterous Retargeting with Contact Wrench Space Alignment](https://arxiv.org/abs/2610.39582) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、灵巧操作与手内任务 |
 | [Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration](https://arxiv.org/abs/2607.00033) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、灵巧操作与手内任务 |
 | [OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting](https://arxiv.org/abs/2610.14379) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务 |
+| [ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting](https://arxiv.org/abs/2612.02194) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [ReForce: Learning Force-aware Retargeting for Dexterous Manipulation](https://arxiv.org/abs/2608.15560) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
+| [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](https://arxiv.org/abs/2612.06199) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务 |
 | [TopoRetarget: Interaction-Preserving Retargeting for Dexterous Manipulation](https://arxiv.org/abs/2606.16272) | 2026 · arXiv | 已核查 | 重定向与示教迁移、灵巧操作与手内任务 |
 | [TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation](https://arxiv.org/abs/2610.40349) | 2026 · arXiv | 已核查 | 重定向与示教迁移、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning](https://arxiv.org/abs/2611.21143) | 2026 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、相关对照与范围待定 |
@@ -52,6 +61,7 @@
 | [Built Different: Tactile Perception to Overcome Cross-Embodiment Capability Differences in Collaborative Manipulation](https://arxiv.org/pdf/2409.14896) | 2026 · ICRA | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [CEDex: Cross-Embodiment Dexterous Grasp Generation at Scale from Human-like Contact Representations](https://kclpure.kcl.ac.uk/portal/en/publications/37e7d80f-4588-40b7-8eb3-faaf140f6842) | 2026 · ICRA | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [Chasing Autonomy: Dynamic Retargeting and Control Guided RL for Performant and Controllable Humanoid Running](https://arxiv.org/abs/2603.25902) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移 |
+| [COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking](https://arxiv.org/abs/2611.35808) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、足式与全身多接触 |
 | [CoCarry: Contact-Support-Structured Retargeting for Dual-Humanoid Cooperative Carrying](https://arxiv.org/abs/2610.32460) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、足式与全身多接触 |
 | [CoDance: Learning Reactive and Compliant Human-Humanoid Interaction from Video](https://arxiv.org/abs/2610.05324) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、足式与全身多接触 |
 | [ComFree-Sim: A GPU-Parallelized Analytical Contact Physics Engine for Scalable Contact-Rich Robotics Simulation and Control](https://arxiv.org/abs/2603.12185) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、接触规划、优化与 MPC、灵巧操作与手内任务 |
@@ -64,6 +74,8 @@
 | [DexGrasp-Zero: A Morphology-Aligned Policy for Zero-Shot Cross-Embodiment Dexterous Grasping](https://arxiv.org/abs/2603.16806) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
 | [DexGraspFlow: Topology-Aware SE(3) Flow Matching for Cross-Embodiment Dexterous Grasp Generation](https://arxiv.org/abs/2610.26962) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
 | [DexJoCo-X: Benchmarking Action Representations for Multi-Hand Dexterous Manipulation](https://arxiv.org/abs/2610.03278) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
+| [DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses](https://arxiv.org/abs/2611.34936) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、残差方法与执行修正、灵巧操作与手内任务 |
+| [DexNDF: Object-Aware Geometric Dexterous Hand Priors](https://arxiv.org/abs/2612.06306) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
 | [DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection](https://arxiv.org/abs/2610.32969) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务 |
 | [DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations](https://arxiv.org/abs/2609.35761) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
 | [DexStitch: Learning and Composing Dexterous Skills from Human Videos via Contact-Aware Robotic Inpainting](https://arxiv.org/abs/2610.17789) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务 |
@@ -73,12 +85,14 @@
 | [Dexterous Robotic Hands in the Foundation-Model Era: A Full-Stack Survey of Hardware, Data, Cross-Embodiment Transfer, Learning, and Evaluation](https://arxiv.org/abs/2611.06724) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 | [DexTouch-WM: Learning Action-Conditioned Tactile World Models from Human Touch for Dexterous Robot Manipulation](https://arxiv.org/abs/2609.20649) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、灵巧操作与手内任务 |
 | [DexTwist: Dexterous Hand Retargeting for Twist Motion via Mixed Reality-based Teleoperation](https://arxiv.org/abs/2605.12182) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
+| [DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation](https://arxiv.org/abs/2612.03165) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [DexVerse: A Modular Benchmark for Multi-Task, Multi-Embodiment Dexterous Manipulation](https://arxiv.org/abs/2607.08751) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations](https://arxiv.org/abs/2609.34724) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
 | [Direct Dynamic Retargeting for Humanoid Imitation Learning from Videos](https://arxiv.org/abs/2605.23762) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、接触规划、优化与 MPC |
 | [Do as I Do: Dexterous Manipulation Data from Everyday Human Videos](https://arxiv.org/abs/2606.19333) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
 | [DynaRetarget: Dynamically-Feasible Retargeting using Sampling-Based Trajectory Optimization](https://arxiv.org/abs/2602.06827) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移 |
 | [EaDex: A Cross-Embodiment Dexterous Manipulation Framework from Low-Cost Demonstrations](https://arxiv.org/abs/2606.03268) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务 |
+| [Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations](https://arxiv.org/abs/2611.32101) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
 | [Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot](https://arxiv.org/abs/2611.24138) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [EgoInfinity: A Web-Scale 4D Hand-Object Interaction Data Engine for Any-View Robot Retargeting and Video-to-Action Robot Learning](https://arxiv.org/abs/2606.17385) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配 |
 | [EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos](https://arxiv.org/abs/2610.20904) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
@@ -86,6 +100,7 @@
 | [Embodiment-Aware Inference-Time Search for Human Reaction Selection in Humanoid Retargeting](https://arxiv.org/abs/2610.15274) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移 |
 | [EmbodyHOI: Embodiment-Aware Generation of Hand-Object Interactions for Humanoid Dexterous Manipulation](https://arxiv.org/abs/2610.27242) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务 |
 | [EquiDexFlow: Contact-Grounded SE(3)-Equivariant Dexterous Grasp Generative Flows](https://arxiv.org/abs/2606.12728) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、灵巧操作与手内任务 |
+| [EXOperation: Teaching a Dexterous Robot Hand from Within](https://arxiv.org/abs/2612.02910) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务 |
 | [Fast Motion Retargeting Pipeline for Scalable Humanoid Robot Learning](https://arxiv.org/abs/2610.28470) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触规划、优化与 MPC |
 | [FlexiTac: A Low-Cost, Open-Source, Scalable Tactile Sensing Solution for Robotic Systems](https://arxiv.org/abs/2604.28156) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [FlowHOI: Flow-based Semantics-Grounded Generation of Hand-Object Interactions for Dexterous Robot Manipulation](https://arxiv.org/abs/2602.13444) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务 |
@@ -93,21 +108,6 @@
 | [From a Single RGB Image to Robot Execution: Metric Scene Alignment and Contact-Guided Retargeting](https://arxiv.org/abs/2611.14981) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制 |
 | [From Legs to Wheels: Embodiment-Aware Human Motion Retargeting for Mobile-Base Humanoids](https://arxiv.org/abs/2610.08381) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移 |
 | [From Sign Language Generation to Humanoid Execution: Vision-Language Guided Retargeting with Collision Mitigation](https://arxiv.org/abs/2607.17769) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移 |
-| [Function beyond Form: Functional Correspondence for Cross-Embodiment Dexterous Grasp Generation](https://arxiv.org/abs/2609.39006) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
-| [Function-based Parametric Co-Design Optimization of Dexterous Hands](https://arxiv.org/abs/2604.27557) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务 |
-| [Functional Force-Aware Retargeting from Virtual Human Demos to Soft Robot Policies](https://arxiv.org/abs/2604.01224) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、灵巧操作与手内任务 |
-| [Gen2Dex: Learning Dexterous Manipulation from Simulation-Initialized Generated Video Demonstrations](https://arxiv.org/abs/2610.24392) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、残差方法与执行修正、灵巧操作与手内任务 |
-| [Generative Neural Retargeting for Human-to-Robot Dexterous Manipulation](https://arxiv.org/abs/2610.12440) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、接触规划、优化与 MPC、灵巧操作与手内任务 |
-| [Geometry-Aware Humanoid Retargeting via Manifold ODEs](https://arxiv.org/abs/2610.41349) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移 |
-| [Geometry-Preserving Human-to-Robot Upper-Body Motion Retargeting from Monocular Video](https://arxiv.org/abs/2609.37776) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
-| [GIFT: Glove-Inferred Force Transfer: Force-Aware Human-to-Robot Skill Transfer from a Wearable Sensing Glove to a Robot Hand Without Tactile Sensors](https://arxiv.org/abs/2609.14173) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务 |
-| [GOTT: Object-centric Dexterous Manipulation with a Reusable Cross-Embodiment Primitive](https://arxiv.org/abs/2610.03861) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触规划、优化与 MPC、灵巧操作与手内任务 |
-| [GraspGraphNet: Graph-Structured Multi-Embodiment Dexterous Grasp Generation](https://arxiv.org/abs/2607.11031) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、灵巧操作与手内任务 |
-| [HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing](https://arxiv.org/abs/2608.12122) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务 |
-| [Handroid: Bridging Dexterous Hand and Humanoid](https://arxiv.org/abs/2607.16187) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、足式与全身多接触、灵巧操作与手内任务 |
-| [HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation](https://arxiv.org/abs/2610.26765) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、灵巧操作与手内任务 |
-| [HOC2R: Hand-Object Contact Trajectories for Human-to-Robot Motion Transfer](https://arxiv.org/abs/2611.08920) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、机械臂接触操作与装配 |
-| [HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction](https://arxiv.org/abs/2609.34674) | 2026 · arXiv | 明确元数据候选 | 重定向与示教迁移、接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触 |
 
 ## 逐条纳入证据
 
@@ -156,6 +156,41 @@
 - 核查来源：[来源 1](https://arxiv.org/abs/2610.36539)。
 - 元数据命中：title: dexterous, retargeting, contact；abstract: dexterous, retargeting, retargets, human demonstrations, contact, tactile, contact dynamics, contact force, dataset, data collection, motion capture, simulator, glove, gloves, force, forces；taxonomy: Hand Retargeting。
 
+### DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.30495)。
+- 纳入理由：用手图结构和手物接触两个奖励保留人手交互。双手共享网络权重并互相读取对方状态，按易失败的阶段调整仿真初始化及物体辅助。
+- 证据边界：定量闭环比较来自仿真。Franka＋Allegro 和 Unitree G1＋Inspire 的实机展示播放仿真轨迹。双手在同一策略内共享参数，每条示教分别训练。
+- 审核基础：Official arXiv 2611.30495v1 metadata, abstract and selected §3.2–3.4 coordination/rewards and §4.3 open-loop demonstration; not reproduction; Appendix A.1 Eq. (S1) and limitations。
+- 残差作用位置：腕部有界动作残差：示教腕参考加学习的位姿偏移，手指目标为关节范围内的绝对位置。PPO 策略按示教单独训练。。
+- 本条来源核查日期：2026-12-04。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.30495) · [来源 2](https://arxiv.org/html/2611.30495v1#S3.SS3) · [来源 3](https://arxiv.org/html/2611.30495v1#S4.SS3)。
+- 元数据命中：title: human demonstrations, contact；abstract: dexterous, robot hands, human hand, human hands, hand object, human demonstrations, human demonstration, contact, contacts, benchmarks；taxonomy: Hand Retargeting。
+
+### DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.33579)。
+- 纳入理由：从9套人手物体数据构造整臂手示教：先做可达摆放、臂部逆运动学与时序调整，再用仿真残差强化学习纠正轨迹；按物体跟踪质量筛选。
+- 证据边界：残差用于仿真生成数据。RB-Y1配双Wuji 2的真机实验分开比较录制轨迹开环重放与GR00T策略，每任务和摆放等级5次。期望摆放与留出摆放单列。
+- 审核基础：Official arXiv 2611.33579v1 metadata, abstract and selected §3.4 action correction and §4.3/Table 5 hardware protocol; not reproduction。
+- 残差作用位置：明确动作残差。在每束最多64条轨迹上训练策略，修正腕部目标与指关节目标，再通过逆运动学执行臂部运动。。
+- 本条来源核查日期：2026-12-04。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.33579) · [来源 2](https://arxiv.org/html/2611.33579v1#S3.SS4) · [来源 3](https://arxiv.org/html/2611.33579v1#S4.SS3)。
+- 元数据命中：title: human demonstrations；abstract: dexterous, robotic hands, human hand, human hands, hand object, retargeting, retargeted, residual reinforcement learning, datasets, simulation。
+
+### DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、触觉、接触感知与交互重建、数据集、仿真与数据生成、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2612.01407)。
+- 纳入理由：先以校正焦距和物体剪影锚定单目重建的公制尺度，再在仿真重放若干候选抓取。评估同时核对能否执行、物体运动是否忠实。
+- 证据边界：224条DexYCB确认片段的机器人评估在MuJoCo中。相同执行器下比较9次校验和36次迭代优化，结论限于这套初值、执行器和预算。
+- 审核基础：Official arXiv 2612.01407v1 metadata, abstract and selected §3.2–3.3 metric/replay methods and §4 DexYCB comparisons; not reproduction。
+- 本条来源核查日期：2026-12-04。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2612.01407) · [来源 2](https://arxiv.org/html/2612.01407v1#S3.SS2) · [来源 3](https://arxiv.org/html/2612.01407v1#S3.SS3) · [来源 4](https://arxiv.org/html/2612.01407v1#S4)。
+- 元数据命中：title: dexterous；abstract: dexterous, robot hand, hand object, simulation。
+
 ### DexForge: High-Fidelity Physics-Informed Dexterous Retargeting
 
 - 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、接触规划、优化与 MPC、灵巧操作与手内任务。
@@ -167,6 +202,18 @@
 - 核查来源：[来源 1](https://arxiv.org/abs/2610.06331)。
 - 元数据命中：title: dexterous, retargeting；abstract: dexterous, hand object, retargeting, human demonstrations, contact, contacts, simulator, force；taxonomy: Hand Retargeting。
 
+### Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.41056)。
+- 纳入理由：用手相对坐标中的物体几何建模接触，在可微世界模型的想象轨迹内反传训练重定向策略。左右手经镜像共享网络，单手和双手片段可共同训练。
+- 证据边界：XHAND主结果的手指力矩上限为实物上限的4倍。Sharpa Wave使用1倍上限的70.3%零样本由独立训练策略在仿真测得，不能当作真机或跨手零样本。
+- 审核基础：Official arXiv 2611.41056v1 metadata, abstract and selected §4.1–4.4 policy and §5/Table 5 embodiment/torque comparison; not reproduction。
+- 残差作用位置：明确动作残差。网络在运动学参考上修正浮动腕和手指的控制目标；世界模型梯度是训练机制。。
+- 本条来源核查日期：2026-12-04。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.41056) · [来源 2](https://arxiv.org/html/2611.41056v1#S4) · [来源 3](https://arxiv.org/html/2611.41056v1#S5)。
+- 元数据命中：title: dexterous, hand object, retargeting；abstract: dexterous, robot hand, robot hands, human hand, hand object, contact, data generation, simulation；taxonomy: Hand Retargeting。
+
 ### DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation
 
 - 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务。
@@ -177,6 +224,18 @@
 - 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2505.24853) · [来源 2](https://proceedings.mlr.press/v306/mandi26a.html)。
 - 元数据命中：title: dexterous, retargeting；abstract: dexterous, robot hands, human hand, hand object, retargeting, contact, benchmark, simulation；taxonomy: Hand Retargeting。
+
+### DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.39288)。
+- 纳入理由：从40.1小时DexEmpla学习参考跟踪器，以物体局部表面编码和手物世界模型训练一套策略覆盖旋转、平移和重抓等手内动作。
+- 证据边界：Wuji Hand 2＋Tianji 7轴臂真机使用光学动捕提供腕和物体位姿。未见工具的运动跟踪和遥操作分开评估，仿真的未见物体分数不等同于任意场景部署。
+- 审核基础：Official arXiv 2611.39288v1 metadata, abstract and selected §III-A/III-E residual and §IV-A/IV-C hardware/test protocol; not reproduction。
+- 残差作用位置：明确动作残差。学习修正20维手指目标，腕参考由臂部逆运动学与阻抗控制跟踪。。
+- 本条来源核查日期：2026-12-04。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2611.39288) · [来源 2](https://arxiv.org/html/2611.39288v1#S3.SS1) · [来源 3](https://arxiv.org/html/2611.39288v1#S4.SS1) · [来源 4](https://arxiv.org/html/2611.39288v1#S4.SS3)。
+- 元数据命中：title: in hand manipulation, human demonstrations；abstract: dexterous, in hand manipulation, hand object, retargeted, human demonstrations, simulation, tool use。
 
 ### DexOAK: Object-Aware Kinematic Retargeting
 
@@ -234,6 +293,17 @@
 - 核查来源：[来源 1](https://arxiv.org/abs/2610.17572)。
 - 元数据命中：title: dexterous, contact；abstract: dexterous, robot hands, retargeted, contact, benchmarks, motion capture；taxonomy: Hand Retargeting。
 
+### EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触规划、优化与 MPC、足式与全身多接触、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2612.03948)。
+- 纳入理由：统一求解足部、手部与全身运动学重定向。预先构建碰撞代理，将接触和防穿透约束线性化并限制约束规模。
+- 证据边界：主要比较两种人形平台和两种手型的单线程算时、穿透与几何接触。§5.5 还用 Unitree G1 全身参考训练下游仿真闭环策略。动态全身手物交互和闭环抓取稳定性需另验。
+- 审核基础：Official arXiv 2612.03948v1 metadata, abstract and selected §3.2–3.5 constraints and §4 evaluation; not reproduction。
+- 本条来源核查日期：2026-12-04。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2612.03948) · [来源 2](https://arxiv.org/html/2612.03948v1#S3.SS2) · [来源 3](https://arxiv.org/html/2612.03948v1#S3.SS5) · [来源 4](https://arxiv.org/html/2612.03948v1#S4) · [来源 5](https://arxiv.org/html/2612.03948v1#S5.SS5)。
+- 元数据命中：title: dexterous, retargeting；abstract: dexterous, retargeting, human demonstrations, contact, datasets, whole body, locomotion；taxonomy: Hand Retargeting。
+
 ### FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting
 
 - 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务。
@@ -255,6 +325,18 @@
 - 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2611.21908) · [来源 2](https://arxiv.org/html/2611.21908v1)。
 - 元数据命中：title: dexterous；abstract: dexterous, motion transfer, data generation, simulation。
+
+### Functional Force-Aware Retargeting from Virtual Human Demos to Soft Robot Policies
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2604.01224)。
+- 纳入理由：SoftAct 用虚拟示教的手物接触位置和力，将机器人手指按负载分给人手手指，再沿手表面用测地距离和力幅值加权，修正指尖目标。
+- 证据边界：虚拟示教的接触力用于生成训练轨迹。实机评估使用定制非拟人气动软手，示教端的力输入和实机策略输入应分开。官方 RSS 2026 论文集和 arXiv 首发均早于本次更新。
+- 审核基础：RSS 2026 official proceedings and DOI; arXiv v1 §III and Appendices D–F; not reproduction。
+- 残差作用位置：重定向阶段的指尖目标偏移由显式加权规则计算。后续扩散策略从重定向轨迹学习，原文没有将该指尖偏移训练为残差策略。。
+- 本条来源核查日期：2026-12-04。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://www.roboticsproceedings.org/rss22/p202.html) · [来源 2](https://arxiv.org/abs/2604.01224) · [来源 3](https://arxiv.org/html/2604.01224v1)。
+- 元数据命中：title: retargeting, force；abstract: robot hand, robot hands, robotic hands, fingertip, retargeting, retarget, human demonstrations, contact, compliance, contact force, contact forces, simulation, force, forces；taxonomy: Hand Retargeting。
 
 ### GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting
 
@@ -301,6 +383,18 @@
 - 核查来源：[来源 1](https://arxiv.org/abs/2610.14379) · [来源 2](https://arxiv.org/html/2610.14379v1#S3.SS1) · [来源 3](https://arxiv.org/html/2610.14379v1#S4.SS2)。
 - 元数据命中：title: dexterous, retargeting；abstract: dexterous, retargeting, human demonstrations, contact, contact dynamics, dynamically feasible, residual policy, residual learning, simulation, planning；taxonomy: Hand Retargeting。
 
+### ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2612.02194)。
+- 纳入理由：先扰动已优化的种子控制序列、保持期望轨迹，再引入更多以逆运动学命令为基础的动作。消融分别核查控制扰动和动作覆盖。
+- 证据边界：256条主要结果来自Sharpa单手仿真，56.12%零样本与对目标继续更新10k次后的81.38%分别报告。不同手另行训练，基线含不同手型和仿真器。
+- 审核基础：Official arXiv 2612.02194v1 metadata, abstract and selected §3.2–3.4 residual control and §5 evaluation/baselines; not reproduction。
+- 残差作用位置：明确动作残差。共享PPO策略以参考运动、执行状态及基准命令为条件，对腕和指关节控制做有界加性修正。。
+- 本条来源核查日期：2026-12-04。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2612.02194) · [来源 2](https://arxiv.org/html/2612.02194v1#S3.SS2) · [来源 3](https://arxiv.org/html/2612.02194v1#S5)。
+- 元数据命中：title: dexterous, retargeting, residual policy；abstract: dexterous, robot hands, retargeting, contact, residual policy, benchmark, simulation；taxonomy: Hand Retargeting。
+
 ### ReForce: Learning Force-aware Retargeting for Dexterous Manipulation
 
 - 阅读层级：**已核查**；分组：重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务。
@@ -312,6 +406,18 @@
 - 本条来源核查日期：2026-11-22。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2608.15560) · [来源 2](https://arxiv.org/html/2608.15560v1#S3.SS1) · [来源 3](https://arxiv.org/html/2608.15560v1#S3.SS2) · [来源 4](https://arxiv.org/html/2608.15560v1#S3.SS3)。
 - 元数据命中：title: dexterous, retargeting, force；abstract: dexterous, multi finger, retargeting, retargeted, human demonstrations, contact, force tracking, simulation, force, forces；taxonomy: Hand Retargeting。
+
+### Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、接触力学与物理可行性、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2612.06199)。
+- 纳入理由：面向接触前后梯度问题，用带符号距离指导预接触，并令模型通过预测接触扳手更新物体。利用模型梯度训练参考跟踪策略并按接触阶段诊断梯度。
+- 证据边界：Wuji手模型在环境动力学随机化条件下仿真，基准含1,944条轨迹（含训练与测试）。模拟相机跟踪器加入延迟和噪声，不能当成真实传感器实验。
+- 审核基础：Official arXiv 2612.06199v1 metadata, abstract and selected §III-A–D controls/world-model and §IV-A benchmark/evaluation; not reproduction。
+- 残差作用位置：明确动作残差。策略对每只手下一帧的6维腕目标和20维指关节目标给出有界修正。世界模型梯度是优化方法。。
+- 本条来源核查日期：2026-12-04。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2612.06199) · [来源 2](https://arxiv.org/html/2612.06199v1#S3.SS2) · [来源 3](https://arxiv.org/html/2612.06199v1#S3.SS3) · [来源 4](https://arxiv.org/html/2612.06199v1#S4.SS1)。
+- 元数据命中：title: dexterous, hand object, simulation；abstract: dexterous, human hand, hand object, human demonstrations, contact, simulator；taxonomy: Hand Retargeting。
 
 ### TopoRetarget: Interaction-Preserving Retargeting for Dexterous Manipulation
 
@@ -579,6 +685,15 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: retargeting；abstract: retarget, human demonstration, planning, locomotion。
 
+### COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking
+
+- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、足式与全身多接触。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.35808)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: contact；abstract: hand object, retargeting, retarget, human demonstrations, contact, dynamically feasible, simulation, whole body。
+
 ### CoCarry: Contact-Support-Structured Retargeting for Dual-Humanoid Cooperative Carrying
 
 - 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、足式与全身多接触。
@@ -687,6 +802,25 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: dexterous；abstract: dexterous, datasets, benchmark, glove。
 
+### DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses
+
+- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、残差方法与执行修正、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.34936)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 残差作用位置：action/control phrase; locus needs source review。
+- 元数据命中：title: dexterous, hand object；abstract: dexterous, hand object, retargeted, retargets, human demonstrations, residual reinforcement learning, simulation。
+
+### DexNDF: Object-Aware Geometric Dexterous Hand Priors
+
+- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2612.06306)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: dexterous；abstract: dexterous, robot hand, model predictive control。
+
 ### DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection
 
 - 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务。
@@ -768,6 +902,15 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: dexterous, retargeting；abstract: dexterous, robot hands, fingertip, retargeting, contact, slip, simulation, screwing；taxonomy: Hand Retargeting。
 
+### DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation
+
+- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2612.03165)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: dexterous, benchmark, data engine；abstract: dexterous, in hand manipulation, hand object, retargeted, contact, datasets, benchmark, benchmarks, data engine, simulation, gripper。
+
 ### DexVerse: A Modular Benchmark for Multi-Task, Multi-Embodiment Dexterous Manipulation
 
 - 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配、灵巧操作与手内任务。
@@ -821,6 +964,15 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: dexterous；abstract: dexterous, human hand, retargeting, contact, dataset。
+
+### Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations
+
+- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.32101)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: dexterous, tactile；abstract: dexterous, robotic hands, hand object, human demonstrations, contact, contacts, tactile, hand object interaction reconstruction, interaction reconstruction, gloves, force。
 
 ### Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot
 
@@ -885,6 +1037,15 @@
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: dexterous, contact；abstract: dexterous, fingertip, allegro hand, leap hand, retarget, retargeted, contact, contacts, friction, force closure, wrench, compliance, contact forces, friction cone, force, forces。
 
+### EXOperation: Teaching a Dexterous Robot Hand from Within
+
+- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2612.02910)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: dexterous, robot hand；abstract: retargeting, contact, benchmark, torque。
+
 ### Fast Motion Retargeting Pipeline for Scalable Humanoid Robot Learning
 
 - 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、接触规划、优化与 MPC。
@@ -948,139 +1109,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: retargeting；abstract: retargeting, retargeted。
-
-### Function beyond Form: Functional Correspondence for Cross-Embodiment Dexterous Grasp Generation
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2609.39006)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous；abstract: dexterous, robotic hands, hand object, retargeting, simulation。
-
-### Function-based Parametric Co-Design Optimization of Dexterous Hands
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2604.27557)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous；abstract: dexterous, robotic hand, fingertip, contact, simulation。
-
-### Functional Force-Aware Retargeting from Virtual Human Demos to Soft Robot Policies
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2604.01224)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: retargeting, force；abstract: robot hand, robot hands, robotic hands, fingertip, retargeting, retarget, human demonstrations, contact, compliance, contact force, contact forces, simulation, force, forces；taxonomy: Hand Retargeting。
-
-### Gen2Dex: Learning Dexterous Manipulation from Simulation-Initialized Generated Video Demonstrations
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、残差方法与执行修正、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.24392)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 残差作用位置：action/control phrase; locus needs source review。
-- 元数据命中：title: dexterous, simulation；abstract: dexterous, hand object, retargeting, retargeted, contacts, residual reinforcement learning, simulation。
-
-### Generative Neural Retargeting for Human-to-Robot Dexterous Manipulation
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、接触力学与物理可行性、接触规划、优化与 MPC、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.12440)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous, retargeting；abstract: dexterous, retargeting, retargets, human demonstrations, contact, contact force, dynamically feasible, dataset, data engine, force, model predictive control, mpc；taxonomy: Hand Retargeting。
-
-### Geometry-Aware Humanoid Retargeting via Manifold ODEs
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.41349)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: retargeting；abstract: retargeting, human demonstrations。
-
-### Geometry-Preserving Human-to-Robot Upper-Body Motion Retargeting from Monocular Video
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2609.37776)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: retargeting；abstract: dexterous, retargeting, retargeted, human demonstrations, simulation。
-
-### GIFT: Glove-Inferred Force Transfer: Force-Aware Human-to-Robot Skill Transfer from a Wearable Sensing Glove to a Robot Hand Without Tactile Sensors
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2609.14173)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: robot hand, tactile, tactile sensors, glove, force；abstract: robot hand, human hand, fingertip, retargeting, tactile, tactile sensors, glove, gloves, force。
-
-### GOTT: Object-centric Dexterous Manipulation with a Reusable Cross-Embodiment Primitive
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、接触规划、优化与 MPC、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.03861)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous；abstract: dexterous, multi fingered, human demonstrations, contact, simulation, planning。
-
-### GraspGraphNet: Graph-Structured Multi-Embodiment Dexterous Grasp Generation
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2607.11031)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous；abstract: dexterous, robot hands, shadow hand, allegro hand, barrett hand, retargeting, benchmark。
-
-### HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、数据集、仿真与数据生成、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2608.12122)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous, benchmark；abstract: dexterous, human hands, dataset, datasets, benchmark。
-
-### Handroid: Bridging Dexterous Hand and Humanoid
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、足式与全身多接触、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2607.16187)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous；abstract: dexterous, in hand manipulation, human hand, anthropomorphic hand, contact, whole body, locomotion。
-
-### HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、数据集、仿真与数据生成、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2610.26765)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: dexterous, benchmark, simulation；abstract: dexterous, human demonstrations, contact, benchmark, simulation, simulation platform。
-
-### HOC2R: Hand-Object Contact Trajectories for Human-to-Robot Motion Transfer
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2611.08920)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: hand object, motion transfer, contact；abstract: hand object, human demonstrations, contact, contacts, benchmark, grippers。
-
-### HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction
-
-- 阅读层级：**明确元数据候选**；分组：重定向与示教迁移、接触、力与阻抗控制、接触规划、优化与 MPC、足式与全身多接触。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2609.34674)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: retargeting, retarget, contact；abstract: retargeting, retarget, retargeted, contact, contacts, dataset, data generation, trajectory optimization, whole body。

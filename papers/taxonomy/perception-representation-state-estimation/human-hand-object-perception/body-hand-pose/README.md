@@ -1,12 +1,12 @@
 # Body & Hand Pose · 人体与手部姿态
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Human%20%26%20Hand-object%20Perception&specialty=Body%20%26%20Hand%20Pose#research-workbench)
 
-> 3 conference papers · 47 recent arXiv papers
+> 3 conference papers · 49 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -28,10 +28,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Contextual Emotion Recognition using Large Vision Language Models | IROS · Language Model | [Paper](https://arxiv.org/pdf/2405.08992) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802538) | rule-assigned |
 | 2023 | PoseFusion: Robust Object-in-Hand Pose Estimation with SelectLSTM | IROS · In Hand | [Paper](https://arxiv.org/pdf/2304.04523) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341688) | rule-assigned |
 
-## Recent arXiv papers (47)
+## Recent arXiv papers (49)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing | Baojun Guo, Yingtian Xu, Yi Liu, Liangsong Lu et al. | [Abstract](https://arxiv.org/abs/2612.04906) · [PDF](https://arxiv.org/pdf/2612.04906) | rule-assigned |
+| 2026-11-20 | InterBand-EMG: A Cross-Band Foundation Model for Generalizable Hand-Pose Estimation | Zongheng Guo, Tao Chen, Dalong Du, Yijian Yang et al. | [Abstract](https://arxiv.org/abs/2611.27289) · [PDF](https://arxiv.org/pdf/2611.27289) | rule-assigned |
+| 2026-11-19 | SparseHPS: A Unified Model for Human Pose and Shape Estimation across Depth Cameras and LiDARs | Ilya Zaychuk | [Abstract](https://arxiv.org/abs/2611.26730) · [PDF](https://arxiv.org/pdf/2611.26730) | rule-assigned |
 | 2026-11-16 | WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning | Hongyu Ma, Hairong Qu, Shiqi Zhao, Yongsong Yang et al. | [Abstract](https://arxiv.org/abs/2611.21143) · [PDF](https://arxiv.org/pdf/2611.21143) | reviewed |
 | 2026-11-09 | EgoLabel: Zero-Shot Egocentric Auto-Labeling with Cross-Modal Consistency | Xiaozhi Zhang, Changjia Xu, Yaoyuan Yan, Haoxiang Jie et al. | [Abstract](https://arxiv.org/abs/2611.12149) · [PDF](https://arxiv.org/pdf/2611.12149) | rule-assigned |
 | 2026-10-19 | EgoRayFormer: Ray-Space Stereo Refinement for Egocentric 3D Human Pose Estimation | Haozhe Wang, Songyuan Wu, Jihai Xu, Jie Zhao | [Abstract](https://arxiv.org/abs/2610.26641) · [PDF](https://arxiv.org/pdf/2610.26641) | rule-assigned |
@@ -65,7 +68,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-03-08 | Fish2Mesh Transformer: 3D Human Mesh Recovery from Egocentric Vision | David C. Jeong, Aditya Puranik, James Vong, Vrushabh Abhijit Deogirikar et al. | [Abstract](https://arxiv.org/abs/2503.06089) · [PDF](https://arxiv.org/pdf/2503.06089) | rule-assigned |
 | 2025-02-23 | DeProPose: Deficiency-Proof 3D Human Pose Estimation via Adaptive Multi-View Fusion | Jianbin Jiao, Xina Cheng, Kailun Yang, Xiangrong Zhang et al. | [Abstract](https://arxiv.org/abs/2502.16419) · [PDF](https://arxiv.org/pdf/2502.16419) | rule-assigned |
 | 2025-01-16 | SMPLest-X: Ultimate Scaling for Expressive Human Pose and Shape Estimation | Wanqi Yin, Zhongang Cai, Ruisi Wang, Ailing Zeng et al. | [Abstract](https://arxiv.org/abs/2501.09782) · [PDF](https://arxiv.org/pdf/2501.09782) | rule-assigned |
-| 2024-11-24 | Robustifying Long-term Human-Robot Collaboration through a Multimodal and Hierarchical Framework | Peiqi Yu, Abulikemu Abuduweili, Ruixuan Liu, Changliu Liu | [Abstract](https://arxiv.org/abs/2411.15711) · [PDF](https://arxiv.org/pdf/2411.15711) | rule-assigned |
 | 2024-11-12 | Human Arm Pose Estimation with a Shoulder-worn Force-Myography Device for Human-Robot Interaction | Rotem Atari, Eran Bamani, Avishai Sintov | [Abstract](https://arxiv.org/abs/2411.07644) · [PDF](https://arxiv.org/pdf/2411.07644) | rule-assigned |
 | 2024-11-08 | Acoustic-based 3D Human Pose Estimation Robust to Human Position | Yusuke Oumi, Yuto Shibata, Go Irie, Akisato Kimura et al. | [Abstract](https://arxiv.org/abs/2411.07165) · [PDF](https://arxiv.org/pdf/2411.07165) | rule-assigned |
 | 2024-08-28 | Multi-view Pose Fusion for Occlusion-Aware 3D Human Pose Estimation | Laura Bragagnolo, Matteo Terreran, Davide Allegro, Stefano Ghidoni | [Abstract](https://arxiv.org/abs/2408.15810) · [PDF](https://arxiv.org/pdf/2408.15810) | rule-assigned |

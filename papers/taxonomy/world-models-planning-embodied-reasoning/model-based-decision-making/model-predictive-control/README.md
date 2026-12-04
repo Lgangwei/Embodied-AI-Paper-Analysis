@@ -1,12 +1,12 @@
 # Model Predictive Control · 模型预测控制
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Model-based%20Decision%20Making&specialty=Model%20Predictive%20Control#research-workbench)
 
-> 11 conference papers · 306 recent arXiv papers
+> 11 conference papers · 310 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -36,10 +36,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Nonlinear Model Predictive Control with Cost Function Scheduling for a Wheeled Mobile Robot | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS47612.2022.9981066) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981066) | rule-assigned |
 | 2022 | SMS-MPC: Adversarial Learning-based Simultaneous Prediction Control with Single Model for Mobile Robots | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS47612.2022.9981289) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981289) | rule-assigned |
 
-## Recent arXiv papers (306)
+## Recent arXiv papers (310)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics | Zeyu Shen, Shiji Peng, Enrique Mallada, Zhuoyuan Wang et al. | [Abstract](https://arxiv.org/abs/2612.03242) · [PDF](https://arxiv.org/pdf/2612.03242) | rule-assigned |
+| 2026-11-30 | Efficient Transport-Driven Dynamic Safety Fields for Predictive Control | Shanshan Zhao, Sheila Sutjipto, Lan Wu, Teresa Vidal-Calleja | [Abstract](https://arxiv.org/abs/2611.40638) · [PDF](https://arxiv.org/pdf/2611.40638) | rule-assigned |
+| 2026-11-29 | Learning to Probe LLM-Generated Controllers Online with Conformally Regularized Data Sampling | Sihang Wei, Melkior Ornik, Hiroyasu Tsukamoto | [Abstract](https://arxiv.org/abs/2611.40112) · [PDF](https://arxiv.org/pdf/2611.40112) | rule-assigned |
+| 2026-11-29 | Human Predictive Control of Welding Robot through Generative AI Enhanced Human-Robot Collaboration | Yue Cao, Ninshu Ma, Qiang Ye, YuMing Zhang | [Abstract](https://arxiv.org/abs/2611.40107) · [PDF](https://arxiv.org/pdf/2611.40107) | rule-assigned |
+| 2026-11-29 | Behavior Generation for the Real World: A Tutorial on AICON | Vito Mengers, Adrian Pfisterer, Patrick Lowin, Pu Xu et al. | [Abstract](https://arxiv.org/abs/2611.39746) · [PDF](https://arxiv.org/pdf/2611.39746) | rule-assigned |
+| 2026-11-27 | DPMPC: Learning Diffusion Priors for Model Predictive Control | Minghui Ye, Ahmed H. Elsheikh | [Abstract](https://arxiv.org/abs/2611.37845) · [PDF](https://arxiv.org/pdf/2611.37845) | rule-assigned |
 | 2026-11-16 | BoBDeLaN: Bounded-Bandwidth Context Adaptation for Deep Lagrangian Robot Control | Lucas Schulze, Sucheth Shenoy, Jan Peters, Oleg Arenz | [Abstract](https://arxiv.org/abs/2611.21209) · [PDF](https://arxiv.org/pdf/2611.21209) | rule-assigned |
 | 2026-11-14 | Leaning Over to Reach Far-Away Objects | Allen Devaraj, William Xie, Nikolaus Correll | [Abstract](https://arxiv.org/abs/2611.19100) · [PDF](https://arxiv.org/pdf/2611.19100) | rule-assigned |
 | 2026-11-13 | Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation | Zihao Lu, Trong Gia Hung Nguyen, Fuquan Wang, Yifan Zhu | [Abstract](https://arxiv.org/abs/2611.18298) · [PDF](https://arxiv.org/pdf/2611.18298) | reviewed |
@@ -84,7 +90,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-19 | Hybrid Feedback Sampling for Sample-Efficient Model Predictive Control | Chaoyi Pan, Zeji Yi, John Zhang, Zachary Manchester et al. | [Abstract](https://arxiv.org/abs/2608.19443) · [PDF](https://arxiv.org/pdf/2608.19443) | rule-assigned |
 | 2026-08-11 | Nonlinear Model Predictive Control via Sequential Convex Programming for Drone-to-Drone Docking | Neeraj Balachandar, Shriram Hari, Vishnu R. Unni | [Abstract](https://arxiv.org/abs/2608.10542) · [PDF](https://arxiv.org/pdf/2608.10542) | rule-assigned |
 | 2026-07-31 | Motion Planning for Mobile Manipulators Navigating Doorways via Model Predictive Control | Kasra Sinaei, Kasun Weerakoon, Christopher Bradley, Seyed Abolfazl Fakoorian et al. | [Abstract](https://arxiv.org/abs/2608.00206) · [PDF](https://arxiv.org/pdf/2608.00206) | rule-assigned |
-| 2026-07-28 | Temporal-Distance JEPA: Plan-Aware Representation Learning for Latent World Model Predictive Control | Jiaxin Bai, Jiaxuan Xiong | [Abstract](https://arxiv.org/abs/2607.25337) · [PDF](https://arxiv.org/pdf/2607.25337) | rule-assigned |
+| 2026-07-28 | Progress-JEPA: Plan-Aware Representation Learning for Latent World Model Predictive Control | Jiaxin Bai, Jiaxuan Xiong | [Abstract](https://arxiv.org/abs/2607.25337) · [PDF](https://arxiv.org/pdf/2607.25337) | rule-assigned |
 | 2026-07-27 | Amortising Trajectory Optimisation for Residual MPC via Implicit Contact Differentiation | Daniel Layeghi, Thomas Corbères, Calum Arnott, Aditya Kamireddypalli et al. | [Abstract](https://arxiv.org/abs/2607.24959) · [PDF](https://arxiv.org/pdf/2607.24959) | rule-assigned |
 | 2026-07-24 | Safe Learning Predictive Control for Ego-World Robotic Systems | Davide Valenti, Giuseppe Notarstefano | [Abstract](https://arxiv.org/abs/2607.22225) · [PDF](https://arxiv.org/pdf/2607.22225) | rule-assigned |
 | 2026-07-14 | Adapting Generalist Vehicle Models for High-Speed MPC Across Terrains | Rwik Rana, Jesse Quattrociocchi, Christian Ellis, Nathan Tsoi et al. | [Abstract](https://arxiv.org/abs/2607.13319) · [PDF](https://arxiv.org/pdf/2607.13319) | rule-assigned |
@@ -344,8 +350,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-17 | Biased-MPPI: Informing Sampling-Based Model Predictive Control by Fusing Ancillary Controllers | Elia Trevisan, Javier Alonso-Mora | [Abstract](https://arxiv.org/abs/2401.09241) · [PDF](https://arxiv.org/pdf/2401.09241) | rule-assigned |
 | 2024-01-10 | BoundMPC: Cartesian path following with error bounds based on model predictive control in the joint space | Thies Oelerich, Florian Beck, Christian Hartl-Nesic, Andreas Kugi | [Abstract](https://arxiv.org/abs/2401.05057) · [PDF](https://arxiv.org/pdf/2401.05057) | rule-assigned |
 | 2023-12-09 | Signatures Meet Dynamic Programming: Generalizing Bellman Equations for Trajectory Following | Motoya Ohnishi, Iretiayo Akinola, Jie Xu, Ajay Mandlekar et al. | [Abstract](https://arxiv.org/abs/2312.05547) · [PDF](https://arxiv.org/pdf/2312.05547) | rule-assigned |
-| 2023-11-29 | ReLU-QP: A GPU-Accelerated Quadratic Programming Solver for Model-Predictive Control | Arun L. Bishop, John Z. Zhang, Swaminathan Gurumurthy, Kevin Tracy et al. | [Abstract](https://arxiv.org/abs/2311.18056) · [PDF](https://arxiv.org/pdf/2311.18056) | rule-assigned |
-| 2023-11-25 | Automated Lane Merging via Game Theory and Branch Model Predictive Control | Luyao Zhang, Shaohang Han, Sergio Grammatico | [Abstract](https://arxiv.org/abs/2311.14916) · [PDF](https://arxiv.org/pdf/2311.14916) | rule-assigned |
 
 ---
 

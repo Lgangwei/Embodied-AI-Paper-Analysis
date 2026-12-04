@@ -1,12 +1,12 @@
 # Tools & Articulated Objects · 工具与关节物体操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Contact-rich%20Manipulation&specialty=Tools%20%26%20Articulated%20Objects#research-workbench)
 
-> 37 conference papers · 121 recent arXiv papers
+> 37 conference papers · 124 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -62,10 +62,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Sim2Real2: Actively Building Explicit Physics Model for Precise Articulated Object Manipulation | ICRA · Sim2Real | [Paper](https://arxiv.org/abs/2302.10693) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160370) | rule-assigned |
 | 2023 | Learning Environment-Aware Affordance for 3D Articulated Object Manipulation under Occlusions | NeurIPS · Manipulation | [Paper](https://arxiv.org/pdf/2309.07510) · [Index](https://dblp.org/rec/journals/corr/abs-2309-07510) | rule-assigned |
 
-## Recent arXiv papers (121)
+## Recent arXiv papers (124)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use | Priyanka Mandikal, Shivin Dass, Roberto Martín-Martín, Kristen Grauman | [Abstract](https://arxiv.org/abs/2612.04995) · [PDF](https://arxiv.org/pdf/2612.04995) | rule-assigned |
+| 2026-11-30 | Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence | Mohsen Kaboli | [Abstract](https://arxiv.org/abs/2612.00432) · [PDF](https://arxiv.org/pdf/2612.00432) | rule-assigned |
+| 2026-11-30 | HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction | Tiantian Wei, Junsheng Ding, Luca Collorone, Weihang Li et al. | [Abstract](https://arxiv.org/abs/2611.41593) · [PDF](https://arxiv.org/pdf/2611.41593) | rule-assigned |
+| 2026-11-29 | Pre-Execution Robot Energy Prediction in Milling via a Jacobian-Aware Current-First Cascade | Yecheng Jiao, Chenglin Li, Kai Ren, Yunfeng Zhang | [Abstract](https://arxiv.org/abs/2611.39433) · [PDF](https://arxiv.org/pdf/2611.39433) | rule-assigned |
+| 2026-11-20 | EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection | Yingting Zhou, Yuyin Zhou, Yongliang Wang, Haoran Li et al. | [Abstract](https://arxiv.org/abs/2611.27797) · [PDF](https://arxiv.org/pdf/2611.27797) | rule-assigned |
 | 2026-11-17 | InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation | Chen Zhao, Zipeng Ye, Shifeng Bao, Yihan Lin et al. | [Abstract](https://arxiv.org/abs/2611.22584) · [PDF](https://arxiv.org/pdf/2611.22584) | rule-assigned |
 | 2026-11-09 | Flip Anything with Agentic Robotics Self-Learning | Shuangyu Xie, Kaiyuan Chen, Ken Goldberg | [Abstract](https://arxiv.org/abs/2611.11941) · [PDF](https://arxiv.org/pdf/2611.11941) | rule-assigned |
 | 2026-10-27 | Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use | Baptiste Bonin, Caro Strickland, Audrey Durand | [Abstract](https://arxiv.org/abs/2610.37533) · [PDF](https://arxiv.org/pdf/2610.37533) | rule-assigned |
@@ -74,7 +79,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-12 | Observe, Share, or Predict? Disentangling Partner Information in Embodied Multi-Agent Collaboration | Adrián Szlatincsán, Filippo Ziliotto, Bruno Lepri, Luciano Serafini et al. | [Abstract](https://arxiv.org/abs/2610.16895) · [PDF](https://arxiv.org/pdf/2610.16895) | rule-assigned |
 | 2026-10-12 | Constraint-Decomposed Impedance Control from Generative Policy for Articulated Object Manipulation | Kyungseo Park, Byeongdo Lim, Jungbin Lim, Minseok Choi et al. | [Abstract](https://arxiv.org/abs/2610.16316) · [PDF](https://arxiv.org/pdf/2610.16316) | rule-assigned |
 | 2026-10-09 | Towards a Unified Taxonomy of Agricultural Harvesting Technologies: Linking Physical Interaction, Automation, and Selectivity | Renato Cristiano Torres, Fabiano Mariath D Oliveira, Claudio Gottschalg Duque | [Abstract](https://arxiv.org/abs/2610.13688) · [PDF](https://arxiv.org/pdf/2610.13688) | rule-assigned |
-| 2026-10-08 | SpatialHarness: Test-Time Spatial Scaffolding for Fine Robotic Manipulation | Jiayu Wang, Yue Yu, Bin Zhu, Zhiyao Yang et al. | [Abstract](https://arxiv.org/abs/2610.12457) · [PDF](https://arxiv.org/pdf/2610.12457) | rule-assigned |
 | 2026-10-06 | SMART: Zero-Shot Sim-to-Real Articulated Object Manipulation via Large-Scale Synthetic Pretraining | Jicong Ao, Shuhan Jiang, Yuling Zhong, Yanwen Liu et al. | [Abstract](https://arxiv.org/abs/2610.07652) · [PDF](https://arxiv.org/pdf/2610.07652) | rule-assigned |
 | 2026-09-30 | Spatial Strategies, Not Actions: Vector-Quantized Geodesics as Tools for LLM-Driven Agents | Gabriel Turinici | [Abstract](https://arxiv.org/abs/2610.00613) · [PDF](https://arxiv.org/pdf/2610.00613) | rule-assigned |
 | 2026-09-29 | Learning to Explore Hidden Kinematics for Articulated Object Manipulation | Ruiyao Liu, Boshu Lei, Zhuoyang Pan, Kostas Daniilidis | [Abstract](https://arxiv.org/abs/2609.36553) · [PDF](https://arxiv.org/pdf/2609.36553) | rule-assigned |
@@ -186,7 +190,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-04 | PoCo: Policy Composition from and for Heterogeneous Robot Learning | Lirui Wang, Jialiang Zhao, Yilun Du, Edward H. Adelson et al. | [Abstract](https://arxiv.org/abs/2402.02511) · [PDF](https://arxiv.org/pdf/2402.02511) | rule-assigned |
 | 2024-02-01 | Deep hybrid models: infer and plan in a dynamic world | Matteo Priorelli, Ivilin Peev Stoianov | [Abstract](https://arxiv.org/abs/2402.10088) · [PDF](https://arxiv.org/pdf/2402.10088) | rule-assigned |
 | 2024-01-28 | Data-Driven Strategies for Coping with Incomplete DVL Measurements | Nadav Cohen, Itzik Klein | [Abstract](https://arxiv.org/abs/2401.15620) · [PDF](https://arxiv.org/pdf/2401.15620) | rule-assigned |
-| 2023-12-03 | SAGE: Bridging Semantic and Actionable Parts for GEneralizable Manipulation of Articulated Objects | Haoran Geng, Songlin Wei, Congyue Deng, Bokui Shen et al. | [Abstract](https://arxiv.org/abs/2312.01307) · [PDF](https://arxiv.org/pdf/2312.01307) | rule-assigned |
 
 ---
 

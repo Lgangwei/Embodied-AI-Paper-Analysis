@@ -1,12 +1,12 @@
 # Autoregressive & Tokenized Actions · 自回归与动作标记化
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generative%20Action%20Policies&specialty=Autoregressive%20%26%20Tokenized%20Actions#research-workbench)
 
-> 1 conference papers · 17 recent arXiv papers
+> 1 conference papers · 20 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,10 +26,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2025 | CARP: Visuomotor Policy Learning via Coarse-to-Fine Autoregressive Prediction | ICCV · Visuomotor | [Paper](https://arxiv.org/pdf/2412.06782) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01250) | rule-assigned |
 
-## Recent arXiv papers (17)
+## Recent arXiv papers (20)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-01 | Residual Ordered Action Tokenization | Kai Zhao, Zhixing Yang, Qihua Wu, Yaying Lei et al. | [Abstract](https://arxiv.org/abs/2612.00919) · [PDF](https://arxiv.org/pdf/2612.00919) | rule-assigned |
+| 2026-11-26 | CarryQ: Temporal Error Compensation for Robot Action Tokenization | Shuaijun Liu, Feiyang You, Chenglong Zhang, Shuyang Hao et al. | [Abstract](https://arxiv.org/abs/2611.35389) · [PDF](https://arxiv.org/pdf/2611.35389) | rule-assigned |
+| 2026-11-21 | NAT: Scaling Causal Neural Action Tokenizers Across Embodiments | Ahad Jawaid, Alexander Swerdlow, Yu Xiang | [Abstract](https://arxiv.org/abs/2611.28873) · [PDF](https://arxiv.org/pdf/2611.28873) | rule-assigned |
 | 2026-11-17 | BiCAT: Bimanual Coordination Action Tokenization | Xuanwei Liu, Guipu Cao, Zhongyi Luo, Jiafei Duan | [Abstract](https://arxiv.org/abs/2611.23499) · [PDF](https://arxiv.org/pdf/2611.23499) | rule-assigned |
 | 2026-11-11 | ActionCodec2: A Streaming Action Tokenizer | Zibin Dong, Yicheng Liu, Shiduo Zhang, Tianyuan Yuan et al. | [Abstract](https://arxiv.org/abs/2611.15490) · [PDF](https://arxiv.org/pdf/2611.15490) | rule-assigned |
 | 2026-11-03 | Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs | Asher James Hancock, Boyi Li, Yuxiao Chen, Shuhan Tan et al. | [Abstract](https://arxiv.org/abs/2611.05249) · [PDF](https://arxiv.org/pdf/2611.05249) | rule-assigned |

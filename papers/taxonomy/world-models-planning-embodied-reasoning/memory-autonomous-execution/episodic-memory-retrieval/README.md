@@ -1,7 +1,7 @@
 # Episodic Memory & Retrieval · 情景记忆与经验检索
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Memory%20%26%20Autonomous%20Execution&specialty=Episodic%20Memory%20%26%20Retrieval#research-workbench)
@@ -32,6 +32,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-30 | RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience | Jiaqi Li, Guangming Wang, Shuntian Zheng, Zitong Zhang et al. | [Abstract](https://arxiv.org/abs/2611.41672) · [PDF](https://arxiv.org/pdf/2611.41672) | rule-assigned |
 | 2026-11-18 | RecallFlow: Episodic Memory as the Source Distribution of Generative Robot Policies | Xuji Zhang, Qilin Zhong, Zichen Zhang, Wei Zhai et al. | [Abstract](https://arxiv.org/abs/2611.23731) · [PDF](https://arxiv.org/pdf/2611.23731) | rule-assigned |
 | 2026-11-05 | Embodied RAG++: Retrieval-Augmented Generation From What Exists to What Works in Embodied Scenes | Fan Yang, Tatsuya Kikuzuki, Jun Liang, Jun Liu et al. | [Abstract](https://arxiv.org/abs/2611.07517) · [PDF](https://arxiv.org/pdf/2611.07517) | rule-assigned |
 | 2026-10-22 | CMAR-search: Commonsense and Memory Augmented Reasoning for Object Search in Dynamic Interactive Environments | Kaiyao Liao, Qingfeng Li, Xinlei Zhang, Chen Chen et al. | [Abstract](https://arxiv.org/abs/2610.30606) · [PDF](https://arxiv.org/pdf/2610.30606) | rule-assigned |
@@ -45,7 +46,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-10 | Memory as Plans: World-Action Modeling with Memory-Grounded Planning | Sizhe Zhao, Haozhe Xie, Weiyu Zhao, Chenchu Zhang et al. | [Abstract](https://arxiv.org/abs/2609.11561) · [PDF](https://arxiv.org/pdf/2609.11561) | rule-assigned |
 | 2026-09-09 | PACE: Perceived-Latency-Aware Cascading Service Routing and Filler Control for QoE-Efficient Retrieval-Augmented Dialogue Serving | Lin Huang, Yujuan Tan, Weisheng Li, Lixiang Zeng et al. | [Abstract](https://arxiv.org/abs/2609.10372) · [PDF](https://arxiv.org/pdf/2609.10372) | rule-assigned |
 | 2026-08-22 | Building Rapport with Self-Disclosure in Human-Robot Interaction | Haritha Anupindi, Chayan Sarkar, Tapas Nayak, Marynel Vazquez | [Abstract](https://arxiv.org/abs/2611.09905) · [PDF](https://arxiv.org/pdf/2611.09905) | rule-assigned |
-| 2026-08-12 | Video2Track: From Real-World Interaction Videos to Steerable Adversarial Closed-Track Testing for Automated Driving Systems | Mengjie Tian, Xinrui Zhang, Tianyu Li, Peizhi Zhang et al. | [Abstract](https://arxiv.org/abs/2608.11592) · [PDF](https://arxiv.org/pdf/2608.11592) | rule-assigned |
 | 2026-07-27 | Not Forgotten: Implementation and Evaluation of a Personalized Episodic Memory for the Humanoid Robot Head Kim | Steve Aschenbrenner, Marcel Heisler, Thomas Sievers, Christian Becker-Asano | [Abstract](https://arxiv.org/abs/2607.24190) · [PDF](https://arxiv.org/pdf/2607.24190) | rule-assigned |
 | 2026-07-15 | Chat2Scenic: An Iterative RAG-Based Framework for Scenario Generation in Autonomous Driving | Yuan Gao, Wenting Miao, Mattia Piccinini, Haoyu Wang et al. | [Abstract](https://arxiv.org/abs/2607.14387) · [PDF](https://arxiv.org/pdf/2607.14387) | rule-assigned |
 | 2026-07-08 | End-to-End LLM Flight Planning with RAG-based Memory and Multi-modal Coach Agent | Amin Tabrizian, Arsyi Aziz, Aarifah Ullah, Mahyar Ghazanfari et al. | [Abstract](https://arxiv.org/abs/2607.06964) · [PDF](https://arxiv.org/pdf/2607.06964) | rule-assigned |

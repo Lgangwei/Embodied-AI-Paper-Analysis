@@ -1,12 +1,12 @@
 # World-model Planning · 世界模型辅助规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Model-based%20Decision%20Making&specialty=World-model%20Planning#research-workbench)
 
-> 2 conference papers · 28 recent arXiv papers
+> 2 conference papers · 32 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,10 +27,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | IMPASTO: Integrating Model-Based Planning with Learned Dynamics Models for Robotic Oil Painting Reproduction | ICRA · Dynamics Model | [Paper](https://arxiv.org/pdf/2603.29315) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696393) | rule-assigned |
 | 2025 | Sparse Imagination for Efficient Visual World Model Planning | ICLR · World Model | [Paper](https://arxiv.org/abs/2506.01392) · [Index](https://dblp.org/rec/journals/corr/abs-2506-01392) | rule-assigned |
 
-## Recent arXiv papers (28)
+## Recent arXiv papers (32)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-30 | WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception | Yutian Zhang, Siyuan Ma, Runhan Huang, Hanyu Zhu et al. | [Abstract](https://arxiv.org/abs/2611.41697) · [PDF](https://arxiv.org/pdf/2611.41697) | rule-assigned |
+| 2026-11-28 | Closed-form Action Projection for Constrained World Model Planning in Robotics | Hasan Taha Bagci, Jieyi Bi, Fatma Elif Yalcindag, Xiang Zhou et al. | [Abstract](https://arxiv.org/abs/2611.38921) · [PDF](https://arxiv.org/pdf/2611.38921) | rule-assigned |
+| 2026-11-24 | Disentangling Visual Dynamics for World Model Planning | Yuhong Shi, Yihan Guo, Jie Wei, Jianyi Liu et al. | [Abstract](https://arxiv.org/abs/2611.32228) · [PDF](https://arxiv.org/pdf/2611.32228) | rule-assigned |
+| 2026-11-20 | SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning | Anqi Li, Kai Liu, Linghe Kong, Yulun Zhang | [Abstract](https://arxiv.org/abs/2611.27639) · [PDF](https://arxiv.org/pdf/2611.27639) | rule-assigned |
 | 2026-11-18 | ProbeShare: Probing a Few, Sharing Across Many for Fast World-Model Planning | Zejian Kang, Xiantao Lin, Zekai Chen, Boyang Shen et al. | [Abstract](https://arxiv.org/abs/2611.24229) · [PDF](https://arxiv.org/pdf/2611.24229) | rule-assigned |
 | 2026-11-18 | GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning | Yangchen Zhao, Ali Payani, Caiwen Ding | [Abstract](https://arxiv.org/abs/2611.25134) · [PDF](https://arxiv.org/pdf/2611.25134) | rule-assigned |
 | 2026-11-17 | Manufacturing Differential Sparsity: Planner-Hardware Co-Design for Efficient World Model Planning | Wenbo Zhu, Paul Yi-Chia Chen, Yuanhan Li, Zishen Wan et al. | [Abstract](https://arxiv.org/abs/2611.22483) · [PDF](https://arxiv.org/pdf/2611.22483) | rule-assigned |

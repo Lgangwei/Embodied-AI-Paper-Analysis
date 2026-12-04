@@ -1,7 +1,7 @@
 # Global Path Planning · 全局路径规划 · arXiv 2024
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -34,7 +34,7 @@
 | 2024-12-10 | Coverage Path Planning in Precision Agriculture: Algorithms, Applications, and Key Benefits | Jahid Chowdhury Choton, William H. Hsu | [Abstract](https://arxiv.org/abs/2412.19813) · [PDF](https://arxiv.org/pdf/2412.19813) | rule-assigned |
 | 2024-12-08 | Self-supervised cost of transport estimation for multimodal path planning | Vincent Gherold, Ioannis Mandralis, Eric Sihite, Adarsh Salagame et al. | [Abstract](https://arxiv.org/abs/2412.06101) · [PDF](https://arxiv.org/pdf/2412.06101) | rule-assigned |
 | 2024-12-07 | Asymptotically Optimal Sampling-Based Path Planning Using Bidirectional Guidance Heuristic | Yi Wang, Bingxian Mu | [Abstract](https://arxiv.org/abs/2412.05754) · [PDF](https://arxiv.org/pdf/2412.05754) | rule-assigned |
-| 2024-12-05 | CALMM-Drive: Confidence-Aware Autonomous Driving with Large Multimodal Model | Ruoyu Yao, Yubin Wang, Haichao Liu, Rui Yang et al. | [Abstract](https://arxiv.org/abs/2412.04209) · [PDF](https://arxiv.org/pdf/2412.04209) | rule-assigned |
+| 2024-12-05 | PRIMA: Preference-Informed Multimodal Trajectory Planning with Vision-Language Model for Autonomous Driving | Ruoyu Yao, Yubin Wang, Haichao Liu, Rui Yang et al. | [Abstract](https://arxiv.org/abs/2412.04209) · [PDF](https://arxiv.org/pdf/2412.04209) | rule-assigned |
 | 2024-12-04 | Resilient Timed Elastic Band Planner for Collision-Free Navigation in Unknown Environments | Geesara Kulathunga, Abdurrahman Yilmaz, Zhuoling Huang, Ibrahim Hroob et al. | [Abstract](https://arxiv.org/abs/2412.03174) · [PDF](https://arxiv.org/pdf/2412.03174) | rule-assigned |
 | 2024-12-04 | Genetic Algorithm Based System for Path Planning with Unmanned Aerial Vehicles Swarms in Cell-Grid Environments | Alejandro Puente-Castro, Enrique Fernandez-Blanco, Daniel Rivero | [Abstract](https://arxiv.org/abs/2412.03433) · [PDF](https://arxiv.org/pdf/2412.03433) | rule-assigned |
 | 2024-12-03 | Self-Supervised Learning-Based Path Planning and Obstacle Avoidance Using PPO and B-Splines in Unknown Environments | Shahab Shokouhi, Oguzhan Oruc, May-Win Thein | [Abstract](https://arxiv.org/abs/2412.02176) · [PDF](https://arxiv.org/pdf/2412.02176) | rule-assigned |

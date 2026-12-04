@@ -1,12 +1,12 @@
 # Terrain Adaptation · 地形适应
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Quadruped%20%26%20Multilegged%20Locomotion&specialty=Terrain%20Adaptation#research-workbench)
 
-> 8 conference papers · 36 recent arXiv papers
+> 8 conference papers · 37 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -33,10 +33,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Proprioception and Tail Control Enable Extreme Terrain Traversal by Quadruped Robots | IROS · Quadruped | [Paper](https://arxiv.org/pdf/2303.04781) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342384) | rule-assigned |
 | 2022 | A passive, asymmetrically-compliant knee joint improves obstacle traversal in an insect-scale legged robot | IROS · Legged | [Paper](https://doi.org/10.1109/IROS47612.2022.9981497) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981497) | rule-assigned |
 
-## Recent arXiv papers (36)
+## Recent arXiv papers (37)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-26 | Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model | Zikun Zhuang, Ming Lei, Jun Wang, Malin Wang et al. | [Abstract](https://arxiv.org/abs/2611.35752) · [PDF](https://arxiv.org/pdf/2611.35752) | rule-assigned |
 | 2026-11-05 | STEP: Spatiotemporal Training with Explicit Prediction for Perceptive Humanoid Locomotion | Youhao Lyu, Chenghao Sun, Zhenxuan Ding, Shuting Zhang et al. | [Abstract](https://arxiv.org/abs/2611.08097) · [PDF](https://arxiv.org/pdf/2611.08097) | rule-assigned |
 | 2026-10-07 | Terrain Traversal Without Motion Priors: Expert-Routed Humanoid Locomotion at Deployment Fidelity | Thanh Ly, Chien Le, Truong-Duy Dang, Duy M. H. Nguyen et al. | [Abstract](https://arxiv.org/abs/2610.14061) · [PDF](https://arxiv.org/pdf/2610.14061) | rule-assigned |
 | 2026-10-05 | BRACE: Adapting Whole-Body References for Force and Terrain Aware Humanoid Motion Tracking | Sudarshan Harithas, Chen Yu, Juan Borbon, Shubhankar Mondal et al. | [Abstract](https://arxiv.org/abs/2610.07052) · [PDF](https://arxiv.org/pdf/2610.07052) | rule-assigned |

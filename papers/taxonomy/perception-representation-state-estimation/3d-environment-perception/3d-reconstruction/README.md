@@ -1,12 +1,12 @@
 # 3D Reconstruction · 三维重建
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=3D%20Reconstruction#research-workbench)
 
-> 8 conference papers · 249 recent arXiv papers
+> 8 conference papers · 253 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -33,10 +33,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Dynamic 3D Gaussian Tracking for Graph-Based Neural Dynamics Modeling | CoRL · Dynamics Model | [Paper](https://arxiv.org/abs/2410.18912) · [Index](https://dblp.org/rec/journals/corr/abs-2410-18912) | rule-assigned |
 | 2024 | Touch-GS: Visual-Tactile Supervised 3D Gaussian Splatting | IROS · Tactile | [Paper](https://arxiv.org/pdf/2403.09875) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802412) | rule-assigned |
 
-## Recent arXiv papers (249)
+## Recent arXiv papers (253)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait | Liming Kuang, Yordanka Velikova, Luca Collorone, Arthur Moreau et al. | [Abstract](https://arxiv.org/abs/2612.04350) · [PDF](https://arxiv.org/pdf/2612.04350) | rule-assigned |
+| 2026-12-01 | PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes | Sibaek Lee, Seongbo Ha, Minchul Kang, Kyeongsu Kang et al. | [Abstract](https://arxiv.org/abs/2612.01495) · [PDF](https://arxiv.org/pdf/2612.01495) | rule-assigned |
+| 2026-11-30 | VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction | Rui Xu, Kai Deng, Siyuan Gao, Yigong Zhang et al. | [Abstract](https://arxiv.org/abs/2611.41137) · [PDF](https://arxiv.org/pdf/2611.41137) | rule-assigned |
+| 2026-11-24 | View Management with Gaussian Placement and Opacity Regularization for Online 3DGS | Dong Hwi Kim, Park Sangwon, Chaehyeon Song, Ayoung Kim | [Abstract](https://arxiv.org/abs/2611.32025) · [PDF](https://arxiv.org/pdf/2611.32025) | rule-assigned |
+| 2026-11-24 | Neural Implicit Representation for Bathymetry Estimation using Sidescan Sonar Imagery | Tianxiang Lin, Sacchin Sundar, Fenghao Liu, Onur Bagoren et al. | [Abstract](https://arxiv.org/abs/2611.33118) · [PDF](https://arxiv.org/pdf/2611.33118) | rule-assigned |
 | 2026-11-18 | TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors | Yoobin Shin, Jaeyoung Lee, Jieun Kang, Hyun Song et al. | [Abstract](https://arxiv.org/abs/2611.24207) · [PDF](https://arxiv.org/pdf/2611.24207) | reviewed |
 | 2026-11-18 | Improving While Deployed: Learning Proactive End-to-End Driving from Imperfect Human Takeover Data | Yangang Ren, Di Zeng, Jun Li, Zirui Li et al. | [Abstract](https://arxiv.org/abs/2611.23719) · [PDF](https://arxiv.org/pdf/2611.23719) | rule-assigned |
 | 2026-11-16 | Déjà-Events: Multi-view 3D Geometry with Event Cameras via Sparsity-Aware Adaptive Gating | Arda Cinar Demirtas, Pablo Varela Bernal, Marc Pollefeys, Sunghwan Hong | [Abstract](https://arxiv.org/abs/2611.21302) · [PDF](https://arxiv.org/pdf/2611.21302) | rule-assigned |
@@ -70,7 +75,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-08 | DA-NBV: A Direction-Aware Next-Best-View Planner for Efficient 3D Reconstruction of Ships at Sea | Jiaming Chen, Juntao Yang, Zhentao Zou, Qi Ming et al. | [Abstract](https://arxiv.org/abs/2608.08025) · [PDF](https://arxiv.org/pdf/2608.08025) | rule-assigned |
 | 2026-08-05 | RORA: Realistic Object Reconstruction with Articulation | Hyesung Lee, Youngseon Lee, Kyutae Lee, Dongjun Lee et al. | [Abstract](https://arxiv.org/abs/2608.04842) · [PDF](https://arxiv.org/pdf/2608.04842) | rule-assigned |
 | 2026-08-02 | Swimm3R: Splatting with Medium-aware SfM for Underwater 3D Reconstruction | Minseong Kweon, Junaed Sattar | [Abstract](https://arxiv.org/abs/2608.00950) · [PDF](https://arxiv.org/pdf/2608.00950) | rule-assigned |
-| 2026-08-02 | Stipple: Real-Time Incremental Gaussian Splatting with Visual-Inertial Tracking | Kilian Northoff, Mateo de Mayo, Daniel Cremers | [Abstract](https://arxiv.org/abs/2608.00931) · [PDF](https://arxiv.org/pdf/2608.00931) | rule-assigned |
 | 2026-07-27 | Quality-Adaptive Multi-UAV 3D Reconstruction with Sparse Workload Redistribution | Benjamin Sportich, Kenza Boubakri, Olivier Simonin, Alessandro Renzaglia | [Abstract](https://arxiv.org/abs/2607.24233) · [PDF](https://arxiv.org/pdf/2607.24233) | rule-assigned |
 | 2026-07-24 | SM4RT: Learning Structured Motion Geometry for 4D Reconstruction | Shing Ho J. Lin, Wenzhao Zheng, Dong Zhuo, Yuqi Wu et al. | [Abstract](https://arxiv.org/abs/2607.22534) · [PDF](https://arxiv.org/pdf/2607.22534) | rule-assigned |
 | 2026-07-17 | ImprovedVBGS: Real-time Continual Variational Bayes Gaussian Splatting | Damani Mguni-Coker | [Abstract](https://arxiv.org/abs/2607.15542) · [PDF](https://arxiv.org/pdf/2607.15542) | rule-assigned |
@@ -81,7 +85,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-07-07 | MiLSD: A Micro Line-Segment Detector for Resource-Constrained Devices | Parsa Hassani Shariat Panahi, Amir Hossein Jalilvand, M. Hassan Najafi | [Abstract](https://arxiv.org/abs/2607.06600) · [PDF](https://arxiv.org/pdf/2607.06600) | rule-assigned |
 | 2026-07-05 | Semantic-Guided Progressive Object Removal with Gaussian Splatting | Xianliang Huang, Chen Xiao, Yuanxiang Ni, Guanming Liu et al. | [Abstract](https://arxiv.org/abs/2607.04144) · [PDF](https://arxiv.org/pdf/2607.04144) | rule-assigned |
 | 2026-07-03 | Fast 3D Foundation Model Initialized Gaussian Splatting | Anurag Dalal, Daniel Hagen, Kjell G. Robbersmyr, Kristian Muri Knausgård | [Abstract](https://arxiv.org/abs/2607.03209) · [PDF](https://arxiv.org/pdf/2607.03209) | rule-assigned |
-| 2026-07-01 | FastBridge: Closing the Model-Based Realization Gap in Safety Filters on 3D Gaussian Splatting for Fast Quadrotor Flight | Tscholl Dario, Nakka Yashwanth Kumar, Gunter Brian | [Abstract](https://arxiv.org/abs/2607.01200) · [PDF](https://arxiv.org/pdf/2607.01200) | rule-assigned |
+| 2026-07-01 | FastBridge: Closing the Model-Based Realization Gap in Safety Filters on 3D Gaussian Splatting for Fast Quadrotor Flight | Dario Tscholl, Yashwanth Kumar Nakka, Brian Gunter | [Abstract](https://arxiv.org/abs/2607.01200) · [PDF](https://arxiv.org/pdf/2607.01200) | rule-assigned |
 | 2026-06-29 | GaussLite: Online Task-Conditioned 3D Gaussian Splatting for Real-Time Robotic Mapping | Annika Thomas, Mason Peterson, Jonathan P. How | [Abstract](https://arxiv.org/abs/2606.30809) · [PDF](https://arxiv.org/pdf/2606.30809) | rule-assigned |
 | 2026-06-27 | CubifyGS: Object-Centric 3D Gaussian Splatting for Lifelong Dynamic Scene Maintenance | Bohan Ren, Dianyi Yang, Shiyang Liu, Yu Gao et al. | [Abstract](https://arxiv.org/abs/2606.28720) · [PDF](https://arxiv.org/pdf/2606.28720) | rule-assigned |
 | 2026-06-18 | Towards 3D karst underwater scene reconstruction from rotating sonar data | Georgios Evangelos Margaritis, Lionel Lapierre, Simon Rohou, Zhi Yan et al. | [Abstract](https://arxiv.org/abs/2606.20322) · [PDF](https://arxiv.org/pdf/2606.20322) | rule-assigned |
@@ -152,6 +156,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-10-14 | DrivingScene: A Multi-Task Online Feed-Forward 3D Gaussian Splatting Method for Dynamic Driving Scenes | Qirui Hou, Wenzhang Sun, Chang Zeng, Chunfeng Wang et al. | [Abstract](https://arxiv.org/abs/2510.24734) · [PDF](https://arxiv.org/pdf/2510.24734) | rule-assigned |
 | 2025-10-03 | Geometry Meets Vision: Revisiting Pretrained Semantics in Distilled Fields | Zhiting Mei, Ola Shorinwa, Anirudha Majumdar | [Abstract](https://arxiv.org/abs/2510.03104) · [PDF](https://arxiv.org/pdf/2510.03104) | rule-assigned |
 | 2025-10-02 | SIMSplat: Language-Aligned 4D Gaussian Splatting for Driving Scenario Generation | Sung-Yeon Park, Adam Lee, Juanwu Lu, Can Cui et al. | [Abstract](https://arxiv.org/abs/2510.02469) · [PDF](https://arxiv.org/pdf/2510.02469) | rule-assigned |
+| 2025-10-02 | Field2Sim: Turning In-Field Images into Simulation-Ready Plant Assets | Diram Tabaa, Gianni Di Caro | [Abstract](https://arxiv.org/abs/2510.01848) · [PDF](https://arxiv.org/pdf/2510.01848) | rule-assigned |
 | 2025-09-23 | Event-guided 3D Gaussian Splatting for Dynamic Human and Scene Reconstruction | Xiaoting Yin, Hao Shi, Kailun Yang, Jiajun Zhai et al. | [Abstract](https://arxiv.org/abs/2509.18566) · [PDF](https://arxiv.org/pdf/2509.18566) | rule-assigned |
 | 2025-09-22 | FGGS-LiDAR: Ultra-Fast, GPU-Accelerated Simulation from General 3DGS Models to LiDAR | Junzhe Wu, Yufei Jia, Yiyi Yan, Zhixing Chen et al. | [Abstract](https://arxiv.org/abs/2509.17390) · [PDF](https://arxiv.org/pdf/2509.17390) | rule-assigned |
 | 2025-09-20 | ST-GS: Vision-Based 3D Semantic Occupancy Prediction with Spatial-Temporal Gaussian Splatting | Xiaoyang Yan, Muleilan Pei, Shaojie Shen | [Abstract](https://arxiv.org/abs/2509.16552) · [PDF](https://arxiv.org/pdf/2509.16552) | rule-assigned |
@@ -160,7 +165,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-09-02 | AI-Driven Marine Robotics: Emerging Trends in Underwater Perception and Ecosystem Monitoring | Scarlett Raine, Tobias Fischer | [Abstract](https://arxiv.org/abs/2509.01878) · [PDF](https://arxiv.org/pdf/2509.01878) | rule-assigned |
 | 2025-08-29 | Complete Gaussian Splats from a Single Image with Denoising Diffusion Models | Ziwei Liao, Mohamed Sayed, Steven L. Waslander, Sara Vicente et al. | [Abstract](https://arxiv.org/abs/2508.21542) · [PDF](https://arxiv.org/pdf/2508.21542) | rule-assigned |
 | 2025-08-27 | DATR: Diffusion-based 3D Apple Tree Reconstruction Framework with Sparse-View | Tian Qiu, Alan Zoubi, Yiyuan Lin, Ruiming Du et al. | [Abstract](https://arxiv.org/abs/2508.19508) · [PDF](https://arxiv.org/pdf/2508.19508) | rule-assigned |
-| 2025-08-23 | Fiducial Marker Splatting for High-Fidelity Robotics Simulations | Diram Tabaa, Gianni Di Caro | [Abstract](https://arxiv.org/abs/2508.17012) · [PDF](https://arxiv.org/pdf/2508.17012) | rule-assigned |
+| 2025-08-23 | Hybrid Analytical-Learned Representations for Preserving Machine-Readable Patterns in Gaussian Splatting | Diram Tabaa, Gianni Di Caro | [Abstract](https://arxiv.org/abs/2508.17012) · [PDF](https://arxiv.org/pdf/2508.17012) | rule-assigned |
 | 2025-08-22 | HOSt3R: Keypoint-free Hand-Object 3D Reconstruction from RGB images | Anilkumar Swamy, Vincent Leroy, Philippe Weinzaepfel, Jean-Sébastien Franco et al. | [Abstract](https://arxiv.org/abs/2508.16465) · [PDF](https://arxiv.org/pdf/2508.16465) | rule-assigned |
 | 2025-08-21 | UnPose: Uncertainty-Guided Diffusion Priors for Zero-Shot Pose Estimation | Zhaodong Jiang, Ashish Sinha, Tongtong Cao, Yuan Ren et al. | [Abstract](https://arxiv.org/abs/2508.15972) · [PDF](https://arxiv.org/pdf/2508.15972) | rule-assigned |
 | 2025-08-16 | OASIS: Real-Time Opti-Acoustic Sensing for Intervention Systems in Unstructured Environments | Amy Phung, Richard Camilli | [Abstract](https://arxiv.org/abs/2508.12071) · [PDF](https://arxiv.org/pdf/2508.12071) | rule-assigned |
@@ -285,7 +290,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-02 | Di-NeRF: Distributed NeRF for Collaborative Learning with Relative Pose Refinement | Mahboubeh Asadi, Kourosh Zareinia, Sajad Saeedi | [Abstract](https://arxiv.org/abs/2402.01485) · [PDF](https://arxiv.org/pdf/2402.01485) | rule-assigned |
 | 2024-01-30 | Physical Priors Augmented Event-Based 3D Reconstruction | Jiaxu Wang, Junhao He, Ziyi Zhang, Renjing Xu | [Abstract](https://arxiv.org/abs/2401.17121) · [PDF](https://arxiv.org/pdf/2401.17121) | rule-assigned |
 | 2023-12-07 | Towards Knowledge-driven Autonomous Driving | Xin Li, Yeqi Bai, Pinlong Cai, Licheng Wen et al. | [Abstract](https://arxiv.org/abs/2312.04316) · [PDF](https://arxiv.org/pdf/2312.04316) | rule-assigned |
-| 2023-11-23 | Towards Transferable Multi-modal Perception Representation Learning for Autonomy: NeRF-Supervised Masked AutoEncoder | Xiaohao Xu | [Abstract](https://arxiv.org/abs/2311.13750) · [PDF](https://arxiv.org/pdf/2311.13750) | rule-assigned |
 
 ---
 

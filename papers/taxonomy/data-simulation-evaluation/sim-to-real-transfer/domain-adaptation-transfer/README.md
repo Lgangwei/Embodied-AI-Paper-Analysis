@@ -1,12 +1,12 @@
 # Domain Adaptation & Transfer · 域适配与迁移
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Sim-to-real%20Transfer&specialty=Domain%20Adaptation%20%26%20Transfer#research-workbench)
 
-> 42 conference papers · 269 recent arXiv papers
+> 42 conference papers · 273 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -67,10 +67,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Towards Inclusive HRI: Using Sim2Real to Address Underrepresentation in Emotion Expression Recognition | IROS · Sim2Real | [Paper](https://arxiv.org/pdf/2208.07472) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982252) | rule-assigned |
 | 2022 | Transferring Multi-Agent Reinforcement Learning Policies for Autonomous Driving using Sim-to-Real | IROS · Sim To Real | [Paper](https://arxiv.org/pdf/2203.11653) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981319) | rule-assigned |
 
-## Recent arXiv papers (269)
+## Recent arXiv papers (273)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | Real-to-Sim-to-Real Apple Picking: Targeted Domain Randomization via System Identification | Abhinav Jain, Stefan Lee, Cindy Grimm | [Abstract](https://arxiv.org/abs/2612.03552) · [PDF](https://arxiv.org/pdf/2612.03552) | rule-assigned |
+| 2026-12-01 | Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning | Shanshan Wang, Anlan Yu, Zaishu Chen, Wenjun Lyu et al. | [Abstract](https://arxiv.org/abs/2612.01738) · [PDF](https://arxiv.org/pdf/2612.01738) | rule-assigned |
+| 2026-12-01 | From Sim to Real and Back: A Physics Simulator for FIRST Tech Challenge | Lening Li, Na Li | [Abstract](https://arxiv.org/abs/2612.00691) · [PDF](https://arxiv.org/pdf/2612.00691) | rule-assigned |
+| 2026-11-30 | SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning | Tianyuan Dai, Kevin Lin, Yunfan Jiang, Minghuan Liu et al. | [Abstract](https://arxiv.org/abs/2611.41502) · [PDF](https://arxiv.org/pdf/2611.41502) | rule-assigned |
+| 2026-11-27 | Propeller Damage Detection: Adapting Models to Diverse UAV Sizes | Gabriel Torre, Claudio Pose, Juan Giribet | [Abstract](https://arxiv.org/abs/2611.37770) · [PDF](https://arxiv.org/pdf/2611.37770) | rule-assigned |
+| 2026-11-23 | One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning | John Marangola, Antonia Bronars, Younghyo Park, Stephen Andrews et al. | [Abstract](https://arxiv.org/abs/2611.31588) · [PDF](https://arxiv.org/pdf/2611.31588) | rule-assigned |
+| 2026-11-20 | Neural Fidelity Calibration for Informative Sim-to-Real Adaptation | Youwei Yu, Lantao Liu | [Abstract](https://arxiv.org/abs/2611.28274) · [PDF](https://arxiv.org/pdf/2611.28274) | rule-assigned |
 | 2026-11-14 | Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer | Mahdi Nobar, Alisa Rupenyan, John Lygeros, Jürg Keller | [Abstract](https://arxiv.org/abs/2611.19318) · [PDF](https://arxiv.org/pdf/2611.19318) | rule-assigned |
 | 2026-11-13 | Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders | Pierre-Jean Lorentz, Pascal Egli, Edo Jelavic, Cliff Li et al. | [Abstract](https://arxiv.org/abs/2611.18365) · [PDF](https://arxiv.org/pdf/2611.18365) | rule-assigned |
 | 2026-11-11 | Reading the Table: Sim-to-Real Game State Detection for the Chef's Hat Card Game | Connor Gäde, Matthias Kerzel, Hauke Bünning, Jan-Gerrit Habekost et al. | [Abstract](https://arxiv.org/abs/2611.15524) · [PDF](https://arxiv.org/pdf/2611.15524) | rule-assigned |
@@ -263,8 +270,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-04-30 | CMD: Constraining Multimodal Distribution for Domain Adaptation in Stereo Matching | Zhelun Shen, Zhuo Li, Chenming Wu, Zhibo Rao et al. | [Abstract](https://arxiv.org/abs/2504.21302) · [PDF](https://arxiv.org/pdf/2504.21302) | rule-assigned |
 | 2025-04-29 | PRISM: Projection-based Reward Integration for Scene-Aware Real-to-Sim-to-Real Transfer with Few Demonstrations | Haowen Sun, Han Wang, Chengzhong Ma, Shaolong Zhang et al. | [Abstract](https://arxiv.org/abs/2504.20520) · [PDF](https://arxiv.org/pdf/2504.20520) | rule-assigned |
 | 2025-04-23 | Zero-shot Sim-to-Real Transfer for Reinforcement Learning-based Visual Servoing of Soft Continuum Arms | Hsin-Jung Yang, Mahsa Khosravi, Benjamin Walt, Girish Krishnan et al. | [Abstract](https://arxiv.org/abs/2504.16916) · [PDF](https://arxiv.org/pdf/2504.16916) | rule-assigned |
-| 2025-04-21 | Towards Task-Oriented Flying: Framework, Infrastructure, and Principles | Kangyao Huang, Hao Wang, Jingyu Chen, Jintao Chen et al. | [Abstract](https://arxiv.org/abs/2504.15129) · [PDF](https://arxiv.org/pdf/2504.15129) | rule-assigned |
 | 2025-04-21 | Post-Convergence Sim-to-Real Policy Transfer: A Principled Alternative to Cherry-Picking | Dylan Khor, Bowen Weng | [Abstract](https://arxiv.org/abs/2504.15414) · [PDF](https://arxiv.org/pdf/2504.15414) | rule-assigned |
+| 2025-04-21 | AirGym: A Full-Stack Platform for Aerial Robot Reinforcement Learning and Sim-to-Real Transfer | Kangyao Huang, Hao Wang, Jingyu Chen, Jintao Chen et al. | [Abstract](https://arxiv.org/abs/2504.15129) · [PDF](https://arxiv.org/pdf/2504.15129) | rule-assigned |
 | 2025-04-17 | Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration | Tyler Ga Wei Lum, Olivia Y. Lee, C. Karen Liu, Jeannette Bohg | [Abstract](https://arxiv.org/abs/2504.12609) · [PDF](https://arxiv.org/pdf/2504.12609) | rule-assigned |
 | 2025-04-11 | Neural Fidelity Calibration for Informative Sim-to-Real Adaptation | Youwei Yu, Lantao Liu | [Abstract](https://arxiv.org/abs/2504.08604) · [PDF](https://arxiv.org/pdf/2504.08604) | rule-assigned |
 | 2025-04-10 | Sim-to-Real Transfer in Reinforcement Learning for Maneuver Control of a Variable-Pitch MAV | Zhikun Wang, Shiyu Zhao | [Abstract](https://arxiv.org/abs/2504.07694) · [PDF](https://arxiv.org/pdf/2504.07694) | rule-assigned |
@@ -337,9 +344,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-14 | A Sim-to-Real Deep Learning-based Framework for Autonomous Nano-drone Racing | Lorenzo Lamberti, Elia Cereda, Gabriele Abbate, Lorenzo Bellone et al. | [Abstract](https://arxiv.org/abs/2312.08991) · [PDF](https://arxiv.org/pdf/2312.08991) | rule-assigned |
 | 2023-12-07 | Sim-to-Real Causal Transfer: A Metric Learning Approach to Causally-Aware Interaction Representations | Ahmad Rahimi, Po-Chien Luan, Yuejiang Liu, Frano Rajič et al. | [Abstract](https://arxiv.org/abs/2312.04540) · [PDF](https://arxiv.org/pdf/2312.04540) | rule-assigned |
 | 2023-12-06 | Irrotational Contact Fields | Alejandro Castro, Xuchen Han, Joseph Masterjohn | [Abstract](https://arxiv.org/abs/2312.03908) · [PDF](https://arxiv.org/pdf/2312.03908) | rule-assigned |
-| 2023-12-02 | A Multifidelity Sim-to-Real Pipeline for Verifiable and Compositional Reinforcement Learning | Cyrus Neary, Christian Ellis, Aryaman Singh Samyal, Craig Lennon et al. | [Abstract](https://arxiv.org/abs/2312.01249) · [PDF](https://arxiv.org/pdf/2312.01249) | rule-assigned |
-| 2023-11-29 | Transfer Learning in Robotics: An Upcoming Breakthrough? A Review of Promises and Challenges | Noémie Jaquier, Michael C. Welle, Andrej Gams, Kunpeng Yao et al. | [Abstract](https://arxiv.org/abs/2311.18044) · [PDF](https://arxiv.org/pdf/2311.18044) | rule-assigned |
-| 2023-11-28 | HD Maps are Lane Detection Generalizers: A Novel Generative Framework for Single-Source Domain Generalization | Daeun Lee, Minhyeok Heo, Jiwon Kim | [Abstract](https://arxiv.org/abs/2311.16589) · [PDF](https://arxiv.org/pdf/2311.16589) | rule-assigned |
 
 ---
 

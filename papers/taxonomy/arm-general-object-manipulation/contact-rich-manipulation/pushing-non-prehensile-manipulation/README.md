@@ -1,12 +1,12 @@
 # Pushing & Non-prehensile Manipulation · 推滑与非抓取操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Contact-rich%20Manipulation&specialty=Pushing%20%26%20Non-prehensile%20Manipulation#research-workbench)
 
-> 49 conference papers · 145 recent arXiv papers
+> 49 conference papers · 153 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -74,10 +74,18 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | To ask for help or not to ask: A predictive approach to human-in-the-loop motion planning for robot manipulation tasks | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981679) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981679) | rule-assigned |
 | 2022 | Data Augmentation for Manipulation | RSS · Manipulation | [Paper](https://arxiv.org/abs/2205.02886) · [Index](https://dblp.org/rec/journals/corr/abs-2205-02886) | rule-assigned |
 
-## Recent arXiv papers (145)
+## Recent arXiv papers (153)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-29 | Hindsight Unlocks Robot Test-Time Compute | Sunwoo Hong, Ali Pesaranghader, Se-Young Yun | [Abstract](https://arxiv.org/abs/2611.39882) · [PDF](https://arxiv.org/pdf/2611.39882) | rule-assigned |
+| 2026-11-29 | A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families | Ebasa Temesgen, Minghao Zou, Maria Gini, Karthik Desingh | [Abstract](https://arxiv.org/abs/2611.39775) · [PDF](https://arxiv.org/pdf/2611.39775) | rule-assigned |
+| 2026-11-28 | Replanning in Planar Pushing with Learned Dynamics: Frequency, Timing, and Search Effort | Shengwei Zhang, Haohua Liu, Shenkang Qian, Mo Shi | [Abstract](https://arxiv.org/abs/2611.38568) · [PDF](https://arxiv.org/pdf/2611.38568) | rule-assigned |
+| 2026-11-28 | GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding | Leo Fung, Jamie, Jack Yu, Zhao Wang | [Abstract](https://arxiv.org/abs/2611.38624) · [PDF](https://arxiv.org/pdf/2611.38624) | rule-assigned |
+| 2026-11-28 | From Robot Execution Traces to Monitoring Graphs: Combining VLMs and LLMs for Interpretable Skill Monitoring | Alex Mitrevski, Karinne Ramirez-Amaro, Emmanuel Dean | [Abstract](https://arxiv.org/abs/2611.39018) · [PDF](https://arxiv.org/pdf/2611.39018) | rule-assigned |
+| 2026-11-24 | ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation | Linjing You, Zeming Yang, Zhenhao Shen, Shengqiang Xu et al. | [Abstract](https://arxiv.org/abs/2611.32476) · [PDF](https://arxiv.org/pdf/2611.32476) | rule-assigned |
+| 2026-11-22 | Grounded in Contact: Reducing Floating and Interpenetration Artifacts with Multimodal Skill-Effect Models | Siyeon Kim, Mohanraj Devendran Shanthi, Joseph C. Liechty, Tucker Hermans | [Abstract](https://arxiv.org/abs/2611.29662) · [PDF](https://arxiv.org/pdf/2611.29662) | rule-assigned |
+| 2026-11-22 | Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation | Keerthi Vasan Murugan, Fangguo Zhao, Jiafei Duan | [Abstract](https://arxiv.org/abs/2611.29208) · [PDF](https://arxiv.org/pdf/2611.29208) | rule-assigned |
 | 2026-11-09 | Force-Closure Condition for Cooperative Multi-robot Pushing of Rectangular Objects | Duy Anh Nguyen, Trung Dung Ngo | [Abstract](https://arxiv.org/abs/2611.13268) · [PDF](https://arxiv.org/pdf/2611.13268) | rule-assigned |
 | 2026-11-08 | Single-Radar Bilateral 3D Near-Field Imaging for Mobile Robots | Yingqi Wang, Tingwei Chen, Zhongqin Wang, Min Xu | [Abstract](https://arxiv.org/abs/2611.11296) · [PDF](https://arxiv.org/pdf/2611.11296) | rule-assigned |
 | 2026-11-05 | Time-Indexed Skill Success Models for Latency-Aware Skill Selection and Timing in Dynamic Manipulation | Mohsen Omidi, Maria Chiara Leva, Brian Vaughan | [Abstract](https://arxiv.org/abs/2611.07964) · [PDF](https://arxiv.org/pdf/2611.07964) | rule-assigned |

@@ -1,12 +1,12 @@
 # Swarms & Formation · 群体与编队
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Multi-robot%20%26%20Social%20Navigation&specialty=Swarms%20%26%20Formation#research-workbench)
 
-> 11 conference papers · 123 recent arXiv papers
+> 11 conference papers · 124 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -36,10 +36,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Barrier Function-based Safe Reinforcement Learning for Formation Control of Mobile Robots | ICRA · Mobile Robot | [Paper](https://doi.org/10.1109/icra46639.2022.9811604) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811604) | rule-assigned |
 | 2022 | Driving Swarm: A Swarm Robotics Framework for Intelligent Navigation in a Self-organized World | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra46639.2022.9811852) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811852) | rule-assigned |
 
-## Recent arXiv papers (123)
+## Recent arXiv papers (124)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-21 | DMPT-Swarm: A Directional Mass-Preserving Transform for Decentralized Swarm Navigation in Obstacle Environments | Jacob Lee, Samuel Sutphin, Haroon Malik, Chang Liu et al. | [Abstract](https://arxiv.org/abs/2611.28999) · [PDF](https://arxiv.org/pdf/2611.28999) | rule-assigned |
 | 2026-11-15 | EgoSwarm: Learning Decentralized Robot Swarm Intelligence from Human Swarm Demonstrations | Ziqiang Liu, Xitong Chen, Min Li, Yiqun Li et al. | [Abstract](https://arxiv.org/abs/2611.20100) · [PDF](https://arxiv.org/pdf/2611.20100) | rule-assigned |
 | 2026-11-13 | Dependable Voice Command for Multi-UAV Swarms Using Small Language Models | Afshin Ameri, Luiz Giacomossi, Håkan Forsberg, Ivan Tomasic et al. | [Abstract](https://arxiv.org/abs/2611.18924) · [PDF](https://arxiv.org/pdf/2611.18924) | rule-assigned |
 | 2026-11-08 | Tutorial: Vision-Based Formation Control with Differential-Drive Robots | Christian Marowski, Byung-Cheol Min | [Abstract](https://arxiv.org/abs/2611.11164) · [PDF](https://arxiv.org/pdf/2611.11164) | rule-assigned |

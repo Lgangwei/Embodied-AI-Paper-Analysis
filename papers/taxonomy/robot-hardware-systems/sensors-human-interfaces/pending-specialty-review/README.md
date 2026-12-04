@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Sensors%20%26%20Human%20Interfaces&specialty=Pending%20specialty%20review#research-workbench)
 
-> 8 conference papers · 49 recent arXiv papers
+> 8 conference papers · 51 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -33,10 +33,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | A Force-Sensitive Exoskeleton for Teleoperation: An Application in Elderly Care Robotics | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161175) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161175) | needs-review |
 | 2022 | Reactive Stepping for Humanoid Robots using Reinforcement Learning: Application to Standing Push Recovery on the Exoskeleton Atalante | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2203.01148) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982234) | needs-review |
 
-## Recent arXiv papers (49)
+## Recent arXiv papers (51)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-30 | Proprioceptive State Estimation for Lower-Limb Exoskeleton via Factor Graphs | Vladyslav Havriutkin, Fabio Elnecave Xavier, Marine Petriaux, Frank Dellaert et al. | [Abstract](https://arxiv.org/abs/2611.41776) · [PDF](https://arxiv.org/pdf/2611.41776) | needs-review |
+| 2026-11-27 | On the Design, Control, and Experimental Evaluation of a Soft, VLM-Driven Reconfigurable Shock-Absorbing Exoskeleton for UAVs | Anna Strikou, Mario A. V. Saucedo, Jakub Haluska, George Nikolakopoulos | [Abstract](https://arxiv.org/abs/2611.37358) · [PDF](https://arxiv.org/pdf/2611.37358) | needs-review |
+| 2026-11-25 | FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton | Daeho Lee, Jeongsu Park, Hyunjin Choi, Kyoungchul Kong | [Abstract](https://arxiv.org/abs/2611.35073) · [PDF](https://arxiv.org/pdf/2611.35073) | needs-review |
 | 2026-11-18 | Modelling the human-exoskeleton interaction interface - Benchmarking MuJoCo's deformable model | Lisette Masselink, Xiaolong Zhu Thomas George Thuruthel, Mohamed Irfan Refai | [Abstract](https://arxiv.org/abs/2611.24008) · [PDF](https://arxiv.org/pdf/2611.24008) | needs-review |
 | 2026-10-30 | Design and Validation of a Robotic Knee Exoskeleton with Musculoskeletal Simulation-Derived Biological Torque Control | Rajiv V. Joshi, Jimin An, Ilseung Park, Dawit Lee et al. | [Abstract](https://arxiv.org/abs/2610.41981) · [PDF](https://arxiv.org/pdf/2610.41981) | needs-review |
 | 2026-10-27 | Multi-Agent Reinforcement Learning of Co-Adaptive Hip Exoskeleton Control (MARL-Exo) for Metabolic Energy Reduction | Yifei Yuan, Jakob Wolf, Ghaith Androwis, Xianlian Zhou | [Abstract](https://arxiv.org/abs/2610.37441) · [PDF](https://arxiv.org/pdf/2610.37441) | needs-review |
@@ -51,10 +54,10 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-10 | Personalized Lower-limb Exoskeleton Assistance via Preference-based Bayesian Optimization | Xiao-Yin Liu, Guotao Li, Weiqun Wang, Zeng-Guang Hou | [Abstract](https://arxiv.org/abs/2608.09015) · [PDF](https://arxiv.org/pdf/2608.09015) | needs-review |
 | 2026-08-07 | Identifying the Key Biomechanical Features of Movement Adaptation during Exoskeleton-Assisted Locomotion | Peter Seungjune Lee, Katja Mombaur | [Abstract](https://arxiv.org/abs/2608.07140) · [PDF](https://arxiv.org/pdf/2608.07140) | needs-review |
 | 2026-08-01 | Staged Multi-Agent Training for Human-Exoskeleton Co-Adaptation: Simulation-Based Learning and Real-World Metabolic and Biomechanical Validation | Yifei Yuan, Jakob Wolf, Ghaith Androwis, Xianlian Zhou | [Abstract](https://arxiv.org/abs/2608.00715) · [PDF](https://arxiv.org/pdf/2608.00715) | needs-review |
-| 2026-06-16 | Continual Online Personalization of Exoskeleton Control via Manifold-Aware Experience Replay | Changseob Song, Inseung Kang | [Abstract](https://arxiv.org/abs/2606.17455) · [PDF](https://arxiv.org/pdf/2606.17455) | needs-review |
+| 2026-06-16 | Continual Online Personalization of Exoskeleton Control via Gait Feature-Aware Experience Replay | Changseob Song, Inseung Kang | [Abstract](https://arxiv.org/abs/2606.17455) · [PDF](https://arxiv.org/pdf/2606.17455) | needs-review |
 | 2026-06-12 | Universal Manipulation Exoskeleton: Learning Compliant Whole-body Policies with Real-time Torque Feedback | Litian Liang, Jingxi Xu, Xinda Qi, Yujun Cai et al. | [Abstract](https://arxiv.org/abs/2606.14218) · [PDF](https://arxiv.org/pdf/2606.14218) | needs-review |
 | 2026-06-10 | Improving Human Diving Endurance with a Field-Deployable Exoskeleton | Zhihao Zhou, Zhenmeng Ju, Chenxi Zhang, Ming Xu et al. | [Abstract](https://arxiv.org/abs/2606.11704) · [PDF](https://arxiv.org/pdf/2606.11704) | needs-review |
-| 2026-04-10 | Musculoskeletal Motion Imitation for Learning Personalized Exoskeleton Control Policy in Impaired Gait | Itak Choi, Ilseung Park, Eni Halilaj, Inseung Kang | [Abstract](https://arxiv.org/abs/2604.09431) · [PDF](https://arxiv.org/pdf/2604.09431) | needs-review |
+| 2026-04-10 | Musculoskeletal Motion Imitation for Learning Joint-Agnostic Exoskeleton Controllers in Healthy and Impaired Gait | Itak Choi, Ilseung Park, Eni Halilaj, Inseung Kang | [Abstract](https://arxiv.org/abs/2604.09431) · [PDF](https://arxiv.org/pdf/2604.09431) | needs-review |
 | 2026-04-03 | MFE: A Multimodal Hand Exoskeleton with Interactive Force, Pressure and Thermo-haptic Feedback | Ziyuan Tang, Yitian Guo, Chenxi Xiao | [Abstract](https://arxiv.org/abs/2604.02820) · [PDF](https://arxiv.org/pdf/2604.02820) | needs-review |
 | 2026-03-23 | Versatile Exoskeleton Control Supports Elderly Joint Energetics During Hip-Intensive Tasks | Jiefu Zhang, Nikhil V. Divekar, Chandramouli Krishnan, Robert D. Gregg | [Abstract](https://arxiv.org/abs/2603.22580) · [PDF](https://arxiv.org/pdf/2603.22580) | needs-review |
 | 2026-03-08 | Exoskeleton Control through Learning to Reduce Biological Joint Moments in Simulations | Zihang You, Xianlian Zhou | [Abstract](https://arxiv.org/abs/2603.07629) · [PDF](https://arxiv.org/pdf/2603.07629) | needs-review |
@@ -85,7 +88,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-03-07 | Scalable, Simulation-Guided Compliant Tactile Finger Design | Yuxiang Ma, Arpit Agarwal, Sandra Q. Liu, Wenzhen Yuan et al. | [Abstract](https://arxiv.org/abs/2403.04638) · [PDF](https://arxiv.org/pdf/2403.04638) | needs-review |
 | 2024-02-06 | Deep-Learning Estimation of Weight Distribution Using Joint Kinematics for Lower-Limb Exoskeleton Control | Clément Lhoste, Emek Barış Küçüktabak, Lorenzo Vianello, Lorenzo Amato et al. | [Abstract](https://arxiv.org/abs/2402.04180) · [PDF](https://arxiv.org/pdf/2402.04180) | needs-review |
 | 2024-01-31 | A Reinforcement Learning Based Controller to Minimize Forces on the Crutches of a Lower-Limb Exoskeleton | Aydin Emre Utku, Suzan Ece Ada, Muhammet Hatipoglu, Mustafa Derman et al. | [Abstract](https://arxiv.org/abs/2402.00135) · [PDF](https://arxiv.org/pdf/2402.00135) | needs-review |
-| 2023-11-28 | Towards Tenodesis-Modulated Control of an Assistive Hand Exoskeleton for SCI | Joaquin Palacios, Alexandra Deli-Ivanov, Ava Chen, Lauren Winterbottom et al. | [Abstract](https://arxiv.org/abs/2311.17244) · [PDF](https://arxiv.org/pdf/2311.17244) | needs-review |
 
 ---
 

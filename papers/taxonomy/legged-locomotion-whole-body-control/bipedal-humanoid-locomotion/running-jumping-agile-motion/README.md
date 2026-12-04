@@ -1,12 +1,12 @@
 # Running, Jumping & Agile Motion · 跑跳与敏捷运动
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Bipedal%20%26%20Humanoid%20Locomotion&specialty=Running%2C%20Jumping%20%26%20Agile%20Motion#research-workbench)
 
-> 22 conference papers · 119 recent arXiv papers
+> 22 conference papers · 121 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -47,14 +47,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Scalable Simulation and Demonstration of Jumping Piezoelectric 2-D Soft Robots | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2202.13521) · [Publisher](https://doi.org/10.1109/ICRA46639.2022.9811927) | rule-assigned |
 | 2022 | SMORS: A soft multirotor UAV for multimodal locomotion and robust interaction | ICRA · Locomotion | [Paper](https://arxiv.org/abs/2204.02165) · [Index](https://dblp.org/rec/conf/icra/RyllK22) | rule-assigned |
 
-## Recent arXiv papers (119)
+## Recent arXiv papers (121)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-28 | ViSiR-Parkour: Visual Sim-to-Real Locomotion for Scalable and Generalizable Legged Robot In-the-Wild Parkour | Haitong Wang, Souren Pashangpour, Matthew Lisondra, Yaseen Rehman et al. | [Abstract](https://arxiv.org/abs/2611.39105) · [PDF](https://arxiv.org/pdf/2611.39105) | rule-assigned |
+| 2026-11-25 | Systematic study of the performance of small robots on controlled laboratory substrates | Chen Li, Aaron M. Hoover, Paul Birkmeyer, Paul B. Umbanhowar et al. | [Abstract](https://arxiv.org/abs/2611.33702) · [PDF](https://arxiv.org/pdf/2611.33702) | rule-assigned |
+| 2026-11-25 | Real2SimLab: A Unified Platform for Real-to-Simulation Transfer | Yongchang Zhang, Jie Huang, Yunhe Ni, Ningyu Zhou et al. | [Abstract](https://arxiv.org/abs/2611.34849) · [PDF](https://arxiv.org/pdf/2611.34849) | rule-assigned |
 | 2026-11-18 | Bridging vision-language reasoning and learned control for legged navigation in the wild | Takahiro Miki, Robin Schmid, Manthan Patel, Turcan Tuna et al. | [Abstract](https://arxiv.org/abs/2611.25215) · [PDF](https://arxiv.org/pdf/2611.25215) | rule-assigned |
 | 2026-11-17 | When the World Is the Test Suite: Agentic Intelligence for the Physical World | Kaixin Li, Meng Luo, Yanlin Li, Yuchen Tian et al. | [Abstract](https://arxiv.org/abs/2611.22291) · [PDF](https://arxiv.org/pdf/2611.22291) | rule-assigned |
 | 2026-11-17 | RESCUE Jumper: A Centimeter-Scale Rolling and Jumping Robot for Search and Rescue | Kiran Marques, Shashwat Singh, Ben D'Ambrosia, Zeynep Temel et al. | [Abstract](https://arxiv.org/abs/2611.23531) · [PDF](https://arxiv.org/pdf/2611.23531) | rule-assigned |
-| 2026-11-15 | RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning | Jianglong Ye, Xuanbin Peng, Conor Mc Gartoll, Changwei Jing et al. | [Abstract](https://arxiv.org/abs/2611.20185) · [PDF](https://arxiv.org/pdf/2611.20185) | rule-assigned |
 | 2026-11-10 | SunLightBots: Turning sunlight into self-sustained, high-power motion in soft robots | Yoo Jin Lee, Melanie Torres Crespo, Zhongxiao Deng, Andrew Tejada-Vega et al. | [Abstract](https://arxiv.org/abs/2611.14729) · [PDF](https://arxiv.org/pdf/2611.14729) | rule-assigned |
 | 2026-11-09 | Curie's Jarvis: Autonomous Robotic Chemistry Experiments from Printed Protocols | Rumi Loghmani, Bozhang Song, Victor Alvarado, Aliyah Redding et al. | [Abstract](https://arxiv.org/abs/2611.13251) · [PDF](https://arxiv.org/pdf/2611.13251) | rule-assigned |
 | 2026-11-08 | Brain-Aligned Latent Actions: Imposing Premotor Cortex Geometry on a Robot's Action Vocabulary | Amit Jadhav | [Abstract](https://arxiv.org/abs/2611.11674) · [PDF](https://arxiv.org/pdf/2611.11674) | rule-assigned |
@@ -71,7 +73,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-20 | Planning under Noise with Neural Operators | Michael Chen, Hong Chul Nam, Xi Deng, Anima Anandkumar | [Abstract](https://arxiv.org/abs/2610.28623) · [PDF](https://arxiv.org/pdf/2610.28623) | rule-assigned |
 | 2026-10-20 | HyperDrone: Simulation-to-Reality Transfer at Millions of Frames per Second | Jonas Eschmann, Giuseppe Loianno | [Abstract](https://arxiv.org/abs/2610.28950) · [PDF](https://arxiv.org/pdf/2610.28950) | rule-assigned |
 | 2026-10-18 | Self-Crystallizing Behavior Trees: Amortizing Foundation-Model Reasoning into Deterministic Control for Autonomous Drones | Behnam Moradi | [Abstract](https://arxiv.org/abs/2610.25455) · [PDF](https://arxiv.org/pdf/2610.25455) | rule-assigned |
-| 2026-10-15 | Has GPT-6-Astra Achieved Embodied Intelligence? | SenseNova, Joint Research Team, Zhongang Cai, Ziang Cao et al. | [Abstract](https://arxiv.org/abs/2610.22471) · [PDF](https://arxiv.org/pdf/2610.22471) | rule-assigned |
+| 2026-10-15 | Has GPT-6-Astra Achieved Embodied Intelligence? | Team SenseNova, Joint Research Team, Zhongang Cai, Ziang Cao et al. | [Abstract](https://arxiv.org/abs/2610.22471) · [PDF](https://arxiv.org/pdf/2610.22471) | rule-assigned |
 | 2026-10-15 | FCTS: Failure-Guided Curriculum Tree Search Over Generated Terrain for Legged Parkour | Narayanan Palghat Parameswaran, Dong-Ki Kim, Jay Patrikar, Santiago Gutierrez et al. | [Abstract](https://arxiv.org/abs/2610.22619) · [PDF](https://arxiv.org/pdf/2610.22619) | rule-assigned |
 | 2026-10-07 | Learning Situation-Conditioned Thinking Policies for Long-Term LLM Agents | Hong Su | [Abstract](https://arxiv.org/abs/2610.09590) · [PDF](https://arxiv.org/pdf/2610.09590) | rule-assigned |
 | 2026-10-06 | Mission-Aware Attestation Envelopes for Time-Critical Autonomous Action: A Hardware-in-the-Loop V2I Study | Dimitrios Nikou, Nikolaos Kekatos, Sophia Petridou, Stylianos Basagiannis | [Abstract](https://arxiv.org/abs/2610.08771) · [PDF](https://arxiv.org/pdf/2610.08771) | rule-assigned |

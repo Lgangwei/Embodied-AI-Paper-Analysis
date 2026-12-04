@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Pending%20specialty%20review#research-workbench)
 
-> 26 conference papers · 136 recent arXiv papers
+> 26 conference papers · 142 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -51,10 +51,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | HandoverSim: A Simulation Framework and Benchmark for Human-to-Robot Object Handovers | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2205.09747) · [Index](https://dblp.org/rec/journals/corr/abs-2205-09747) | needs-review |
 | 2022 | HoloOcean: An Underwater Robotics Simulator | ICRA · Simulator | [Paper](https://doi.org/10.1109/icra46639.2022.9812353) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812353) | needs-review |
 
-## Recent arXiv papers (136)
+## Recent arXiv papers (142)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-01 | Touch Before You Harvest: A Simulator for Tactile Ripeness Grading in Robotic Tomato Harvesting | Rajmeet Singh, Manveen Kaur, Appaso Gadade, Shahpour Alirezaee | [Abstract](https://arxiv.org/abs/2612.01556) · [PDF](https://arxiv.org/pdf/2612.01556) | needs-review |
+| 2026-12-01 | AV-Sim: a fully customizable Audio-Visual Simulator | Alberto Dionigi, Katerina Vinciguerra, Letizia Marchegiani, Gabriele Costante | [Abstract](https://arxiv.org/abs/2612.01479) · [PDF](https://arxiv.org/pdf/2612.01479) | needs-review |
+| 2026-11-30 | DiffNeuSim: A Differentiable Neuromechanical Simulator for Full-Body Musculoskeletal Motion | Hyoungseo Son, Seungmoon Song | [Abstract](https://arxiv.org/abs/2611.41579) · [PDF](https://arxiv.org/pdf/2611.41579) | needs-review |
+| 2026-11-29 | FoLaSim: A Form-Law Twin Simulator for Dynamics Understanding in World Action Models | Qibin Gu, Yunfeng Yan | [Abstract](https://arxiv.org/abs/2611.39527) · [PDF](https://arxiv.org/pdf/2611.39527) | needs-review |
+| 2026-11-24 | Simulator-as-Proxy World Model for Robot Manipulation | Tingting Liao, Mingjia Huo, Hao Li, Zhengzhong Liu et al. | [Abstract](https://arxiv.org/abs/2611.32786) · [PDF](https://arxiv.org/pdf/2611.32786) | needs-review |
+| 2026-11-24 | A 3D Simulator for Passive SPAD Imaging | Elia Mergaert, Rong Zou, Roberto Pellerito, Simone Nascivera et al. | [Abstract](https://arxiv.org/abs/2611.33498) · [PDF](https://arxiv.org/pdf/2611.33498) | needs-review |
+| 2026-11-23 | FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator | Wenkang Hu, Haoran Wang, Liu Liu, Wenchao Huang et al. | [Abstract](https://arxiv.org/abs/2611.31577) · [PDF](https://arxiv.org/pdf/2611.31577) | needs-review |
 | 2026-11-11 | Elastra: A Simulation Framework for Elastic Bodies | Youran Sun, Chugang Yi, Xingyu Ren, Haizhao Yang | [Abstract](https://arxiv.org/abs/2611.15112) · [PDF](https://arxiv.org/pdf/2611.15112) | needs-review |
 | 2026-11-06 | Lodos: A Lightweight Simulator Designed for Contact-Rich Interactions with Detailed Meshes | Onur Beker, Andreas René Geist, Georg Martius | [Abstract](https://arxiv.org/abs/2611.08872) · [PDF](https://arxiv.org/pdf/2611.08872) | needs-review |
 | 2026-10-30 | When Does Test-Time Search Help World Action Models? An Empirical Audit of Candidate Selection and Simulator Integrity | Jun Liu, Dajie Sun, Zhenglun Kong, Zhenjiang Fan et al. | [Abstract](https://arxiv.org/abs/2610.41970) · [PDF](https://arxiv.org/pdf/2610.41970) | needs-review |
@@ -190,7 +197,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-21 | Modeling Considerations for Developing Deep Space Autonomous Spacecraft and Simulators | Christopher Agia, Guillem Casadesus Vila, Saptarshi Bandyopadhyay, David S. Bayard et al. | [Abstract](https://arxiv.org/abs/2401.11371) · [PDF](https://arxiv.org/pdf/2401.11371) | needs-review |
 | 2023-12-20 | Realistic Rainy Weather Simulation for LiDARs in CARLA Simulator | Donglin Yang, Zhenfeng Liu, Wentao Jiang, Guohang Yan et al. | [Abstract](https://arxiv.org/abs/2312.12772) · [PDF](https://arxiv.org/pdf/2312.12772) | needs-review |
 | 2023-12-13 | High-accuracy Vision-Based Attitude Estimation System for Air-Bearing Spacecraft Simulators | Fabio Ornati, Gianfranco Di Domenico, Paolo Panicucci, Francesco Topputo | [Abstract](https://arxiv.org/abs/2312.08146) · [PDF](https://arxiv.org/pdf/2312.08146) | needs-review |
-| 2023-11-29 | DisMech: A Discrete Differential Geometry-based Physical Simulator for Soft Robots and Structures | Andrew Choi, Ran Jing, Andrew Sabelhaus, Mohammad Khalid Jawed | [Abstract](https://arxiv.org/abs/2311.18126) · [PDF](https://arxiv.org/pdf/2311.18126) | needs-review |
 
 ---
 

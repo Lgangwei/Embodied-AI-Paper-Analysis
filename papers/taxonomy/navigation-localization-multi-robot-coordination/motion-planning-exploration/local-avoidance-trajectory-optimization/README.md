@@ -1,12 +1,12 @@
 # Local Avoidance & Trajectory Optimization · 局部避障与轨迹优化
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Motion%20Planning%20%26%20Exploration&specialty=Local%20Avoidance%20%26%20Trajectory%20Optimization#research-workbench)
 
-> 36 conference papers · 504 recent arXiv papers
+> 36 conference papers · 519 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -61,10 +61,26 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | CoMBiNED: Multi-Constrained Model Based Planning for Navigation in Dynamic Environments | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981479) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981479) | rule-assigned |
 | 2022 | Imitation Learning and Model Integrated Excavator Trajectory Planning | IROS · Imitation Learning | [Paper](https://doi.org/10.1109/IROS47612.2022.9981220) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981220) | rule-assigned |
 
-## Recent arXiv papers (504)
+## Recent arXiv papers (519)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation | Eunjin Son, Sang Jun Lee | [Abstract](https://arxiv.org/abs/2612.04982) · [PDF](https://arxiv.org/pdf/2612.04982) | rule-assigned |
+| 2026-12-03 | CAMEO: Context-Aware Multimodal End-to-End Optimal Control | Tianyu Zhou, Zihao Liang, Zehui Lu, Shunan Yin et al. | [Abstract](https://arxiv.org/abs/2612.05069) · [PDF](https://arxiv.org/pdf/2612.05069) | rule-assigned |
+| 2026-12-03 | Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles | Michele Bolognini, Danilo Saccani, Fabrizio Cirillo, Lorenzo Fagiano | [Abstract](https://arxiv.org/abs/2612.06188) · [PDF](https://arxiv.org/pdf/2612.06188) | rule-assigned |
+| 2026-12-03 | A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge | Walter Iran Amador Valenzuela, Bo Zhou, Meng Cheng Lau | [Abstract](https://arxiv.org/abs/2612.06035) · [PDF](https://arxiv.org/pdf/2612.06035) | rule-assigned |
+| 2026-12-01 | Risk-Aware Off-Road Obstacle Avoidance With Coherent Gaussian-Process Sampling | Nobuaki Aoki, Hojin Lee, Stefan Sosnowski, Sandra Hirche | [Abstract](https://arxiv.org/abs/2612.02311) · [PDF](https://arxiv.org/pdf/2612.02311) | rule-assigned |
+| 2026-12-01 | FLINT: Finite-Time Heat-Flow Integration for Nonconvex Trajectory Optimization | Ram Vasudevan, Ryan Tsai, Seth Isaacson, Cesar E. Ramos Chuquiure | [Abstract](https://arxiv.org/abs/2612.00757) · [PDF](https://arxiv.org/pdf/2612.00757) | rule-assigned |
+| 2026-11-30 | Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion | Tianyu Liu, Wen Yang, Haoran Ding, Yoshihiko Nakamura et al. | [Abstract](https://arxiv.org/abs/2611.41370) · [PDF](https://arxiv.org/pdf/2611.41370) | rule-assigned |
+| 2026-11-29 | Neural Differential Flatness with Learned Inverse Mappings for Feasible Trajectory Optimization | Luyuhang Duan, Can Cui, Yan Zhang, Li Fan et al. | [Abstract](https://arxiv.org/abs/2611.39391) · [PDF](https://arxiv.org/pdf/2611.39391) | rule-assigned |
+| 2026-11-26 | Training Humans to Teach Robots: Upskilling, Transfer and Retention of Visuomotor Demonstration Skills | Endong Sun, Yuqing Zhu, Matthew Howard | [Abstract](https://arxiv.org/abs/2611.36212) · [PDF](https://arxiv.org/pdf/2611.36212) | rule-assigned |
+| 2026-11-26 | Comparative Analysis of Sampling-Based Trajectory Optimization for Deformable Robots | Etienne Ménager, Fabian Schramm, Justin Carpentier | [Abstract](https://arxiv.org/abs/2611.35846) · [PDF](https://arxiv.org/pdf/2611.35846) | rule-assigned |
+| 2026-11-25 | Geometric Acceleration Obstacles: Physical Boundary Structure and Affine Safety Certificates | Xuheng Gao, Yuhan Pang, Bi-Ke Zhu, Ronghao Chen et al. | [Abstract](https://arxiv.org/abs/2611.34586) · [PDF](https://arxiv.org/pdf/2611.34586) | rule-assigned |
+| 2026-11-24 | FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots | Mario Gomez Andreu, Carlos Martinez Cuenca, Maximum Wilder-Smith, Victor Klemm et al. | [Abstract](https://arxiv.org/abs/2611.33380) · [PDF](https://arxiv.org/pdf/2611.33380) | rule-assigned |
+| 2026-11-23 | Collision Rendering: GPU-Accelerated Trajectory Planning on Sparse Voxel Radiance Fields with Risk-Bounded Collision Checking | Byoungkwon Yoon, Han Gyeom Lee, Hojun Lee, Yuseop Sim et al. | [Abstract](https://arxiv.org/abs/2611.31658) · [PDF](https://arxiv.org/pdf/2611.31658) | rule-assigned |
+| 2026-11-23 | Autonomous UAV Navigation in an Unknown Environment via Multi-Trajectory Model Predictive Control | Danilo Saccani, Lorenzo Fagiano | [Abstract](https://arxiv.org/abs/2611.30463) · [PDF](https://arxiv.org/pdf/2611.30463) | rule-assigned |
+| 2026-11-21 | LoKiTO: Local Kinodynamic Trajectory Optimization for UAVs based on Memory-Efficient Neural Distance Fields | Guillermo Gil-Garcia, J. A. Cobano, L. Merino, F. Caballero | [Abstract](https://arxiv.org/abs/2611.28438) · [PDF](https://arxiv.org/pdf/2611.28438) | rule-assigned |
+| 2026-11-21 | Lifted Multiple Shooting for Parallel-in-Time Contact-Rich Trajectory Optimization | Wei-Chen Li, Glen Chou | [Abstract](https://arxiv.org/abs/2611.28512) · [PDF](https://arxiv.org/pdf/2611.28512) | rule-assigned |
 | 2026-11-18 | Control-Aware Separating Hyperplanes for Control Barrier Functions in Planar Navigation | Aadarsh Ramachandiran, Rachel Kalpana Kalaimani | [Abstract](https://arxiv.org/abs/2611.23867) · [PDF](https://arxiv.org/pdf/2611.23867) | rule-assigned |
 | 2026-11-16 | Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs | Petar Lukovic, Tian Yi Lim, Marc Pollefeys, Pablo Speciale et al. | [Abstract](https://arxiv.org/abs/2611.21163) · [PDF](https://arxiv.org/pdf/2611.21163) | rule-assigned |
 | 2026-11-15 | Drone Navigation for Fast, Safe Emergency Response | Pranav Nedunghat, Jeffrey Mao, Praveen Merumugumala | [Abstract](https://arxiv.org/abs/2611.19818) · [PDF](https://arxiv.org/pdf/2611.19818) | rule-assigned |
@@ -193,7 +209,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-05-26 | Credibility-Aware Learning and Control for Safe USV Navigation under Perception Uncertainty | Yuhang Zhang, Shuqi Chai, Yukang Zhang, Liusha Yang et al. | [Abstract](https://arxiv.org/abs/2605.26974) · [PDF](https://arxiv.org/pdf/2605.26974) | rule-assigned |
 | 2026-05-19 | D-CLING: Prior-Preserving Depth-Conditioned Fine-Tuning for Navigation Foundation Models | Shintaro Nakaoka, Takayuki Kanai, Kazuhito Tanaka | [Abstract](https://arxiv.org/abs/2605.19690) · [PDF](https://arxiv.org/pdf/2605.19690) | rule-assigned |
 | 2026-05-15 | Reactive Robot-Centric Safety for Autonomous Navigation in Constrained and Dynamic Environments | Viswa Narayanan Sankaranarayanan, Vignesh K. Viswanathan, Akshit Saradagi, Sumeet Satpute et al. | [Abstract](https://arxiv.org/abs/2605.15782) · [PDF](https://arxiv.org/pdf/2605.15782) | rule-assigned |
-| 2026-05-15 | Hierarchical Two-Stage Framework for Environment-Aware Long-Horizon Vessel Trajectory Prediction | Ganeshaaraj Gnanavel, Tharindu Fernando, Sridha Sridharan, Clinton Fookes | [Abstract](https://arxiv.org/abs/2605.16442) · [PDF](https://arxiv.org/pdf/2605.16442) | rule-assigned |
+| 2026-05-15 | Hierarchical Two-Stage Framework for Environment-Aware Long-Horizon Vessel Trajectory Prediction | Ganeshaaraj Gnanavel, Sridha Sridharan, Clinton Fookes, Tharindu Fernando | [Abstract](https://arxiv.org/abs/2605.16442) · [PDF](https://arxiv.org/pdf/2605.16442) | rule-assigned |
 | 2026-05-14 | SR-Platform: An Agentic Pipeline for Natural Language-Driven Robot Simulation Environment Synthesis | Ben Wei Lim, Minh Duc Le, Thang Truong, Thanh Nguyen Canh | [Abstract](https://arxiv.org/abs/2605.14700) · [PDF](https://arxiv.org/pdf/2605.14700) | rule-assigned |
 | 2026-05-14 | Reactive Planning based Control for Mobile Robots in Obstacle-Cluttered Environments | Li Tan, Junlin Xiong, Yan Wang, Wei Ren | [Abstract](https://arxiv.org/abs/2605.14232) · [PDF](https://arxiv.org/pdf/2605.14232) | rule-assigned |
 | 2026-05-14 | DiffPhD: A Unified Differentiable Solver for Projective Heterogeneous Materials in Elastodynamics with Contact-Rich GPU-Acceleration | Shih-Yu Lai, Sung-Han Tien, Jui-I Huang, Yen-Chen Tseng et al. | [Abstract](https://arxiv.org/abs/2605.14526) · [PDF](https://arxiv.org/pdf/2605.14526) | rule-assigned |
@@ -568,7 +584,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-08 | Digital Twin of Autonomous Surface Vessels for Safe Maritime Navigation Enabled through Predictive Modeling and Reinforcement Learning | Daniel Menges, Andreas Von Brandis, Adil Rasheed | [Abstract](https://arxiv.org/abs/2401.04032) · [PDF](https://arxiv.org/pdf/2401.04032) | rule-assigned |
 | 2023-12-29 | Efficient optimization-based trajectory planning | Jiayu Fan, Nikolce Murgovski, Jun Liang | [Abstract](https://arxiv.org/abs/2312.17440) · [PDF](https://arxiv.org/pdf/2312.17440) | rule-assigned |
 | 2023-12-21 | Constraint-Informed Learning for Warm Starting Trajectory Optimization | Julia Briden, Changrak Choi, Kyongsik Yun, Richard Linares et al. | [Abstract](https://arxiv.org/abs/2312.14336) · [PDF](https://arxiv.org/pdf/2312.14336) | rule-assigned |
-| 2023-11-29 | Method for robotic motion compensation during PET imaging of mobile subjects | Junxiang Wang, Iulian I. Iordachita, Peter Kazanzides | [Abstract](https://arxiv.org/abs/2311.17861) · [PDF](https://arxiv.org/pdf/2311.17861) | rule-assigned |
 
 ---
 

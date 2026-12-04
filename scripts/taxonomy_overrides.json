@@ -1294,5 +1294,155 @@
     ],
     "reason": "Primary arXiv title/abstract and selected sections where recorded, checked 2026-11-22: 从延迟视觉和已执行状态动作历史预测当前感知记忆，配合flow warm-start修正未执行动作段。 Evidence boundary: 主要证据为LIBERO-10异步执行；非已核实的触觉或多指重定向方法。 https://arxiv.org/abs/2611.25667",
     "related_topics": []
+  },
+  "dexengine scaling human demonstrations into physically executable whole robot data": {
+    "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
+    "path": [
+      "Data, Simulation & Evaluation",
+      "Synthetic & Augmented Data",
+      "Simulated Trajectory Generation"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 从9套人手物体数据构造整臂手示教：先做可达摆放、臂部逆运动学与时序调整，再用仿真残差强化学习纠正轨迹；按物体跟踪质量筛选。 https://arxiv.org/abs/2611.33579",
+    "related_topics": []
+  },
+  "dexify dexterous hand object retargeting made easy with a differentiable world model": {
+    "title": "Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "Dexterous Hand Retargeting",
+      "Physics & Dynamics Retargeting"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 用手相对坐标中的物体几何建模接触，在可微世界模型的想象轨迹内反传训练重定向策略。左右手经镜像共享网络，单手和双手片段可共同训练。 https://arxiv.org/abs/2611.41056",
+    "related_topics": []
+  },
+  "redext training diversity improves residual policy generalization for dexterous retargeting": {
+    "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "Dexterous Hand Retargeting",
+      "Physics & Dynamics Retargeting"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 先扰动已优化的种子控制序列、保持期望轨迹，再引入更多以逆运动学命令为基础的动作。消融分别核查控制扰动和动作覆盖。 https://arxiv.org/abs/2612.02194",
+    "related_topics": []
+  },
+  "dexduet learning contact preserving bimanual dexterity from human demonstrations": {
+    "title": "DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "Dexterous Hand Retargeting",
+      "Contact & Functional Retargeting"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 用手图结构和手物接触两个奖励保留人手交互。双手共享网络权重并互相读取对方状态，按易失败的阶段调整仿真初始化及物体辅助。 https://arxiv.org/abs/2611.30495",
+    "related_topics": []
+  },
+  "dexfaith faithful dexterous replay from monocular videos via metric anchoring and replay verification": {
+    "title": "DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "Human Demonstrations to Dexterous Skills",
+      "Video-to-robot Demonstrations"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 先以校正焦距和物体剪影锚定单目重建的公制尺度，再在仿真重放若干候选抓取。评估同时核对能否执行、物体运动是否忠实。 https://arxiv.org/abs/2612.01407",
+    "related_topics": []
+  },
+  "toccata scaling dexterous hand object tracking with physics simulation gradients": {
+    "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "Dexterous Hand Retargeting",
+      "Physics & Dynamics Retargeting"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 面向接触前后梯度问题，用带符号距离指导预接触，并令模型通过预测接触扳手更新物体。利用模型梯度训练参考跟踪策略并按接触阶段诊断梯度。 https://arxiv.org/abs/2612.06199",
+    "related_topics": []
+  },
+  "dexmimicanything learning generalizable in hand manipulation skills from human demonstrations": {
+    "title": "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "In-hand Manipulation",
+      "Object Rotation & Repositioning"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 从40.1小时DexEmpla学习参考跟踪器，以物体局部表面编码和手物世界模型训练一套策略覆盖旋转、平移和重抓等手内动作。 https://arxiv.org/abs/2611.39288",
+    "related_topics": []
+  },
+  "emr efficient and high fidelity motion retargeting for humanoids and dexterous hands": {
+    "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
+    "path": [
+      "Legged Locomotion & Whole-body Control",
+      "Whole-body Motion Transfer",
+      "Human-to-robot Kinematic Retargeting"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 统一求解足部、手部与全身运动学重定向。预先构建碰撞代理，将接触和防穿透约束线性化并限制约束规模。 https://arxiv.org/abs/2612.03948",
+    "related_topics": []
+  },
+  "mxi retac when to intervene and how to correct in contact rich visuotactile manipulation": {
+    "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "VLA & Generalist Robot Policies",
+      "Multimodal Action Grounding"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. Plan AVE 按观测有效性调整视觉、触觉权重。Exec AVE 选择保持、修正或提前重规划并调节残差增益。修正头使用离线示教观测上时间对齐的重规划分歧训练。 https://arxiv.org/abs/2611.37034",
+    "related_topics": []
+  },
+  "rt 2 c closing the tactile feedback loop in real time chunking for dexterous manipulation": {
+    "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "VLA & Generalist Robot Policies",
+      "Multimodal Action Grounding"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 异步主干继续出动作块，反射触觉模块在滑窗上据最新触觉与本体反馈进行去噪精修。接管前把主干计算期间的反馈按时间顺序在新块上重放。 https://arxiv.org/abs/2611.38170",
+    "related_topics": []
+  },
+  "contact wam unifying geometry and touch in world action models": {
+    "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+    "path": [
+      "World Models, Planning & Embodied Reasoning",
+      "World & Dynamics Modeling",
+      "Object & Contact Dynamics"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 联合预测未来外观、3D 几何、语义和触觉。共享主干单次前向，轻量 ODE 头按动作步积分臂指令，独立头输出绝对夹爪开度。 https://arxiv.org/abs/2612.01086",
+    "related_topics": []
+  },
+  "dextachil rl task constrained human intervention for visuo tactile dexterous reinforcement learning": {
+    "title": "DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "Reinforcement Learning",
+      "Online Reinforcement Learning"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 从手把手示教的关键关节姿态构造LEAP手路径。人可干预，策略也输出沿同一条路径的进度增量；接触状态由视觉与指尖触觉估计。 https://arxiv.org/abs/2612.05756",
+    "related_topics": []
+  },
+  "dual channel human intervention learning and variable residual authority for frozen vla residual rl": {
+    "title": "Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL",
+    "path": [
+      "Policy Learning & Embodied Foundation Models",
+      "Reinforcement Learning",
+      "Online Reinforcement Learning"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 把接管信息分给三处：修正量监督动作残差，接管前的自主动作影响评估器，超过可修正范围的干预调节残差幅度上限。 https://arxiv.org/abs/2612.05206",
+    "related_topics": []
+  },
+  "models matter physical interaction effects reveal the necessary model structure for reliable contact rich manipulation learning": {
+    "title": "Models Matter: Physical Interaction Effects Reveal the Necessary Model Structure for Reliable Contact-Rich Manipulation Learning",
+    "path": [
+      "Arm & General Object Manipulation",
+      "Contact-rich Manipulation",
+      "Insertion & Assembly"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 在22种真实插入任务中比较具身、交互和工艺先验的不同组合。关注受压力、形变、紧配合、夹持和摩擦影响的控制结构。 https://arxiv.org/abs/2611.35929",
+    "related_topics": []
+  },
+  "dexhoi a dataset of high speed hand object interactions for understanding and learning dexterous manipulation": {
+    "title": "DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation",
+    "path": [
+      "Data, Simulation & Evaluation",
+      "Datasets & Data Engineering",
+      "Human Video & Motion Data"
+    ],
+    "reason": "Primary arXiv source checked 2026-12-04. 以8台同步400Hz相机记录人手物体高速操作。272段、17项任务、约1,100万帧，提供手重建、物体动力学预测和机器人学习基准。 https://arxiv.org/abs/2611.39826",
+    "related_topics": []
   }
 }

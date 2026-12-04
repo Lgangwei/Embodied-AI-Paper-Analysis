@@ -1,12 +1,12 @@
 # Balance & Contact Regulation · 平衡与接触调节
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Coordination%20%26%20Balance&specialty=Balance%20%26%20Contact%20Regulation#research-workbench)
 
-> 12 conference papers · 72 recent arXiv papers
+> 12 conference papers · 75 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -37,10 +37,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Admittance Model Optimization for Gait Balance Assistance of a Robotic Walker: Passive Model-based Mechanical Assessment | ICRA · Gait | [Paper](https://doi.org/10.1109/icra46639.2022.9811594) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811594) | rule-assigned |
 | 2022 | Humanoid Arm Motion Planning for Improved Disturbance Recovery Using Model Hierarchy Predictive Control | ICRA · Humanoid | [Paper](https://doi.org/10.1109/icra46639.2022.9811878) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811878) | rule-assigned |
 
-## Recent arXiv papers (72)
+## Recent arXiv papers (75)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Autonomous Archery with a Humanoid Robot | Brooke Zita Vrbanic, MengCheng Lau | [Abstract](https://arxiv.org/abs/2612.06032) · [PDF](https://arxiv.org/pdf/2612.06032) | rule-assigned |
+| 2026-11-30 | Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot | Saeed Ghorbani | [Abstract](https://arxiv.org/abs/2612.00551) · [PDF](https://arxiv.org/pdf/2612.00551) | rule-assigned |
+| 2026-11-29 | RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving | Jingxiang Guo, Jiaqi Bai, Weize Li, Yujie Zang et al. | [Abstract](https://arxiv.org/abs/2611.39431) · [PDF](https://arxiv.org/pdf/2611.39431) | rule-assigned |
+| 2026-11-23 | Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education | Zelin Shen, Gabriel Ramos Salinas, Qiyu Zhang, Yue Qin et al. | [Abstract](https://arxiv.org/abs/2611.29868) · [PDF](https://arxiv.org/pdf/2611.29868) | rule-assigned |
 | 2026-11-17 | DGF-Asym: Adaptive Peer Weighting for Collective Estimation under Noisy and Faulty Sensing | Mohammad Nomaan Husain, Tanja Katharina Kaiser | [Abstract](https://arxiv.org/abs/2611.22532) · [PDF](https://arxiv.org/pdf/2611.22532) | rule-assigned |
 | 2026-10-29 | Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids | Aoqian Zhang, Chunzheng Wang, Haoran Chen, Annan Tang et al. | [Abstract](https://arxiv.org/abs/2610.40003) · [PDF](https://arxiv.org/pdf/2610.40003) | rule-assigned |
 | 2026-10-26 | Networked Humanoid Intelligence: Communication, Coordination, Collaboration, and Social Interaction | Loc X. Nguyen, Huy Q. Le, Ji Su Yoon, Nguyen H. Tran et al. | [Abstract](https://arxiv.org/abs/2610.34740) · [PDF](https://arxiv.org/pdf/2610.34740) | rule-assigned |
@@ -112,7 +116,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-03-01 | Optimizing Dynamic Balance in a Rat Robot via the Lateral Flexion of a Soft Actuated Spine | Yuhong Huang, Zhenshan Bing, Zitao Zhang, Genghang Zhuang et al. | [Abstract](https://arxiv.org/abs/2403.00944) · [PDF](https://arxiv.org/pdf/2403.00944) | rule-assigned |
 | 2024-02-29 | On the Existence of Static Equilibria of a Cable-Suspended Load with Non-stopping Flying Carriers | Chiara Gabellieri, Antonio Franchi | [Abstract](https://arxiv.org/abs/2402.19315) · [PDF](https://arxiv.org/pdf/2402.19315) | rule-assigned |
 | 2023-12-18 | Centroidal State Estimation and Control for Hardware-constrained Humanoid Robots | Grzegorz Ficht, Sven Behnke | [Abstract](https://arxiv.org/abs/2312.11019) · [PDF](https://arxiv.org/pdf/2312.11019) | rule-assigned |
-| 2023-11-29 | Stability control for USVs with SINDY-based online dynamic model update | Zong Chen | [Abstract](https://arxiv.org/abs/2311.17297) · [PDF](https://arxiv.org/pdf/2311.17297) | rule-assigned |
 
 ---
 

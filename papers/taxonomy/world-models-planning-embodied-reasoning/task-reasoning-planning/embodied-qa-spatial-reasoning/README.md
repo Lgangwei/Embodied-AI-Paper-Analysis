@@ -1,12 +1,12 @@
 # Embodied QA & Spatial Reasoning · 具身问答与空间推理
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Task%20Reasoning%20%26%20Planning&specialty=Embodied%20QA%20%26%20Spatial%20Reasoning#research-workbench)
 
-> 16 conference papers · 117 recent arXiv papers
+> 16 conference papers · 122 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -41,17 +41,23 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Explore until Confident: Efficient Exploration for Embodied Question Answering | RSS · Exploration | [Paper](https://arxiv.org/abs/2403.15941) · [Index](https://dblp.org/rec/conf/rss/RenCDIMS24) | rule-assigned |
 | 2022 | Inner Monologue: Embodied Reasoning through Planning with Language Models | CoRL · Language Model | [Paper](https://arxiv.org/abs/2207.05608) · [Index](https://dblp.org/rec/conf/corl/HuangXXCLFZTMCS22) | rule-assigned |
 
-## Recent arXiv papers (117)
+## Recent arXiv papers (122)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit | Haoxuan Jia, Yang Liu, Yingguang Yang, Feiyu Han et al. | [Abstract](https://arxiv.org/abs/2612.05638) · [PDF](https://arxiv.org/pdf/2612.05638) | rule-assigned |
+| 2026-12-01 | SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures | Like Liu, Shriram Damodaran, Soumyaratna Debnath, Jiayi Sun et al. | [Abstract](https://arxiv.org/abs/2612.02438) · [PDF](https://arxiv.org/pdf/2612.02438) | rule-assigned |
+| 2026-11-29 | EmbodiedBrain: 3D Visual Harness for Embodied Agents | Xinze Du, Haokai Zhang, Chi Zhang, Yunze Zhang et al. | [Abstract](https://arxiv.org/abs/2611.39655) · [PDF](https://arxiv.org/pdf/2611.39655) | rule-assigned |
+| 2026-11-28 | Robo3D-VLM: Grounding Embodied Reasoning in 3D for Robotic Manipulation | Mingchao Qi, Zihao Liu, Yuanjin Li, Jie Li et al. | [Abstract](https://arxiv.org/abs/2611.38702) · [PDF](https://arxiv.org/pdf/2611.38702) | rule-assigned |
+| 2026-11-25 | How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering? | Divyansh Pandey, Shubh Garg, Vedant Khandelwal, Niyati Rawal et al. | [Abstract](https://arxiv.org/abs/2611.34745) · [PDF](https://arxiv.org/pdf/2611.34745) | rule-assigned |
+| 2026-11-22 | SpatialDuet: Bayesian task routing between a metric expert and a geometry expert for spatial intelligence | Duy Tran Thanh | [Abstract](https://arxiv.org/abs/2611.29168) · [PDF](https://arxiv.org/pdf/2611.29168) | rule-assigned |
+| 2026-11-20 | StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning | Chi Yan, Guoyang Zhao, Wentao Yuan, Yixiao Ge et al. | [Abstract](https://arxiv.org/abs/2611.27915) · [PDF](https://arxiv.org/pdf/2611.27915) | rule-assigned |
 | 2026-11-18 | DRIFT: Detachable Reasoning for Runtime-Flexible and Efficient End-to-End Driving | Emad Aghajanzadeh, Bethany Anne Wong, Leonhard Kunze, Moritz Thoma et al. | [Abstract](https://arxiv.org/abs/2611.24719) · [PDF](https://arxiv.org/pdf/2611.24719) | rule-assigned |
 | 2026-11-01 | Do Embodied VLMs Actually Use Their Scene-Graph Memory? | Shubh Garg, Divyansh Pandey, Vedant Khandelwal, Niyati Rawal et al. | [Abstract](https://arxiv.org/abs/2611.02056) · [PDF](https://arxiv.org/pdf/2611.02056) | rule-assigned |
 | 2026-11-01 | Answering Without Arriving: An Evidence Audit for Embodied Question Answering | Shubh Garg, Divyansh Pandey, Niyati Rawal, Vedant Khandelwal et al. | [Abstract](https://arxiv.org/abs/2611.01958) · [PDF](https://arxiv.org/pdf/2611.01958) | rule-assigned |
 | 2026-10-30 | SPARK: Self-Correcting Embodied Memory via Physical Re-Observation | Dmytro Kurdydyk, Aadi Palnitkar, Sebastian Scherer, Seungchan Kim | [Abstract](https://arxiv.org/abs/2611.00344) · [PDF](https://arxiv.org/pdf/2611.00344) | rule-assigned |
 | 2026-10-30 | Learning to Live: A Step Toward Lifelong Embodied Intelligence | Lirong Che, Peidong Wang, Yimeng Su, Jiong Wang et al. | [Abstract](https://arxiv.org/abs/2611.00180) · [PDF](https://arxiv.org/pdf/2611.00180) | rule-assigned |
 | 2026-10-15 | Spatial Memory by Agents, for Agents | Qianwei Wang, Ce Zhang, Zhanpeng Luo, Pengpeng Su et al. | [Abstract](https://arxiv.org/abs/2610.22736) · [PDF](https://arxiv.org/pdf/2610.22736) | rule-assigned |
-| 2026-10-13 | Towards a Systematic Study of Embodied System 2 over Full Task Execution Cycles | Yuxi Wei, Ye Fang, Shuai Yang, Tong Wu et al. | [Abstract](https://arxiv.org/abs/2610.17657) · [PDF](https://arxiv.org/pdf/2610.17657) | rule-assigned |
 | 2026-10-06 | VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning | Zewei Zhou, Rachel Luo, Yulong Cao, Chaowei Xiao et al. | [Abstract](https://arxiv.org/abs/2610.08761) · [PDF](https://arxiv.org/pdf/2610.08761) | rule-assigned |
 | 2026-09-28 | Memory in the Sky: Low-Altitude Question Answering with Multi-Agent Memory Aggregation | Chengyang Li, Yujie Wan, Shuai Wang, Kejiang Ye et al. | [Abstract](https://arxiv.org/abs/2609.35431) · [PDF](https://arxiv.org/pdf/2609.35431) | rule-assigned |
 | 2026-09-27 | Informative Viewpoint Selection for Episodic-Memory Embodied Question Answering using Omnidirectional Images | Kaname Kitamura, Asako Kanezaki | [Abstract](https://arxiv.org/abs/2609.33288) · [PDF](https://arxiv.org/pdf/2609.33288) | rule-assigned |
@@ -161,7 +167,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-22 | SpatialVLM: Endowing Vision-Language Models with Spatial Reasoning Capabilities | Boyuan Chen, Zhuo Xu, Sean Kirmani, Brian Ichter et al. | [Abstract](https://arxiv.org/abs/2401.12168) · [PDF](https://arxiv.org/pdf/2401.12168) | rule-assigned |
 | 2023-12-21 | LingoQA: Visual Question Answering for Autonomous Driving | Ana-Maria Marcu, Long Chen, Jan Hünermann, Alice Karnsund et al. | [Abstract](https://arxiv.org/abs/2312.14115) · [PDF](https://arxiv.org/pdf/2312.14115) | rule-assigned |
 | 2023-12-20 | Interactive Visual Task Learning for Robots | Weiwei Gu, Anant Sah, Nakul Gopalan | [Abstract](https://arxiv.org/abs/2312.13219) · [PDF](https://arxiv.org/pdf/2312.13219) | rule-assigned |
-| 2023-12-02 | Exploring and Improving the Spatial Reasoning Abilities of Large Language Models | Manasi Sharma | [Abstract](https://arxiv.org/abs/2312.01054) · [PDF](https://arxiv.org/pdf/2312.01054) | rule-assigned |
 
 ---
 

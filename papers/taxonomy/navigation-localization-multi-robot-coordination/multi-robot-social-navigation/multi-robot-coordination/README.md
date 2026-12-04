@@ -1,12 +1,12 @@
 # Multi-robot Coordination · 多机器人协调
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Multi-robot%20%26%20Social%20Navigation&specialty=Multi-robot%20Coordination#research-workbench)
 
-> 67 conference papers · 393 recent arXiv papers
+> 67 conference papers · 400 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -92,10 +92,20 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Multi-Robot Unknown Area Exploration Using Frontier Trees | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS47612.2022.9981914) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981914) | rule-assigned |
 | 2022 | PropEM-L: Radio Propagation Environment Modeling and Learning for Communication-Aware Multi-Robot Exploration | RSS · Exploration | [Paper](https://arxiv.org/abs/2205.01267) · [Index](https://dblp.org/rec/journals/corr/abs-2205-01267) | rule-assigned |
 
-## Recent arXiv papers (393)
+## Recent arXiv papers (400)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | Safe Multi-Robot Planning under Motion Uncertainty with a Team-wide Risk Budget | David Smith Sundarsingh, Venkatraman Renganathan, Yiannis Kantaros | [Abstract](https://arxiv.org/abs/2612.04167) · [PDF](https://arxiv.org/pdf/2612.04167) | rule-assigned |
+| 2026-11-29 | Lateral Reciprocal Collision Avoidance: A Probabilistic Social-Norm-Inspired Strategy for Deadlock-Free Multi-Robot Navigation | Siyi Lu, Sipu Ruan | [Abstract](https://arxiv.org/abs/2611.39744) · [PDF](https://arxiv.org/pdf/2611.39744) | rule-assigned |
+| 2026-11-28 | Grounded Deliberations Help Multi-Robot Teams Collaborate on High-Stakes Tasks | Mohammadreza Teymoorianfard, Saaduddin Mahmud, Jean-Philippe Monteuuis, Jonathan Petit et al. | [Abstract](https://arxiv.org/abs/2611.39127) · [PDF](https://arxiv.org/pdf/2611.39127) | rule-assigned |
+| 2026-11-28 | Beyond Sum-of-Costs: Plan-Space Sampling for Execution-Time Optimization in MAPF | Abhishek Seetharamu, Badrikanath Praharaj, Lakshmi Prasad Seetharamu, Sreeram M. | [Abstract](https://arxiv.org/abs/2611.38760) · [PDF](https://arxiv.org/pdf/2611.38760) | rule-assigned |
+| 2026-11-26 | Multi-Robot Coordination via Stochastic Dynamic Games with Strategic Decentralized Sparse Estimation | Tianyu Qiu, Filippos Fotiadis, Ufuk Topcu, David Fridovich-Keil | [Abstract](https://arxiv.org/abs/2611.36620) · [PDF](https://arxiv.org/pdf/2611.36620) | rule-assigned |
+| 2026-11-24 | MRCT: An Object-Centric Two-Layer Control Architecture for Heavy-Payload Multi-Robot Transportation | Ning Wang, Yoshihiko Nakamura, Tianwei Zhang | [Abstract](https://arxiv.org/abs/2611.32502) · [PDF](https://arxiv.org/pdf/2611.32502) | rule-assigned |
+| 2026-11-23 | Seeing Together, Acting Apart: Shared Environmental Understanding for Multi-Robot Navigation | Haihong Hao, Lei Chen, Mingfei Han, Chenglong Yan et al. | [Abstract](https://arxiv.org/abs/2611.30310) · [PDF](https://arxiv.org/pdf/2611.30310) | rule-assigned |
+| 2026-11-23 | MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack | Zikang Wen, Yuning Zhang, Dong Yuan | [Abstract](https://arxiv.org/abs/2611.30083) · [PDF](https://arxiv.org/pdf/2611.30083) | rule-assigned |
+| 2026-11-23 | Bridging Continuous-Time MAPF and Industrial AGV Fleet Coordination with Lazy Priority-Based Search | Federico Signorile, Raffaele Carli, Alessandro Bertogli, Roberto Olmi et al. | [Abstract](https://arxiv.org/abs/2611.30874) · [PDF](https://arxiv.org/pdf/2611.30874) | rule-assigned |
+| 2026-11-20 | OpenRing: Deadlock-Free Execution of Any Planner on AGV Floors with One-Way Lanes | Zhihao Lin, Anh-Tu Nguyen, Hui Zhang, Yoshinobu Kawahara | [Abstract](https://arxiv.org/abs/2611.27127) · [PDF](https://arxiv.org/pdf/2611.27127) | rule-assigned |
 | 2026-11-19 | I See You: Initial Multi-Robot LiDAR Registration with Mutual-Observation Checks | Jonathan Lichtenfeld, Oskar von Stryk | [Abstract](https://arxiv.org/abs/2611.26276) · [PDF](https://arxiv.org/pdf/2611.26276) | rule-assigned |
 | 2026-11-18 | Scalable Iterative Multi-Agent Path Finding under Turn Constraints | Zheyu Tao, Chunlong Yu, Yicheng Hu | [Abstract](https://arxiv.org/abs/2611.23911) · [PDF](https://arxiv.org/pdf/2611.23911) | rule-assigned |
 | 2026-11-18 | Asymmetric Decomposition for Multi-Agent Path Finding with Unassigned Agents | Xi Jin, Chen Qian, Renjun Zhang, Guowei Wu et al. | [Abstract](https://arxiv.org/abs/2611.24108) · [PDF](https://arxiv.org/pdf/2611.24108) | rule-assigned |
@@ -280,7 +290,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-10-02 | TACOS: Task Agnostic COordinator of a multi-drone System | Alessandro Nazzari, Roberto Rubinacci, Marco Lovera | [Abstract](https://arxiv.org/abs/2510.01869) · [PDF](https://arxiv.org/pdf/2510.01869) | rule-assigned |
 | 2025-10-01 | Collaborative Task Assignment, Sequencing and Multi-agent Path-finding | Yifan Bai, Shruti Kotpalliwar, Christoforos Kanellakis, George Nikolakopoulos | [Abstract](https://arxiv.org/abs/2510.21738) · [PDF](https://arxiv.org/pdf/2510.21738) | rule-assigned |
 | 2025-09-30 | Radio-based Multi-Robot Odometry and Relative Localization | Andrés Martínez-Silva, David Alejo, Luis Merino, Fernando Caballero | [Abstract](https://arxiv.org/abs/2509.26558) · [PDF](https://arxiv.org/pdf/2509.26558) | rule-assigned |
-| 2025-09-30 | Conflict-Based Search and Prioritized Planning for Multi-Agent Path Finding Among Movable Obstacles | Shaoli Hu, Shizhe Zhao, Zhongqiang Ren | [Abstract](https://arxiv.org/abs/2509.26050) · [PDF](https://arxiv.org/pdf/2509.26050) | rule-assigned |
+| 2025-09-30 | Conflict-Based Search for Multi-Agent Path Finding Among Movable Obstacles | Shaoli Hu, Shizhe Zhao, Zhongqiang Ren | [Abstract](https://arxiv.org/abs/2509.26050) · [PDF](https://arxiv.org/pdf/2509.26050) | rule-assigned |
 | 2025-09-30 | COMRES-VLM: Coordinated Multi-Robot Exploration and Search using Vision Language Models | Ruiyang Wang, Hao-Lun Hsu, David Hunt, Jiwoo Kim et al. | [Abstract](https://arxiv.org/abs/2509.26324) · [PDF](https://arxiv.org/pdf/2509.26324) | rule-assigned |
 | 2025-09-29 | Curriculum Imitation Learning of Distributed Multi-Robot Policies | Jesús Roche, Eduardo Sebastián, Eduardo Montijano | [Abstract](https://arxiv.org/abs/2509.25097) · [PDF](https://arxiv.org/pdf/2509.25097) | rule-assigned |
 | 2025-09-28 | Sequence Pathfinder for Multi-Agent Pickup and Delivery in the Warehouse | Zeyuan Zhao, Chaoran Li, Shao Zhang, Ying Wen | [Abstract](https://arxiv.org/abs/2509.23778) · [PDF](https://arxiv.org/pdf/2509.23778) | rule-assigned |
@@ -440,7 +450,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-06-26 | Optimal Multi-Robot Communication-Aware Trajectory Planning by Constraining the Fiedler Value | Jeppe Heini Mikkelsen, Roberto Galeazzi, Matteo Fumagalli | [Abstract](https://arxiv.org/abs/2406.18452) · [PDF](https://arxiv.org/pdf/2406.18452) | rule-assigned |
 | 2024-06-25 | SlideSLAM: Sparse, Lightweight, Decentralized Metric-Semantic SLAM for Multi-Robot Navigation | Xu Liu, Jiuzhou Lei, Ankit Prabhu, Yuezhan Tao et al. | [Abstract](https://arxiv.org/abs/2406.17249) · [PDF](https://arxiv.org/pdf/2406.17249) | rule-assigned |
 | 2024-06-24 | Multi-Robot Collaborative Localization and Planning with Inter-Ranging | Derek Knowles, Adam Dai, Grace Gao | [Abstract](https://arxiv.org/abs/2406.16679) · [PDF](https://arxiv.org/pdf/2406.16679) | rule-assigned |
-| 2024-06-19 | Safety-Critical Formation Control of Non-Holonomic Multi-Robot Systems in Communication-Limited Environments | Vishrut Bohara, Siavash Farzan | [Abstract](https://arxiv.org/abs/2406.13707) · [PDF](https://arxiv.org/pdf/2406.13707) | rule-assigned |
 | 2024-06-18 | Leveraging Large Language Model for Heterogeneous Ad Hoc Teamwork Collaboration | Xinzhu Liu, Peiyan Li, Wenju Yang, Di Guo et al. | [Abstract](https://arxiv.org/abs/2406.12224) · [PDF](https://arxiv.org/pdf/2406.12224) | rule-assigned |
 | 2024-06-14 | Inverse Risk-sensitive Multi-Robot Task Allocation | Guangyao Shi, Gaurav S. Sukhatme | [Abstract](https://arxiv.org/abs/2406.10199) · [PDF](https://arxiv.org/pdf/2406.10199) | rule-assigned |
 | 2024-05-31 | CSDO: Enhancing Efficiency and Success in Large-Scale Multi-Vehicle Trajectory Planning | Yibin Yang, Shaobing Xu, Xintao Yan, Junkai Jiang et al. | [Abstract](https://arxiv.org/abs/2405.20858) · [PDF](https://arxiv.org/pdf/2405.20858) | rule-assigned |
@@ -487,8 +496,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-20 | Safe Multi-Agent Reinforcement Learning for Behavior-Based Cooperative Navigation | Murad Dawood, Sicong Pan, Nils Dengler, Siqi Zhou et al. | [Abstract](https://arxiv.org/abs/2312.12861) · [PDF](https://arxiv.org/pdf/2312.12861) | rule-assigned |
 | 2023-12-15 | Drones Guiding Drones: Cooperative Navigation of a Less-Equipped Micro Aerial Vehicle in Cluttered Environments | Václav Pritzl, Matouš Vrba, Yurii Stasinchuk, Vít Krátký et al. | [Abstract](https://arxiv.org/abs/2312.09786) · [PDF](https://arxiv.org/pdf/2312.09786) | rule-assigned |
 | 2023-12-07 | Receding Horizon Re-ordering of Multi-Agent Execution Schedules | Alexander Berndt, Niels van Duijkeren, Luigi Palmieri, Alexander Kleiner et al. | [Abstract](https://arxiv.org/abs/2312.04190) · [PDF](https://arxiv.org/pdf/2312.04190) | rule-assigned |
-| 2023-11-28 | Stein Variational Belief Propagation for Multi-Robot Coordination | Jana Pavlasek, Joshua Jing Zhi Mah, Ruihan Xu, Odest Chadwicke Jenkins et al. | [Abstract](https://arxiv.org/abs/2311.16916) · [PDF](https://arxiv.org/pdf/2311.16916) | rule-assigned |
-| 2023-11-24 | An Industrial Perspective on Multi-Agent Decision Making for Interoperable Robot Navigation following the VDA5050 Standard | Niels van Duijkeren, Luigi Palmieri, Ralph Lange, Alexander Kleiner | [Abstract](https://arxiv.org/abs/2311.14615) · [PDF](https://arxiv.org/pdf/2311.14615) | rule-assigned |
 
 ---
 

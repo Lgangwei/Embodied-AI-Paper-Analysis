@@ -1,0 +1,206 @@
+{
+  "snapshot_date": "2026-12-04",
+  "checked_on": "2026-12-04",
+  "records": [
+    {
+      "id": "2406.13707",
+      "paper_url": "https://arxiv.org/abs/2406.13707",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-12-04",
+      "updated_on": "2026-11-25",
+      "published_on": "2024-06-19",
+      "current_version": "v4",
+      "current_title": "Safety-Critical Formation Control of Non-Holonomic Multi-Robot Systems in Communication-Limited Environments",
+      "current_categories": [
+        "eess.SY",
+        "cs.RO"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2406.13707%2C2507.13888%2C2606.29165%2C2607.19284%2C2609.17856%2C2610.36535%2C2611.20185&max_results=7",
+      "admission_evidence": [
+        {
+          "admission_track": "Simulation, Data & Evaluation",
+          "title_matches": [],
+          "abstract_matches": [
+            "simulation"
+          ],
+          "strong_abstract_matches": []
+        }
+      ],
+      "matched_exclusion_terms": [],
+      "reason": "The current official arXiv v4 still lists cs.RO and its original submission falls in the current window. Re-running the unchanged source classify function on the Atom title and summary returns None: no admission track matched a title cue, at least two distinct abstract cues, or one strong abstract cue. The latest title/summary does not indicate withdrawal."
+    },
+    {
+      "id": "2507.13888",
+      "paper_url": "https://arxiv.org/abs/2507.13888",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-12-04",
+      "updated_on": "2026-11-23",
+      "published_on": "2025-07-18",
+      "current_version": "v2",
+      "current_title": "Prescribed Time Higher Order Control Lyapunov-Barrier Functions",
+      "current_categories": [
+        "eess.SY",
+        "cs.RO"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2406.13707%2C2507.13888%2C2606.29165%2C2607.19284%2C2609.17856%2C2610.36535%2C2611.20185&max_results=7",
+      "admission_evidence": [
+        {
+          "admission_track": "Simulation, Data & Evaluation",
+          "title_matches": [],
+          "abstract_matches": [
+            "simulation"
+          ],
+          "strong_abstract_matches": []
+        }
+      ],
+      "matched_exclusion_terms": [],
+      "reason": "The current official arXiv v2 still lists cs.RO and its original submission falls in the current window. Re-running the unchanged source classify function on the Atom title and summary returns None: no admission track matched a title cue, at least two distinct abstract cues, or one strong abstract cue. The latest title/summary does not indicate withdrawal."
+    },
+    {
+      "id": "2606.29165",
+      "paper_url": "https://arxiv.org/abs/2606.29165",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-12-04",
+      "updated_on": "2026-11-28",
+      "published_on": "2026-06-28",
+      "current_version": "v3",
+      "current_title": "Force Estimation at Unknown Contact Locations on Continuum Robots via Factor Graphs",
+      "current_categories": [
+        "cs.RO"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2406.13707%2C2507.13888%2C2606.29165%2C2607.19284%2C2609.17856%2C2610.36535%2C2611.20185&max_results=7",
+      "admission_evidence": [],
+      "matched_exclusion_terms": [],
+      "reason": "The current official arXiv v3 still lists cs.RO and its original submission falls in the current window. Re-running the unchanged source classify function on the Atom title and summary returns None: no admission track matched a title cue, at least two distinct abstract cues, or one strong abstract cue. The latest title/summary does not indicate withdrawal."
+    },
+    {
+      "id": "2607.19284",
+      "paper_url": "https://arxiv.org/abs/2607.19284",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-12-04",
+      "updated_on": "2026-12-01",
+      "published_on": "2026-07-21",
+      "current_version": "v2",
+      "current_title": "Multi-Objective Kinodynamic Planning in Stochastic Environments",
+      "current_categories": [
+        "cs.RO"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2406.13707%2C2507.13888%2C2606.29165%2C2607.19284%2C2609.17856%2C2610.36535%2C2611.20185&max_results=7",
+      "admission_evidence": [],
+      "matched_exclusion_terms": [],
+      "reason": "The current official arXiv v2 still lists cs.RO and its original submission falls in the current window. Re-running the unchanged source classify function on the Atom title and summary returns None: no admission track matched a title cue, at least two distinct abstract cues, or one strong abstract cue. The latest title/summary does not indicate withdrawal."
+    },
+    {
+      "id": "2609.17856",
+      "paper_url": "https://arxiv.org/abs/2609.17856",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-12-04",
+      "updated_on": "2026-11-24",
+      "published_on": "2026-09-15",
+      "current_version": "v2",
+      "current_title": "From Per-Frame Search to Practical Attacks: Investigating Adversarial Robustness of Multi-Agent Heterogeneous Cooperative Perception",
+      "current_categories": [
+        "cs.CV",
+        "cs.CR",
+        "cs.MA",
+        "cs.RO"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2406.13707%2C2507.13888%2C2606.29165%2C2607.19284%2C2609.17856%2C2610.36535%2C2611.20185&max_results=7",
+      "admission_evidence": [],
+      "matched_exclusion_terms": [],
+      "reason": "The current official arXiv v2 still lists cs.RO and its original submission falls in the current window. Re-running the unchanged source classify function on the Atom title and summary returns None: no admission track matched a title cue, at least two distinct abstract cues, or one strong abstract cue. The latest title/summary does not indicate withdrawal."
+    },
+    {
+      "id": "2610.36535",
+      "paper_url": "https://arxiv.org/abs/2610.36535",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-12-04",
+      "updated_on": "2026-11-22",
+      "published_on": "2026-10-27",
+      "current_version": "v2",
+      "current_title": "MyoAcross: A Framework for Scalable Individualized Musculoskeletal Simulation with a Generalist Morphology-Conditioned Policy",
+      "current_categories": [
+        "cs.RO"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2406.13707%2C2507.13888%2C2606.29165%2C2607.19284%2C2609.17856%2C2610.36535%2C2611.20185&max_results=7",
+      "admission_evidence": [
+        {
+          "admission_track": "Humanoids & Locomotion",
+          "title_matches": [],
+          "abstract_matches": [
+            "gait"
+          ],
+          "strong_abstract_matches": [
+            "gait"
+          ]
+        },
+        {
+          "admission_track": "Simulation, Data & Evaluation",
+          "title_matches": [
+            "simulation"
+          ],
+          "abstract_matches": [
+            "simulation",
+            "dataset"
+          ],
+          "strong_abstract_matches": []
+        },
+        {
+          "admission_track": "Manipulation & Imitation",
+          "title_matches": [],
+          "abstract_matches": [
+            "policy learning"
+          ],
+          "strong_abstract_matches": []
+        }
+      ],
+      "matched_exclusion_terms": [
+        "rehabilitation"
+      ],
+      "reason": "The current official arXiv v2 still lists cs.RO and its original submission falls in the current window. Re-running the unchanged source classify function on the Atom title and summary returns None: an explicit exclusion term matched. The latest title/summary does not indicate withdrawal."
+    },
+    {
+      "id": "2611.20185",
+      "paper_url": "https://arxiv.org/abs/2611.20185",
+      "cs_ro_present": true,
+      "current_admission_result": null,
+      "checked_on": "2026-12-04",
+      "updated_on": "2026-11-28",
+      "published_on": "2026-11-15",
+      "current_version": "v2",
+      "current_title": "RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning",
+      "current_categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "api_evidence_url": "https://export.arxiv.org/api/query?id_list=2406.13707%2C2507.13888%2C2606.29165%2C2607.19284%2C2609.17856%2C2610.36535%2C2611.20185&max_results=7",
+      "admission_evidence": [
+        {
+          "admission_track": "Simulation, Data & Evaluation",
+          "title_matches": [],
+          "abstract_matches": [
+            "simulation"
+          ],
+          "strong_abstract_matches": []
+        },
+        {
+          "admission_track": "Manipulation & Imitation",
+          "title_matches": [],
+          "abstract_matches": [
+            "grasp"
+          ],
+          "strong_abstract_matches": []
+        }
+      ],
+      "matched_exclusion_terms": [],
+      "reason": "The current official arXiv v2 still lists cs.RO and its original submission falls in the current window. Re-running the unchanged source classify function on the Atom title and summary returns None: no admission track matched a title cue, at least two distinct abstract cues, or one strong abstract cue. The latest title/summary does not indicate withdrawal."
+    }
+  ]
+}

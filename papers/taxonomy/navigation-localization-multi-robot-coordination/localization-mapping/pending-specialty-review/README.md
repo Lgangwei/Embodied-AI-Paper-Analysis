@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Localization%20%26%20Mapping&specialty=Pending%20specialty%20review#research-workbench)
 
-> 196 conference papers · 971 recent arXiv papers
+> 196 conference papers · 985 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -221,17 +221,37 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | VER: Scaling On-Policy RL Leads to the Emergence of Navigation in Embodied Rearrangement | NeurIPS · Navigation | [Paper](https://arxiv.org/abs/2210.05064) · [Index](https://dblp.org/rec/conf/nips/WijmansEB22) | needs-review |
 | 2022 | ViKiNG: Vision-Based Kilometer-Scale Navigation with Geographic Hints | RSS · Navigation | [Paper](https://doi.org/10.15607/rss.2022.xviii.019) · [Publisher](https://doi.org/10.15607/RSS.2022.XVIII.019) | needs-review |
 
-## Recent arXiv papers (971)
+## Recent arXiv papers (985)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision | Zhitao Yu, Ebrahim Aleem, Aiqi Hu, Varun Iyer et al. | [Abstract](https://arxiv.org/abs/2612.05193) · [PDF](https://arxiv.org/pdf/2612.05193) | needs-review |
+| 2026-12-03 | Learning Visual Navigation Policies through Differentiable Motion Prediction | Longrui Yang, Nianjin Ye, Zhenyu Hou, Bo Yang et al. | [Abstract](https://arxiv.org/abs/2612.04842) · [PDF](https://arxiv.org/pdf/2612.04842) | needs-review |
+| 2026-12-03 | Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation | Yingnan Guo, Jintao Kong, Zedong Chu, Minghua Luo et al. | [Abstract](https://arxiv.org/abs/2612.05977) · [PDF](https://arxiv.org/pdf/2612.05977) | needs-review |
+| 2026-12-02 | EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents | Zhifeng Gu, Ying Chen, Zhe Hu, Rui Jiang et al. | [Abstract](https://arxiv.org/abs/2612.03276) · [PDF](https://arxiv.org/pdf/2612.03276) | needs-review |
+| 2026-12-01 | Long-Horizon Online Planning via Temporal Hierarchical Diffusion | Juyan Zhang, Rhys Newbury, Tin Tran, Hanna Kurniawati et al. | [Abstract](https://arxiv.org/abs/2612.00910) · [PDF](https://arxiv.org/pdf/2612.00910) | needs-review |
+| 2026-12-01 | A Vision Model for Localisation and Motion Prediction in Autonomous Guidewire Navigation | Phurin Rintanalert, Weiyuan Deng, Harry Robertshaw, Thomas Booth et al. | [Abstract](https://arxiv.org/abs/2612.01074) · [PDF](https://arxiv.org/pdf/2612.01074) | needs-review |
+| 2026-12-01 | A Physics-Informed EKF with Cross-Covariance Awareness for Underwater Navigation | Arup Kumar Sahoo, Itzik Klein | [Abstract](https://arxiv.org/abs/2612.01340) · [PDF](https://arxiv.org/pdf/2612.01340) | needs-review |
+| 2026-11-30 | RetrACER: Multi-Session Navigation Memory for Efficient Lifelong Spatio-Temporal Reasoning | Bokeon Suh, Yumin Lee, Giseop Kim | [Abstract](https://arxiv.org/abs/2611.40911) · [PDF](https://arxiv.org/pdf/2611.40911) | needs-review |
+| 2026-11-29 | Alt-UAV: Altitude-Aware Agent for UAV Navigation | Wonjeong Ryu, Cholmin Kang, Junyong Kang, Hyunjung Shim | [Abstract](https://arxiv.org/abs/2611.39376) · [PDF](https://arxiv.org/pdf/2611.39376) | needs-review |
+| 2026-11-28 | When Experience Helps or Hinders: Sharing and Policy Reuse in Robot Learning | Chongwen Dong, Mithun Paul Saint-Germain, Carlo daCunha | [Abstract](https://arxiv.org/abs/2611.38411) · [PDF](https://arxiv.org/pdf/2611.38411) | needs-review |
+| 2026-11-27 | Multimodal Spatio-Temporal Summarization of Localized Image Sequences | Nicolas Schuler, Janik Kurtz, Félicia Teferle, Jürgen Graf | [Abstract](https://arxiv.org/abs/2611.37277) · [PDF](https://arxiv.org/pdf/2611.37277) | needs-review |
+| 2026-11-27 | Guidance and Navigation Control of Unmanned Surface Vehicle | Ninad D. Joshi, Ashisranjan Pradhan, Chandrakiran Nakka, Himabindu Allaka et al. | [Abstract](https://arxiv.org/abs/2611.37072) · [PDF](https://arxiv.org/pdf/2611.37072) | needs-review |
+| 2026-11-27 | Exposure-Window Online Occupancy Calibration and Learned Backups for Safe Navigation Among Moving Obstacles | Jiashen Hu | [Abstract](https://arxiv.org/abs/2611.37657) · [PDF](https://arxiv.org/pdf/2611.37657) | needs-review |
+| 2026-11-25 | Anytime-Valid Sequential Verification for Sensing-Efficient Robot Navigation under Perception Uncertainty | Saad Korchi, Abderrahim Waga | [Abstract](https://arxiv.org/abs/2611.34764) · [PDF](https://arxiv.org/pdf/2611.34764) | needs-review |
+| 2026-11-24 | Wind-Aware Trajectory Planning for Deformable Aerial Formations | Haozhe Wang, Xun Huang | [Abstract](https://arxiv.org/abs/2611.32184) · [PDF](https://arxiv.org/pdf/2611.32184) | needs-review |
+| 2026-11-23 | SAGE-Drive: Benefit-Aware Adaptive Reasoning for Autonomous Driving Planning | Donglei Rong, Wenbin Yao, Congcong Bai, Xi Gao et al. | [Abstract](https://arxiv.org/abs/2611.29947) · [PDF](https://arxiv.org/pdf/2611.29947) | needs-review |
+| 2026-11-23 | ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation | Yicheng Xu, Wencan Jiang, Zihao Zhu, Keru Zhou et al. | [Abstract](https://arxiv.org/abs/2611.31053) · [PDF](https://arxiv.org/pdf/2611.31053) | needs-review |
+| 2026-11-22 | MobileNeTTT: a Lightweight DNN-based Time-To-Transit Estimator for Visual Navigation | Chiara Boretti, Philippe Bich, Manuel Morteo, Roberto Tron et al. | [Abstract](https://arxiv.org/abs/2611.29454) · [PDF](https://arxiv.org/pdf/2611.29454) | needs-review |
+| 2026-11-20 | Belief-Driven Quantum Magnetometer Control for GPS-Denied Navigation | Murtuza Lemonwala, Laxima Niure Kandel | [Abstract](https://arxiv.org/abs/2611.28416) · [PDF](https://arxiv.org/pdf/2611.28416) | needs-review |
 | 2026-11-19 | Planning to Stop: Factored Certification and Terminal Repair for Noncircular Robots | Runtian Zheng, Congpeng Zhang, Ying Liu | [Abstract](https://arxiv.org/abs/2611.26167) · [PDF](https://arxiv.org/pdf/2611.26167) | needs-review |
+| 2026-11-19 | Latent Space Planning with Sequential Monte Carlo | Hrishikesh Viswanath, Anindita Ghosh, Uttaran Bhattacharya, Aniket Bera | [Abstract](https://arxiv.org/abs/2611.26706) · [PDF](https://arxiv.org/pdf/2611.26706) | needs-review |
 | 2026-11-19 | Demonstration-Free Skill Composition for Navigation and Manipulation | Madeleine Nouri, Gelareh Mohammadi, Francisco Cruz | [Abstract](https://arxiv.org/abs/2611.25462) · [PDF](https://arxiv.org/pdf/2611.25462) | needs-review |
 | 2026-11-19 | Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation | Weile Gong, Zijian Lu, Jiahao Zheng, Bo Xu et al. | [Abstract](https://arxiv.org/abs/2611.25587) · [PDF](https://arxiv.org/pdf/2611.25587) | needs-review |
 | 2026-11-19 | Beyond Easy Clients: Difficulty- and Improvement-Aware Aggregation for Federated Reinforcement Learning in Robot Navigation | Ye Lin Tun, Chu Myaet Thwal, Eui-Nam Huh, Choong Seon Hong | [Abstract](https://arxiv.org/abs/2611.25637) · [PDF](https://arxiv.org/pdf/2611.25637) | needs-review |
 | 2026-11-19 | ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents | Yinhe Wang, Shijun Shi, Feng Pan, Tao Tao et al. | [Abstract](https://arxiv.org/abs/2611.26519) · [PDF](https://arxiv.org/pdf/2611.26519) | needs-review |
 | 2026-11-18 | RoboDx: Repair and Diagnosis of Faults in Robot Software | Soham Dan | [Abstract](https://arxiv.org/abs/2611.23816) · [PDF](https://arxiv.org/pdf/2611.23816) | needs-review |
-| 2026-11-18 | Plan your Self-Adaptation! Ontology-Mediated Task and Architecture Co-adaptation Planning for Robots | Gustavo Rezende Silva, Tobias John, Francisco Martín, EinarR Broch Johnsen | [Abstract](https://arxiv.org/abs/2611.25254) · [PDF](https://arxiv.org/pdf/2611.25254) | needs-review |
+| 2026-11-18 | Plan your Self-Adaptation! Ontology-Mediated Task and Architecture Co-adaptation Planning for Robots | Gustavo Rezende Silva, Tobias John, Francisco Martín, Einar Broch Johnsen | [Abstract](https://arxiv.org/abs/2611.25254) · [PDF](https://arxiv.org/pdf/2611.25254) | needs-review |
 | 2026-11-17 | CRA: Continuous Risk Assessment for Safety-critical Visual Navigation | Lihao Zheng, Ying Wu, Chen Jiang, Randy Freeman | [Abstract](https://arxiv.org/abs/2611.22080) · [PDF](https://arxiv.org/pdf/2611.22080) | needs-review |
 | 2026-11-17 | Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation | Weitao An, Chenghao Xu, Xu Yang, Cheng Deng | [Abstract](https://arxiv.org/abs/2611.22321) · [PDF](https://arxiv.org/pdf/2611.22321) | needs-review |
 | 2026-11-16 | JEPTERA: A Platform Agnostic JEPA-Assisted Model Predictive Planner for Urban UAV Navigation | Gibran Fathoni Belva, Mansur Arief, Ahmad Alfan Alfian Irfan | [Abstract](https://arxiv.org/abs/2611.20593) · [PDF](https://arxiv.org/pdf/2611.20593) | needs-review |
@@ -310,7 +330,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-06 | Navigation with RF Cues: Embodied Perception Action under Multipath Uncertainty | Wenlihan Lu, Tianshun Li, Liuqing Yang, Shijian Gao | [Abstract](https://arxiv.org/abs/2610.08105) · [PDF](https://arxiv.org/pdf/2610.08105) | needs-review |
 | 2026-10-06 | CUSP: CUSUM-Governed Survival Hazard Alarms at the Perception Onset for Off-Road Navigation | Inuk Kang, Seung-Woo Seo | [Abstract](https://arxiv.org/abs/2610.07882) · [PDF](https://arxiv.org/pdf/2610.07882) | needs-review |
 | 2026-10-05 | Expressiveness, Equivalence, and Uncertainty in Velocity Obstacles and Closest Point of Approach Metrics | Elizabeth Dietrich, Liam M. Imagawa, Hanna Krasowski, Aurora Haraldsen et al. | [Abstract](https://arxiv.org/abs/2610.07371) · [PDF](https://arxiv.org/pdf/2610.07371) | needs-review |
-| 2026-10-04 | PreAct-Nav: Agentic Reasoning Before Action for Urban Navigation | Jing Xie, Shouwei Ruan, Yubin Wang, Yuxiang Zhang et al. | [Abstract](https://arxiv.org/abs/2610.04916) · [PDF](https://arxiv.org/pdf/2610.04916) | needs-review |
+| 2026-10-04 | Visual Foresight for Agentic Reasoning Before Action in Urban Navigation | Jing Xie, Shouwei Ruan, Yubin Wang, Yuxiang Zhang et al. | [Abstract](https://arxiv.org/abs/2610.04916) · [PDF](https://arxiv.org/pdf/2610.04916) | needs-review |
 | 2026-10-04 | Nudge Before You Push: Physics-Aware Navigation via Tactile Probing | Xianyao Li, Fang Xu, Ruitong Tian, Bowen Sun et al. | [Abstract](https://arxiv.org/abs/2610.04924) · [PDF](https://arxiv.org/pdf/2610.04924) | needs-review |
 | 2026-10-03 | Autonomous Droplet Navigation via Model-Based Reinforcement Learning: Zero-Shot Transfer and Emergent Dynamics | Rajneesh Anand, Mayuresh V. Kothare | [Abstract](https://arxiv.org/abs/2610.08852) · [PDF](https://arxiv.org/pdf/2610.08852) | needs-review |
 | 2026-10-02 | CORNAV: Construction-Aware Reasoning for Robot Navigation on Active Worksites | Parastoo Ali Pour, Deepak Prakash Kumar, Tommy Zhou, Pramod Khargonekar et al. | [Abstract](https://arxiv.org/abs/2610.03622) · [PDF](https://arxiv.org/pdf/2610.03622) | needs-review |
@@ -1190,12 +1210,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-05 | SPOC: Imitating Shortest Paths in Simulation Enables Effective Navigation and Manipulation in the Real World | Kiana Ehsani, Tanmay Gupta, Rose Hendrix, Jordi Salvador et al. | [Abstract](https://arxiv.org/abs/2312.02976) · [PDF](https://arxiv.org/pdf/2312.02976) | needs-review |
 | 2023-12-05 | Estimation of articulated angle in six-wheeled dump trucks using multiple GNSS receivers for autonomous driving | Taro Suzuki, Kazunori Ohno, Syotaro Kojima, Naoto Miyamoto et al. | [Abstract](https://arxiv.org/abs/2312.02510) · [PDF](https://arxiv.org/pdf/2312.02510) | needs-review |
 | 2023-12-04 | Modular Control Architecture for Safe Marine Navigation: Reinforcement Learning and Predictive Safety Filters | Aksel Vaaler, Svein Jostein Husa, Daniel Menges, Thomas Nakken Larsen et al. | [Abstract](https://arxiv.org/abs/2312.01855) · [PDF](https://arxiv.org/pdf/2312.01855) | needs-review |
-| 2023-12-01 | UAVs and Birds: Enhancing Short-Range Navigation through Budgerigar Flight Studies | Md. Mahmudur Rahman, Sajid Islam, Showren Chowdhury, Sadia Jahan Zeba et al. | [Abstract](https://arxiv.org/abs/2312.00597) · [PDF](https://arxiv.org/pdf/2312.00597) | needs-review |
-| 2023-12-01 | MBot: A Modular Ecosystem for Scalable Robotics Education | Peter Gaskell, Jana Pavlasek, Tom Gao, Abhishek Narula et al. | [Abstract](https://arxiv.org/abs/2312.00962) · [PDF](https://arxiv.org/pdf/2312.00962) | needs-review |
-| 2023-11-30 | DGMem: Learning Visual Navigation Policy without Any Labels by Dynamic Graph Memory | Wenzhe Cai, Teng Wang, Guangran Cheng, Lele Xu et al. | [Abstract](https://arxiv.org/abs/2311.18473) · [PDF](https://arxiv.org/pdf/2311.18473) | needs-review |
-| 2023-11-28 | Marine$\mathcal{X}$: Design and Implementation of Unmanned Surface Vessel for Vision Guided Navigation | Muhayy Ud Din, Ahmed Humais, Waseem Akram, Mohamed Alblooshi et al. | [Abstract](https://arxiv.org/abs/2311.17197) · [PDF](https://arxiv.org/pdf/2311.17197) | needs-review |
-| 2023-11-27 | Interactive Autonomous Navigation with Internal State Inference and Interactivity Estimation | Jiachen Li, David Isele, Kanghoon Lee, Jinkyoo Park et al. | [Abstract](https://arxiv.org/abs/2311.16091) · [PDF](https://arxiv.org/pdf/2311.16091) | needs-review |
-| 2023-11-24 | Racing With ROS 2 A Navigation System for an Autonomous Formula Student Race Car | Alastair Bradford, Grant van Breda, Tobias Fischer | [Abstract](https://arxiv.org/abs/2311.14276) · [PDF](https://arxiv.org/pdf/2311.14276) | needs-review |
 
 ---
 

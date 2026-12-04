@@ -1,12 +1,12 @@
 # Semantic & Neural Maps · 语义与神经地图
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Localization%20%26%20Mapping&specialty=Semantic%20%26%20Neural%20Maps#research-workbench)
 
-> 47 conference papers · 364 recent arXiv papers
+> 47 conference papers · 371 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -72,10 +72,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Mapping of Spatiotemporal Scalar Fields by Mobile Robots using Gaussian Process Regression | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS47612.2022.9981548) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981548) | rule-assigned |
 | 2022 | Ranging-Aided Ground Robot Navigation Using UWB Nodes at Unknown Locations | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981186) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981186) | rule-assigned |
 
-## Recent arXiv papers (364)
+## Recent arXiv papers (371)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation | Jialin Ying, Guohua Wu, Yihuan Liao | [Abstract](https://arxiv.org/abs/2612.05478) · [PDF](https://arxiv.org/pdf/2612.05478) | rule-assigned |
+| 2026-12-03 | FERN: Fourier Evidential Regression Network for Robotic Information Gathering | Sourav Raxit, Abdullah Al Redwan Newaz | [Abstract](https://arxiv.org/abs/2612.04879) · [PDF](https://arxiv.org/pdf/2612.04879) | rule-assigned |
+| 2026-12-01 | Bayesian Expandable Ambient Magnetic Mapping: Continual Learning with a Physics-Constrained Bayesian Neural Network | Aditya Penumarti, Nikhil Iyer, Jane Shin | [Abstract](https://arxiv.org/abs/2612.01925) · [PDF](https://arxiv.org/pdf/2612.01925) | rule-assigned |
+| 2026-12-01 | AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video | Javed Ahmad, Shafiq Ahmad, Dario Amiri, Fiora Pirri | [Abstract](https://arxiv.org/abs/2612.01640) · [PDF](https://arxiv.org/pdf/2612.01640) | rule-assigned |
+| 2026-11-30 | Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot | Sung Yong Park, Minyu Huang, Atharva Naik, Hayoun Lee | [Abstract](https://arxiv.org/abs/2612.00384) · [PDF](https://arxiv.org/pdf/2612.00384) | rule-assigned |
+| 2026-11-29 | Proximal Soil Mapping in Precision Agriculture: Problem Formulation, Grand Architecture, and Open Research Questions | Yann-Méric Sossou, Kanji Tanaka | [Abstract](https://arxiv.org/abs/2611.39398) · [PDF](https://arxiv.org/pdf/2611.39398) | rule-assigned |
+| 2026-11-25 | Autonomous Ergodic Robotic Palpation for Elastic Mapping of Curved Soft Tissues | Luca Beber, Cem Bilaloglu, Edoardo Lamon, Matteo Saveriano et al. | [Abstract](https://arxiv.org/abs/2611.34670) · [PDF](https://arxiv.org/pdf/2611.34670) | rule-assigned |
 | 2026-11-18 | Crisis Governance at the Joints. Mapping the Ethical and Societal Territory of Crisis Management Technologies: The Case of Human-Swarm Teaming | Anthony Longo | [Abstract](https://arxiv.org/abs/2611.25202) · [PDF](https://arxiv.org/pdf/2611.25202) | rule-assigned |
 | 2026-11-18 | BEV-Diffusion: Camera-Only Traversability Navigation with BEV Memory and Efficient Cross-Robot Adaptation | Iana Zhura, Timofei Kozlov, Dmitrii Plotnikov, Ivan Valuev et al. | [Abstract](https://arxiv.org/abs/2611.24155) · [PDF](https://arxiv.org/pdf/2611.24155) | rule-assigned |
 | 2026-11-17 | Network-Exposed Configuration Attacks on LLM-Controlled Social Robots | Stanley Akingbola, Ugbede Ibrahim, Yan Lin Aung, Quang Dan Le et al. | [Abstract](https://arxiv.org/abs/2611.22761) · [PDF](https://arxiv.org/pdf/2611.22761) | rule-assigned |

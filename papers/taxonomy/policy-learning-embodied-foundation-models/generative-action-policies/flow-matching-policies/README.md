@@ -1,12 +1,12 @@
 # Flow-matching Policies · Flow Matching 策略
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generative%20Action%20Policies&specialty=Flow-matching%20Policies#research-workbench)
 
-> 4 conference papers · 141 recent arXiv papers
+> 4 conference papers · 149 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,11 +29,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Flow with the Force Field: Learning 3D Compliant Flow Matching Policies from Force and Demonstration-Guided Simulation Data | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2510.02738) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697008) | rule-assigned |
 | 2026 | Shifted Flow Policy: Uncertainty-aware Time Reparameterization for Visuomotor Learning | ICRA · Visuomotor | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696791) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696791) | rule-assigned |
 
-## Recent arXiv papers (141)
+## Recent arXiv papers (149)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-30 | DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space | Davood Soleymanzadeh, Zuoxu Wang, Zhiyuan Zhang, Zhiwen Fan et al. | [Abstract](https://arxiv.org/abs/2611.41489) · [PDF](https://arxiv.org/pdf/2611.41489) | rule-assigned |
+| 2026-11-29 | DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training | Yitian Liu, Yuhao Wu, Weijie Shen, Zhixuan Liang et al. | [Abstract](https://arxiv.org/abs/2611.39651) · [PDF](https://arxiv.org/pdf/2611.39651) | rule-assigned |
+| 2026-11-25 | iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control | Lisiyu Pan, Ting Huang, Zeyu Zhang, Hao Tang | [Abstract](https://arxiv.org/abs/2611.33922) · [PDF](https://arxiv.org/pdf/2611.33922) | rule-assigned |
+| 2026-11-25 | Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies | Licheng Yang, Yonghao He, Lingfeng Qian, Xin Shi et al. | [Abstract](https://arxiv.org/abs/2611.34148) · [PDF](https://arxiv.org/pdf/2611.34148) | rule-assigned |
+| 2026-11-24 | OmniAct: One Policy, One Million Embodiments | Xiang Fan, Yuheng Wang, Jiayuan Yan, Bohan Fang et al. | [Abstract](https://arxiv.org/abs/2611.33158) · [PDF](https://arxiv.org/pdf/2611.33158) | rule-assigned |
+| 2026-11-24 | Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies | Zhimu Zhou, Yuqi Yang, Yixin Lin, Junsen Zhang et al. | [Abstract](https://arxiv.org/abs/2611.32108) · [PDF](https://arxiv.org/pdf/2611.32108) | rule-assigned |
+| 2026-11-22 | JKO-GRPO: Augmenting GRPO with Wasserstein Proximal Steps for Flow-Matching VLAs | Jiyong Kwon, Yikun Bai, Amirhossein Mollaali, Guang Lin | [Abstract](https://arxiv.org/abs/2611.29646) · [PDF](https://arxiv.org/pdf/2611.29646) | rule-assigned |
 | 2026-11-19 | WAMotor: Accelerating World Action Models via Speculative Inference under Dual Nonuniform Denoising Dynamics | Zexun Lin, Yuan Feng, Xike Xie | [Abstract](https://arxiv.org/abs/2611.25413) · [PDF](https://arxiv.org/pdf/2611.25413) | rule-assigned |
+| 2026-11-19 | Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies | Miguel Saavedra-Ruiz, Anqi Li, Claudia D'Arpino, Alperen Degirmenci et al. | [Abstract](https://arxiv.org/abs/2611.26855) · [PDF](https://arxiv.org/pdf/2611.26855) | rule-assigned |
 | 2026-11-17 | Task Convergent Flow Matching for Generative Robotics | Lorenzo Paiola, Maximilian Stölzle, Giorgio Grioli, Daniela Rus et al. | [Abstract](https://arxiv.org/abs/2611.22609) · [PDF](https://arxiv.org/pdf/2611.22609) | rule-assigned |
 | 2026-11-17 | Sideslip-Conditioned Drift Trajectory Planning with Flow Matching and Control Barrier Functions | Seokjun Lee, Seung-Hyun Kong | [Abstract](https://arxiv.org/abs/2611.22927) · [PDF](https://arxiv.org/pdf/2611.22927) | rule-assigned |
 | 2026-11-09 | Latent Barrier Steering: Hierarchical Safety for Generative Planning | Renhao Zhang, Mingzhe Li, Bruno Castro da Silva | [Abstract](https://arxiv.org/abs/2611.13227) · [PDF](https://arxiv.org/pdf/2611.13227) | rule-assigned |
@@ -67,6 +75,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-30 | ReWAM: Reciprocal World Action Models for Interactive Autonomous Driving | Benshan Ma, Pei Liu, Ruiguo Zhong, Lang Zhang et al. | [Abstract](https://arxiv.org/abs/2609.39245) · [PDF](https://arxiv.org/pdf/2609.39245) | rule-assigned |
 | 2026-09-30 | Online Evolution Strategy for Flow-Matching VLA Policies via Self-Supervised Trajectory Distribution Optimization | Gongxin Yao, Yongsheng Zhao, Jiayin Deng, Deng Liang et al. | [Abstract](https://arxiv.org/abs/2609.38855) · [PDF](https://arxiv.org/pdf/2609.38855) | rule-assigned |
 | 2026-09-30 | Occlusion-Aware, Quasi-Static, Stability-Oriented Trajectory Planning on Uneven Terrain | Amith Manoharan, Chinmay Mundane, Aayush Bahukhandi, K. Madhava Krishna et al. | [Abstract](https://arxiv.org/abs/2609.39105) · [PDF](https://arxiv.org/pdf/2609.39105) | rule-assigned |
+| 2026-09-30 | How Many Futures Are Enough? Redundancy-Aware Effective Multimodality for End-to-End Autonomous Driving | Yongzhi Liu, Xiao Yang, Yushu Qiu, Dian Zhou et al. | [Abstract](https://arxiv.org/abs/2611.37974) · [PDF](https://arxiv.org/pdf/2611.37974) | rule-assigned |
 | 2026-09-30 | DiFF: Doppler-informed Flow Matching for Human Motion Flow | Kai Wang, Mingle Zhao | [Abstract](https://arxiv.org/abs/2609.39098) · [PDF](https://arxiv.org/pdf/2609.39098) | rule-assigned |
 | 2026-09-29 | Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment | Moritz Zoellner, Reece O'Mahoney, Ioannis Havoutis, Rohan Paleja | [Abstract](https://arxiv.org/abs/2609.36540) · [PDF](https://arxiv.org/pdf/2609.36540) | rule-assigned |
 | 2026-09-29 | PreferenceFlow: Test-Time Guidance of Flow-Matching Robot Policies from Human Interventions | Yiqi Tang, Diyuan Shi, Runze Li, Donglin Wang | [Abstract](https://arxiv.org/abs/2609.36872) · [PDF](https://arxiv.org/pdf/2609.36872) | rule-assigned |
@@ -99,7 +108,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-07-08 | Flow-ERD: Agent-type Aware Flow Matching With Entropy-Regularized Distillation for Diverse Traffic Simulation | Seulbin Hwang, Kiyoung Om, Dae Jung Kim, Jinhan Lee | [Abstract](https://arxiv.org/abs/2607.06957) · [PDF](https://arxiv.org/pdf/2607.06957) | rule-assigned |
 | 2026-07-07 | Optimal Transport Q-Learning for Flow Policy Steering and Acceleration | Andreas Sochopoulos, Esmeralda S. Whitammer, Nikolaos Tsagkas, João Moura et al. | [Abstract](https://arxiv.org/abs/2607.06262) · [PDF](https://arxiv.org/pdf/2607.06262) | rule-assigned |
 | 2026-07-04 | High-Fidelity One-Step Generative Visuomotor Policy via Recursive Correction, Frequency Consistency, and Contrastive Flow Matching | Yuran Chen, Xinye Cai, Zhonglin Gong, Yang Huang | [Abstract](https://arxiv.org/abs/2607.03865) · [PDF](https://arxiv.org/pdf/2607.03865) | rule-assigned |
-| 2026-06-29 | OpenSPM: An Environment-Transferable Robotic Key Spatial Pose Memory and Closed-Loop High-Frequency Flow-Matching Action Generation Model | Iok Tong Lei, Qingchen Xie, Yifan Wang, Yap Ying Jie et al. | [Abstract](https://arxiv.org/abs/2606.29936) · [PDF](https://arxiv.org/pdf/2606.29936) | rule-assigned |
 | 2026-06-19 | ReFPO: Reflow Regularization for Flow Matching Policy Gradients | Ge Wang, Yibo Peng, Fan Feng, Shenhao Yan et al. | [Abstract](https://arxiv.org/abs/2606.21086) · [PDF](https://arxiv.org/pdf/2606.21086) | rule-assigned |
 | 2026-06-19 | BayesFP: Posterior Estimation for Flow-Based Policies via Feynman-Kac Sampling | Sreevardhan Sirigiri, Weiming Zhi, Fabio Ramos | [Abstract](https://arxiv.org/abs/2606.21014) · [PDF](https://arxiv.org/pdf/2606.21014) | rule-assigned |
 | 2026-06-18 | Frequency-Aware Flow Matching for Continuous and Consistent Robotic Action Generation | Jianing Guo, Fangzheng Chen, Zihao Mao, Wong Lik Hang Kenny et al. | [Abstract](https://arxiv.org/abs/2606.20135) · [PDF](https://arxiv.org/pdf/2606.20135) | rule-assigned |
@@ -107,7 +115,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-16 | Where Should Action Generation Begin? A Learnable Source Prior for Generative Robot Policies | Meipo Dai, Qiyuan Zhuang, He-Yang Xu, Ying-Jie Shuai et al. | [Abstract](https://arxiv.org/abs/2606.17408) · [PDF](https://arxiv.org/pdf/2606.17408) | rule-assigned |
 | 2026-06-11 | QPILOTS: Efficient Test-Time Q-Steering for Flow Policies | Yifan Ruan, Chenyang Cao, Andreas Burger, Ali Pesaranghader et al. | [Abstract](https://arxiv.org/abs/2606.14801) · [PDF](https://arxiv.org/pdf/2606.14801) | rule-assigned |
 | 2026-06-11 | Improving Robotic Generalist Policies via Flow Reversal Steering | Andy Tang, William Chen, Andrew Wagenmaker, Chelsea Finn et al. | [Abstract](https://arxiv.org/abs/2606.13675) · [PDF](https://arxiv.org/pdf/2606.13675) | rule-assigned |
-| 2026-06-06 | Q-VGM: Q-Guided Value-Gradient Matching for Offline-to-Online RL of Flow-Matching VLA Policies | Ziqian Wang, Rui Zhang, Yitian Liu, Xingjian Mao et al. | [Abstract](https://arxiv.org/abs/2606.08015) · [PDF](https://arxiv.org/pdf/2606.08015) | rule-assigned |
+| 2026-06-06 | Q-VGM: Q-Guided Value-Gradient Matching for Offline-to-Online RL of Flow-Matching VLA Policies | Ziqian Wang, Rui Zhang, Jiayu Sun, Yitian Liu et al. | [Abstract](https://arxiv.org/abs/2606.08015) · [PDF](https://arxiv.org/pdf/2606.08015) | rule-assigned |
 | 2026-06-03 | FlowPRO: Reward-Free Reinforced Fine-Tuning of Flow-Matching VLAs via Proximalized Preference Optimization | Yihao Wu, He Zhang, Junbo Tan, Xueqian Wang et al. | [Abstract](https://arxiv.org/abs/2606.05468) · [PDF](https://arxiv.org/pdf/2606.05468) | rule-assigned |
 | 2026-06-02 | Let the Dynamics Flow: Stable Flow Matching Dynamical Systems | Rodrigo Pérez-Dattari, Francisco Leiva, Andrea Testa, Leonel Rozo et al. | [Abstract](https://arxiv.org/abs/2606.03834) · [PDF](https://arxiv.org/pdf/2606.03834) | rule-assigned |
 | 2026-05-15 | FocalPolicy: Frequency-Optimized Chunking and Locally Anchored Flow Matching for Coherent Visuomotor Policy | Qian He, Zhenshuo Yang, Wenqi Liang, Chunhui Hao et al. | [Abstract](https://arxiv.org/abs/2605.15944) · [PDF](https://arxiv.org/pdf/2605.15944) | rule-assigned |

@@ -1,12 +1,12 @@
 # Affordances & Interaction Relations · 可供性与交互关系
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Object%20%26%20Interaction%20Perception&specialty=Affordances%20%26%20Interaction%20Relations#research-workbench)
 
-> 31 conference papers · 70 recent arXiv papers
+> 31 conference papers · 71 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -56,12 +56,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | AssistQ: Affordance-centric Question-driven Task Completion for Egocentric Assistant | ECCV · Affordance | [Paper](https://arxiv.org/abs/2203.04203) · [Index](https://dblp.org/rec/conf/eccv/WongCWLMGS22) | rule-assigned |
 | 2022 | Affordance Learning from Play for Sample-Efficient Policy Learning | ICRA · Affordance | [Paper](https://arxiv.org/abs/2203.00352) · [Index](https://dblp.org/rec/journals/corr/abs-2203-00352) | rule-assigned |
 
-## Recent arXiv papers (70)
+## Recent arXiv papers (71)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-21 | Div3DAfford: Diverse 3D affordance grounding | Haomeng Zhang, Raymond A. Yeh | [Abstract](https://arxiv.org/abs/2611.28917) · [PDF](https://arxiv.org/pdf/2611.28917) | rule-assigned |
 | 2026-11-05 | Reversible Dynamics, Asymmetric Actions: Parking as a Trajectory-Level Affordance | Adam Y. Shavit | [Abstract](https://arxiv.org/abs/2611.07965) · [PDF](https://arxiv.org/pdf/2611.07965) | rule-assigned |
-| 2026-11-05 | AffordJEV: Affordance Grounding by Confirming Candidate Regions | Jincheng Li, Yutian Zhang, Jianyu Zhang, Xinshun Wang et al. | [Abstract](https://arxiv.org/abs/2611.07896) · [PDF](https://arxiv.org/pdf/2611.07896) | rule-assigned |
+| 2026-11-05 | AffordJEV: Affordance Grounding via Hierarchical Verification | Jincheng Li, Yutian Zhang, Jianyu Zhang, Xinshun Wang et al. | [Abstract](https://arxiv.org/abs/2611.07896) · [PDF](https://arxiv.org/pdf/2611.07896) | rule-assigned |
 | 2026-10-29 | EgoContact: Evaluating Physical Intelligence with Egocentric Video | Adam Deryło, Alexey Gavryushin, Daniel Cremers, Marc Pollefeys et al. | [Abstract](https://arxiv.org/abs/2610.39167) · [PDF](https://arxiv.org/pdf/2610.39167) | rule-assigned |
 | 2026-10-29 | Decoding Geometry, Not Tokens: Efficient VLMs for Robot Affordance and Trajectory Prediction | Akila Ayanthi, Darshana Priyasad, Tharindu Fernando, Dimity Miller et al. | [Abstract](https://arxiv.org/abs/2610.39416) · [PDF](https://arxiv.org/pdf/2610.39416) | rule-assigned |
 | 2026-10-12 | Phase-Conditioned Affordance Fields for SE(3)-Equivariant Visuomotor Policies | Xinzhe Chen, Liqi Huang, Sihua Ren, Haowen Sun et al. | [Abstract](https://arxiv.org/abs/2610.17281) · [PDF](https://arxiv.org/pdf/2610.17281) | rule-assigned |

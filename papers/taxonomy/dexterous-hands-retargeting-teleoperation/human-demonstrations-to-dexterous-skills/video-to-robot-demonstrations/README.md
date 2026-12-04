@@ -1,12 +1,12 @@
 # Video-to-robot Demonstrations · 视频到机器人示教
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Human%20Demonstrations%20to%20Dexterous%20Skills&specialty=Video-to-robot%20Demonstrations#research-workbench)
 
-> 24 conference papers · 156 recent arXiv papers
+> 24 conference papers · 168 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -49,14 +49,25 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Human-to-Robot Imitation in the Wild | RSS · Learning from human video | [Paper](https://www.roboticsproceedings.org/rss18/p026.pdf) · [Official](https://www.roboticsproceedings.org/rss18/p026.html) | rule-assigned |
 | 2022 | Robotic Telekinesis: Learning a Robotic Hand Imitator by Watching Humans on Youtube | RSS · Robotic Hand | [Paper](https://arxiv.org/abs/2202.10448) · [Index](https://dblp.org/rec/conf/rss/SivakumarSP22) | rule-assigned |
 
-## Recent arXiv papers (156)
+## Recent arXiv papers (168)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos | Andrew Sangwoo Ye, Jiaqi Chen, Marc Pollefeys, Taein Kwon | [Abstract](https://arxiv.org/abs/2612.04728) · [PDF](https://arxiv.org/pdf/2612.04728) | rule-assigned |
+| 2026-12-01 | DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification | Ruitong Tian, Xianyao Li, David Safin, Fang Xu et al. | [Abstract](https://arxiv.org/abs/2612.01407) · [PDF](https://arxiv.org/pdf/2612.01407) | reviewed |
+| 2026-12-01 | CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts | Zeyu Guo, Cong Wan, Zhihui Cai, Jingzhou You et al. | [Abstract](https://arxiv.org/abs/2612.01901) · [PDF](https://arxiv.org/pdf/2612.01901) | rule-assigned |
+| 2026-11-30 | RoMA: VLM as Universal Robot Policy via Environment Scaling | Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan et al. | [Abstract](https://arxiv.org/abs/2611.41797) · [PDF](https://arxiv.org/pdf/2611.41797) | rule-assigned |
+| 2026-11-30 | DemoFlow: From One Demonstration to Unseen Interactions via 3D Flow | Sangjun Noh, Dongwoo Nam, Seunghyeok Hyun, Kangmin Kim et al. | [Abstract](https://arxiv.org/abs/2611.40688) · [PDF](https://arxiv.org/pdf/2611.40688) | rule-assigned |
+| 2026-11-26 | EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data | Hongwei Fan, Xinyu Wang, Chenbo Xin, Yuxuan Yao et al. | [Abstract](https://arxiv.org/abs/2611.35934) · [PDF](https://arxiv.org/pdf/2611.35934) | rule-assigned |
+| 2026-11-25 | DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses | Meenal Parakh, Deep Patel, Beining Han, Jia Deng | [Abstract](https://arxiv.org/abs/2611.34936) · [PDF](https://arxiv.org/pdf/2611.34936) | rule-assigned |
+| 2026-11-24 | VidForce: Predicting Force-Aware Articulation by Observing Humans | Rafay Mohiuddin, Jiaqi Chen, Marc Pollefeys, Hermann Blum | [Abstract](https://arxiv.org/abs/2611.32967) · [PDF](https://arxiv.org/pdf/2611.32967) | rule-assigned |
+| 2026-11-24 | PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents | Feixiang Ruan, Guodong Lv, Kewei Zhang, Wenbo Huang et al. | [Abstract](https://arxiv.org/abs/2611.33144) · [PDF](https://arxiv.org/pdf/2611.33144) | rule-assigned |
+| 2026-11-24 | Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations | Ange Bao, Haishan Zhang, Lingzi Xie, Shuang Li et al. | [Abstract](https://arxiv.org/abs/2611.32101) · [PDF](https://arxiv.org/pdf/2611.32101) | rule-assigned |
+| 2026-11-21 | Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts | Chendong Xiang, Chengwen Zhang, Ruowen Zhao, Zeyuan Wang et al. | [Abstract](https://arxiv.org/abs/2611.28732) · [PDF](https://arxiv.org/pdf/2611.28732) | rule-assigned |
 | 2026-11-18 | SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data | Yaping Li, Zhihong Liu, Jiacheng Li, Yi Yang et al. | [Abstract](https://arxiv.org/abs/2611.24585) · [PDF](https://arxiv.org/pdf/2611.24585) | rule-assigned |
 | 2026-11-17 | PAIR: Bringing Household Robots into the Smart Home | Junseong Pyo, Hyeongjin Kim, Jongwook Han, Seungwon Kook et al. | [Abstract](https://arxiv.org/abs/2611.23070) · [PDF](https://arxiv.org/pdf/2611.23070) | rule-assigned |
 | 2026-11-16 | From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors | Yanghong Liu, Yang Chen, Kailang Xu, Bang Du et al. | [Abstract](https://arxiv.org/abs/2611.21908) · [PDF](https://arxiv.org/pdf/2611.21908) | reviewed |
-| 2026-11-08 | Off-Policy RL with Online Inference Tuning: My Solution to the CoRL 2026 RoboEval Challenge | Ilia Larchenko | [Abstract](https://arxiv.org/abs/2611.11464) · [PDF](https://arxiv.org/pdf/2611.11464) | rule-assigned |
+| 2026-11-08 | Off-Policy RL with Online Inference Tuning: 1st Place Solution to the CoRL 2026 RoboEval Challenge | Ilia Larchenko | [Abstract](https://arxiv.org/abs/2611.11464) · [PDF](https://arxiv.org/pdf/2611.11464) | rule-assigned |
 | 2026-11-03 | Synthesizing Dexterous Robot Demonstrations from Human Videos via Virtual Try-On | Seungyong Lee, Suhyeok Jang, Minyoung Kim, Jinwoo Shin | [Abstract](https://arxiv.org/abs/2611.05163) · [PDF](https://arxiv.org/pdf/2611.05163) | reviewed |
 | 2026-10-29 | WorldBridge: Bridging Video and Action for Task Generalization in World Action Models | Jun Cen, Yubo Guo, Hao Li, Liangkai Li et al. | [Abstract](https://arxiv.org/abs/2610.40748) · [PDF](https://arxiv.org/pdf/2610.40748) | rule-assigned |
 | 2026-10-29 | TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation | Haozhe Zhang, Gu Zhang, Zirui Zou, Yuzheng Chen et al. | [Abstract](https://arxiv.org/abs/2610.40349) · [PDF](https://arxiv.org/pdf/2610.40349) | reviewed |
@@ -90,6 +101,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-07 | Dex-X: Learning Visual-Tactile Dexterous Manipulation From Human Videos with Simulated Interaction | Ruoqu Chen, Feixiang Ruan, Liu Cao, Zihao Wang et al. | [Abstract](https://arxiv.org/abs/2609.07747) · [PDF](https://arxiv.org/pdf/2609.07747) | rule-assigned |
 | 2026-08-25 | Dynamical System-Based Imitation Learning and Neuroadaptive Control for Trajectory Recovery in Autonomous Ships | Yeyson A. Becerra-Mora, José Ángel Acosta | [Abstract](https://arxiv.org/abs/2608.23924) · [PDF](https://arxiv.org/pdf/2608.23924) | rule-assigned |
 | 2026-08-21 | Rethinking Demonstration Unlearning in Imitation Learning for Robotics | Jiazhuo Li, Yu Zhang, Yiming Fei, Kangkang Dong et al. | [Abstract](https://arxiv.org/abs/2608.20784) · [PDF](https://arxiv.org/pdf/2608.20784) | rule-assigned |
+| 2026-08-19 | RoboEdit: Turning Human Videos into Scalable Robot Training Data | Yaowei Guo, Zhiyang Dou, Zeng Tao, Yuxin Jiang et al. | [Abstract](https://arxiv.org/abs/2608.18948) · [PDF](https://arxiv.org/pdf/2608.18948) | rule-assigned |
 | 2026-08-14 | AdvDex: Learning Dexterous Manipulation from Human Demonstrations via Joint-Aligned Actions and Adversarial Learning | Zhiyue Zhao, Jingyi Wu, Hairuo Liu, Mingyu Liu et al. | [Abstract](https://arxiv.org/abs/2608.14028) · [PDF](https://arxiv.org/pdf/2608.14028) | rule-assigned |
 | 2026-08-06 | Robot Learning from Human Demonstrations: Handwritten Alphabet Trajectories and Human-Likeness Evaluation | Alperen Kenan, Paul Bremner, Manuel Giuliani | [Abstract](https://arxiv.org/abs/2608.06221) · [PDF](https://arxiv.org/pdf/2608.06221) | rule-assigned |
 | 2026-08-01 | DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation | Xiaoyang Chen, Shengcheng Luo, Haoran Guo, Jiaming Jiang et al. | [Abstract](https://arxiv.org/abs/2608.00554) · [PDF](https://arxiv.org/pdf/2608.00554) | rule-assigned |
@@ -100,7 +112,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-07-01 | Human-Centric Transferable Tactile Pre-Training for Dexterous Robotic Manipulation | Chi Zhang, Penglin Cai, Ziheng Xi, Haoqi Yuan et al. | [Abstract](https://arxiv.org/abs/2607.01067) · [PDF](https://arxiv.org/pdf/2607.01067) | rule-assigned |
 | 2026-06-27 | Human2Any: Human-to-Robot Transfer via Constraint-Aware Compositional Planning | Shuo Cheng, Chuye Zhang, Alfred Cueva, Caelan Garrett et al. | [Abstract](https://arxiv.org/abs/2606.28813) · [PDF](https://arxiv.org/pdf/2606.28813) | rule-assigned |
 | 2026-06-22 | Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration | Xinghao Zhu, Zixi Liu, Shalin Jain, Chenran Li et al. | [Abstract](https://arxiv.org/abs/2607.00033) · [PDF](https://arxiv.org/pdf/2607.00033) | rule-assigned |
-| 2026-06-19 | Robot Self-Improvement via Human-Video Dynamics Models | Hanzhi Chen, Anran Zhang, Simon Schaefer, Kejia Chen et al. | [Abstract](https://arxiv.org/abs/2606.21406) · [PDF](https://arxiv.org/pdf/2606.21406) | rule-assigned |
+| 2026-06-19 | Learning from Failure: Robot Self-Improvement via Human Videos | Hanzhi Chen, Anran Zhang, Simon Schaefer, Kejia Chen et al. | [Abstract](https://arxiv.org/abs/2606.21406) · [PDF](https://arxiv.org/pdf/2606.21406) | rule-assigned |
 | 2026-06-18 | Generating Robot Hands from Human Demonstrations | Sha Yi, Nicklas Hansen, Xueqian Bai, Carmelo Sferrazza et al. | [Abstract](https://arxiv.org/abs/2606.20549) · [PDF](https://arxiv.org/pdf/2606.20549) | rule-assigned |
 | 2026-06-17 | Do as I Do: Dexterous Manipulation Data from Everyday Human Videos | Bhawna Paliwal, Haritheja Etukuru, William Liang, Pieter Abbeel et al. | [Abstract](https://arxiv.org/abs/2606.19333) · [PDF](https://arxiv.org/pdf/2606.19333) | rule-assigned |
 | 2026-06-15 | Contrastive Action-Image Pre-training for Visuomotor Control | Yuvan Sharma, Dantong Niu, Anirudh Pai, Zekai Wang et al. | [Abstract](https://arxiv.org/abs/2606.17256) · [PDF](https://arxiv.org/pdf/2606.17256) | rule-assigned |

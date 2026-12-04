@@ -1,12 +1,12 @@
 # Active Exploration & Information Gain · 主动探索与信息增益
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Motion%20Planning%20%26%20Exploration&specialty=Active%20Exploration%20%26%20Information%20Gain#research-workbench)
 
-> 155 conference papers · 611 recent arXiv papers
+> 155 conference papers · 632 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -180,10 +180,33 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | UAV-miniUGV Hybrid System for Hidden Area Exploration and Manipulation | IROS · Exploration | [Paper](https://arxiv.org/pdf/2209.11704) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981957) | rule-assigned |
 | 2022 | Resilient Multi-Sensor Exploration of Multifarious Environments with a Team of Aerial Robots | RSS · Exploration | [Paper](https://doi.org/10.15607/rss.2022.xviii.004) · [Publisher](https://doi.org/10.15607/rss.2022.xviii.004) | rule-assigned |
 
-## Recent arXiv papers (611)
+## Recent arXiv papers (632)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds | Haifei Liu, Peiyao Zhao, Shuhan Guo, Yaqing Wang | [Abstract](https://arxiv.org/abs/2612.05553) · [PDF](https://arxiv.org/pdf/2612.05553) | rule-assigned |
+| 2026-12-03 | Exploration through Splicing | Itay Hazan, Lior Wolf | [Abstract](https://arxiv.org/abs/2612.06076) · [PDF](https://arxiv.org/pdf/2612.06076) | rule-assigned |
+| 2026-12-03 | An Efficient Autonomous Exploration Method based on Frontier and Space Division for Quadrotors | Zhaoqi Wang, Haoxiang Chen, Jinting Liu, Kang Hu | [Abstract](https://arxiv.org/abs/2612.06079) · [PDF](https://arxiv.org/pdf/2612.06079) | rule-assigned |
+| 2026-12-03 | A Map-Aware Hybrid Backtracking Strategy for Random-Tree-Based Robotic Exploration | Haitham El-Hussieny | [Abstract](https://arxiv.org/abs/2612.05378) · [PDF](https://arxiv.org/pdf/2612.05378) | rule-assigned |
+| 2026-12-02 | A Pilot of Robots' Last Exam | Yutao Ouyang, Jiajun Liu, Zonglin Di, Jiahao Zhao et al. | [Abstract](https://arxiv.org/abs/2612.04318) · [PDF](https://arxiv.org/pdf/2612.04318) | rule-assigned |
+| 2026-12-01 | PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act | Ran Chen, Haodong Wang, Haojian Huang | [Abstract](https://arxiv.org/abs/2612.00725) · [PDF](https://arxiv.org/pdf/2612.00725) | rule-assigned |
+| 2026-12-01 | Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection | Mengya Xu, Shengduo Chen, Xianjia Yu, Liang Zhao et al. | [Abstract](https://arxiv.org/abs/2612.01506) · [PDF](https://arxiv.org/pdf/2612.01506) | rule-assigned |
+| 2026-11-30 | Towards Agentic Embodied Intelligence | Shengjun Zhang, Simin Huang, Chong Xia, Chensheng Dai et al. | [Abstract](https://arxiv.org/abs/2611.40518) · [PDF](https://arxiv.org/pdf/2611.40518) | rule-assigned |
+| 2026-11-30 | RANGER: Learning Socially Aware Visual Navigation Skills via Guided Exploration and Refinement | Yuhan Pang, Bingyi Xia, Yizhong Chen, Zhewei Chen et al. | [Abstract](https://arxiv.org/abs/2611.41562) · [PDF](https://arxiv.org/pdf/2611.41562) | rule-assigned |
+| 2026-11-29 | Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds | Chang Dong, Jiatong Xia, Wenxuan Song, Lishan Yang et al. | [Abstract](https://arxiv.org/abs/2611.39809) · [PDF](https://arxiv.org/pdf/2611.39809) | rule-assigned |
+| 2026-11-29 | Continual Growth of Autonomous Robots through Independent and Parallel Large-Small Model Collaboration | Hong Su | [Abstract](https://arxiv.org/abs/2611.39465) · [PDF](https://arxiv.org/pdf/2611.39465) | rule-assigned |
+| 2026-11-27 | Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes | Suyun Lee, Minsoo Choi, Jihwan Gong, Unghui Nam et al. | [Abstract](https://arxiv.org/abs/2611.36923) · [PDF](https://arxiv.org/pdf/2611.36923) | rule-assigned |
+| 2026-11-27 | Exploration of Infinite Triangular and Hexagonal Grids by Synchronous Robots without Chirality | Daniel Babický, Michal Opler | [Abstract](https://arxiv.org/abs/2611.37760) · [PDF](https://arxiv.org/pdf/2611.37760) | rule-assigned |
+| 2026-11-27 | EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance? | Xueyuan Yang, Yuxi Wang, Ruizhe Chen, Zhenliang Zhang et al. | [Abstract](https://arxiv.org/abs/2611.37053) · [PDF](https://arxiv.org/pdf/2611.37053) | rule-assigned |
+| 2026-11-27 | A Tailored V&V Framework for Robust, Certified AI in Autonomous Asteroid Landing | Riccardo Gallon, Edoardo Caroselli, Fabian Schiemenz, Alessandra Menicucci | [Abstract](https://arxiv.org/abs/2611.37271) · [PDF](https://arxiv.org/pdf/2611.37271) | rule-assigned |
+| 2026-11-26 | Scene-aware Navigation with Spatial Memory | Huanhang Hu, Xiao Li, Lingyuan Yang, Tong Wang et al. | [Abstract](https://arxiv.org/abs/2611.35914) · [PDF](https://arxiv.org/pdf/2611.35914) | rule-assigned |
+| 2026-11-23 | SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control | Benjamin Alt | [Abstract](https://arxiv.org/abs/2611.30957) · [PDF](https://arxiv.org/pdf/2611.30957) | rule-assigned |
+| 2026-11-23 | RUIBench: What Makes a Good Robot-Use Interface? | Yanzhe Chen, Zhijun Cao, Zechen Bai, Wenzheng Zeng et al. | [Abstract](https://arxiv.org/abs/2611.31115) · [PDF](https://arxiv.org/pdf/2611.31115) | rule-assigned |
+| 2026-11-23 | RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait? | Yunbei Zhang, Yuyou Zhang, Janet Wang, Ming Liu et al. | [Abstract](https://arxiv.org/abs/2611.30047) · [PDF](https://arxiv.org/pdf/2611.30047) | rule-assigned |
+| 2026-11-23 | HERO: Hierarchical Region-Aware Reinforcement Learning for Autonomous Exploration | Xulin Xiao, Shengyi Liang, Mingjie Zhang, Chengkai Wu et al. | [Abstract](https://arxiv.org/abs/2611.30072) · [PDF](https://arxiv.org/pdf/2611.30072) | rule-assigned |
+| 2026-11-23 | Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness | Xiao-Ming Wu, Kang Liao, Yuexiao Ma, Taolin Zhang et al. | [Abstract](https://arxiv.org/abs/2611.31201) · [PDF](https://arxiv.org/pdf/2611.31201) | rule-assigned |
+| 2026-11-21 | IRIS: Inverse Dynamics from Random Exploration with Eye-in-hand Sensing | Xiaoxiong Zhang, Zhiqiang Zhou, Tze Ho Elden Tse, Linfang Zheng et al. | [Abstract](https://arxiv.org/abs/2611.28707) · [PDF](https://arxiv.org/pdf/2611.28707) | rule-assigned |
+| 2026-11-20 | AELF: Active Terrain-Aware UAV Exploration Using a Lightweight Framework | Mingyang Li, Xiao Cao, Yi Luo, Yuting Tao et al. | [Abstract](https://arxiv.org/abs/2611.27263) · [PDF](https://arxiv.org/pdf/2611.27263) | rule-assigned |
 | 2026-11-19 | AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control | Yiyang Du, Yuxuan Kuang, Qitao Zhao, Yixuan Wang et al. | [Abstract](https://arxiv.org/abs/2611.26613) · [PDF](https://arxiv.org/pdf/2611.26613) | rule-assigned |
 | 2026-11-17 | CueClash: Frontier Vision-Language Models Judge 3-D Relations Close to the Picture Plane | Soham Dan | [Abstract](https://arxiv.org/abs/2611.22180) · [PDF](https://arxiv.org/pdf/2611.22180) | rule-assigned |
 | 2026-11-16 | ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models | Ke Sun, Kevin Yuchen Ma, Yike Zhang, Yanzhe Chen et al. | [Abstract](https://arxiv.org/abs/2611.21099) · [PDF](https://arxiv.org/pdf/2611.21099) | rule-assigned |
@@ -226,13 +249,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-16 | SenseSwarm: Swarm Exploration via Neural Structure Estimation with Shared World-Anticipation for Rapid Mapping | Haohua Que, Haojia Gao, Mingkai Liu, Hoiian Au et al. | [Abstract](https://arxiv.org/abs/2610.22905) · [PDF](https://arxiv.org/pdf/2610.22905) | rule-assigned |
 | 2026-10-15 | Scaling Online Exploration for Robot Agents | Runhan Huang, Xiangcheng Zhang, Haoyu Chen, Yitong Li et al. | [Abstract](https://arxiv.org/abs/2610.22496) · [PDF](https://arxiv.org/pdf/2610.22496) | rule-assigned |
 | 2026-10-14 | HyperLoop: Hyperspectral-Assisted Loop Closure Detection in 3D-SLAM for Planetary Exploration | Annie Bhalla, Dennis Rotondi, Riccardo Giubilato, Kai O. Arras et al. | [Abstract](https://arxiv.org/abs/2610.19742) · [PDF](https://arxiv.org/pdf/2610.19742) | rule-assigned |
+| 2026-10-13 | SCOPER: Evaluating How Embodied System~2 Observes, Judges, and Recovers in Closed Loop | Yuxi Wei, Ye Fang, Shuai Yang, Tong Wu et al. | [Abstract](https://arxiv.org/abs/2610.17657) · [PDF](https://arxiv.org/pdf/2610.17657) | rule-assigned |
 | 2026-10-13 | Preference-Augmented Distributional Reinforcement Learning for Risk-Sensitive Navigation | Zhaofan Zhang, Yue Chang, Rufeng Chen, Hechang Chen et al. | [Abstract](https://arxiv.org/abs/2611.09932) · [PDF](https://arxiv.org/pdf/2611.09932) | rule-assigned |
 | 2026-10-12 | Generative Flow on Symbolic Abstractions for Embodiment Capability Discovery | Youwei Yu, Lantao Liu | [Abstract](https://arxiv.org/abs/2610.17174) · [PDF](https://arxiv.org/pdf/2610.17174) | rule-assigned |
 | 2026-10-11 | LERR-Nav: Learning to Coordinate Exploration, Recovery, and Reminiscing for Object Navigation | Jingzhi Huang, Junkai Huang, Yuhang Peng, Keyu Mu et al. | [Abstract](https://arxiv.org/abs/2610.15362) · [PDF](https://arxiv.org/pdf/2610.15362) | rule-assigned |
 | 2026-10-11 | Harnessing VLM in Embodied RL: From Reward Regressor to Success Detector via Exploration-Augmented Key-Observation Gating | Xin Liu, Yutong Jiang, Jian Su, Ziheng Wang et al. | [Abstract](https://arxiv.org/abs/2610.15401) · [PDF](https://arxiv.org/pdf/2610.15401) | rule-assigned |
 | 2026-10-08 | A Balanced Data Diet: Addressing the Exploration Bottleneck in Mega-Scale RL for Robot Control | Octi Zhang, Mateo Guaman Castro, Patrick Yin, Ignacio Dagnino et al. | [Abstract](https://arxiv.org/abs/2610.12465) · [PDF](https://arxiv.org/pdf/2610.12465) | rule-assigned |
 | 2026-10-07 | Semantic-Aware Predictive Mapping for Exploration and Navigation | Kenneth J. K. Ong, William W. J. Teo | [Abstract](https://arxiv.org/abs/2610.10382) · [PDF](https://arxiv.org/pdf/2610.10382) | rule-assigned |
-| 2026-10-07 | RoboQuest: Generalist Physical Agents that Search, Inspect and Test | Liu Renhang, Navonil Majumder, Tej Deep Pala, Soujanya Poria | [Abstract](https://arxiv.org/abs/2610.10388) · [PDF](https://arxiv.org/pdf/2610.10388) | rule-assigned |
+| 2026-10-07 | RoboQuest: Generalist Physical Agents that Search, Inspect and Test | Renhang Liu, Navonil Majumder, Tej Deep Pala, Soujanya Poria | [Abstract](https://arxiv.org/abs/2610.10388) · [PDF](https://arxiv.org/pdf/2610.10388) | rule-assigned |
 | 2026-10-07 | NavGPT-3: Harnessing Context in a Hierarchical Navigation Runtime | Gengze Zhou, Yicong Hong, Jiazhao Zhang, Xunyi Zhao et al. | [Abstract](https://arxiv.org/abs/2610.10787) · [PDF](https://arxiv.org/pdf/2610.10787) | rule-assigned |
 | 2026-10-07 | ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration | Liyan Chen, Hairong Yin, Huangying Zhan, Yi Xu et al. | [Abstract](https://arxiv.org/abs/2610.09518) · [PDF](https://arxiv.org/pdf/2610.09518) | rule-assigned |
 | 2026-10-06 | Reactive Exploration of Unknown Environments for Redundant Robots using Virtual Model Control | Alessio Canzolino, Omar Faris, Alessandro De Blasi, Fulvio Forni | [Abstract](https://arxiv.org/abs/2610.08110) · [PDF](https://arxiv.org/pdf/2610.08110) | rule-assigned |
@@ -252,7 +276,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-30 | Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools | Shijia Ge, Alex Zhou, Jianshu Zeng, Yexing Wan et al. | [Abstract](https://arxiv.org/abs/2609.39018) · [PDF](https://arxiv.org/pdf/2609.39018) | rule-assigned |
 | 2026-09-30 | GPU-Accelerated Path-Dependent Marginal Information Gain for Autonomous Exploration | João Félix Mendes, Rodrigo Ventura, Meysam Basiri | [Abstract](https://arxiv.org/abs/2609.40297) · [PDF](https://arxiv.org/pdf/2609.40297) | rule-assigned |
 | 2026-09-30 | DexPolicy: Scheduled Exploration for Trajectory-Guided Dexterous Manipulation | Haoyu Wang, Siyuan Qian, Yanjun Li, Zeyu Zhang et al. | [Abstract](https://arxiv.org/abs/2610.00360) · [PDF](https://arxiv.org/pdf/2610.00360) | rule-assigned |
-| 2026-09-30 | Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments | Fernando Salanova Gaspar, David Morilla Cabello, Cristian Mahulea Poleuca, Eduardo Montijano Muñoz | [Abstract](https://arxiv.org/abs/2609.39153) · [PDF](https://arxiv.org/pdf/2609.39153) | rule-assigned |
+| 2026-09-30 | Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments | Fernando Salanova, David Morilla-Cabello, Cristian Mahulea Poleuca, Eduardo Montijano | [Abstract](https://arxiv.org/abs/2609.39153) · [PDF](https://arxiv.org/pdf/2609.39153) | rule-assigned |
 | 2026-09-30 | Centralized Multi-UAV Exploration and 3D Reconstruction Using Single-UAV Planners | João Félix Mendes, Meysam Basiri, Rodrigo Ventura | [Abstract](https://arxiv.org/abs/2609.40208) · [PDF](https://arxiv.org/pdf/2609.40208) | rule-assigned |
 | 2026-09-29 | Learning to Plan from Random Exploration | Deqian Kong, Guangyan Sun, Sheng Cheng, Sirui Xie et al. | [Abstract](https://arxiv.org/abs/2609.38383) · [PDF](https://arxiv.org/pdf/2609.38383) | rule-assigned |
 | 2026-09-29 | All Roads Lead to Rome: Flow-driven Multi-Anchor Exploration for Open-Environment Active 3D Mapping | Yang Li, Aming Wu, Zihao Zhang, Ziju Han et al. | [Abstract](https://arxiv.org/abs/2609.36889) · [PDF](https://arxiv.org/pdf/2609.36889) | rule-assigned |
@@ -280,7 +304,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-31 | Scaffolding Foundation Models into Physical-World Agents Pushes the Frontier of Long-Horizon Navigation | Zixing Lei, Gengze Zhou, Xiong-Hui Chen, Jiazhao Zhang et al. | [Abstract](https://arxiv.org/abs/2608.30396) · [PDF](https://arxiv.org/pdf/2608.30396) | rule-assigned |
 | 2026-08-31 | Beyond Textual Chain-of-Thought: A Survey on Action-Grounded Reasoning in Autonomous Driving | Zhengxu Tang, Xiaozhou Zhang, Guofeng Cui, Ziyu Gong et al. | [Abstract](https://arxiv.org/abs/2609.01659) · [PDF](https://arxiv.org/pdf/2609.01659) | rule-assigned |
 | 2026-08-29 | SGE: Semantically-Guided Exploration for Unstructured Environments via Image-Space Waypoint Sampling | Christopher Tatsch, Yu Gu | [Abstract](https://arxiv.org/abs/2608.29315) · [PDF](https://arxiv.org/pdf/2608.29315) | rule-assigned |
-| 2026-08-28 | Vehicle Drift Emergence: Continuous Evolution from Grip Driving to the Handling Limit via Boundary Exploration Learning Model Predictive Control | Sheng Zhao, Binh-Minh Nguyen, Hangyu Lu, Xiaodong Wu | [Abstract](https://arxiv.org/abs/2608.28723) · [PDF](https://arxiv.org/pdf/2608.28723) | rule-assigned |
+| 2026-08-28 | Vehicle Drift Emergence: Continuous Evolution from Grip Driving to the Handling Limit via Boundary Exploration Learning Model Predictive Control | Sheng Zhao, Binh-Minh Nguyen, Hangyu Lu, Zexin Wu et al. | [Abstract](https://arxiv.org/abs/2608.28723) · [PDF](https://arxiv.org/pdf/2608.28723) | rule-assigned |
 | 2026-08-28 | Contact-Guided Exploration for Non-Prehensile Locomanipulation with Multi-Critic RL | Simone Tolomei, Mayank Mittal, Franco Angelini, Manolo Garabini et al. | [Abstract](https://arxiv.org/abs/2608.28140) · [PDF](https://arxiv.org/pdf/2608.28140) | rule-assigned |
 | 2026-08-24 | Concept-Guided Exploration: Building Persistent, Actionable Scene Graphs | Noé Zapata, Gerardo Pérez, Alejandro Torrejón, Pedro Núñez et al. | [Abstract](https://arxiv.org/abs/2608.23650) · [PDF](https://arxiv.org/pdf/2608.23650) | rule-assigned |
 | 2026-08-21 | PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration | Chen-Yu Lin, Jing-Wen Chen, Hsueh-En Chang, Hung-An Chen et al. | [Abstract](https://arxiv.org/abs/2608.21031) · [PDF](https://arxiv.org/pdf/2608.21031) | rule-assigned |
@@ -402,7 +426,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-05 | LLM-Guided Decentralized Exploration with Self-Organizing Robot Teams | Hiroaki Kawashima, Shun Ikejima, Takeshi Takai, Mikita Miyaguchi et al. | [Abstract](https://arxiv.org/abs/2603.04762) · [PDF](https://arxiv.org/pdf/2603.04762) | rule-assigned |
 | 2026-03-04 | Sim2Sea: Sim-to-Real Policy Transfer for Maritime Vessel Navigation in Congested Waters | Xinyu Cui, Xuanfa Jin, Xue Yan, Yongcheng Zeng et al. | [Abstract](https://arxiv.org/abs/2603.04057) · [PDF](https://arxiv.org/pdf/2603.04057) | rule-assigned |
 | 2026-03-03 | Emerging trends in Cislunar Space for Lunar Science Exploration and Space Robotics aiding Human Spaceflight Safety | Arsalan Muhammad, Yue Wang, Hai Huang, Hao Wang | [Abstract](https://arxiv.org/abs/2603.02878) · [PDF](https://arxiv.org/pdf/2603.02878) | rule-assigned |
-| 2026-02-26 | SCOPE: Skeleton Graph-Based Computation-Efficient Framework for Autonomous UAV Exploration | Kai Li, Shengtao Zheng, Linkun Xiu, Yuze Sheng et al. | [Abstract](https://arxiv.org/abs/2602.22707) · [PDF](https://arxiv.org/pdf/2602.22707) | rule-assigned |
+| 2026-02-26 | SCOPE: Skeleton Graph-Based Computation-Efficient Framework for Autonomous UAV Exploration | Kai Li, Shengtao Zheng, Lingkun Xiu, Yuze Sheng et al. | [Abstract](https://arxiv.org/abs/2602.22707) · [PDF](https://arxiv.org/pdf/2602.22707) | rule-assigned |
 | 2026-02-26 | Relational Appliances: A Robot in the Refrigerator for Home-Based Health Promotion | Timothy Bickmore, Mehdi Arjmand, Yunus Terzioglu | [Abstract](https://arxiv.org/abs/2602.22542) · [PDF](https://arxiv.org/pdf/2602.22542) | rule-assigned |
 | 2026-02-22 | WildOS: Open-Vocabulary Object Search in the Wild | Hardik Shah, Manthan Patel, Erica Tevere, Deegan Atha et al. | [Abstract](https://arxiv.org/abs/2602.19308) · [PDF](https://arxiv.org/pdf/2602.19308) | rule-assigned |
 | 2026-02-21 | Temporal-Logic-Aware Frontier-Based Exploration | Azizollah Taheri, Derya Aksaray | [Abstract](https://arxiv.org/abs/2602.18951) · [PDF](https://arxiv.org/pdf/2602.18951) | rule-assigned |
@@ -792,9 +816,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-06 | Search Strategies for Self-driving Laboratories with Pending Experiments | Hao Wen, Jakob Zeitler, Connor Rupnow | [Abstract](https://arxiv.org/abs/2312.03466) · [PDF](https://arxiv.org/pdf/2312.03466) | rule-assigned |
 | 2023-12-05 | MASP: Scalable GNN-based Planning for Multi-Agent Navigation | Xinyi Yang, Xinting Yang, Chao Yu, Jiayu Chen et al. | [Abstract](https://arxiv.org/abs/2312.02522) · [PDF](https://arxiv.org/pdf/2312.02522) | rule-assigned |
 | 2023-12-04 | I-PHYRE: Interactive Physical Reasoning | Shiqian Li, Kewen Wu, Chi Zhang, Yixin Zhu | [Abstract](https://arxiv.org/abs/2312.03009) · [PDF](https://arxiv.org/pdf/2312.03009) | rule-assigned |
-| 2023-12-02 | Exploration-Exploitation Model of Moth-Inspired Olfactory Navigation | Teddy Lazebnik, Yiftach Golov, Roi Gurka, Ally Harari et al. | [Abstract](https://arxiv.org/abs/2312.11492) · [PDF](https://arxiv.org/pdf/2312.11492) | rule-assigned |
-| 2023-11-28 | Mission-driven Exploration for Accelerated Deep Reinforcement Learning with Temporal Logic Task Specifications | Jun Wang, Hosein Hasanbeig, Kaiyuan Tan, Zihe Sun et al. | [Abstract](https://arxiv.org/abs/2311.17059) · [PDF](https://arxiv.org/pdf/2311.17059) | rule-assigned |
-| 2023-11-22 | Revolutionizing Underwater Exploration of Autonomous Underwater Vehicles (AUVs) and Seabed Image Processing Techniques | Rajesh Sharma R, Akey Sungheetha, Dr Chinnaiyan R | [Abstract](https://arxiv.org/abs/2402.00004) · [PDF](https://arxiv.org/pdf/2402.00004) | rule-assigned |
 
 ---
 

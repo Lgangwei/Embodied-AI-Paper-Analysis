@@ -1,12 +1,12 @@
 # Hand-object Interaction Reconstruction · 手—物交互重建
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Human%20%26%20Hand-object%20Perception&specialty=Hand-object%20Interaction%20Reconstruction#research-workbench)
 
-> 8 conference papers · 16 recent arXiv papers
+> 8 conference papers · 17 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -33,10 +33,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | HandNeRF: Learning to Reconstruct Hand-Object Interaction Scene from a Single RGB Image | ICRA · Hand Object | [Paper](https://arxiv.org/pdf/2309.07891) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611230) | rule-assigned |
 | 2024 | HandyPriors: Physically Consistent Perception of Hand-Object Interactions with Differentiable Priors | ICRA · Hand Object | [Paper](https://arxiv.org/pdf/2311.16552) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610748) | rule-assigned |
 
-## Recent arXiv papers (16)
+## Recent arXiv papers (17)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-27 | Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions | Anas Houssaini, Francois Hogan, Kenneth Shaw, Mustafa Mukadam et al. | [Abstract](https://arxiv.org/abs/2611.38281) · [PDF](https://arxiv.org/pdf/2611.38281) | rule-assigned |
+| 2026-11-19 | TacHOI: Contact-Aware Object Reconstruction and Tracking for Egocentric Videos | Jackson Codd, Haoyu Li, Xianyi Cheng | [Abstract](https://arxiv.org/abs/2611.26764) · [PDF](https://arxiv.org/pdf/2611.26764) | rule-assigned |
 | 2026-11-05 | HaNDF: Object-Conditioned Geometric Neural Hand Distance Fields | Zuhao Liu, Melih Darcan, Zhengdi Yu, Riza Alp Guler et al. | [Abstract](https://arxiv.org/abs/2611.08578) · [PDF](https://arxiv.org/pdf/2611.08578) | rule-assigned |
 | 2026-10-07 | RLHND: Video Foundation Models as Physically Grounded Hand Trackers for Robot Learning | Seungjun Moon, Subin Jeon, Sangwoo Kim, Hanbyul Joo et al. | [Abstract](https://arxiv.org/abs/2610.09455) · [PDF](https://arxiv.org/pdf/2610.09455) | rule-assigned |
 | 2026-10-06 | Reactive Task-Oriented Robot-Human Handovers via Generative Hypothesis Selection | Carmen Scheidemann, Andreea Tulbure, Pascal Burkhard, Marco Hutter | [Abstract](https://arxiv.org/abs/2610.08003) · [PDF](https://arxiv.org/pdf/2610.08003) | rule-assigned |
@@ -52,7 +54,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-02-28 | FunHOI: Annotation-Free 3D Hand-Object Interaction Generation via Functional Text Guidance | Yongqi Tian, Xueyu Sun, Haoyuan He, jianlei Wang et al. | [Abstract](https://arxiv.org/abs/2502.20805) · [PDF](https://arxiv.org/pdf/2502.20805) | rule-assigned |
 | 2024-09-12 | Hand-Object Interaction Pretraining from Videos | Himanshu Gaurav Singh, Antonio Loquercio, Carmelo Sferrazza, Jane Wu et al. | [Abstract](https://arxiv.org/abs/2409.08273) · [PDF](https://arxiv.org/pdf/2409.08273) | rule-assigned |
 | 2024-05-29 | Hierarchical Procedural Framework for Low-latency Robot-Assisted Hand-Object Interaction | Mingqi Yuan, Huijiang Wang, Kai-Fung Chu, Fumiya Iida et al. | [Abstract](https://arxiv.org/abs/2405.19531) · [PDF](https://arxiv.org/pdf/2405.19531) | rule-assigned |
-| 2023-11-28 | HandyPriors: Physically Consistent Perception of Hand-Object Interactions with Differentiable Priors | Shutong Zhang, Yi-Ling Qiao, Guanglei Zhu, Eric Heiden et al. | [Abstract](https://arxiv.org/abs/2311.16552) · [PDF](https://arxiv.org/pdf/2311.16552) | rule-assigned |
 
 ---
 

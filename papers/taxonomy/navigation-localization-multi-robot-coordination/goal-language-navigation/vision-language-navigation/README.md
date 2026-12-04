@@ -1,12 +1,12 @@
 # Vision-Language Navigation · 视觉语言导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation&specialty=Vision-Language%20Navigation#research-workbench)
 
-> 37 conference papers · 278 recent arXiv papers
+> 37 conference papers · 299 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -62,10 +62,31 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Depth-Aware Vision-and-Language Navigation using Scene Query Attention Network | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra46639.2022.9811921) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811921) | rule-assigned |
 | 2022 | Weakly-Supervised Multi-Granularity Map Learning for Vision-and-Language Navigation | NeurIPS · Navigation | [Paper](https://arxiv.org/abs/2210.07506) · [Index](https://dblp.org/rec/conf/nips/ChenJLZLTG22) | rule-assigned |
 
-## Recent arXiv papers (278)
+## Recent arXiv papers (299)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation | Yunjie Wang, Jiahui Yang, Jinglong Wang, Jiawei He et al. | [Abstract](https://arxiv.org/abs/2612.05398) · [PDF](https://arxiv.org/pdf/2612.05398) | rule-assigned |
+| 2026-12-02 | SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation | Zhen Li, Zhongrui You, Junli Liu, Bin Zhao et al. | [Abstract](https://arxiv.org/abs/2612.04110) · [PDF](https://arxiv.org/pdf/2612.04110) | rule-assigned |
+| 2026-12-02 | ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation | Aathman Tharmasanthiran, Robin M. A. Eshraghi, Jayanth Srinivasa, Akshay Jajoo et al. | [Abstract](https://arxiv.org/abs/2612.02981) · [PDF](https://arxiv.org/pdf/2612.02981) | rule-assigned |
+| 2026-12-01 | ReGeoVLN: Reliability-Guided Geometric State Learning for Vision-Language Navigation | Ruiqi Zeng, Han Zhou, Lucy Jiao, Zhejia Wen et al. | [Abstract](https://arxiv.org/abs/2612.01147) · [PDF](https://arxiv.org/pdf/2612.01147) | rule-assigned |
+| 2026-12-01 | HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation | Yiei Wang, Delun Li, Rui Chen, Xueyao Wei et al. | [Abstract](https://arxiv.org/abs/2612.01281) · [PDF](https://arxiv.org/pdf/2612.01281) | rule-assigned |
+| 2026-12-01 | CoReMem: Coverage-Aware Multi-Resolution Spatial Memory for Vision-Language Navigation | Han Zhou, Ruiqi Zeng, Lucy Jiao, Zhejia Wen et al. | [Abstract](https://arxiv.org/abs/2612.01187) · [PDF](https://arxiv.org/pdf/2612.01187) | rule-assigned |
+| 2026-12-01 | ArbiterVLN: Bounded Test-Time Arbitration for Vision-and-Language Navigation | Haoyu Wang, Haitao He, Qinggang Meng | [Abstract](https://arxiv.org/abs/2612.01567) · [PDF](https://arxiv.org/pdf/2612.01567) | rule-assigned |
+| 2026-11-30 | ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation | Bin Wang, Zihao Xin, Tuo Chen, Weihao Luo et al. | [Abstract](https://arxiv.org/abs/2611.41535) · [PDF](https://arxiv.org/pdf/2611.41535) | rule-assigned |
+| 2026-11-29 | RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory | Zhikai Wang, Yuhang Peng, Jingzhi Huang, Yuhao Wu et al. | [Abstract](https://arxiv.org/abs/2611.39306) · [PDF](https://arxiv.org/pdf/2611.39306) | rule-assigned |
+| 2026-11-28 | ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation | Ruizhe Xie, Hao Chen, Yichen Zhang, Yonggang Qi | [Abstract](https://arxiv.org/abs/2611.39103) · [PDF](https://arxiv.org/pdf/2611.39103) | rule-assigned |
+| 2026-11-28 | PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation | Hengxing Cai, Jinhan Dong, Changhao Nai, Yijie Rao et al. | [Abstract](https://arxiv.org/abs/2611.38696) · [PDF](https://arxiv.org/pdf/2611.38696) | rule-assigned |
+| 2026-11-28 | MaRSNav: Context-Aware Spatial Memory Retrieval and Revisable Task State for Continuous Vision-and-Language Navigation | Chenghao Li, Shengyin Wang, Mohan Ren, Zhenghao Li et al. | [Abstract](https://arxiv.org/abs/2611.38940) · [PDF](https://arxiv.org/pdf/2611.38940) | rule-assigned |
+| 2026-11-28 | BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation | Shenyan Guo, Yuming Huang, Yu Zhang | [Abstract](https://arxiv.org/abs/2611.38857) · [PDF](https://arxiv.org/pdf/2611.38857) | rule-assigned |
+| 2026-11-25 | Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution | Yusen Feng, Zixi Kang, Zhijun Yin, Changxiao Liu et al. | [Abstract](https://arxiv.org/abs/2611.34655) · [PDF](https://arxiv.org/pdf/2611.34655) | rule-assigned |
+| 2026-11-25 | Measuring the Value of One Shared Image at Robot Handoffs in Vision-and-Language Navigation | Yuze Lu | [Abstract](https://arxiv.org/abs/2611.33865) · [PDF](https://arxiv.org/pdf/2611.33865) | rule-assigned |
+| 2026-11-25 | Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output | Reshad Ul Karim, Syeda Maliha Tabassum, Md. Khalilur Rhaman, Md Rashad Al Hasan Rony | [Abstract](https://arxiv.org/abs/2611.34561) · [PDF](https://arxiv.org/pdf/2611.34561) | rule-assigned |
+| 2026-11-25 | A Simple Yet Effective Agent for Open-World Aerial Object Search | Jitai Hao, Liangxing Yang, Zhenyang Li, Fan Liu et al. | [Abstract](https://arxiv.org/abs/2611.34115) · [PDF](https://arxiv.org/pdf/2611.34115) | rule-assigned |
+| 2026-11-23 | GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind | Anh Dao, Quan-Dung Pham, Danh Vinh Le, Tuyen Pham Le et al. | [Abstract](https://arxiv.org/abs/2611.30900) · [PDF](https://arxiv.org/pdf/2611.30900) | rule-assigned |
+| 2026-11-20 | NavTTT: Adaptive Parametric Memory via Hierarchical Test-Time Training for Vision-and-Language Navigation | Xiaoyu Luo, Chengxing Lin, Jiaxin Huang, Jiale Liu et al. | [Abstract](https://arxiv.org/abs/2611.27219) · [PDF](https://arxiv.org/pdf/2611.27219) | rule-assigned |
+| 2026-11-20 | NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation | Guangzhao Dai, Guoxin Lian, Shuo Wang, Shengbin Yue et al. | [Abstract](https://arxiv.org/abs/2611.27499) · [PDF](https://arxiv.org/pdf/2611.27499) | rule-assigned |
+| 2026-11-20 | AceVLN: Asynchronous Cloud Edge Deployment of VLNs via Latent Scheduling and Compensation | Zihao Zheng, Hangyu Cao, Yulong Han, Xichang Wu et al. | [Abstract](https://arxiv.org/abs/2611.27255) · [PDF](https://arxiv.org/pdf/2611.27255) | rule-assigned |
 | 2026-11-18 | AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation | Shiwei Wu, Yuwen Pan, Zhi Li, Yaowen Li et al. | [Abstract](https://arxiv.org/abs/2611.24077) · [PDF](https://arxiv.org/pdf/2611.24077) | rule-assigned |
 | 2026-11-18 | A Hierarchical Onboard Vision-Language-Navigation Framework for Aerial Robots in Complex Environments | Yuze Wu, Mo Zhu, Xingxing Li, Yuheng Du et al. | [Abstract](https://arxiv.org/abs/2611.23930) · [PDF](https://arxiv.org/pdf/2611.23930) | rule-assigned |
 | 2026-11-17 | Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation | Zhexuan Zhou, Yanke Sun, Yuhan Zong, Youmin Gong et al. | [Abstract](https://arxiv.org/abs/2611.22883) · [PDF](https://arxiv.org/pdf/2611.22883) | rule-assigned |
@@ -92,7 +113,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-05 | StageVLN: Spatial and Trajectory Auxiliary Guidance for Efficient Vision-Language Navigation | Anh Dao, Quan-Dung Pham, Le Danh Vinh, The Anh Nguyen et al. | [Abstract](https://arxiv.org/abs/2610.05664) · [PDF](https://arxiv.org/pdf/2610.05664) | rule-assigned |
 | 2026-10-05 | Sim-to-Real Transfer of Vision-Language Navigation in Continuous Environments Using an Ackermann-Steered Mobile Robot | Chalindu Abeywansa, Sahan Gunasekara, Devindi De Silva, Seniru Dissanayake et al. | [Abstract](https://arxiv.org/abs/2610.07192) · [PDF](https://arxiv.org/pdf/2610.07192) | rule-assigned |
 | 2026-10-04 | LightVLN: Efficient Aerial Vision-and-Language Navigation with Compact Memory and History-Guided Local Aggregation | Yiming Zhao, Tianshun Li, Jingle He, Ruonan Chai et al. | [Abstract](https://arxiv.org/abs/2610.05024) · [PDF](https://arxiv.org/pdf/2610.05024) | rule-assigned |
-| 2026-10-02 | GeoScaffold: Learning Compact Geometric Latents via Reconstruction for Efficient Vision-Language Navigation | Yixuan Jiang, Wentong Li, An Liu, Zihao Xin et al. | [Abstract](https://arxiv.org/abs/2610.02697) · [PDF](https://arxiv.org/pdf/2610.02697) | rule-assigned |
+| 2026-10-02 | ScaffoldNav: Geometric Scaffolding for Efficient Vision-Language Navigation | Yixuan Jiang, Wentong Li, An Liu, Zihao Xin et al. | [Abstract](https://arxiv.org/abs/2610.02697) · [PDF](https://arxiv.org/pdf/2610.02697) | rule-assigned |
 | 2026-10-01 | UniTrackPLA: Unified Panorama-Language-Action Model for Instruction-Guided Navigation and Dynamic Person Tracking | Pengfei Qi, Haoran Lin, Sizhuang Chen, Kai Luo et al. | [Abstract](https://arxiv.org/abs/2610.00878) · [PDF](https://arxiv.org/pdf/2610.00878) | rule-assigned |
 | 2026-09-30 | NavHarness: Adaptive Goals for Agentic Vision-Language Navigation | Haoxiang Shi, Zaijing Li, Muhe Ding, Xiang Deng et al. | [Abstract](https://arxiv.org/abs/2609.39915) · [PDF](https://arxiv.org/pdf/2609.39915) | rule-assigned |
 | 2026-09-30 | ASENA: Self-evolving Agents for Embodied Navigation | An-Chieh Cheng, Isabella Liu, Edmund Bu, Johan Bjorck et al. | [Abstract](https://arxiv.org/abs/2609.39207) · [PDF](https://arxiv.org/pdf/2609.39207) | rule-assigned |
@@ -181,7 +202,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-05-13 | What Limits Vision-and-Language Navigation ? | Yunheng Wang, Yuetong Fang, Taowen Wang, Lusong Li et al. | [Abstract](https://arxiv.org/abs/2605.13328) · [PDF](https://arxiv.org/pdf/2605.13328) | rule-assigned |
 | 2026-05-13 | HCSG: Human-Centric Semantic-Geometric Reasoning for Vision-Language Navigation | Haoxuan Xu, Tianfu Li, Wenbo Chen, Yi Liu et al. | [Abstract](https://arxiv.org/abs/2605.13321) · [PDF](https://arxiv.org/pdf/2605.13321) | rule-assigned |
 | 2026-04-29 | Three-Step Nav: A Hierarchical Global-Local Planner for Zero-Shot Vision-and-Language Navigation | Wanrong Zheng, Yunhao Ge, Laurent Itti | [Abstract](https://arxiv.org/abs/2604.26946) · [PDF](https://arxiv.org/pdf/2604.26946) | rule-assigned |
-| 2026-04-27 | FreqCache: Accelerating Embodied VLN Models with Adaptive Frequency-Guided Token Caching | Zihao Zheng, Xingyue Zhou, Zhihao Mao, Songyu Sun et al. | [Abstract](https://arxiv.org/abs/2604.24391) · [PDF](https://arxiv.org/pdf/2604.24391) | rule-assigned |
+| 2026-04-27 | FreqCache: Frequency-Enhanced Token Caching for Efficient Streaming VLN Models | Zihao Zheng, Hangyu Cao, Qichao Ma, Xichang Wu et al. | [Abstract](https://arxiv.org/abs/2604.24391) · [PDF](https://arxiv.org/pdf/2604.24391) | rule-assigned |
 | 2026-04-23 | A Deployable Embodied Vision-Language Navigation System with Hierarchical Cognition and Context-Aware Exploration | Kuan Xu, Ruimeng Liu, Yizhuo Yang, Denan Liang et al. | [Abstract](https://arxiv.org/abs/2604.21363) · [PDF](https://arxiv.org/pdf/2604.21363) | rule-assigned |
 | 2026-04-21 | LiveVLN: Breaking the Stop-and-Go Loop in Vision-Language Navigation | Xiangchen Wang, Weiye Zhu, Teng Wang, TianTian Geng et al. | [Abstract](https://arxiv.org/abs/2604.19536) · [PDF](https://arxiv.org/pdf/2604.19536) | rule-assigned |
 | 2026-04-17 | FineCog-Nav: Integrating Fine-grained Cognitive Modules for Zero-shot Multimodal UAV Navigation | Dian Shao, Zhengzheng Xu, Peiyang Wang, Like Liu et al. | [Abstract](https://arxiv.org/abs/2604.16298) · [PDF](https://arxiv.org/pdf/2604.16298) | rule-assigned |

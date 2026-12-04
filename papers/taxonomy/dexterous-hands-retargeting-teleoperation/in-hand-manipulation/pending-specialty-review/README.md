@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=In-hand%20Manipulation&specialty=Pending%20specialty%20review#research-workbench)
 
-> 13 conference papers · 17 recent arXiv papers
+> 13 conference papers · 19 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -38,10 +38,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | The Role of Absolute Positioning Error in Hand-Eye Calibration and Robotic Guidance Systems: An Analysis | IROS · In Hand | [Paper](https://doi.org/10.1109/IROS55552.2023.10342337) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342337) | needs-review |
 | 2023 | MultiSCOPE: Disambiguating In-Hand Object Poses with Proprioception and Tactile Feedback | RSS · Tactile | [Paper](https://arxiv.org/abs/2305.14204) · [Index](https://dblp.org/rec/journals/corr/abs-2305-14204) | needs-review |
 
-## Recent arXiv papers (17)
+## Recent arXiv papers (19)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-01 | M-TaSA: Two-Phased Deep Predictive Learning of Multi-Fingertip Tactile Sensory Attenuation for In-Hand Grasp and Manipulation | Pranav Ponnivalavan, Satoshi Funabashi, Alexander Schmitz, Tetsuya Ogata et al. | [Abstract](https://arxiv.org/abs/2612.00827) · [PDF](https://arxiv.org/pdf/2612.00827) | needs-review |
+| 2026-11-26 | Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs | Simon Won-Jin Kim, Hyung-Soon Park | [Abstract](https://arxiv.org/abs/2611.36143) · [PDF](https://arxiv.org/pdf/2611.36143) | needs-review |
 | 2026-08-10 | RoboSeg: Online Part-Level Semantic Reconstruction for Robotic Manipulation via a Single Eye-in-Hand Camera | Zhaochen Lan, Mengxiang Lin | [Abstract](https://arxiv.org/abs/2608.09778) · [PDF](https://arxiv.org/pdf/2608.09778) | needs-review |
 | 2026-06-19 | Rotation-Aware Point-Cloud Embeddings for Vision-Based In-Hand Reorientation | Yashom Dighe, Karthik Dantu | [Abstract](https://arxiv.org/abs/2606.21788) · [PDF](https://arxiv.org/pdf/2606.21788) | needs-review |
 | 2026-05-06 | Contact-Free Grasp Stability Prediction with In-Hand Time-of-Flight Sensors | Kyle DuFrene, Cindy Grimm | [Abstract](https://arxiv.org/abs/2605.05461) · [PDF](https://arxiv.org/pdf/2605.05461) | needs-review |

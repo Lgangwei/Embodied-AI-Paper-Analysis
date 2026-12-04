@@ -1,12 +1,12 @@
 # Reproducibility & Statistical Comparison · 复现协议与统计比较
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Benchmarks%20%26%20Experimental%20Methods&specialty=Reproducibility%20%26%20Statistical%20Comparison#research-workbench)
 
-> 1 conference papers · 72 recent arXiv papers
+> 1 conference papers · 75 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,10 +26,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2025 | Hri-Free: Cognitive Robotic Simulation for Evaluating Embodied Social Attention Models | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127539) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127539) | rule-assigned |
 
-## Recent arXiv papers (72)
+## Recent arXiv papers (75)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots | Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu et al. | [Abstract](https://arxiv.org/abs/2612.05701) · [PDF](https://arxiv.org/pdf/2612.05701) | rule-assigned |
+| 2026-11-25 | Fine-Grained Ego-Vehicle Action Recognition from Driving Video | Zhipeng Bao, Wenjie Zhao, Qianwen Li | [Abstract](https://arxiv.org/abs/2611.33654) · [PDF](https://arxiv.org/pdf/2611.33654) | rule-assigned |
+| 2026-11-23 | Counterfactual Velocity Steering for World Action Models | Xufeng Zhan, Yuanzhi Liang, Ye Lu, Haibin Huang et al. | [Abstract](https://arxiv.org/abs/2611.30204) · [PDF](https://arxiv.org/pdf/2611.30204) | rule-assigned |
 | 2026-11-13 | Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models | Yu Zhou, Changsong Lei, Yixiang Wei, Kairui Wen et al. | [Abstract](https://arxiv.org/abs/2611.17775) · [PDF](https://arxiv.org/pdf/2611.17775) | reviewed |
 | 2026-11-12 | Hibikino-Musashi@Home 2026 Team Description Paper | Soma Fumoto, Ryohei Kobayashi, Taiki Watanabe, Yuga Yano et al. | [Abstract](https://arxiv.org/abs/2611.16297) · [PDF](https://arxiv.org/pdf/2611.16297) | rule-assigned |
 | 2026-11-09 | A Benchmark and Layered Evaluation Protocol for Evidence-Grounded Shared Belief Updating in Connected Robotics | Ranulfo Bezerra, Kimitoshi Yamazaki | [Abstract](https://arxiv.org/abs/2611.11842) · [PDF](https://arxiv.org/pdf/2611.11842) | rule-assigned |

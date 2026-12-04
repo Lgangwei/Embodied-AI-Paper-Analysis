@@ -72,6 +72,19 @@ class ArxivTransportTests(unittest.TestCase):
             sync.verify_complete_count(99, 100)
         sync.verify_complete_count(100, 100)
 
+    def test_last_declared_candidate_does_not_trigger_an_empty_page_request(self):
+        entry = "<entry><id>https://arxiv.org/abs/2612.00001v1</id><published>2026-12-03</published></entry>"
+        page = ET.fromstring(feed("1", entry))
+        record = {"arxiv_id": "2612.00001"}
+        with (patch.object(sync, "SEGMENTS", (("2026-07-01", "2026-12-04"),)),
+              patch.object(sync, "load_cache", return_value=(0, 0, 0, [])),
+              patch.object(sync, "save_cache") as save,
+              patch.object(sync, "parse_entry", return_value=record),
+              patch.object(sync, "fetch_xml", side_effect=[page]) as fetch):
+            self.assertEqual(sync.fetch_records(1), ([record], 1))
+        fetch.assert_called_once()
+        save.assert_called_once_with(1, 0, 1, [record])
+
 
 if __name__ == "__main__":
     unittest.main()

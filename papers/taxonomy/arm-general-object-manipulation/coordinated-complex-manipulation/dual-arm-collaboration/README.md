@@ -1,12 +1,12 @@
 # Dual-arm Collaboration · 双臂协作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Coordinated%20%26%20Complex%20Manipulation&specialty=Dual-arm%20Collaboration#research-workbench)
 
-> 51 conference papers · 174 recent arXiv papers
+> 51 conference papers · 187 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -76,16 +76,29 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Temporal Task Models from Human Bimanual Demonstrations | IROS · Bimanual | [Paper](https://doi.org/10.1109/IROS47612.2022.9981068) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981068) | rule-assigned |
 | 2022 | Nonlinear Model Predictive Control for Human-Robot Handover with Application to the Aerial Case | IROS · Robot Hand | [Paper](https://research.utwente.nl/files/313957388/Nonlinear_Model_Predictive_Control_for_Human_Robot_Handover_with_Application_to_the_Aerial_Case.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981045) | rule-assigned |
 
-## Recent arXiv papers (174)
+## Recent arXiv papers (187)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-01 | KnowinAgent-for-RoboDojo Technical Report | Chunyang Zhang, Chenxu Wang, Yehang Zhang, Haojian Huang et al. | [Abstract](https://arxiv.org/abs/2612.01893) · [PDF](https://arxiv.org/pdf/2612.01893) | rule-assigned |
+| 2026-11-30 | UNMAKE: Language-Agent Planning over Structured World States for Adaptive Dual-arm Robotic Disassembly | Adip Das, David Neilan, Maria Koskinopoulou | [Abstract](https://arxiv.org/abs/2611.41012) · [PDF](https://arxiv.org/pdf/2611.41012) | rule-assigned |
+| 2026-11-30 | Push-and-Reach: Penetration-Bounded Dual-Arm Planning in Cluttered Canopies | Ege Gursoy, Robin Passama, Andrea Cherubini | [Abstract](https://arxiv.org/abs/2611.41169) · [PDF](https://arxiv.org/pdf/2611.41169) | rule-assigned |
+| 2026-11-30 | Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation | Zekai Li, Jiayi Yu, Jinlu Zhang, Leyao Wei et al. | [Abstract](https://arxiv.org/abs/2611.41846) · [PDF](https://arxiv.org/pdf/2611.41846) | rule-assigned |
+| 2026-11-30 | EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation | Bowen Yang, Ruizhe Yang, Xinke Lyu, Zhongzhong Liu et al. | [Abstract](https://arxiv.org/abs/2611.40708) · [PDF](https://arxiv.org/pdf/2611.40708) | rule-assigned |
+| 2026-11-29 | Sight: Anchoring Execution Intent in Robotic Policies | Yifan Wang, Yilong Qiu, Shuo Bao, Yuchen Huang et al. | [Abstract](https://arxiv.org/abs/2611.39515) · [PDF](https://arxiv.org/pdf/2611.39515) | rule-assigned |
+| 2026-11-27 | CoDDP: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation | Ningze Sun, Roya Firoozi | [Abstract](https://arxiv.org/abs/2611.37396) · [PDF](https://arxiv.org/pdf/2611.37396) | rule-assigned |
+| 2026-11-26 | GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation | Xiangyang Liu, Haosong Peng, Sicheng Tian, Shuhan Zhao et al. | [Abstract](https://arxiv.org/abs/2611.35867) · [PDF](https://arxiv.org/pdf/2611.35867) | rule-assigned |
+| 2026-11-25 | Time-Optimal Cooperative Manipulation of Heavy Objects with Dual-Arm Robots | Maximilian Dio, Knut Graichen, Andreas Voelz | [Abstract](https://arxiv.org/abs/2611.35243) · [PDF](https://arxiv.org/pdf/2611.35243) | rule-assigned |
+| 2026-11-23 | Active Observation for Robust Visual Servoing in Robotic Manipulation | Zhilun Hu, Yuqi Cheng, Yuxiang Tan, Wenpan Li et al. | [Abstract](https://arxiv.org/abs/2611.30658) · [PDF](https://arxiv.org/pdf/2611.30658) | rule-assigned |
+| 2026-11-22 | More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation | Xin Zhang, Yushuo Hou, Anqi Zhao, Moyun Liu et al. | [Abstract](https://arxiv.org/abs/2611.29339) · [PDF](https://arxiv.org/pdf/2611.29339) | rule-assigned |
+| 2026-11-21 | Doing More with Less: Complex Manipulation with a Contact-Adaptive Robotic Hand | Hyung Gon Shin, Sanghoon Jung | [Abstract](https://arxiv.org/abs/2611.28675) · [PDF](https://arxiv.org/pdf/2611.28675) | rule-assigned |
+| 2026-11-20 | ROSWORLD: When Digital Task Competence Meets Physical Execution | Caoyuan Ma, Wendi Liu, Zhimin Zhang, Muyao Niu et al. | [Abstract](https://arxiv.org/abs/2611.27467) · [PDF](https://arxiv.org/pdf/2611.27467) | rule-assigned |
 | 2026-11-17 | Distilling World Action Models for Efficient Bimanual Manipulation via Anchored Path Matching | Jialong Liu, Junjie He, Yandu Chen, Bin Zhou et al. | [Abstract](https://arxiv.org/abs/2611.22592) · [PDF](https://arxiv.org/pdf/2611.22592) | rule-assigned |
 | 2026-11-16 | AsymEEF: Bimanual Manipulation with Asymmetric End Effectors | Xiaokang Sun, Ningyue Wang, Kunqi Xu, Guangqi Jiang et al. | [Abstract](https://arxiv.org/abs/2611.20557) · [PDF](https://arxiv.org/pdf/2611.20557) | rule-assigned |
 | 2026-11-12 | ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience | ACE-CaP Team, Changxu Wei, Yunpeng Qing, Guozheng Ma et al. | [Abstract](https://arxiv.org/abs/2611.16872) · [PDF](https://arxiv.org/pdf/2611.16872) | rule-assigned |
 | 2026-11-11 | Low-Cost Mobile Bimanual Manipulation for Long-Horizon Toilet Cleaning | Sven Schreiber, Bernard Burdiek, Lasse Huber-Saffer, Yung-Hui Li et al. | [Abstract](https://arxiv.org/abs/2611.15381) · [PDF](https://arxiv.org/pdf/2611.15381) | rule-assigned |
 | 2026-11-09 | World In-Context Learning for Agentic Robot Manipulation | Heng Fang, Zehui Guo, Yuehan Zhang, Mingyang Du et al. | [Abstract](https://arxiv.org/abs/2611.12885) · [PDF](https://arxiv.org/pdf/2611.12885) | rule-assigned |
-| 2026-11-06 | On Agentic Manipulation Policies | Chen Chen, Omid Bagherieh, Naveen Nikamanth Appiah Balaji, Jesse T. Gonzalez et al. | [Abstract](https://arxiv.org/abs/2611.09892) · [PDF](https://arxiv.org/pdf/2611.09892) | rule-assigned |
+| 2026-11-06 | On Agentic Manipulation Policies | Omid Bagherieh, Naveen Nikamanth Appiah Balaji, Chen Chen, Jesse T. Gonzalez et al. | [Abstract](https://arxiv.org/abs/2611.09892) · [PDF](https://arxiv.org/pdf/2611.09892) | rule-assigned |
 | 2026-11-05 | Dual-Arm Tabletop Rearrangement with Movable Stacking and Gap-Aware Push Transfers | Mohammadreza Firoozalizadeh, Zakiye Rostamirad, Arman Barghi, Ahmad Kalhor et al. | [Abstract](https://arxiv.org/abs/2611.07726) · [PDF](https://arxiv.org/pdf/2611.07726) | rule-assigned |
 | 2026-11-02 | AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data | Yueh-Hua Wu, Kei Ota, Hanlong Li, Hayata Yuasa et al. | [Abstract](https://arxiv.org/abs/2611.03815) · [PDF](https://arxiv.org/pdf/2611.03815) | rule-assigned |
 | 2026-10-31 | Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation | Chengcheng Wang, Yuheng Shi, Siyu Xu, Yutong Wang et al. | [Abstract](https://arxiv.org/abs/2611.01112) · [PDF](https://arxiv.org/pdf/2611.01112) | rule-assigned |

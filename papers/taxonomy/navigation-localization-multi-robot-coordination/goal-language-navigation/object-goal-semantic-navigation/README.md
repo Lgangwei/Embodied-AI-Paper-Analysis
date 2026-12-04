@@ -1,12 +1,12 @@
 # Object-goal & Semantic Navigation · 物体目标与语义导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation&specialty=Object-goal%20%26%20Semantic%20Navigation#research-workbench)
 
-> 27 conference papers · 109 recent arXiv papers
+> 27 conference papers · 112 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -52,10 +52,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Zero-Shot Object Goal Visual Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2206.07423) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161289) | rule-assigned |
 | 2022 | Learning Active Camera for Multi-Object Navigation | NeurIPS · Navigation | [Paper](https://arxiv.org/abs/2210.07505) · [Index](https://dblp.org/rec/conf/nips/ChenJLH0LTG22) | rule-assigned |
 
-## Recent arXiv papers (109)
+## Recent arXiv papers (112)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | From Symbols to Scenes: Navigation Policy Transfer Across Extreme Visual Gaps | Lingyu Zhang, Boyuan Chen | [Abstract](https://arxiv.org/abs/2612.04066) · [PDF](https://arxiv.org/pdf/2612.04066) | rule-assigned |
+| 2026-11-30 | Frontier-as-Token: Structured Spatial Reasoning for Zero-shot Object Navigation | Mulang Shi, Mingyu Ding | [Abstract](https://arxiv.org/abs/2611.40343) · [PDF](https://arxiv.org/pdf/2611.40343) | rule-assigned |
+| 2026-11-25 | Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation | Sumukh Shrote, Shenbagaraj Kannapiran, Eric Eaton, Camillo Jose Taylor | [Abstract](https://arxiv.org/abs/2611.34915) · [PDF](https://arxiv.org/pdf/2611.34915) | rule-assigned |
+| 2026-11-24 | CoFiNav: VLM-Guided Coarse-to-Fine Semantic Navigation for Open-Ended Last-Mile UAV Delivery | Xuanpu Wang, Shun Hu, Bing Li, Rongqing Zhang | [Abstract](https://arxiv.org/abs/2611.32493) · [PDF](https://arxiv.org/pdf/2611.32493) | rule-assigned |
 | 2026-11-18 | Improve How You Improve: Recursive Policy Self-Improvement for Zero-Shot Open-Vocabulary Multi-Object Navigation | Yang Li, Ziju Han, Aming WU, Zihao Zhang et al. | [Abstract](https://arxiv.org/abs/2611.23774) · [PDF](https://arxiv.org/pdf/2611.23774) | rule-assigned |
 | 2026-11-16 | Vision-Language Grounded Semantic Navigation for Autonomous Mobile Robots | Ravindran Vasoor Saravanan, Chittin Varunav Ravi, Madhumita Singh, Thirulok Sundar Mohan Rasu | [Abstract](https://arxiv.org/abs/2611.20558) · [PDF](https://arxiv.org/pdf/2611.20558) | rule-assigned |
 | 2026-11-14 | Toward Planning Representations That Separate Task Structure from Visual Content | Aarav Srivastava, Vishwas Sathish, Rajesh P. N. Rao | [Abstract](https://arxiv.org/abs/2611.19621) · [PDF](https://arxiv.org/pdf/2611.19621) | rule-assigned |
@@ -164,7 +168,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-24 | Multi-Object Navigation in real environments using hybrid policies | Assem Sadek, Guillaume Bono, Boris Chidlovskii, Atilla Baskurt et al. | [Abstract](https://arxiv.org/abs/2401.13800) · [PDF](https://arxiv.org/pdf/2401.13800) | rule-assigned |
 | 2024-01-05 | VoroNav: Voronoi-based Zero-shot Object Navigation with Large Language Model | Pengying Wu, Yao Mu, Bingxian Wu, Yi Hou et al. | [Abstract](https://arxiv.org/abs/2401.02695) · [PDF](https://arxiv.org/pdf/2401.02695) | rule-assigned |
 | 2023-12-06 | VLFM: Vision-Language Frontier Maps for Zero-Shot Semantic Navigation | Naoki Yokoyama, Sehoon Ha, Dhruv Batra, Jiuguang Wang et al. | [Abstract](https://arxiv.org/abs/2312.03275) · [PDF](https://arxiv.org/pdf/2312.03275) | rule-assigned |
-| 2023-11-28 | Visual Semantic Navigation with Real Robots | Carlos Gutiérrez-Álvarez, Pablo Ríos-Navarro, Rafael Flor-Rodríguez, Francisco Javier Acevedo-Rodríguez et al. | [Abstract](https://arxiv.org/abs/2311.16623) · [PDF](https://arxiv.org/pdf/2311.16623) | rule-assigned |
 
 ---
 

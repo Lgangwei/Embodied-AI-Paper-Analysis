@@ -1,12 +1,12 @@
 # Soft Mechanisms & Actuation · 软体机构与驱动
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Soft%20%26%20Specialized%20Robots&specialty=Soft%20Mechanisms%20%26%20Actuation#research-workbench)
 
-> 4 conference papers · 63 recent arXiv papers
+> 4 conference papers · 64 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Strong Compliant Grasps Using a Cable-Driven Soft Gripper | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS58592.2024.10801693) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801693) | rule-assigned |
 | 2022 | Collision-Aware Fast Simulation for Soft Robots by Optimization-Based Geometric Computing | IROS · Simulation | [Paper](https://arxiv.org/pdf/2203.02054) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981870) | rule-assigned |
 
-## Recent arXiv papers (63)
+## Recent arXiv papers (64)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-30 | Controlling Pose, Trajectory, and Stiffness of PCC-Modeled Soft Arms with Virtual Model Control | Lorenzo Vignoli, Ittirath Wiwatwanont, Kyle L. Walker, Fulvio Forni et al. | [Abstract](https://arxiv.org/abs/2611.40736) · [PDF](https://arxiv.org/pdf/2611.40736) | rule-assigned |
 | 2026-10-28 | Controlling Continuum Robot Shape in Enclosed Space with Embedded Sensing using IMU and Actuator Feedback | Jiahe Wang, Sultan Haidar Ali, Eric Weissman, Jiefeng Sun | [Abstract](https://arxiv.org/abs/2610.39055) · [PDF](https://arxiv.org/pdf/2610.39055) | rule-assigned |
 | 2026-10-19 | A Probabilistic, Rotation-Preserving Kernel Operator Surrogate for Continuum-Robot Design Spaces | Branden Frieden, Alan Kuntz, Varun Shankar | [Abstract](https://arxiv.org/abs/2610.26605) · [PDF](https://arxiv.org/pdf/2610.26605) | rule-assigned |
 | 2026-10-18 | Adaptive Bendpoint Formation in Octopus-Inspired Soft Continuum Arms | Jessica Gumowski, Julian Finn, Krishna Manaswi Digumarti, David Howard | [Abstract](https://arxiv.org/abs/2610.25585) · [PDF](https://arxiv.org/pdf/2610.25585) | rule-assigned |

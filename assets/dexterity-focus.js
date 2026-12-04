@@ -20,11 +20,10 @@
   const normal = value => String(value || '').toLocaleLowerCase().replace(/[^a-z0-9\u3400-\u9fff]+/g, ' ').trim();
   const variants = paper => Array.isArray(paper.source_variants) ? paper.source_variants : [];
   const groupName = slug => state.data.groups.find(group => group.slug === slug)?.name_zh || slug;
-  function reviewLabel(value) {
-    const text = String(value || '');
-    if (!text) return '';
-    if (/automat|metadata|rule.derived/i.test(text)) return '自动检索与元数据匹配，待人工复核';
-    if (/selected.*method|method.*section/i.test(text)) return '标题、摘要与部分方法章节核查，未独立复现实验';
+  function reviewLabel(paper) {
+    const text = String(paper.review_basis || '');
+    if (paper.tier !== 'reviewed') return '自动检索与元数据匹配，待人工复核';
+    if (/selected.*method|method.*section|(?:§|Appendix|Table \d)/i.test(text)) return '核对标题、摘要与所列原文章节，未独立复现实验';
     if (/title.*abstract/i.test(text)) return '标题与摘要核查；部分所列官方材料辅助核对，未复现实验';
     return /[\u3400-\u9fff]/.test(text) ? text : '所列来源与核查记录，详细范围见完整目录；未复现实验';
   }
@@ -81,7 +80,7 @@
       ${residualLabel(paper) ? `<p class="df-paper-boundary"><strong>残差位置：</strong>${escape(residualLabel(paper))}</p>` : ''}
       ${paper.boundary_zh ? `<p class="df-paper-boundary">${escape(paper.boundary_zh)}</p>` : ''}
       <details><summary>查看筛选依据与来源（${sources.length} 条来源记录）</summary>
-        ${paper.review_basis ? `<p class="df-paper-boundary">核查范围：${escape(reviewLabel(paper.review_basis))}。重点核查不等于实验复现或对全部结论背书。</p>` : ''}
+        ${paper.review_basis ? `<p class="df-paper-boundary">核查范围：${escape(reviewLabel(paper))}。重点核查不等于实验复现或对全部结论背书。</p>` : ''}
         ${paper.review_checked_on ? `<p class="df-paper-boundary">本条来源核查：${escape(paper.review_checked_on)}。页面同步日期与本条核查日期分别记录。</p>` : ''}
         ${evidence ? `<ul class="df-evidence">${evidence}</ul>` : ''}
         <div class="df-source">${sourcesHtml}</div>

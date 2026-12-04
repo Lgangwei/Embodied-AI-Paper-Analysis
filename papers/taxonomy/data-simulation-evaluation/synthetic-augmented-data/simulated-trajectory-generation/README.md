@@ -1,12 +1,12 @@
 # Simulated Trajectory Generation · 仿真轨迹生成
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Synthetic%20%26%20Augmented%20Data&specialty=Simulated%20Trajectory%20Generation#research-workbench)
 
-> 2 conference papers · 68 recent arXiv papers
+> 2 conference papers · 70 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,10 +27,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | MetaFold: Language-Guided Multi-Category Garment Folding Framework via Trajectory Generation and Foundation Model | IROS · Foundation Model | [Paper](https://arxiv.org/pdf/2503.08372) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246072) | rule-assigned |
 | 2024 | A Fast Online Omnidirectional Quadrupedal Jumping Framework Via Virtual-Model Control and Minimum Jerk Trajectory Generation | IROS · Quadruped | [Paper](https://arxiv.org/pdf/2407.00658) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802277) | rule-assigned |
 
-## Recent arXiv papers (68)
+## Recent arXiv papers (70)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-25 | Greedy Decoding Hides Good Plans: Sample-and-Verify Planning for Vision-Language Driving Models | Zhipeng Bao, Wenjie Zhao, Yiping Li, Haohua Que et al. | [Abstract](https://arxiv.org/abs/2611.33621) · [PDF](https://arxiv.org/pdf/2611.33621) | rule-assigned |
+| 2026-11-25 | DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data | Wongyun Yu, Honggeun Kim, Donguk Lee, Minchan Kim et al. | [Abstract](https://arxiv.org/abs/2611.33579) · [PDF](https://arxiv.org/pdf/2611.33579) | reviewed |
+| 2026-11-20 | Inject, Encode, Navigate: Feature-Wise Time Injection for Rectified Flow with Bidirectional Feature Encoding | Xiaogang Wang, Debasish Mishra, Jia Hao Toh, Wangsheng Liu et al. | [Abstract](https://arxiv.org/abs/2611.27179) · [PDF](https://arxiv.org/pdf/2611.27179) | rule-assigned |
 | 2026-11-19 | GraF-VTA: Neuro-Symbolic Trajectory Generation from Vision and Temporal Logic via Graph-Based Fusion | Zezhi Liu, Zhiwei Zheng, Hanqian Luo, Deyun Qin et al. | [Abstract](https://arxiv.org/abs/2611.25589) · [PDF](https://arxiv.org/pdf/2611.25589) | rule-assigned |
 | 2026-11-13 | TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real | Huiwen Han, Nuo Chen, Ziyao Zeng, Dayou Li et al. | [Abstract](https://arxiv.org/abs/2611.17619) · [PDF](https://arxiv.org/pdf/2611.17619) | reviewed |
 | 2026-11-13 | AI-guided robotic in situ fabrication of curvature- and tissue-adaptive wireless bioelectronics | Hiroyuki Tetsuka, Jiaju Ma, Naomi Kumano, Minoru Hirano | [Abstract](https://arxiv.org/abs/2611.17638) · [PDF](https://arxiv.org/pdf/2611.17638) | rule-assigned |
@@ -98,7 +101,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-22 | A Tricycle Model to Accurately Control an Autonomous Racecar with Locked Differential | Ayoub Raji, Nicola Musiu, Alessandro Toschi, Francesco Prignoli et al. | [Abstract](https://arxiv.org/abs/2312.14808) · [PDF](https://arxiv.org/pdf/2312.14808) | rule-assigned |
 | 2023-12-21 | TSDiT: Traffic Scene Diffusion Models With Transformers | Chen Yang, Tianyu Shi | [Abstract](https://arxiv.org/abs/2405.02289) · [PDF](https://arxiv.org/pdf/2405.02289) | rule-assigned |
 | 2023-12-05 | An alternating peak-optimization method for optimal trajectory generation of quadrotor drones | Wytze A. B. de Vries, Ming Li, Qirui Song, Zhiyong Sun | [Abstract](https://arxiv.org/abs/2312.02944) · [PDF](https://arxiv.org/pdf/2312.02944) | rule-assigned |
-| 2023-11-27 | SceneDM: Scene-level Multi-agent Trajectory Generation with Consistent Diffusion Models | Zhiming Guo, Xing Gao, Jianlan Zhou, Xinyu Cai et al. | [Abstract](https://arxiv.org/abs/2311.15736) · [PDF](https://arxiv.org/pdf/2311.15736) | rule-assigned |
 
 ---
 

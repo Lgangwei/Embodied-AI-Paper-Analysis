@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Contact-rich%20Manipulation&specialty=Pending%20specialty%20review#research-workbench)
 
-> 23 conference papers · 78 recent arXiv papers
+> 23 conference papers · 83 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -48,10 +48,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Maximal Manipulation Framework using Quadratic Programming for a Teleoperated Robotic System with Articulated bodies | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra46639.2022.9811602) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811602) | needs-review |
 | 2022 | A Contact-Safe Reinforcement Learning Framework for Contact-Rich Robot Manipulation | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2207.13438) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981185) | needs-review |
 
-## Recent arXiv papers (78)
+## Recent arXiv papers (83)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation | Zhiyuan Zhang, Md Rakibul Islam Prince, Katherine Pesetski, Davood Soleymanzadeh et al. | [Abstract](https://arxiv.org/abs/2612.06044) · [PDF](https://arxiv.org/pdf/2612.06044) | needs-review |
+| 2026-12-01 | Replay and Reinforce: Reusing One Demonstration to Learn Cross-Object Contact-Rich Manipulation | Chengyandan Shen, Wilbert Peter Empleo, Iñigo Iturrate | [Abstract](https://arxiv.org/abs/2612.02847) · [PDF](https://arxiv.org/pdf/2612.02847) | needs-review |
+| 2026-12-01 | CoRe: Cooperative Refresh Games for Contact-Rich Visual Manipulation | Mingyu Ma, Zejian Kang, Xiangru Huang, Wenzhong Li | [Abstract](https://arxiv.org/abs/2612.01459) · [PDF](https://arxiv.org/pdf/2612.01459) | needs-review |
+| 2026-11-21 | Distilling Touch into Vision-Only Policies for Contact-Rich Manipulation | Chen Yang, Linhao Wang, Linzhe Shi, Guohui Zhang et al. | [Abstract](https://arxiv.org/abs/2611.28697) · [PDF](https://arxiv.org/pdf/2611.28697) | needs-review |
+| 2026-11-20 | HermiteTwin: Bicubic Hermite Shell Digital Twins for Contact-Rich Deformable Manipulation | Kangrui Zhang, Mu Huang, Xing Shen, Tiantian Liu et al. | [Abstract](https://arxiv.org/abs/2611.27282) · [PDF](https://arxiv.org/pdf/2611.27282) | needs-review |
 | 2026-11-16 | WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation | Haotian He, Yiyang Chen, Congsheng Xu, Wenchao Yue et al. | [Abstract](https://arxiv.org/abs/2611.21057) · [PDF](https://arxiv.org/pdf/2611.21057) | needs-review |
 | 2026-11-05 | Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation | Guanren Qiao, Ruixiang Ouyang, Sheng Xu, Yueci Deng et al. | [Abstract](https://arxiv.org/abs/2611.07532) · [PDF](https://arxiv.org/pdf/2611.07532) | needs-review |
 | 2026-10-31 | Evaluating Tactile Foundation Models for End-to-End Imitation Learning in Contact-Rich Manipulation | Masaki Murooka, Ryoichi Nakajo, Tomohiro Motoda, Koshi Makihara et al. | [Abstract](https://arxiv.org/abs/2611.00957) · [PDF](https://arxiv.org/pdf/2611.00957) | needs-review |

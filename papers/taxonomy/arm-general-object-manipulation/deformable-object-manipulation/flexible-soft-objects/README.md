@@ -1,12 +1,12 @@
 # Flexible & Soft Objects · 柔性与软体物体
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Deformable%20Object%20Manipulation&specialty=Flexible%20%26%20Soft%20Objects#research-workbench)
 
-> 15 conference papers · 56 recent arXiv papers
+> 15 conference papers · 59 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -40,10 +40,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | ToolFlowNet: Robotic Manipulation with Tools via Predicting Tool Flow from Point Clouds | CoRL · Manipulation | [Paper](https://arxiv.org/abs/2211.09006) · [Index](https://dblp.org/rec/conf/corl/SeitaWSLEH22) | rule-assigned |
 | 2022 | DiffSkill: Skill Abstraction from Differentiable Physics for Deformable Object Manipulations with Tools | ICLR · Manipulation | [Paper](https://arxiv.org/abs/2203.17275) · [Index](https://dblp.org/rec/conf/iclr/LinHLTHG22) | rule-assigned |
 
-## Recent arXiv papers (56)
+## Recent arXiv papers (59)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-30 | Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations | Hanxiao Jiang, Chenhao Hong, Qinxi Yu, Yuwen Gong et al. | [Abstract](https://arxiv.org/abs/2611.40331) · [PDF](https://arxiv.org/pdf/2611.40331) | rule-assigned |
+| 2026-11-27 | Learned Differentiable Physics for Planning with and Designing Deformable-manipulation Tools | Nielsen Cugito, Kelsey R. Allen | [Abstract](https://arxiv.org/abs/2611.38321) · [PDF](https://arxiv.org/pdf/2611.38321) | rule-assigned |
+| 2026-11-27 | Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models | Leyi Ye, Stanley C. Obilikpa, John Oyekan | [Abstract](https://arxiv.org/abs/2611.37740) · [PDF](https://arxiv.org/pdf/2611.37740) | rule-assigned |
 | 2026-11-10 | From Prediction to Action: Learning Physical Context for Deformable Linear Object Manipulation | Chengxiao Dong, Alessio Caporali, Hongyu Lan, Gianluca Palli | [Abstract](https://arxiv.org/abs/2611.14274) · [PDF](https://arxiv.org/pdf/2611.14274) | rule-assigned |
 | 2026-11-02 | A Tutorial on Shape Servoing of Deformable Objects-Part II: Advanced Concepts | Ignacio Cuiral-Zueco, Alessio Caporali, Miguel Aranda, Gianluca Palli et al. | [Abstract](https://arxiv.org/abs/2611.03825) · [PDF](https://arxiv.org/pdf/2611.03825) | rule-assigned |
 | 2026-10-29 | A Tutorial on Shape Servoing of Deformable Objects-Part I: Fundamentals | Ignacio Cuiral-Zueco, Alessio Caporali, Miguel Aranda, Gianluca Palli et al. | [Abstract](https://arxiv.org/abs/2610.40559) · [PDF](https://arxiv.org/pdf/2610.40559) | rule-assigned |
@@ -57,6 +60,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-07-14 | UR-VC: Unsupervised Robotic Value Correction for Time-Derived Progress Proxies | Lirui Zhao, Modi Shi, Li Chen, Qi Liu et al. | [Abstract](https://arxiv.org/abs/2607.12892) · [PDF](https://arxiv.org/pdf/2607.12892) | rule-assigned |
 | 2026-07-06 | DSWAM: A Dual-System World Action Foundation Model for Fine-Grained Robot Manipulation | Jian Zhu, Jianjun Zhang, Taiyi Su, Tianbin Liu et al. | [Abstract](https://arxiv.org/abs/2607.04927) · [PDF](https://arxiv.org/pdf/2607.04927) | rule-assigned |
 | 2026-06-24 | DeformGen: Dynamics-Based Topology Augmentation for Deformable Manipulation Policy Learning | Zili Lin, Wenyao Zhang, Yuyang Zhang, Zekun Qi et al. | [Abstract](https://arxiv.org/abs/2606.25939) · [PDF](https://arxiv.org/pdf/2606.25939) | rule-assigned |
+| 2026-06-15 | EgoPhys: Physics-Informed Digital Twins for Deformable Objects from Egocentric Video | Hyunjin Kim, Ri-Zhao Qiu, Rocktim Jyoti Das, Guangqi Jiang et al. | [Abstract](https://arxiv.org/abs/2606.16202) · [PDF](https://arxiv.org/pdf/2606.16202) | rule-assigned |
 | 2026-06-13 | SimWeaver: Zero-Shot RGB Sim-to-Real for Deformable Manipulation | Wenkang Hu, Haoran Wang, Yitong Li, Liu Liu et al. | [Abstract](https://arxiv.org/abs/2606.15338) · [PDF](https://arxiv.org/pdf/2606.15338) | rule-assigned |
 | 2026-06-12 | Robustness without Wrinkles: Parallel Simulation and Robust MPC for Certified Deformable Manipulation | Wei-Chen Li, Jeffrey Fang, Sasanka Polisetti, Yuexi Song et al. | [Abstract](https://arxiv.org/abs/2606.14188) · [PDF](https://arxiv.org/pdf/2606.14188) | rule-assigned |
 | 2026-06-02 | Instant-Fold: In-Context Imitation Learning for Deformable Object Manipulation | Yilong Wang, Cheng Qian, Edward Johns | [Abstract](https://arxiv.org/abs/2606.04269) · [PDF](https://arxiv.org/pdf/2606.04269) | rule-assigned |
@@ -99,7 +103,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-29 | Collaborative Manipulation of Deformable Objects with Predictive Obstacle Avoidance | Burak Aksoy, John Wen | [Abstract](https://arxiv.org/abs/2401.16560) · [PDF](https://arxiv.org/pdf/2401.16560) | rule-assigned |
 | 2024-01-21 | Bimanual Deformable Bag Manipulation Using a Structure-of-Interest Based Neural Dynamics Model | Peng Zhou, Pai Zheng, Jiaming Qi, Chenxi Li et al. | [Abstract](https://arxiv.org/abs/2401.11432) · [PDF](https://arxiv.org/pdf/2401.11432) | rule-assigned |
 | 2023-12-16 | A Survey on Robotic Manipulation of Deformable Objects: Recent Advances, Open Challenges and New Frontiers | Feida Gu, Yanmin Zhou, Zhipeng Wang, Shuo Jiang et al. | [Abstract](https://arxiv.org/abs/2312.10419) · [PDF](https://arxiv.org/pdf/2312.10419) | rule-assigned |
-| 2023-11-30 | DeformGS: Scene Flow in Highly Deformable Scenes for Deformable Object Manipulation | Bardienus P. Duisterhof, Zhao Mandi, Yunchao Yao, Jia-Wei Liu et al. | [Abstract](https://arxiv.org/abs/2312.00583) · [PDF](https://arxiv.org/pdf/2312.00583) | rule-assigned |
 
 ---
 

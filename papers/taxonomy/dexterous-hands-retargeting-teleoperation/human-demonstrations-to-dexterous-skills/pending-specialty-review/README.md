@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Human%20Demonstrations%20to%20Dexterous%20Skills&specialty=Pending%20specialty%20review#research-workbench)
 
-> 2 conference papers · 12 recent arXiv papers
+> 2 conference papers · 13 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,10 +27,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Generate, Transfer, Adapt: Learning Functional Dexterous Grasping from a Single Human Demonstration | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2601.05243) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697272) | needs-review |
 | 2025 | ViViDex: Learning Vision-Based Dexterous Manipulation from Human Videos | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2404.15709) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127358) | needs-review |
 
-## Recent arXiv papers (12)
+## Recent arXiv papers (13)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-30 | GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos | Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni et al. | [Abstract](https://arxiv.org/abs/2611.40739) · [PDF](https://arxiv.org/pdf/2611.40739) | needs-review |
 | 2026-06-15 | V2P-Manip: Learning Dexterous Manipulation from Monocular Human Videos | Kaihan Chen, Yanming Shao, Haifeng Ji, Xiaokang Yang et al. | [Abstract](https://arxiv.org/abs/2606.16436) · [PDF](https://arxiv.org/pdf/2606.16436) | needs-review |
 | 2026-06-10 | LUCID: Learning Embodiment-Agnostic Intent Models from Unstructured Human Videos for Scalable Dexterous Robot Skill Acquisition | Harsh Gupta, Guanya Shi, Wenzhen Yuan | [Abstract](https://arxiv.org/abs/2606.11628) · [PDF](https://arxiv.org/pdf/2606.11628) | needs-review |
 | 2026-06-10 | EgoEngine: From Egocentric Human Videos to High-Fidelity Dexterous Robot Demonstrations | Yangcen Liu, Shuo Cheng, Xinchen Yin, Woo Chul Shin et al. | [Abstract](https://arxiv.org/abs/2606.12604) · [PDF](https://arxiv.org/pdf/2606.12604) | needs-review |

@@ -1,12 +1,12 @@
 # View Selection & Active Observation · 视角选择与主动观测
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=State%20Estimation%20%26%20Active%20Perception&specialty=View%20Selection%20%26%20Active%20Observation#research-workbench)
 
-> 10 conference papers · 68 recent arXiv papers
+> 10 conference papers · 71 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -35,10 +35,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Decentralised Active Perception in Continuous Action Spaces for the Coordinated Escort Problem | ICRA · Active Perception | [Paper](https://arxiv.org/pdf/2305.01869) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161026) | rule-assigned |
 | 2023 | Learning Continuous Control Policies for Information-Theoretic Active Perception | ICRA · Active Perception | [Paper](https://arxiv.org/pdf/2209.12427) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160455) | rule-assigned |
 
-## Recent arXiv papers (68)
+## Recent arXiv papers (71)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | Rethinking Active Perception with Passive VLMs | Sangoh Lee, Sangwoo Mo, Wook-Shin Han | [Abstract](https://arxiv.org/abs/2612.03306) · [PDF](https://arxiv.org/pdf/2612.03306) | rule-assigned |
+| 2026-11-24 | ActiveBridge: Scaling Active Prior for Robots through Egocentric Perception-Interaction Modeling | Zixiao Gu, Qiren Qin, Yu He, Zhengyang Liu et al. | [Abstract](https://arxiv.org/abs/2611.32098) · [PDF](https://arxiv.org/pdf/2611.32098) | rule-assigned |
+| 2026-11-22 | InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning | Huan Lyu, Yawei Luo | [Abstract](https://arxiv.org/abs/2611.29230) · [PDF](https://arxiv.org/pdf/2611.29230) | rule-assigned |
 | 2026-11-12 | Visibility-Aware Task and Motion Planning with Task-Centric Perception | Sahit Chintalapudi, Xiaoyan Wang, Aryan Zoroufi, Aditya Agarwal et al. | [Abstract](https://arxiv.org/abs/2611.16213) · [PDF](https://arxiv.org/pdf/2611.16213) | rule-assigned |
 | 2026-11-12 | QVS-LIVO RiskMap: Health- and Information-Aware View Selection for Multi-Camera LIVO and Off-Road Risk Mapping | Zihan Pan, Jinghan Wang, Hang Li, Feng Cheng et al. | [Abstract](https://arxiv.org/abs/2611.16205) · [PDF](https://arxiv.org/pdf/2611.16205) | rule-assigned |
 | 2026-11-09 | Budget-aware Correspondence-driven View Selection for Real-time 3D Perception of Mobile Robots | Vaishnav Ramesh, Jacob Carter, Shivali J. Patel, Sanjeev J. Koppal et al. | [Abstract](https://arxiv.org/abs/2611.11809) · [PDF](https://arxiv.org/pdf/2611.11809) | rule-assigned |
@@ -78,7 +81,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-04-14 | DINO-Explorer: Active Underwater Discovery via Ego-Motion Compensated Semantic Predictive Coding | Yuhan Jin, Nayari Marie Lessa, Mariela De Lucas Alvarez, Melvin Laux et al. | [Abstract](https://arxiv.org/abs/2604.12933) · [PDF](https://arxiv.org/pdf/2604.12933) | rule-assigned |
 | 2026-04-07 | Action Images: End-to-End Policy Learning via Multiview Video Generation | Haoyu Zhen, Zixian Gao, Qiao Sun, Yilin Zhao et al. | [Abstract](https://arxiv.org/abs/2604.06168) · [PDF](https://arxiv.org/pdf/2604.06168) | rule-assigned |
 | 2026-04-01 | Multi-Camera View Scaling for Data-Efficient Robot Imitation Learning | Yichen Xie, Yixiao Wang, Shuqi Zhao, Cheng-En Wu et al. | [Abstract](https://arxiv.org/abs/2604.00557) · [PDF](https://arxiv.org/pdf/2604.00557) | rule-assigned |
-| 2026-03-24 | Active Robotic Perception for Disease Detection and Mapping in Apple Trees | Hayden Feddock, Francisco Yandun, Srđan Aćimović, Abhisesh Silwal | [Abstract](https://arxiv.org/abs/2603.23112) · [PDF](https://arxiv.org/pdf/2603.23112) | rule-assigned |
+| 2026-03-24 | Erwin: Active Robotic Perception for Disease Detection and Mapping in Apple Trees | Hayden Feddock, Francisco Yandun, Srđan Aćimović, Abhisesh Silwal | [Abstract](https://arxiv.org/abs/2603.23112) · [PDF](https://arxiv.org/pdf/2603.23112) | rule-assigned |
 | 2026-03-10 | OA-NBV: Occlusion-Aware Next-Best-View Planning for Human-Centered Active Perception on Mobile Robots | Boxun Hu, Chang Chang, Jiawei Ge, Man Namgung et al. | [Abstract](https://arxiv.org/abs/2603.11072) · [PDF](https://arxiv.org/pdf/2603.11072) | rule-assigned |
 | 2026-02-28 | I-Perceive: A Foundation Model for Vision-Language Active Perception | Yongxi Huang, Zhuohang Wang, Wenjing Tang, Xinyu He et al. | [Abstract](https://arxiv.org/abs/2603.00600) · [PDF](https://arxiv.org/pdf/2603.00600) | rule-assigned |
 | 2026-02-25 | Multiview Progress Prediction of Robot Activities | Elena Zoppellari, Federico Becattini, Marco Fiorucci, Lamberto Ballan | [Abstract](https://arxiv.org/abs/2603.00151) · [PDF](https://arxiv.org/pdf/2603.00151) | rule-assigned |

@@ -8,6 +8,7 @@ import json
 import re
 import sys
 from collections import Counter
+from collections.abc import Callable
 from pathlib import Path
 from urllib.parse import quote
 from render_taxonomy_views import render_views
@@ -246,6 +247,15 @@ def render_taxonomy_leaf_partition(
     return "\n".join(lines)
 
 
+def split_renderable_chunks(
+    papers: list[dict], render: Callable[[list[dict]], str]
+) -> list[list[dict]]:
+    if len(render(papers).encode("utf-8")) <= MAX_RENDER_BYTES or len(papers) <= 1:
+        return [papers]
+    midpoint = len(papers) // 2
+    return split_renderable_chunks(papers[:midpoint], render) + split_renderable_chunks(papers[midpoint:], render)
+
+
 def partition_leaf_page(
     catalog: dict,
     track: str,
@@ -255,23 +265,12 @@ def partition_leaf_page(
     period: str,
     papers: list[dict],
 ) -> list[tuple[str, str, list[dict], str]]:
-    chunks = [papers]
-    while True:
-        next_chunks: list[list[dict]] = []
-        changed = False
-        for chunk in chunks:
-            preview = render_taxonomy_leaf_partition(
-                catalog, track, subcategory, specialty, layer, period, chunk
-            )
-            if len(preview.encode("utf-8")) > MAX_RENDER_BYTES and len(chunk) > 1:
-                midpoint = len(chunk) // 2
-                next_chunks.extend((chunk[:midpoint], chunk[midpoint:]))
-                changed = True
-            else:
-                next_chunks.append(chunk)
-        chunks = next_chunks
-        if not changed:
-            break
+    chunks = split_renderable_chunks(
+        papers,
+        lambda chunk: render_taxonomy_leaf_partition(
+            catalog, track, subcategory, specialty, layer, period, chunk
+        ),
+    )
 
     stem = f"{layer.casefold()}-{slugify(period)}"
     rendered_pages: list[tuple[str, str, list[dict], str]] = []
@@ -768,6 +767,38 @@ def render_arxiv_year_index(
     return "\n".join(lines)
 
 
+def render_arxiv_half(
+    arxiv: dict, track: str, year: int, period: str, papers: list[dict], path: Path
+) -> dict[Path, str]:
+    label = f"{year} {period}"
+    full = render_arxiv_year(arxiv, track, year, papers, label, include_authors=False)
+    if len(full.encode("utf-8")) <= MAX_RENDER_BYTES:
+        return {path: full}
+
+    ordered = sorted(papers, key=lambda paper: (paper["published"], paper["title"].casefold()), reverse=True)
+    chunks = split_renderable_chunks(
+        ordered,
+        lambda chunk: render_arxiv_year(arxiv, track, year, chunk, f"{label} · Part {len(papers)}", include_authors=False),
+    )
+    lines = [
+        f"# {track} · arXiv {label}", "",
+        f"[← {year} index](./{year}.md) · [All directions](../../README.md)", "",
+        f"> {len(papers):,} papers · official arXiv links · snapshot {arxiv['as_of']}", "",
+        "| Papers | Original submission dates | Complete list |",
+        "|---:|---|---|",
+    ]
+    outputs: dict[Path, str] = {}
+    for index, chunk in enumerate(chunks, start=1):
+        part = path.with_name(f"{path.stem}-part-{index}.md")
+        text = render_arxiv_year(arxiv, track, year, chunk, f"{label} · Part {index}", include_authors=False)
+        if len(text.encode("utf-8")) > MAX_RENDER_BYTES:
+            raise ValueError(f"arXiv period page remains too large: {part}")
+        outputs[part] = text
+        lines.append(f"| {len(chunk):,} | {chunk[-1]['published']} → {chunk[0]['published']} | [Part {index}](./{part.name}) |")
+    outputs[path] = "\n".join(lines + [""])
+    return outputs
+
+
 def root_specialty_links(
     catalog: dict,
     arxiv: dict,
@@ -1149,7 +1180,7 @@ def render_outputs(updated_on: str | None = None) -> dict[Path, str]:
         for year in arxiv_years(arxiv):
             year_path = ARXIV_DIR / slug / f"{year}.md"
             rendered_year = render_arxiv_year(arxiv, track, year)
-            if len(rendered_year.encode("utf-8")) <= 400_000:
+            if len(rendered_year.encode("utf-8")) <= MAX_RENDER_BYTES:
                 outputs[year_path] = rendered_year
                 continue
             year_papers = [
@@ -1163,9 +1194,8 @@ def render_outputs(updated_on: str | None = None) -> dict[Path, str]:
             ]
             outputs[year_path] = render_arxiv_year_index(arxiv, track, year, halves)
             for period, papers in halves:
-                outputs[ARXIV_DIR / slug / f"{year}-{period.casefold()}.md"] = render_arxiv_year(
-                    arxiv, track, year, papers, f"{year} {period}", include_authors=False
-                )
+                half_path = year_path.with_name(f"{year}-{period.casefold()}.md")
+                outputs.update(render_arxiv_half(arxiv, track, year, period, papers, half_path))
     # Sync dates in active pages; historical receipts keep their actual event dates.
     for relative in ("CONTRIBUTING.md", "docs/taxonomy-guide.md", "docs/reading-methodology.md",
                      "docs/paper-analysis-template.md", "docs/tactile-paper-analysis.md"):

@@ -392,6 +392,9 @@ def fetch_records(page_size: int, max_records: int | None = None) -> tuple[list[
                 if max_records and candidate_count >= max_records:
                     return records, candidate_count
             start += len(entries)
+            # The final segment ends at the query's upper date bound. Stop at
+            # the declared last result instead of requesting an empty page.
+            reached_end = reached_end or start >= int(root.findtext("open:totalResults", namespaces=NS))
             if not max_records:
                 if reached_end:
                     save_cache(current_segment + 1, 0, candidate_count, records)

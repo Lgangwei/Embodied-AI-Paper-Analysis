@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Tactile%20%26%20Multimodal%20Perception&specialty=Pending%20specialty%20review#research-workbench)
 
-> 42 conference papers · 105 recent arXiv papers
+> 42 conference papers · 107 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -67,10 +67,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Soft Tactile Contour Following for Robot-Assisted Wiping and Bathing | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS47612.2022.9982071) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982071) | needs-review |
 | 2022 | Action Conditioned Tactile Prediction: a case study on slip prediction | RSS · Tactile | [Paper](https://arxiv.org/pdf/2205.09430) · [Index](https://dblp.org/rec/journals/corr/abs-2205-09430) | needs-review |
 
-## Recent arXiv papers (105)
+## Recent arXiv papers (107)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-28 | Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision | Zhuoran Li, Yizhe Wu, Rui Li, Hao Ma et al. | [Abstract](https://arxiv.org/abs/2611.38632) · [PDF](https://arxiv.org/pdf/2611.38632) | needs-review |
+| 2026-11-27 | TouchAtlas: World-Registered Tactile Maps with a Wearable Glove | Gongbo Yang, Saeid Soltanian, Jay Chung, Amir Servati et al. | [Abstract](https://arxiv.org/abs/2611.37083) · [PDF](https://arxiv.org/pdf/2611.37083) | needs-review |
+| 2026-11-20 | Mechanistic Analysis of Unified Proximity-Tactile Observation by a Capacitive Fingertip Array Constrained by a Metal Phalanx | Shun Cheng | [Abstract](https://arxiv.org/abs/2611.26950) · [PDF](https://arxiv.org/pdf/2611.26950) | needs-review |
 | 2026-11-17 | LuxTac: A Flexible, Scalable, and Open-Source Optical Taxel Array with Distributed Three-Axis Force Sensing for Tactile Robot Learning | Md Rakibul Islam Prince, John Pelan, Zhiyuan Zhang, Adyaa Khera et al. | [Abstract](https://arxiv.org/abs/2611.23575) · [PDF](https://arxiv.org/pdf/2611.23575) | needs-review |
 | 2026-10-26 | High-resolution tactile observation makes hidden racket-control mechanisms learnable | Haoyang Tian, Zhengwei Li, Houcheng Li, Xu Yang et al. | [Abstract](https://arxiv.org/abs/2610.35563) · [PDF](https://arxiv.org/pdf/2610.35563) | needs-review |
 | 2026-10-20 | GPT-6-Astra Understands Touch and Outperform Vision--Tactile--Language--Action Models | Ziyong Wang, Yupei Lin, Runxuan Huang, Liang Lin et al. | [Abstract](https://arxiv.org/abs/2610.28457) · [PDF](https://arxiv.org/pdf/2610.28457) | needs-review |
@@ -175,7 +178,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-25 | Single and bi-layered 2-D acoustic soft tactile skin (AST2) | Vishnu Rajendran, Simon Parsons, Amir Ghalamzan E | [Abstract](https://arxiv.org/abs/2401.14292) · [PDF](https://arxiv.org/pdf/2401.14292) | needs-review |
 | 2024-01-18 | TEXterity: Tactile Extrinsic deXterity | Antonia Bronars, Sangwoon Kim, Parag Patre, Alberto Rodriguez | [Abstract](https://arxiv.org/abs/2401.10230) · [PDF](https://arxiv.org/pdf/2401.10230) | needs-review |
 | 2023-12-13 | Pose and shear-based tactile servoing | John Lloyd, Nathan F. Lepora | [Abstract](https://arxiv.org/abs/2312.08411) · [PDF](https://arxiv.org/pdf/2312.08411) | needs-review |
-| 2023-11-30 | Learning active tactile perception through belief-space control | Jean-François Tremblay, David Meger, Francois Hogan, Gregory Dudek | [Abstract](https://arxiv.org/abs/2312.00215) · [PDF](https://arxiv.org/pdf/2312.00215) | needs-review |
 
 ---
 

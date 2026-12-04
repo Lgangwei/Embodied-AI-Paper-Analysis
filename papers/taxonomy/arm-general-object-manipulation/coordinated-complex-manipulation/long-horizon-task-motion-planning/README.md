@@ -1,12 +1,12 @@
 # Long-horizon & Task-motion Planning · 长时程操作与任务运动规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Coordinated%20%26%20Complex%20Manipulation&specialty=Long-horizon%20%26%20Task-motion%20Planning#research-workbench)
 
-> 34 conference papers · 212 recent arXiv papers
+> 34 conference papers · 228 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -59,15 +59,32 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Task and Motion Planning with Large Language Models for Object Rearrangement | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2303.06247) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342169) | rule-assigned |
 | 2022 | Visually Grounded Task and Motion Planning for Mobile Manipulation | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/abs/2202.10667) · [Index](https://dblp.org/rec/journals/corr/abs-2202-10667) | rule-assigned |
 
-## Recent arXiv papers (212)
+## Recent arXiv papers (228)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation | Fei Ni, Zhuo Chen, Xianze Yao, Zerui Chen et al. | [Abstract](https://arxiv.org/abs/2612.04051) · [PDF](https://arxiv.org/pdf/2612.04051) | rule-assigned |
+| 2026-12-01 | Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation | Daniel Ekpo, Pranav Puranik, Prateksha Udhayanan, Anubhav Gupta et al. | [Abstract](https://arxiv.org/abs/2612.02433) · [PDF](https://arxiv.org/pdf/2612.02433) | rule-assigned |
+| 2026-12-01 | ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis | Makoto Sato, Nobuaki Fukuchi, Kei Kase | [Abstract](https://arxiv.org/abs/2612.00846) · [PDF](https://arxiv.org/pdf/2612.00846) | rule-assigned |
+| 2026-12-01 | MoK: A Mixture of Koopman Operators for Learning Visuomotor Policies | Sujosh Nag, Kaito Namatame, Riad Ahmed, Moniruzzaman Akash et al. | [Abstract](https://arxiv.org/abs/2612.00968) · [PDF](https://arxiv.org/pdf/2612.00968) | rule-assigned |
+| 2026-12-01 | Mixture of Policies: Routing Generalist, Specialist, and Self-Improving Policies for BEHAVIOR-1K 2026 | Wei Han, Zixuan Zhou, Guanglong Huang, Marco Orsingher et al. | [Abstract](https://arxiv.org/abs/2612.00939) · [PDF](https://arxiv.org/pdf/2612.00939) | rule-assigned |
+| 2026-12-01 | GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots | Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, Aleksei Staroverov et al. | [Abstract](https://arxiv.org/abs/2612.02290) · [PDF](https://arxiv.org/pdf/2612.02290) | rule-assigned |
+| 2026-11-30 | SVA-WAM: Learning Future Representations for World Action Models via Subgoals and Visual-Action | Wenqi Zhu, Fan Jia, Tiancai Wang, Jiale Cao | [Abstract](https://arxiv.org/abs/2611.40464) · [PDF](https://arxiv.org/pdf/2611.40464) | rule-assigned |
+| 2026-11-30 | Plan2Pose: Prescient Downward Refinement of Symbolic Plans over Long Horizons | Daniel Swoboda, Yaoyu Chen, Louis Maiworm, Yu-Hsiao Cheng et al. | [Abstract](https://arxiv.org/abs/2612.00532) · [PDF](https://arxiv.org/pdf/2612.00532) | rule-assigned |
+| 2026-11-27 | GROW: Grounding with Long-Term Awareness for Skill-Incremental Robotic Manipulation | Haozhi Cao, Yasuhiro Kato, Naoki Morihira, Akinobu Hayashi et al. | [Abstract](https://arxiv.org/abs/2611.36825) · [PDF](https://arxiv.org/pdf/2611.36825) | rule-assigned |
+| 2026-11-24 | VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation | Jiajie Zhang, Yankai Xiang, Changhao Chen | [Abstract](https://arxiv.org/abs/2611.32245) · [PDF](https://arxiv.org/pdf/2611.32245) | rule-assigned |
+| 2026-11-24 | RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horizon Manipulation | Xiangkai Ma, Zhihao Yuan, Linbo Zhai, Xinyi Wang et al. | [Abstract](https://arxiv.org/abs/2611.32256) · [PDF](https://arxiv.org/pdf/2611.32256) | rule-assigned |
+| 2026-11-24 | ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning | Haoyuan Li, Wei Huang, Jiehong Lin, Shengrong Zhang et al. | [Abstract](https://arxiv.org/abs/2611.32639) · [PDF](https://arxiv.org/pdf/2611.32639) | rule-assigned |
+| 2026-11-24 | KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation | Yongwei Zhang, Tao Chen, Sicheng Ma, Yuanzhe Xing et al. | [Abstract](https://arxiv.org/abs/2611.32081) · [PDF](https://arxiv.org/pdf/2611.32081) | rule-assigned |
+| 2026-11-24 | Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning | Kaidi Zhang, Pengyuan Guo, Zhengtong Xu, Caiyi Zhang et al. | [Abstract](https://arxiv.org/abs/2611.32813) · [PDF](https://arxiv.org/pdf/2611.32813) | rule-assigned |
+| 2026-11-23 | Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation | Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen et al. | [Abstract](https://arxiv.org/abs/2611.31098) · [PDF](https://arxiv.org/pdf/2611.31098) | rule-assigned |
 | 2026-11-19 | Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation | Zilang Cen, Chao Tang, Fangcheng Liu, Weishi Mi et al. | [Abstract](https://arxiv.org/abs/2611.26341) · [PDF](https://arxiv.org/pdf/2611.26341) | rule-assigned |
+| 2026-11-19 | MomentMem: Memorizing Key Moments for Robot Manipulation | Guangyu Zhao, Yongchang Zhang, Ruizhang Jiang, Zhihong Yu et al. | [Abstract](https://arxiv.org/abs/2611.26745) · [PDF](https://arxiv.org/pdf/2611.26745) | rule-assigned |
 | 2026-11-18 | Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation | Zi-ang Cao, Kaiyuan Zheng, Yinzhen Xu, Haonan Duan et al. | [Abstract](https://arxiv.org/abs/2611.24926) · [PDF](https://arxiv.org/pdf/2611.24926) | rule-assigned |
 | 2026-11-12 | Remember What Changes the Odds: Critic-Gated Event Memory for Long-Horizon Manipulation | Xuanzhuo Liu, Chuankang Li, Maoqing Yao, Guanghui Ren | [Abstract](https://arxiv.org/abs/2611.16386) · [PDF](https://arxiv.org/pdf/2611.16386) | rule-assigned |
 | 2026-11-11 | BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation | Kun Chu, Xufeng Zhao, Jan-Gerrit Habekost, Cornelius Weber et al. | [Abstract](https://arxiv.org/abs/2611.15317) · [PDF](https://arxiv.org/pdf/2611.15317) | rule-assigned |
 | 2026-11-10 | A computational framework for understanding embodied plans | Aalap D. Shah, Basil Saeed, Joshua B. Tenenbaum, Tobias Gerstenberg et al. | [Abstract](https://arxiv.org/abs/2611.13669) · [PDF](https://arxiv.org/pdf/2611.13669) | rule-assigned |
+| 2026-11-03 | Asynchronous Reasoning and Control for Efficient Robot Manipulation | Sombit Dey, Luc Van Gool, Danda Pani Paudel | [Abstract](https://arxiv.org/abs/2611.05155) · [PDF](https://arxiv.org/pdf/2611.05155) | rule-assigned |
 | 2026-10-30 | When the Past Shapes Action: Understanding Embodied Memory | Siqi Li, Ziyi Bai, Xinrun Xu, Tinglei Huang et al. | [Abstract](https://arxiv.org/abs/2610.41688) · [PDF](https://arxiv.org/pdf/2610.41688) | rule-assigned |
 | 2026-10-30 | Scaling Trusted Autonomy: Towards Generally Capable Verifiable Robots | Benedict Quartey | [Abstract](https://arxiv.org/abs/2611.00158) · [PDF](https://arxiv.org/pdf/2611.00158) | rule-assigned |
 | 2026-10-26 | Reward-Guided RRT* for Budgeted Task and Motion Planning | Vinícius Araújo de Oliveira, Gabriel Ferreira Mendes Lourenço, Paulo L. J. Drews-Jr, Armando Alves Neto et al. | [Abstract](https://arxiv.org/abs/2610.35289) · [PDF](https://arxiv.org/pdf/2610.35289) | rule-assigned |
@@ -105,7 +122,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-17 | Imagine-TAMP: Imagination-Guided Task and Motion Planning in Partial Observability | Antareep Singha, Shivaram Kumar, Yoonwoo Kim, Yoonchang Sung | [Abstract](https://arxiv.org/abs/2609.20396) · [PDF](https://arxiv.org/pdf/2609.20396) | rule-assigned |
 | 2026-09-16 | From Rollout to Reset: A Graph-Based Harness for Autonomous Long-Horizon Manipulation Evaluation | Jing Jiang, Yue Yang, Xinkai Jiang, Gedas Bertasius et al. | [Abstract](https://arxiv.org/abs/2609.19413) · [PDF](https://arxiv.org/pdf/2609.19413) | rule-assigned |
 | 2026-09-16 | Asymptotically Optimal Multi-Robot Task and Motion Planning | Thi Thuy Ngan Duong, Cheuk Tung Shadow Yiu, Rahul Shome, Yoonchang Sung | [Abstract](https://arxiv.org/abs/2609.18813) · [PDF](https://arxiv.org/pdf/2609.18813) | rule-assigned |
-| 2026-09-10 | 2AM: Grounding Agent-Side Memory as Guidance for Steerable Action Models in Long-Horizon Manipulation | Yutong Hu, Fengjiao Chen, Xuezhi Cao, Renaud Detry | [Abstract](https://arxiv.org/abs/2609.11308) · [PDF](https://arxiv.org/pdf/2609.11308) | rule-assigned |
+| 2026-09-10 | AgentMem: Agent-Side Memory with Steerable Action Models in Long-Horizon Manipulation | Yutong Hu, Xiangming Zhu, Fengjiao Chen, Xuezhi Cao et al. | [Abstract](https://arxiv.org/abs/2609.11308) · [PDF](https://arxiv.org/pdf/2609.11308) | rule-assigned |
 | 2026-08-28 | Deciding If, When, and Where to Replan for Robust Manipulation | Narendhiran Vijayakumar, Puru Ojha, Nav Singhal, Girish Varma et al. | [Abstract](https://arxiv.org/abs/2608.28075) · [PDF](https://arxiv.org/pdf/2608.28075) | rule-assigned |
 | 2026-08-26 | Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization | Jiaming Zhou, Qihang Zhang, Gangwei Xu, Cunxin Fan et al. | [Abstract](https://arxiv.org/abs/2608.26103) · [PDF](https://arxiv.org/pdf/2608.26103) | rule-assigned |
 | 2026-08-25 | Trajectory-Level Continuous Action Representation for Robotic Manipulation | Tong Yang, Jingkai Jia, Yuecheng Xu, Xueyao Chen et al. | [Abstract](https://arxiv.org/abs/2608.24111) · [PDF](https://arxiv.org/pdf/2608.24111) | rule-assigned |
@@ -274,7 +291,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-29 | Unified Task and Motion Planning using Object-centric Abstractions of Motion Constraints | Alejandro Agostini, Justus Piater | [Abstract](https://arxiv.org/abs/2312.17605) · [PDF](https://arxiv.org/pdf/2312.17605) | rule-assigned |
 | 2023-12-05 | D-LGP: Dynamic Logic-Geometric Program for Reactive Task and Motion Planning | Teng Xue, Amirreza Razmjoo, Sylvain Calinon | [Abstract](https://arxiv.org/abs/2312.02731) · [PDF](https://arxiv.org/pdf/2312.02731) | rule-assigned |
 | 2023-12-04 | Multi-Modal MPPI and Active Inference for Reactive Task and Motion Planning | Yuezhe Zhang, Corrado Pezzato, Elia Trevisan, Chadi Salmi et al. | [Abstract](https://arxiv.org/abs/2312.02328) · [PDF](https://arxiv.org/pdf/2312.02328) | rule-assigned |
-| 2023-11-24 | Offline Skill Generalization via Task and Motion Planning | Shin Watanabe, Geir Horn, Jim Tørresen, Kai Olav Ellefsen | [Abstract](https://arxiv.org/abs/2311.14328) · [PDF](https://arxiv.org/pdf/2311.14328) | rule-assigned |
 
 ---
 

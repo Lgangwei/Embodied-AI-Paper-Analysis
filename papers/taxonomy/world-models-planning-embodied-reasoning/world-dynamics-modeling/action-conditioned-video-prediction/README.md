@@ -1,12 +1,12 @@
 # Action-conditioned Video Prediction · 动作条件视频预测
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=World%20%26%20Dynamics%20Modeling&specialty=Action-conditioned%20Video%20Prediction#research-workbench)
 
-> 4 conference papers · 130 recent arXiv papers
+> 4 conference papers · 155 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,36 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | SAMPO:Scale-wise Autoregression with Motion PrOmpt for generative world models | NeurIPS · World Model | [Paper](https://arxiv.org/abs/2509.15536) · [Index](https://dblp.org/rec/conf/nips/WangTWLLDXZTH25) | rule-assigned |
 | 2024 | iVideoGPT: Interactive VideoGPTs are Scalable World Models | NeurIPS · World Model | [Paper](https://arxiv.org/abs/2405.15223) · [Index](https://dblp.org/rec/journals/corr/abs-2405-15223) | rule-assigned |
 
-## Recent arXiv papers (130)
+## Recent arXiv papers (155)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences | Tuan Van Vo, Anamika J H, Ian Reid | [Abstract](https://arxiv.org/abs/2612.05956) · [PDF](https://arxiv.org/pdf/2612.05956) | rule-assigned |
+| 2026-12-03 | GaussPilot: Querying Gaussian Futures for End-to-End Autonomous Driving | Rui Song, Yuhan Zhou, Tianhui Cai, Yuxiao Chen et al. | [Abstract](https://arxiv.org/abs/2612.05215) · [PDF](https://arxiv.org/pdf/2612.05215) | rule-assigned |
+| 2026-12-02 | UA-WAM: Unified Action Representation For World Action Model | Dong Fang, Youjun Wu, Feixuan Huang, Yuxiang Gao et al. | [Abstract](https://arxiv.org/abs/2612.03374) · [PDF](https://arxiv.org/pdf/2612.03374) | rule-assigned |
+| 2026-12-02 | Praxis-1: From Video Pretraining to Robot Control | Aarush Gupta, Anastasis Germanidis, Andy Chen, Anton Pankratov et al. | [Abstract](https://arxiv.org/abs/2612.04352) · [PDF](https://arxiv.org/pdf/2612.04352) | rule-assigned |
+| 2026-12-02 | MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision | Mingxin Wang, Enyi Wang, Yikun Wang, Haoning Wu et al. | [Abstract](https://arxiv.org/abs/2612.03426) · [PDF](https://arxiv.org/pdf/2612.03426) | rule-assigned |
+| 2026-12-02 | CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models | Kensuke Nakamura, Wenhao Ding, Ran Tian, Apoorva Sharma et al. | [Abstract](https://arxiv.org/abs/2612.03058) · [PDF](https://arxiv.org/pdf/2612.03058) | rule-assigned |
+| 2026-12-02 | Action from a Reference Image | Yuhan Qi, Chiacheng Chang, Shijie Zhang, Ruoxi Du et al. | [Abstract](https://arxiv.org/abs/2612.03827) · [PDF](https://arxiv.org/pdf/2612.03827) | rule-assigned |
+| 2026-12-01 | World Action Models Are Strong Semi-Supervised Imitation Learners | Jiachen Jiang, Zheda Mai, Huminhao Zhu, Yifei Yao et al. | [Abstract](https://arxiv.org/abs/2612.02020) · [PDF](https://arxiv.org/pdf/2612.02020) | rule-assigned |
+| 2026-12-01 | WASD: Writing Agents Steer Dreams | Xi Lin, Zhixu Li, Wenqian Zhang, Zhenghao Ni et al. | [Abstract](https://arxiv.org/abs/2612.02446) · [PDF](https://arxiv.org/pdf/2612.02446) | rule-assigned |
+| 2026-12-01 | Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment | Yuxuan Yan, Na Lu, Zexing Wu, Zhuohao Li et al. | [Abstract](https://arxiv.org/abs/2612.01879) · [PDF](https://arxiv.org/pdf/2612.01879) | rule-assigned |
+| 2026-12-01 | BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling | Hongming Fu, Yuqi Yang, Zhimu Zhou, Junsen Zhang et al. | [Abstract](https://arxiv.org/abs/2612.01138) · [PDF](https://arxiv.org/pdf/2612.01138) | rule-assigned |
+| 2026-11-29 | Label-free Self-repair of Visual Fragility in World Action Models | Zhiruo Zhou, Xiwen Chen, Zelin Li, Yinghao Wang et al. | [Abstract](https://arxiv.org/abs/2611.39284) · [PDF](https://arxiv.org/pdf/2611.39284) | rule-assigned |
+| 2026-11-29 | AWAM-0: Agentic World Action Model for Embodied Intelligence | Ruiqi Song, Baiyong Ding, Shimin Shu, Chenming Zhang et al. | [Abstract](https://arxiv.org/abs/2611.39553) · [PDF](https://arxiv.org/pdf/2611.39553) | rule-assigned |
+| 2026-11-27 | M-WAM: Motion-Centric World Action Model | Guangyang Wu, Dingyi Zhao, Xiaohong Liu, Xiufeng Song et al. | [Abstract](https://arxiv.org/abs/2611.37674) · [PDF](https://arxiv.org/pdf/2611.37674) | rule-assigned |
+| 2026-11-26 | Endogenous and Exogenous Memory for World Action Models | Zerui Gong, Marina Barannikov, Zhonghua Wu, Shanshan Lu et al. | [Abstract](https://arxiv.org/abs/2611.35690) · [PDF](https://arxiv.org/pdf/2611.35690) | rule-assigned |
+| 2026-11-25 | DriftWAM: Faster World-Action Models via Action-Aware Video Drifting | Minyang Li, Siyu Xu, Yunke Wang, Ying-Cong Chen et al. | [Abstract](https://arxiv.org/abs/2611.33797) · [PDF](https://arxiv.org/pdf/2611.33797) | rule-assigned |
+| 2026-11-25 | $\mathrm{M}^{2}$-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models | Xiaopeng Zhang, Weiqi Yuan, Xin Zhu, Jiaxi Huang et al. | [Abstract](https://arxiv.org/abs/2611.33710) · [PDF](https://arxiv.org/pdf/2611.33710) | rule-assigned |
+| 2026-11-24 | PreWAM: Exploring the Design of Latent Future Prediction for World-Action Modeling | Wan Chi, Sen Li, Zihang Cui, Chuqin Huang et al. | [Abstract](https://arxiv.org/abs/2611.31901) · [PDF](https://arxiv.org/pdf/2611.31901) | rule-assigned |
+| 2026-11-24 | iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction | Vansh Kapoor, Max Sobol Mark, Sreyas Venkataraman, Max Simchowitz et al. | [Abstract](https://arxiv.org/abs/2611.33141) · [PDF](https://arxiv.org/pdf/2611.33141) | rule-assigned |
+| 2026-11-24 | G0.7: Scaling Up a Fast World Action Model with Long Context | Tianyuan Yuan, Baijun Ye, Shicheng Cao, Xing Nie et al. | [Abstract](https://arxiv.org/abs/2611.31822) · [PDF](https://arxiv.org/pdf/2611.31822) | rule-assigned |
+| 2026-11-24 | CodeWAM: A Code World Action Model for End-to-End Autonomous Driving | Zhisheng Chen, Jinpeng Wang, Beicheng Lou, Zhengwei Xie et al. | [Abstract](https://arxiv.org/abs/2611.32483) · [PDF](https://arxiv.org/pdf/2611.32483) | rule-assigned |
+| 2026-11-23 | VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control | Boqi Zhao, Dechen Gao, Hanchu Zhou, Hang Wang et al. | [Abstract](https://arxiv.org/abs/2611.31195) · [PDF](https://arxiv.org/pdf/2611.31195) | rule-assigned |
+| 2026-11-23 | Innata-0: A Native Embodied World System with Model-Agent Co-Design | Innata Team, Yu Bai, Ziyi Bai, Yuxuan Cai et al. | [Abstract](https://arxiv.org/abs/2611.30254) · [PDF](https://arxiv.org/pdf/2611.30254) | rule-assigned |
+| 2026-11-21 | SANA-Robot: Efficient World Action Model with Hybrid Memory | Yuyang Zhao, Zekai Li, Yicheng Pan, Jiaming Tang et al. | [Abstract](https://arxiv.org/abs/2611.28943) · [PDF](https://arxiv.org/pdf/2611.28943) | rule-assigned |
+| 2026-11-20 | PonderPounce-WM: When Does Predicting the Future Help Context-Dependent Robot Control? | Jaeyoon Jung, Suhwan Choi, Yunsung Lee, Youngjae Yu | [Abstract](https://arxiv.org/abs/2611.26996) · [PDF](https://arxiv.org/pdf/2611.26996) | rule-assigned |
+| 2026-11-20 | Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models | Yongkang He, Xiaofen Xing, Xiangmin Xu | [Abstract](https://arxiv.org/abs/2611.27344) · [PDF](https://arxiv.org/pdf/2611.27344) | rule-assigned |
 | 2026-11-19 | One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning | Yuxin Jiang, Wenqiang Sun, Jiaqi Li, Yuchao Gu et al. | [Abstract](https://arxiv.org/abs/2611.26617) · [PDF](https://arxiv.org/pdf/2611.26617) | rule-assigned |
 | 2026-11-18 | Render the Robot, Generate the World: One Video World Model Across Embodiments | Yash Jangir, Karan Mirakhor, Renos Zabounidis, Muhammad Zubair Irshad et al. | [Abstract](https://arxiv.org/abs/2611.24925) · [PDF](https://arxiv.org/pdf/2611.24925) | rule-assigned |
 | 2026-11-17 | ReLAP: Latent Action Pretraining through Recurrent Video Prediction in JEPA Space | R. Gnana Praveen, Ali Rouzbayani, Zhiying Jiang, Bidhan Roy | [Abstract](https://arxiv.org/abs/2611.22077) · [PDF](https://arxiv.org/pdf/2611.22077) | rule-assigned |
@@ -57,7 +83,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-27 | How Much Can Best-of-N Help a World Action Model? Measuring Selectable Headroom and Realizing It in Closed Loop | Haojia Gao, Yue Cao, Yumin Liu, Haohua Que et al. | [Abstract](https://arxiv.org/abs/2610.37196) · [PDF](https://arxiv.org/pdf/2610.37196) | rule-assigned |
 | 2026-10-26 | Video World Models Need Predictable Latents | Mattia Scardecchia, Sherry Yang | [Abstract](https://arxiv.org/abs/2610.34663) · [PDF](https://arxiv.org/pdf/2610.34663) | rule-assigned |
 | 2026-10-26 | OSWAM: An Effective World Action Model with One-Step Action Generation | Guowen Zhang, Liyi Chen, Xu Hu, Pengfei Wang et al. | [Abstract](https://arxiv.org/abs/2610.35850) · [PDF](https://arxiv.org/pdf/2610.35850) | rule-assigned |
-| 2026-10-26 | E0.5: From Reconstructive to Future-Predictive 3D Foundations for Robotic World-Action Modeling | X-Era AI Lab Team, :, Jianhao Lai, Zhihao Zhan et al. | [Abstract](https://arxiv.org/abs/2610.36011) · [PDF](https://arxiv.org/pdf/2610.36011) | rule-assigned |
+| 2026-10-26 | E0.5: Scalable World-Action Modeling on 3D Foundation Models through Future Geometry Prediction and Backbone Mixtures | X-Era AI Lab Team, :, Jianhao Lai, Zhihao Zhan et al. | [Abstract](https://arxiv.org/abs/2610.36011) · [PDF](https://arxiv.org/pdf/2610.36011) | rule-assigned |
 | 2026-10-25 | AuRA: From Atoms to Bits through Autonomous Robot Interaction | Xinchen Yu, Yoonkyo Jung, Haoran Chen, Zikui Cai et al. | [Abstract](https://arxiv.org/abs/2610.34452) · [PDF](https://arxiv.org/pdf/2610.34452) | rule-assigned |
 | 2026-10-22 | UniFlowWAM: A Unified World-Action Model with Visual Semantics and 4D Geometry | Jialin Tian, Zhuofan Li, Xinkai Wang, Bokai Lin et al. | [Abstract](https://arxiv.org/abs/2610.30991) · [PDF](https://arxiv.org/pdf/2610.30991) | rule-assigned |
 | 2026-10-22 | Skeleton-Grounded Latent Action Model for Robot World Models | Qi Lv, Jiayi Lin, Yuxin Jiang, Jianzong Wang et al. | [Abstract](https://arxiv.org/abs/2610.31474) · [PDF](https://arxiv.org/pdf/2610.31474) | reviewed |
@@ -90,7 +116,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-29 | PhysWAM: Physically Consistent World Action Model for Autonomous Driving | Dhruv Parikh, Fengcheng Yu, Quankai Gao, Jiawei Yang et al. | [Abstract](https://arxiv.org/abs/2609.37970) · [PDF](https://arxiv.org/pdf/2609.37970) | rule-assigned |
 | 2026-09-29 | One from Infinity: Actualizing Futures from Pretrained World Models into Robot Actions | Bang Du, Yichen Xie, Shuqi Zhao, Yuxin Chen et al. | [Abstract](https://arxiv.org/abs/2609.36413) · [PDF](https://arxiv.org/pdf/2609.36413) | rule-assigned |
 | 2026-09-29 | CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces | Sen Wang, Liu Liu, Xinjiang Wang, Zequn Chen et al. | [Abstract](https://arxiv.org/abs/2609.37721) · [PDF](https://arxiv.org/pdf/2609.37721) | rule-assigned |
-| 2026-09-28 | Efficient World Action Model Inference with Adaptive Intermediate States | Zhinnan Liu, Haozhi Han, Ruge Zhang, Teng Ma et al. | [Abstract](https://arxiv.org/abs/2609.34608) · [PDF](https://arxiv.org/pdf/2609.34608) | rule-assigned |
 | 2026-09-27 | VPTwin: Real-Sim-Real Video Prediction for Robotic Manipulation Planning | Zhenghao Xiao, Minting Pan, Nantian He, Dongzhan Zhou et al. | [Abstract](https://arxiv.org/abs/2609.33104) · [PDF](https://arxiv.org/pdf/2609.33104) | rule-assigned |
 | 2026-09-27 | DeltaWAM: Change-Centric Visual Foresight via Delta Tokens for an Efficient World-Action Model | Tianyun Jiang, Wenrui Bao, Bingxin Xu, Yu Tian et al. | [Abstract](https://arxiv.org/abs/2609.33177) · [PDF](https://arxiv.org/pdf/2609.33177) | rule-assigned |
 | 2026-09-27 | AquaWAM: A Dynamics-aware World Action Model for Underwater Embodied Agents | Cunhao Zhu, Yifeng Wang, Dongliang Xu, Yunzhong Hou et al. | [Abstract](https://arxiv.org/abs/2609.33299) · [PDF](https://arxiv.org/pdf/2609.33299) | rule-assigned |

@@ -1,12 +1,12 @@
 # Cross-robot Data Conversion · 跨机器人数据转换
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Synthetic%20%26%20Augmented%20Data&specialty=Cross-robot%20Data%20Conversion#research-workbench)
 
-> 0 conference papers · 16 recent arXiv papers
+> 0 conference papers · 18 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -24,10 +24,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 No conference papers currently map to this specialty.
 
-## Recent arXiv papers (16)
+## Recent arXiv papers (18)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation | Zhongjin Luo, Haiyang Sun, Naiyu Fang, Zhenwei Wu et al. | [Abstract](https://arxiv.org/abs/2612.03165) · [PDF](https://arxiv.org/pdf/2612.03165) | rule-assigned |
+| 2026-11-26 | RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation | Yifan Luo, Xin Wu, Xiancong Ren, Chenhui Deng et al. | [Abstract](https://arxiv.org/abs/2611.36418) · [PDF](https://arxiv.org/pdf/2611.36418) | rule-assigned |
 | 2026-10-08 | Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement | Kairui Hu, Siyuan Hu, Fangzhou Hong, Zhaoxi Chen et al. | [Abstract](https://arxiv.org/abs/2610.12369) · [PDF](https://arxiv.org/pdf/2610.12369) | rule-assigned |
 | 2026-09-25 | NavGen: Visual Generative Models as a Scalable Data Engine for Embodied 3D Navigation | Xijie Huang, Yongyang Wan, Chengbin Dong, Zimo Ding et al. | [Abstract](https://arxiv.org/abs/2609.30770) · [PDF](https://arxiv.org/pdf/2609.30770) | rule-assigned |
 | 2026-09-02 | RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning | Howard Qian, Yiting Chen, Yunfei Xie, Kejia Ren et al. | [Abstract](https://arxiv.org/abs/2609.03199) · [PDF](https://arxiv.org/pdf/2609.03199) | rule-assigned |

@@ -1,12 +1,12 @@
 # Vision, Gloves & XR Input · 视觉／手套／XR 输入
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Teleoperation%20%26%20Shared%20Control&specialty=Vision%2C%20Gloves%20%26%20XR%20Input#research-workbench)
 
-> 74 conference papers · 332 recent arXiv papers
+> 74 conference papers · 340 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -99,10 +99,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | The Predictive Kinematic Control Tree: Enhancing Teleoperation of Redundant Robots through Probabilistic User Models | IROS · Teleoperation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982150) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982150) | rule-assigned |
 | 2022 | Gaze Complements Control Input for Goal Prediction During Assisted Teleoperation | RSS · Teleoperation | [Paper](https://doi.org/10.15607/rss.2022.xviii.025) · [Publisher](https://doi.org/10.15607/rss.2022.xviii.025) | rule-assigned |
 
-## Recent arXiv papers (332)
+## Recent arXiv papers (340)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Compensating for Time Delay in Risk-Sensitive Teleoperation | Mason O. Smith, Ash Srivastava, Chinmay Amrutkar, Wenlong Zhang | [Abstract](https://arxiv.org/abs/2612.06236) · [PDF](https://arxiv.org/pdf/2612.06236) | rule-assigned |
+| 2026-12-02 | WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning | Liyou Zhou, Omar Faris, Sebastian Pattinson, Fulvio Forni | [Abstract](https://arxiv.org/abs/2612.03667) · [PDF](https://arxiv.org/pdf/2612.03667) | rule-assigned |
+| 2026-12-01 | EXOperation: Teaching a Dexterous Robot Hand from Within | Hughson Wong, Hongyi Fan, Yue Yang, Thomas Chang et al. | [Abstract](https://arxiv.org/abs/2612.02910) · [PDF](https://arxiv.org/pdf/2612.02910) | rule-assigned |
+| 2026-11-27 | Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation | Ji Pei | [Abstract](https://arxiv.org/abs/2611.37173) · [PDF](https://arxiv.org/pdf/2611.37173) | rule-assigned |
+| 2026-11-25 | SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator | Xiang Li, Hongyu Zhou, Ya-Li Li, Tao Li et al. | [Abstract](https://arxiv.org/abs/2611.34750) · [PDF](https://arxiv.org/pdf/2611.34750) | rule-assigned |
+| 2026-11-25 | RoboJackVR: Turning Robot Tasks into VR Games for Scalable Demonstration Collection | Ben Ma, Jixuan Cai | [Abstract](https://arxiv.org/abs/2611.33731) · [PDF](https://arxiv.org/pdf/2611.33731) | rule-assigned |
+| 2026-11-24 | Self-Sensing Compliant Anthropomorphic Hand for Speed-Dictated Shared Force Control in Teleoperation | Huijiang Wang, Yu Zhang, Rui Chen, Tristan Bonato et al. | [Abstract](https://arxiv.org/abs/2611.32937) · [PDF](https://arxiv.org/pdf/2611.32937) | rule-assigned |
+| 2026-11-24 | An XR-Based System for Enhanced Spatial Awareness in Mobile Robot Teleoperation | Subhransu Sourav Priyadarshan, Valentina Pericu, Federico Rollo, Gianni Viardo Vercelli et al. | [Abstract](https://arxiv.org/abs/2611.32584) · [PDF](https://arxiv.org/pdf/2611.32584) | rule-assigned |
+| 2026-11-23 | TeleMultiStream: An Integrated Robot Teleoperation System with Low-Latency Multi-Stream Video Feedback | Chenchen Lv, Lingchen Hu, Yaosai Zhang, Chunlan Li et al. | [Abstract](https://arxiv.org/abs/2611.29980) · [PDF](https://arxiv.org/pdf/2611.29980) | rule-assigned |
 | 2026-11-19 | PUPPET: Physical-Unified Platform for Presence, Embodiment, and Teleoperation | Mahika Vats, Milan Groshev, Carlos Gomez Cubero, Eduardo Castelló Ferrer | [Abstract](https://arxiv.org/abs/2611.26350) · [PDF](https://arxiv.org/pdf/2611.26350) | rule-assigned |
 | 2026-11-18 | TinyARM-X: A Series of Open-Source, Configurable, and Transparent Torque-Controlled Desktop-Scale Robotic Manipulators | Nicolas Kosanovic, Jean Chagas Vaz | [Abstract](https://arxiv.org/abs/2611.24554) · [PDF](https://arxiv.org/pdf/2611.24554) | rule-assigned |
 | 2026-11-18 | Teleoperated Haircutting with Delay Compensation and Passivity-Based Control for Unilateral Internet Teleoperation under Real Communication Uncertainties | Viridiana Luna-Zempoalteca, Zhendai Huang, Rosalba Galvan-Guerra, Antonio Rosales et al. | [Abstract](https://arxiv.org/abs/2611.24883) · [PDF](https://arxiv.org/pdf/2611.24883) | rule-assigned |
@@ -434,7 +443,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-15 | Attention-Based VR Facial Animation with Visual Mouth Camera Guidance for Immersive Telepresence Avatars | Andre Rochow, Max Schwarz, Sven Behnke | [Abstract](https://arxiv.org/abs/2312.09750) · [PDF](https://arxiv.org/pdf/2312.09750) | rule-assigned |
 | 2023-12-12 | Exploring Large Language Models to Facilitate Variable Autonomy for Human-Robot Teaming | Younes Lakhnati, Max Pascher, Jens Gerken | [Abstract](https://arxiv.org/abs/2312.07214) · [PDF](https://arxiv.org/pdf/2312.07214) | rule-assigned |
 | 2023-12-11 | On the Feasibility of Fingerprinting Collaborative Robot Network Traffic | Cheng Tang, Diogo Barradas, Urs Hengartner, Yue Hu | [Abstract](https://arxiv.org/abs/2312.06802) · [PDF](https://arxiv.org/pdf/2312.06802) | rule-assigned |
-| 2023-12-01 | AV4EV: Open-Source Modular Autonomous Electric Vehicle Platform for Making Mobility Research Accessible | Zhijie Qiao, Mingyan Zhou, Zhijun Zhuang, Tejas Agarwal et al. | [Abstract](https://arxiv.org/abs/2312.00951) · [PDF](https://arxiv.org/pdf/2312.00951) | rule-assigned |
 
 ---
 

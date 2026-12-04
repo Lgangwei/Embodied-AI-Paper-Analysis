@@ -1,12 +1,12 @@
 # Differentiable Simulation · 可微仿真
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Differentiable%20Simulation#research-workbench)
 
-> 7 conference papers · 41 recent arXiv papers
+> 7 conference papers · 46 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -32,10 +32,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | FRIDA: A Collaborative Robot Painter with a Differentiable, Real2Sim2Real Planning Environment | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2210.00664) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160702) | rule-assigned |
 | 2022 | Rethinking Optimization with Differentiable Simulation from a Global Perspective | CoRL · Simulation | [Paper](https://arxiv.org/abs/2207.00167) · [Index](https://dblp.org/rec/conf/corl/AntonovaYJB22) | rule-assigned |
 
-## Recent arXiv papers (41)
+## Recent arXiv papers (46)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | Compressing a Learned Quadruped Simulator: Accuracy over Long Rollouts and Cost on a CPU | Joyjeet Singh | [Abstract](https://arxiv.org/abs/2612.04208) · [PDF](https://arxiv.org/pdf/2612.04208) | rule-assigned |
+| 2026-12-01 | DiffSAM: Differentiable Simulation with Slack-Enabled Artificial Muscles for Co-Designing Musculoskeletal Robots | Hiroaki Tanaka, Tomohiko Jimbo, Yoshihiro Mizuno | [Abstract](https://arxiv.org/abs/2612.00988) · [PDF](https://arxiv.org/pdf/2612.00988) | rule-assigned |
+| 2026-11-28 | PaletteSim: Fast Multi-Engine Neural Simulation | Dongwon Son, Minseok Lee, Hojin Jung, Beomjoon Kim | [Abstract](https://arxiv.org/abs/2611.38697) · [PDF](https://arxiv.org/pdf/2611.38697) | rule-assigned |
+| 2026-11-25 | Ask to Land: Learning a Mask-Conditioned Open-Vocabulary Landing Policy via Differentiable Physics | Fangyu Sun, Guanyan Wu, Yang Deng, Jiahao Cui et al. | [Abstract](https://arxiv.org/abs/2611.34020) · [PDF](https://arxiv.org/pdf/2611.34020) | rule-assigned |
+| 2026-11-23 | Exact Collision Gradients for Ellipsoids in Differentiable Simulation | Shamak Dutta, Biswadip Dey | [Abstract](https://arxiv.org/abs/2611.31676) · [PDF](https://arxiv.org/pdf/2611.31676) | rule-assigned |
 | 2026-11-17 | Magflow: Differentiable Simulation of Industrial-Grade 6D Magnetic Levitation | Philipp Hartmann, Jannick Stranghöner, Klaus Neumann | [Abstract](https://arxiv.org/abs/2611.23050) · [PDF](https://arxiv.org/pdf/2611.23050) | rule-assigned |
 | 2026-11-17 | Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D | Joyjeet Singh | [Abstract](https://arxiv.org/abs/2611.23118) · [PDF](https://arxiv.org/pdf/2611.23118) | rule-assigned |
 | 2026-11-09 | Same Physics, Different Gradients: A State-of-the-Art Report on Differentiable Physics Simulation | Lei Shu, Zizhou Huang, Yunuo Chen, Yifei Li et al. | [Abstract](https://arxiv.org/abs/2611.12162) · [PDF](https://arxiv.org/pdf/2611.12162) | rule-assigned |

@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题 · arXiv 2023
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 30 papers · complete list for this taxonomy leaf
+> 22 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -32,11 +32,3 @@
 | 2023-12-06 | Geometry Matching for Multi-Embodiment Grasping | Maria Attarian, Muhammad Adil Asif, Jingzhou Liu, Ruthrash Hari et al. | [Abstract](https://arxiv.org/abs/2312.03864) · [PDF](https://arxiv.org/pdf/2312.03864) | needs-review |
 | 2023-12-06 | Deep Learning for Koopman-based Dynamic Movement Primitives | Tyler Han, Carl Glen Henshaw | [Abstract](https://arxiv.org/abs/2312.03328) · [PDF](https://arxiv.org/pdf/2312.03328) | needs-review |
 | 2023-12-04 | Multi-Agent Behavior Retrieval: Retrieval-Augmented Policy Training for Cooperative Push Manipulation by Mobile Robots | So Kuroki, Mai Nishimura, Tadashi Kozuno | [Abstract](https://arxiv.org/abs/2312.02008) · [PDF](https://arxiv.org/pdf/2312.02008) | needs-review |
-| 2023-12-03 | RobotGPT: Robot Manipulation Learning from ChatGPT | Yixiang Jin, Dingzhe Li, Yong A, Jun Shi et al. | [Abstract](https://arxiv.org/abs/2312.01421) · [PDF](https://arxiv.org/pdf/2312.01421) | needs-review |
-| 2023-12-01 | Towards Generalizable Zero-Shot Manipulation via Translating Human Interaction Plans | Homanga Bharadhwaj, Abhinav Gupta, Vikash Kumar, Shubham Tulsiani | [Abstract](https://arxiv.org/abs/2312.00775) · [PDF](https://arxiv.org/pdf/2312.00775) | needs-review |
-| 2023-12-01 | Domain Adaptive Imitation Learning with Visual Observation | Sungho Choi, Seungyul Han, Woojun Kim, Jongseong Chae et al. | [Abstract](https://arxiv.org/abs/2312.00548) · [PDF](https://arxiv.org/pdf/2312.00548) | needs-review |
-| 2023-11-30 | Enabling Robots to Identify Missing Steps in Robot Tasks for Guided Learning from Demonstration | Maximilian Diehl, Tathagata Chakraborti, Karinne Ramirez-Amaro | [Abstract](https://arxiv.org/abs/2311.18355) · [PDF](https://arxiv.org/pdf/2311.18355) | needs-review |
-| 2023-11-30 | Advances in soft grasping in agriculture | Ali Leylavi Shoushtari | [Abstract](https://arxiv.org/abs/2312.00175) · [PDF](https://arxiv.org/pdf/2312.00175) | needs-review |
-| 2023-11-29 | Learning Free Terminal Time Optimal Closed-loop Control of Manipulators | Wei Hu, Yue Zhao, Weinan E, Jiequn Han et al. | [Abstract](https://arxiv.org/abs/2311.17749) · [PDF](https://arxiv.org/pdf/2311.17749) | needs-review |
-| 2023-11-28 | RGBGrasp: Image-based Object Grasping by Capturing Multiple Views during Robot Arm Movement with Neural Radiance Fields | Chang Liu, Kejian Shi, Kaichen Zhou, Haoxiao Wang et al. | [Abstract](https://arxiv.org/abs/2311.16592) · [PDF](https://arxiv.org/pdf/2311.16592) | needs-review |
-| 2023-11-23 | FViT-Grasp: Grasping Objects With Using Fast Vision Transformers | Arda Sarp Yenicesu, Berk Cicek, Ozgur S. Oguz | [Abstract](https://arxiv.org/abs/2311.13986) · [PDF](https://arxiv.org/pdf/2311.13986) | needs-review |

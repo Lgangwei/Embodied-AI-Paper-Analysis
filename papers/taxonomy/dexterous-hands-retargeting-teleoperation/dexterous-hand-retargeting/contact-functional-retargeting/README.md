@@ -1,12 +1,12 @@
 # Contact & Functional Retargeting · 接触与功能重定向
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Dexterous%20Hand%20Retargeting&specialty=Contact%20%26%20Functional%20Retargeting#research-workbench)
 
-> 1 conference papers · 12 recent arXiv papers
+> 1 conference papers · 13 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,10 +26,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2026 | DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation | ICML · Dexterous | [Paper](https://proceedings.mlr.press/v306/mandi26a.html) · [Official](https://proceedings.mlr.press/v306/mandi26a.html) | reviewed |
 
-## Recent arXiv papers (12)
+## Recent arXiv papers (13)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-23 | DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations | Haoran Zhang, Haokai Ding, Han Zhou, Zuxing Lu et al. | [Abstract](https://arxiv.org/abs/2611.30495) · [PDF](https://arxiv.org/pdf/2611.30495) | reviewed |
 | 2026-10-27 | CARD: Contact-Anchored Retargeting for Dexterous Manipulation | Cunxi Dai, Botao He, Francois R Hogan, Wei Pan et al. | [Abstract](https://arxiv.org/abs/2610.36539) · [PDF](https://arxiv.org/pdf/2610.36539) | rule-assigned |
 | 2026-10-19 | DexOAK: Object-Aware Kinematic Retargeting | Federica Spinola, Robert Katzschmann, Cordelia Schmid | [Abstract](https://arxiv.org/abs/2610.26762) · [PDF](https://arxiv.org/pdf/2610.26762) | reviewed |
 | 2026-10-13 | EgoCPT: Learning Dexterous Manipulation from a Single Ego-Centric Video with Contact-Aware Optimization | Zhixin Sun, Kairui Shi, Tianao Ren, Ming Yang et al. | [Abstract](https://arxiv.org/abs/2610.17572) · [PDF](https://arxiv.org/pdf/2610.17572) | reviewed |

@@ -1,12 +1,12 @@
 # Mobile Manipulation · 移动操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Coordinated%20%26%20Complex%20Manipulation&specialty=Mobile%20Manipulation#research-workbench)
 
-> 55 conference papers · 193 recent arXiv papers
+> 55 conference papers · 204 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -80,10 +80,21 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Symbolic Failure Detection for Grasping and Mobile Manipulation Tasks | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982223) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982223) | rule-assigned |
 | 2022 | Ω2: Optimal Hierarchical Planner for Object Search in Large Environments via Mobile Manipulation | IROS · Mobile Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981194) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981194) | rule-assigned |
 
-## Recent arXiv papers (193)
+## Recent arXiv papers (204)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision | Scout Shan, Ding Li, Zhaoyang Lu, Lirui Liu et al. | [Abstract](https://arxiv.org/abs/2612.04008) · [PDF](https://arxiv.org/pdf/2612.04008) | rule-assigned |
+| 2026-12-02 | ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation | Lin Qian, Yuehao Huang, Xinhai Li, Xiaotao Zhang et al. | [Abstract](https://arxiv.org/abs/2612.03729) · [PDF](https://arxiv.org/pdf/2612.03729) | rule-assigned |
+| 2026-12-01 | How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation | Xinshuai Song, Erqi Fang, Qianran Sun, Han Huang et al. | [Abstract](https://arxiv.org/abs/2612.02116) · [PDF](https://arxiv.org/pdf/2612.02116) | rule-assigned |
+| 2026-11-30 | MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation | Georgii Volovikov, Dair Nurtayev, Egor Cherepanov, Aleksandr I. Panov et al. | [Abstract](https://arxiv.org/abs/2611.41642) · [PDF](https://arxiv.org/pdf/2611.41642) | rule-assigned |
+| 2026-11-30 | CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation | Pianran Huang, Ziyi Liu, Zhaoxin Luo, Qichen Tan et al. | [Abstract](https://arxiv.org/abs/2611.40563) · [PDF](https://arxiv.org/pdf/2611.40563) | rule-assigned |
+| 2026-11-29 | GUIDER 2.0: Switch-Aware Human Intent Inference for Mobile Manipulation | Cesar Alan Contreras, Manolis Chiou, Alireza Rastegarpanah, Michal Szulik et al. | [Abstract](https://arxiv.org/abs/2611.39597) · [PDF](https://arxiv.org/pdf/2611.39597) | rule-assigned |
+| 2026-11-26 | MoMa-MO: LLM-Guided Mobile Manipulation Among Movable Obstacles with Attribute-Grounded Obstacle Memory | Qijin Song, Weibang Bai | [Abstract](https://arxiv.org/abs/2611.36101) · [PDF](https://arxiv.org/pdf/2611.36101) | rule-assigned |
+| 2026-11-26 | GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation | Changyu Liu, Qijin Song, Jingya Wang, Weibang Bai | [Abstract](https://arxiv.org/abs/2611.36051) · [PDF](https://arxiv.org/pdf/2611.36051) | rule-assigned |
+| 2026-11-25 | PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation | Bowen Lyu, Yunan Liu, Liaoyuan Fan, Qinchuan Cheng et al. | [Abstract](https://arxiv.org/abs/2611.33733) · [PDF](https://arxiv.org/pdf/2611.33733) | rule-assigned |
+| 2026-11-24 | DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation | Yunzi Wu, Sunyao Zhou, Xiaotao Zhang, Yucheng Deng et al. | [Abstract](https://arxiv.org/abs/2611.32683) · [PDF](https://arxiv.org/pdf/2611.32683) | rule-assigned |
+| 2026-11-23 | ACAP: Asynchronous Coding Agents for Efficient Robot Control | Zexin He, Rui Li, Yushi Lan, Chengkai Jin et al. | [Abstract](https://arxiv.org/abs/2611.31205) · [PDF](https://arxiv.org/pdf/2611.31205) | rule-assigned |
 | 2026-11-19 | Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation | Siyuan Zheng, Zhong Cao, Henry X. Liu | [Abstract](https://arxiv.org/abs/2611.25366) · [PDF](https://arxiv.org/pdf/2611.25366) | rule-assigned |
 | 2026-11-17 | Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi, Matin Jamshidi, Kian Khatibi, Shahriar Karimi Makhsous et al. | [Abstract](https://arxiv.org/abs/2611.22852) · [PDF](https://arxiv.org/pdf/2611.22852) | rule-assigned |
 | 2026-11-17 | Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation | Lechen Zhang, Chenyuan Chen, Muxin Zhou, Zewen He et al. | [Abstract](https://arxiv.org/abs/2611.22713) · [PDF](https://arxiv.org/pdf/2611.22713) | rule-assigned |

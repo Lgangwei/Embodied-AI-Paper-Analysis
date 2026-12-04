@@ -1,7 +1,7 @@
 # 6D Pose & Tracking · 六维姿态与跟踪
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Object%20%26%20Interaction%20Perception&specialty=6D%20Pose%20%26%20Tracking#research-workbench)
@@ -67,6 +67,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-$Ω$ | Tsun-Yi Yang, Ishan Khatri, Michael Arthur Leopold Pearce, Jarrod Lewis Williams et al. | [Abstract](https://arxiv.org/abs/2612.03699) · [PDF](https://arxiv.org/pdf/2612.03699) | rule-assigned |
+| 2026-11-29 | Labelled Multi-Object Fusion for Distributed Tracking in Partially Observable Heterogeneous Sensor Networks | Fei Chen, Hoa Van Nguyen, Alex S. Leong, Sabita Panicker et al. | [Abstract](https://arxiv.org/abs/2611.39539) · [PDF](https://arxiv.org/pdf/2611.39539) | rule-assigned |
+| 2026-11-27 | Metric-VLA: Closing the Loop Between 3D Object Pose and Action | Weihang Li, Junwen Huang, Muayad Chalabi, Yuan Feng et al. | [Abstract](https://arxiv.org/abs/2611.37830) · [PDF](https://arxiv.org/pdf/2611.37830) | rule-assigned |
+| 2026-11-26 | Tool Pose Estimation and Tracking Needs a Helping Hand | Kuan Wei Huang, Bharath Hariharan | [Abstract](https://arxiv.org/abs/2611.36594) · [PDF](https://arxiv.org/pdf/2611.36594) | rule-assigned |
+| 2026-11-24 | DOPER: Deep Object Pose Estimation Revisited | Hugo Hadfield, Alperen Degirmenci, Jonathan Tremblay | [Abstract](https://arxiv.org/abs/2611.32846) · [PDF](https://arxiv.org/pdf/2611.32846) | rule-assigned |
 | 2026-11-19 | Mesh-Free Keypoint Learning for Category-Level 6D Object Pose Estimation | Junghoon Seo, Hakjin Lee, Jaehoon Sim | [Abstract](https://arxiv.org/abs/2611.25513) · [PDF](https://arxiv.org/pdf/2611.25513) | rule-assigned |
 | 2026-11-18 | Object Pose: The Link between Weak Perspective, Paraperspective, and Full Perspective | Radu Horaud, Fadi Dornaika, Bart Lamiroy, Stephane Christy | [Abstract](https://arxiv.org/abs/2611.24095) · [PDF](https://arxiv.org/pdf/2611.24095) | rule-assigned |
 | 2026-11-18 | LightSEAD: Lightweight SE(3)-Aware Keypoint Detector through Selective Knowledge Distillation | Mayowa Adebambo, Alexander D. Rast, Andrew Bradley | [Abstract](https://arxiv.org/abs/2611.23661) · [PDF](https://arxiv.org/pdf/2611.23661) | rule-assigned |
@@ -94,7 +99,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-07-20 | UMCP: A Unified Multi-Task Collaborative Perception Network for Luggage Trolley Pose Estimation | Zhirui Sun, Zhihao Jiang, Yao Wang, Jianwei Peng et al. | [Abstract](https://arxiv.org/abs/2607.17950) · [PDF](https://arxiv.org/pdf/2607.17950) | rule-assigned |
 | 2026-07-16 | KineFuse: Kinematic-Aware Haptic Fusion for In-Hand Occluded-Object Pose Tracking | Chanyoung Ahn, Jaesung Lee, Sungwoo Park, Donghyun Hwang | [Abstract](https://arxiv.org/abs/2607.14842) · [PDF](https://arxiv.org/pdf/2607.14842) | rule-assigned |
 | 2026-07-15 | Towards a Modular Bin-picking Framework for Handling Object Pose Uncertainties | Frederik Hagelskjær | [Abstract](https://arxiv.org/abs/2607.13698) · [PDF](https://arxiv.org/pdf/2607.13698) | rule-assigned |
-| 2026-07-08 | Wrench-Based Bayesian Pose Estimation via Matrix--Fisher Gaussian Inference | Jianyu Chen, Lin Yang, Yibang Li, Domenico Campolo et al. | [Abstract](https://arxiv.org/abs/2607.07306) · [PDF](https://arxiv.org/pdf/2607.07306) | rule-assigned |
 | 2026-06-29 | PS-MOT: Cultivating Instance Awareness from Point Seeds for Multi-Object Tracking | Kai Luo, Fei Teng, Mengfei Duan, Wanjun Jia et al. | [Abstract](https://arxiv.org/abs/2606.30476) · [PDF](https://arxiv.org/pdf/2606.30476) | rule-assigned |
 | 2026-06-29 | MF-UAVPose6D: A Model-Free Monocular 6-DoF Pose Estimation Framework for Fixed-Wing UAVs | Juanqin Liu, Leonardo Plotegher, Eloy Roura, Shaoming He | [Abstract](https://arxiv.org/abs/2606.29697) · [PDF](https://arxiv.org/pdf/2606.29697) | rule-assigned |
 | 2026-06-29 | FalconTrack: Photorealistic Auto-Labeled Perception and Physics-Aware Vision-Based Aerial Tracking | Yan Miao, Karteek Gandiboyina, Noah Giles, Hideki Okamoto et al. | [Abstract](https://arxiv.org/abs/2606.29783) · [PDF](https://arxiv.org/pdf/2606.29783) | rule-assigned |
@@ -266,10 +270,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-09 | Towards Real-World Aerial Vision Guidance with Categorical 6D Pose Tracker | Jingtao Sun, Yaonan Wang, Danwei Wang | [Abstract](https://arxiv.org/abs/2401.04377) · [PDF](https://arxiv.org/pdf/2401.04377) | rule-assigned |
 | 2023-12-18 | Multi-Correlation Siamese Transformer Network with Dense Connection for 3D Single Object Tracking | Shihao Feng, Pengpeng Liang, Jin Gao, Erkang Cheng | [Abstract](https://arxiv.org/abs/2312.11051) · [PDF](https://arxiv.org/pdf/2312.11051) | rule-assigned |
 | 2023-12-13 | FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects | Bowen Wen, Wei Yang, Jan Kautz, Stan Birchfield | [Abstract](https://arxiv.org/abs/2312.08344) · [PDF](https://arxiv.org/pdf/2312.08344) | rule-assigned |
-| 2023-12-01 | Tracking Object Positions in Reinforcement Learning: A Metric for Keypoint Detection (extended version) | Emma Cramer, Jonas Reiher, Sebastian Trimpe | [Abstract](https://arxiv.org/abs/2312.00592) · [PDF](https://arxiv.org/pdf/2312.00592) | rule-assigned |
-| 2023-11-30 | FoundPose: Unseen Object Pose Estimation with Foundation Features | Evin Pınar Örnek, Yann Labbé, Bugra Tekin, Lingni Ma et al. | [Abstract](https://arxiv.org/abs/2311.18809) · [PDF](https://arxiv.org/pdf/2311.18809) | rule-assigned |
-| 2023-11-27 | Uncertainty Quantification of Set-Membership Estimation in Control and Perception: Revisiting the Minimum Enclosing Ellipsoid | Yukai Tang, Jean-Bernard Lasserre, Heng Yang | [Abstract](https://arxiv.org/abs/2311.15962) · [PDF](https://arxiv.org/pdf/2311.15962) | rule-assigned |
-| 2023-11-27 | MOT-DETR: 3D Single Shot Detection and Tracking with Transformers to build 3D representations for Agro-Food Robots | David Rapado-Rincon, Henk Nap, Katarina Smolenova, Eldert J. van Henten et al. | [Abstract](https://arxiv.org/abs/2311.15674) · [PDF](https://arxiv.org/pdf/2311.15674) | rule-assigned |
 
 ---
 

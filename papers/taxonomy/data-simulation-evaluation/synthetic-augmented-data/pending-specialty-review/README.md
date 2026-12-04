@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Synthetic%20%26%20Augmented%20Data&specialty=Pending%20specialty%20review#research-workbench)
 
-> 5 conference papers · 40 recent arXiv papers
+> 5 conference papers · 44 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -30,10 +30,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations | CoRL · Demonstration generation | [Paper](https://arxiv.org/abs/2310.17596) · [Official](https://proceedings.mlr.press/v229/) · [Code](https://github.com/NVlabs/mimicgen) | needs-review |
 | 2022 | Touching a NeRF: Leveraging Neural Radiance Fields for Tactile Sensory Data Generation | CoRL · Tactile | [Paper](https://www.semanticscholar.org/paper/52ad7e7133b19adf85e49478fe17229fc893cd8f) · [Index](https://dblp.org/rec/conf/corl/ZhongAJMP22) | needs-review |
 
-## Recent arXiv papers (40)
+## Recent arXiv papers (44)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning | Yuan Fang, Yixuan Wang, Peng-Hao Hsu, Richard Cheng et al. | [Abstract](https://arxiv.org/abs/2612.05265) · [PDF](https://arxiv.org/pdf/2612.05265) | needs-review |
+| 2026-12-01 | 3D Manipulation Sketches Make Robot Data Generation Controllable | Yangtao Chen, Chuan Mao, Zijun Pan, Hongyu Duan et al. | [Abstract](https://arxiv.org/abs/2612.01057) · [PDF](https://arxiv.org/pdf/2612.01057) | needs-review |
+| 2026-11-27 | RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation | Haifeng Zhang, Yuchen Wang, Yuchen Bian, Ningze Qi et al. | [Abstract](https://arxiv.org/abs/2611.37700) · [PDF](https://arxiv.org/pdf/2611.37700) | needs-review |
+| 2026-11-26 | HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA | Guanyu Cai, Zheng Cao, Quanbao Lin, Tengjie Zhu et al. | [Abstract](https://arxiv.org/abs/2611.36260) · [PDF](https://arxiv.org/pdf/2611.36260) | needs-review |
 | 2026-11-17 | FailureGen: Scalable Robot Failure Data Generation with World Models | Akul Santhosh, Chaitra Sathe, Aastha Jhunjhunwala | [Abstract](https://arxiv.org/abs/2611.22367) · [PDF](https://arxiv.org/pdf/2611.22367) | needs-review |
 | 2026-11-16 | TRR: A Thermal Interaction Engine for Robot Simulation and RGBT Data Generation | Biwen Yang, Zhe Cao, Jin Zhang, Haoyang Sun et al. | [Abstract](https://arxiv.org/abs/2611.20792) · [PDF](https://arxiv.org/pdf/2611.20792) | needs-review |
 | 2026-10-31 | ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding | Zilong Huang, Zipeng Ye, Caicheng Wang, Yuchen Xie et al. | [Abstract](https://arxiv.org/abs/2611.01190) · [PDF](https://arxiv.org/pdf/2611.01190) | needs-review |

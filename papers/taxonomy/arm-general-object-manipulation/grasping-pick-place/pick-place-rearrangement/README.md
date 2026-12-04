@@ -1,12 +1,12 @@
 # Pick-place & Rearrangement · 拾放与物体重排
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Grasping%20%26%20Pick-place&specialty=Pick-place%20%26%20Rearrangement#research-workbench)
 
-> 94 conference papers · 210 recent arXiv papers
+> 94 conference papers · 211 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -119,10 +119,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Rearrangement-Based Manipulation via Kinodynamic Planning and Dynamic Planning Horizons | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2208.02312) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981599) | rule-assigned |
 | 2022 | Sequential Manipulation Planning on Scene Graph | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2207.04364) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981735) | rule-assigned |
 
-## Recent arXiv papers (210)
+## Recent arXiv papers (211)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-29 | VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies | A Adith | [Abstract](https://arxiv.org/abs/2611.39287) · [PDF](https://arxiv.org/pdf/2611.39287) | rule-assigned |
+| 2026-11-26 | Beyond Success: Quantifying Demonstration Quality in Learning from Demonstration | Muhammad Bilal, Nir Lipovetzky, Denny Oetomo, Wafa Johal | [Abstract](https://arxiv.org/abs/2611.35578) · [PDF](https://arxiv.org/pdf/2611.35578) | rule-assigned |
 | 2026-11-19 | JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own | Shibo Zhou, Tianqi Hong, Zheng Yan, He Yang | [Abstract](https://arxiv.org/abs/2611.26503) · [PDF](https://arxiv.org/pdf/2611.26503) | rule-assigned |
 | 2026-11-14 | Self-Calibrating Vision-Agent-Action: Deploying Pick-and-Place to New Robot Cells without Demonstrations or Fine-Tuning | Jae Hun Hwang, Yechan Seo, Hong-In Won | [Abstract](https://arxiv.org/abs/2611.19198) · [PDF](https://arxiv.org/pdf/2611.19198) | rule-assigned |
 | 2026-11-12 | ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder | Chongkai Gao, Jieao Shi, Zhaoyu Mu, Yudi Lin et al. | [Abstract](https://arxiv.org/abs/2611.16374) · [PDF](https://arxiv.org/pdf/2611.16374) | rule-assigned |
@@ -332,7 +334,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-05 | Hierarchical Visual Policy Learning for Long-Horizon Robot Manipulation in Densely Cluttered Scenes | Hecheng Wang, Lizhe Qi, Bin Fang, Yunquan Sun | [Abstract](https://arxiv.org/abs/2312.02697) · [PDF](https://arxiv.org/pdf/2312.02697) | rule-assigned |
 | 2023-12-05 | Contact Energy Based Hindsight Experience Prioritization | Erdi Sayar, Zhenshan Bing, Carlo D'Eramo, Ozgur S. Oguz et al. | [Abstract](https://arxiv.org/abs/2312.02677) · [PDF](https://arxiv.org/pdf/2312.02677) | rule-assigned |
 | 2023-12-04 | Working Backwards: Learning to Place by Picking | Oliver Limoyo, Abhisek Konar, Trevor Ablett, Jonathan Kelly et al. | [Abstract](https://arxiv.org/abs/2312.02352) · [PDF](https://arxiv.org/pdf/2312.02352) | rule-assigned |
-| 2023-12-03 | LVDiffusor: Distilling Functional Rearrangement Priors from Large Models into Diffusor | Yiming Zeng, Mingdong Wu, Long Yang, Jiyao Zhang et al. | [Abstract](https://arxiv.org/abs/2312.01474) · [PDF](https://arxiv.org/pdf/2312.01474) | rule-assigned |
 
 ---
 

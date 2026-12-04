@@ -1,12 +1,12 @@
 # Hierarchical & Mixture Policies · 分层策略与专家混合
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=VLA%20%26%20Generalist%20Robot%20Policies&specialty=Hierarchical%20%26%20Mixture%20Policies#research-workbench)
 
-> 1 conference papers · 39 recent arXiv papers
+> 1 conference papers · 42 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,10 +26,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2026 | AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots | CVPR · Vla | [Paper](https://arxiv.org/abs/2603.07648) · [Index](https://dblp.org/rec/conf/cvpr/ZhangTZCCHZXXWL26) | rule-assigned |
 
-## Recent arXiv papers (39)
+## Recent arXiv papers (42)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-30 | HoloMotion-2 Technical Report | Liu Liu, Xihan Ma, Lulu Cao, Xuyuan Miao et al. | [Abstract](https://arxiv.org/abs/2611.41643) · [PDF](https://arxiv.org/pdf/2611.41643) | rule-assigned |
+| 2026-11-29 | SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs | Zhenlin He, Haoming Xu, Mingyue Li, Lei Lei et al. | [Abstract](https://arxiv.org/abs/2611.39458) · [PDF](https://arxiv.org/pdf/2611.39458) | rule-assigned |
+| 2026-11-26 | SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice | Yu Liu, Jialiang Zhang, Haitao Lin, Ziyi Cai et al. | [Abstract](https://arxiv.org/abs/2611.35609) · [PDF](https://arxiv.org/pdf/2611.35609) | rule-assigned |
 | 2026-11-19 | Trajectory-Calibrated Merging of Embodied Policies | Wenshuo Chen, Honglei Jin, Le Yang, Jianfei Song et al. | [Abstract](https://arxiv.org/abs/2611.25575) · [PDF](https://arxiv.org/pdf/2611.25575) | rule-assigned |
 | 2026-11-13 | ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents | Yundi Cai, Zihan Wang, Chenxi Han, Yi Cheng et al. | [Abstract](https://arxiv.org/abs/2611.18176) · [PDF](https://arxiv.org/pdf/2611.18176) | reviewed |
 | 2026-11-09 | DeltaForge: A Post-hoc Mixture-of-Experts VLA for Multi-Domain Autonomous Driving | Bingzhang Wang, Mo Poorsartep, Yasaman Esfandiari | [Abstract](https://arxiv.org/abs/2611.11856) · [PDF](https://arxiv.org/pdf/2611.11856) | rule-assigned |

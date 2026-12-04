@@ -1,12 +1,12 @@
 # OOD & Uncertainty Evaluation · 分布外与不确定性评估
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Safety%20%26%20Reliability%20Evaluation&specialty=OOD%20%26%20Uncertainty%20Evaluation#research-workbench)
 
-> 8 conference papers · 146 recent arXiv papers
+> 8 conference papers · 154 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -33,10 +33,18 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | HRP: Human Affordances for Robotic Pre-Training | RSS · Affordance | [Paper](https://arxiv.org/abs/2407.18911) · [Index](https://dblp.org/rec/conf/rss/SriramaDB024) | rule-assigned |
 | 2023 | HYDRA: Hybrid Robot Actions for Imitation Learning | CoRL · Imitation Learning | [Paper](https://arxiv.org/abs/2306.17237) · [Index](https://dblp.org/rec/journals/corr/abs-2306-17237) | rule-assigned |
 
-## Recent arXiv papers (146)
+## Recent arXiv papers (154)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | AfterMath: Predicting 3D World Motion from Human and Robot Actions | Suyu Ye, Yash Jangir, Tianmin Shu, Homanga Bharadhwaj | [Abstract](https://arxiv.org/abs/2612.04328) · [PDF](https://arxiv.org/pdf/2612.04328) | rule-assigned |
+| 2026-12-01 | Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence | Xinghang Li, Jiahang Cao, Jun Guo, Jingen Qu et al. | [Abstract](https://arxiv.org/abs/2612.01730) · [PDF](https://arxiv.org/pdf/2612.01730) | rule-assigned |
+| 2026-12-01 | Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents | Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang et al. | [Abstract](https://arxiv.org/abs/2612.00978) · [PDF](https://arxiv.org/pdf/2612.00978) | rule-assigned |
+| 2026-11-28 | Yuheng: Toward Universal Progress Modeling through In-Context Learning and Semantic Alignment | Zihao Liu, Chunfeng Wang, Xinpan Meng, Siyi Lang et al. | [Abstract](https://arxiv.org/abs/2611.38542) · [PDF](https://arxiv.org/pdf/2611.38542) | rule-assigned |
+| 2026-11-26 | ChangeWAM: Bidirectional Change Guidance for World-Action Models | Hanxue Zhang, Baole Fang, Yating Wang, Mulin Yu et al. | [Abstract](https://arxiv.org/abs/2611.36356) · [PDF](https://arxiv.org/pdf/2611.36356) | rule-assigned |
+| 2026-11-23 | Wrist-Camera Video Diffusion as Generalizable Robot Policies | Jingyuan Liu, Yongwei Chen, Yishan Yang, Zexin He et al. | [Abstract](https://arxiv.org/abs/2611.31079) · [PDF](https://arxiv.org/pdf/2611.31079) | rule-assigned |
+| 2026-11-23 | Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs | Adrià Ruiz, Bartłomiej Twardowski, Tinne Tuytelaars, Sergi Masip | [Abstract](https://arxiv.org/abs/2611.31511) · [PDF](https://arxiv.org/pdf/2611.31511) | rule-assigned |
+| 2026-11-20 | Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface | Yang Liu, Chao Ye, Jiahao Zhang, Zeyuan Hou et al. | [Abstract](https://arxiv.org/abs/2611.27513) · [PDF](https://arxiv.org/pdf/2611.27513) | rule-assigned |
 | 2026-11-11 | COMBS: Concealed Object Multi-modal Bayesian Search | Taylor Bergeron, Kevin Leahy | [Abstract](https://arxiv.org/abs/2611.15964) · [PDF](https://arxiv.org/pdf/2611.15964) | rule-assigned |
 | 2026-11-10 | Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos | Lin Long, Tianren Ma, Zhong Chu, Di Wu et al. | [Abstract](https://arxiv.org/abs/2611.13685) · [PDF](https://arxiv.org/pdf/2611.13685) | rule-assigned |
 | 2026-11-06 | Augmentron: Scalable Multi-View Visual Augmentation for Robot Learning | Tanay Tandon, Aseem Doriwala, Jade Choghari, Catherine Weaver et al. | [Abstract](https://arxiv.org/abs/2611.09145) · [PDF](https://arxiv.org/pdf/2611.09145) | rule-assigned |

@@ -1,12 +1,12 @@
 # Calibration & Time Alignment · 标定与时间对齐
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=State%20Estimation%20%26%20Active%20Perception&specialty=Calibration%20%26%20Time%20Alignment#research-workbench)
 
-> 4 conference papers · 168 recent arXiv papers
+> 4 conference papers · 170 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | MEMROC: Multi-Eye to Mobile RObot Calibration | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2410.08805) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801771) | rule-assigned |
 | 2023 | Ego-Noise Reduction of a Mobile Robot Using Noise Spatial Covariance Matrix Learning and Minimum Variance Distortionless Response | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2303.00829) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342193) | rule-assigned |
 
-## Recent arXiv papers (168)
+## Recent arXiv papers (170)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-01 | RACE: Real-Time Adaptive Camera Calibration via Control Theory | Hemant Kumar, Kaustubh Joshi, Nikhil Chopra | [Abstract](https://arxiv.org/abs/2612.02807) · [PDF](https://arxiv.org/pdf/2612.02807) | rule-assigned |
+| 2026-11-29 | SoftCorr: Differentiable Local Correlation for Single-Frame Targetless LiDAR-Camera Calibration | Yuhyun Kim, Junseong Park, Dong-Geol Choi | [Abstract](https://arxiv.org/abs/2611.39839) · [PDF](https://arxiv.org/pdf/2611.39839) | rule-assigned |
+| 2026-11-28 | RoboStep: Robot Rewards Benefit from Tracking Task Progress Step by Step | Shujie Zhang, Jingkun Yi, Zirui Zhou, Xudong Xu et al. | [Abstract](https://arxiv.org/abs/2611.39097) · [PDF](https://arxiv.org/pdf/2611.39097) | rule-assigned |
+| 2026-11-27 | Multi-Agent Informative Sampling using Distributed Gaussian Processes | Sanket A. Salunkhe, George P. Kontoudis | [Abstract](https://arxiv.org/abs/2611.36756) · [PDF](https://arxiv.org/pdf/2611.36756) | rule-assigned |
+| 2026-11-20 | Probing Invisible Actuation Shifts for Test-time Calibration of Visuomotor Policies | Jie Liu, Hui Xie, Qinfeng Feng, Joaquin Vanschoren | [Abstract](https://arxiv.org/abs/2611.28308) · [PDF](https://arxiv.org/pdf/2611.28308) | rule-assigned |
 | 2026-11-19 | Reference-Twist-Based Velocity-Domain Spatiotemporal Calibration for mmWave Radar, Event Camera, and IMU | Zhenghao Zou, Yang Lyu, Xiaohu Guo, Chunhui Zhao et al. | [Abstract](https://arxiv.org/abs/2611.26083) · [PDF](https://arxiv.org/pdf/2611.26083) | rule-assigned |
 | 2026-11-15 | Physics-Grounded STL Monitoring from Image Observations | Xinpei Ni, Glen Chou, Samuel Coogan | [Abstract](https://arxiv.org/abs/2611.19688) · [PDF](https://arxiv.org/pdf/2611.19688) | rule-assigned |
 | 2026-11-14 | Continuous Lower-Limb Joint-Angle Estimation from sEMG and IMU: The Conditional Value of Cross-Activity and Cross-Subject Data under Update-Matched Controls | Jiaying Xu, Guangyuan Chen, Buyun Gao, Zhen Dong | [Abstract](https://arxiv.org/abs/2611.19238) · [PDF](https://arxiv.org/pdf/2611.19238) | rule-assigned |
@@ -46,7 +51,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-29 | Language-Grounded Force/Torque Pretraining for Extrinsic Contact Perception | Kazuki Takahashi, Hiroaki Murakami, Ryota Sakuma, Mitsuhiro Kamezaki et al. | [Abstract](https://arxiv.org/abs/2610.39314) · [PDF](https://arxiv.org/pdf/2610.39314) | rule-assigned |
 | 2026-10-28 | Same Label, Different Interface: Beyond Action-Space Labels in Robot Learning | Arshia Sangwan, Zhongyang Zhang | [Abstract](https://arxiv.org/abs/2610.38104) · [PDF](https://arxiv.org/pdf/2610.38104) | rule-assigned |
 | 2026-10-20 | VeriCalib: Verifiable Target-Based LiDAR-Camera Calibration | Xiangcheng Hu, Xieyuanli Chen, Feiyi Chen, Shengli Ren et al. | [Abstract](https://arxiv.org/abs/2610.28791) · [PDF](https://arxiv.org/pdf/2610.28791) | rule-assigned |
-| 2026-10-20 | Agentic discovery of interpretable car-following laws from multi-source trajectory data | Jiamei Xu, Jie Sun, Keshuang Tang, Jian Sun | [Abstract](https://arxiv.org/abs/2610.27836) · [PDF](https://arxiv.org/pdf/2610.27836) | rule-assigned |
+| 2026-10-20 | Agentic discovery of interpretable car-following law from multi-source trajectory data with a knowledge-driven framework | Jiamei Xu, Jie Sun, Keshuang Tang, Jian Sun | [Abstract](https://arxiv.org/abs/2610.27836) · [PDF](https://arxiv.org/pdf/2610.27836) | rule-assigned |
 | 2026-10-05 | Propagating Elevation-Map Uncertainty Through the Contact Maximum in Closed Form | Aleš Kučera, Karel Zimmermann | [Abstract](https://arxiv.org/abs/2610.06103) · [PDF](https://arxiv.org/pdf/2610.06103) | rule-assigned |
 | 2026-10-05 | CentriQ: Calibration-Free Quantization of Diffusion Transformers via Exact Mean Centering | Nataša Jovanović, Mathieu Salzmann, Saqib Javed | [Abstract](https://arxiv.org/abs/2610.06260) · [PDF](https://arxiv.org/pdf/2610.06260) | rule-assigned |
 | 2026-10-04 | Building A Multi-Sensor Platform For Autonomous Driving Research: Challenges and Lessons Learned | Paulo Ricardo Marques de Araujo, Eslam Mounier, Qamar Bader, Emma Dawson et al. | [Abstract](https://arxiv.org/abs/2610.05604) · [PDF](https://arxiv.org/pdf/2610.05604) | rule-assigned |
@@ -93,7 +98,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-05-27 | Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty and the Evaluation of Collision Risk Calibration | Benjamin Serfling, Konrad Doll, Kati Radkhah-Lens | [Abstract](https://arxiv.org/abs/2605.28330) · [PDF](https://arxiv.org/pdf/2605.28330) | rule-assigned |
 | 2026-05-19 | Robotics-Inspired Guardrails for Foundation Models in Socially Sensitive Domains | Rebecca Ramnauth, Drazen Brscic, Brian Scassellati | [Abstract](https://arxiv.org/abs/2605.19940) · [PDF](https://arxiv.org/pdf/2605.19940) | rule-assigned |
 | 2026-05-18 | Confidence-Gated Robot Autonomy: When Does Uncertainty Actually Help? | Johannes A. Gaus, Jhon P. F. Charaja, Daniel Haeufle | [Abstract](https://arxiv.org/abs/2605.18045) · [PDF](https://arxiv.org/pdf/2605.18045) | rule-assigned |
-| 2026-05-08 | 123D: Unifying Multi-Modal Autonomous Driving Data at Scale | Daniel Dauner, Valentin Charraut, Bastian Berle, Tianyu Li et al. | [Abstract](https://arxiv.org/abs/2605.08084) · [PDF](https://arxiv.org/pdf/2605.08084) | rule-assigned |
 | 2026-05-06 | Optimal Uncertainty-Aware Calibration for the AX=YB Problem | Yanjia Chen, Xiangfei Li, Huan Zhao, Yiyuan Hong et al. | [Abstract](https://arxiv.org/abs/2605.04809) · [PDF](https://arxiv.org/pdf/2605.04809) | rule-assigned |
 | 2026-04-30 | DOT-Sim: Differentiable Optical Tactile Simulation with Precise Real-to-Sim Physical Calibration | Yang You, Won Kyung Do, Aiden Swann, Rika Antonova et al. | [Abstract](https://arxiv.org/abs/2604.27367) · [PDF](https://arxiv.org/pdf/2604.27367) | rule-assigned |
 | 2026-04-07 | Uncertainty Estimation for Deep Reconstruction in Actuatic Disaster Scenarios with Autonomous Vehicles | Samuel Yanes Luis, Alejandro Casado Pérez, Alejandro Mendoza Barrionuevo, Dame Seck Diop et al. | [Abstract](https://arxiv.org/abs/2604.06387) · [PDF](https://arxiv.org/pdf/2604.06387) | rule-assigned |
@@ -199,8 +203,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-02 | Indoor Obstacle Discovery on Reflective Ground via Monocular Camera | Feng Xue, Yicong Chang, Tianxi Wang, Yu Zhou et al. | [Abstract](https://arxiv.org/abs/2401.01445) · [PDF](https://arxiv.org/pdf/2401.01445) | rule-assigned |
 | 2023-12-20 | Trajectory Approximation of Video Based on Phase Correlation for Forward Facing Camera | Abdulkadhem A. Abdulkadhem | [Abstract](https://arxiv.org/abs/2312.12680) · [PDF](https://arxiv.org/pdf/2312.12680) | rule-assigned |
 | 2023-12-19 | Adaptive Tracking and Perching for Quadrotor in Dynamic Scenarios | Yuman Gao, Jialin Ji, Qianhao Wang, Rui Jin et al. | [Abstract](https://arxiv.org/abs/2312.11866) · [PDF](https://arxiv.org/pdf/2312.11866) | rule-assigned |
-| 2023-11-29 | Evaluation of a motion measurement system for PET imaging studies | Junxiang Wang, Ti Wu, Iulian I. Iordachita, Peter Kazanzides | [Abstract](https://arxiv.org/abs/2311.17863) · [PDF](https://arxiv.org/pdf/2311.17863) | rule-assigned |
-| 2023-11-29 | Calibration and evaluation of a motion measurement system for PET imaging studies | Junxiang Wang, Ti Wu, Iulian I. Iordachita, Peter Kazanzides | [Abstract](https://arxiv.org/abs/2311.18009) · [PDF](https://arxiv.org/pdf/2311.18009) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Multisensor State Estimation · 多传感器状态估计
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=State%20Estimation%20%26%20Active%20Perception&specialty=Multisensor%20State%20Estimation#research-workbench)
 
-> 26 conference papers · 235 recent arXiv papers
+> 26 conference papers · 238 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -51,10 +51,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | STEADY: Simultaneous State Estimation and Dynamics Learning from Indirect Observations | IROS · State Estimation | [Paper](https://arxiv.org/pdf/2203.01299) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981279) | rule-assigned |
 | 2022 | The Uncertainty Aware Salted Kalman Filter: State Estimation for Hybrid Systems with Uncertain Guards | IROS · State Estimation | [Paper](https://arxiv.org/pdf/2202.12729) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981218) | rule-assigned |
 
-## Recent arXiv papers (235)
+## Recent arXiv papers (238)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-02 | VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction | Yuantai Zhang, Artem Voronov, Hongjia Zhai, Xingxing Zuo | [Abstract](https://arxiv.org/abs/2612.04142) · [PDF](https://arxiv.org/pdf/2612.04142) | rule-assigned |
+| 2026-11-24 | OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation | Cheng Dai, Renkai Luo, Guanfeng Tang, Siming Li et al. | [Abstract](https://arxiv.org/abs/2611.32185) · [PDF](https://arxiv.org/pdf/2611.32185) | rule-assigned |
+| 2026-11-21 | Environment-Aware Probabilistic State Estimation of Continuum Robots from Planar Imaging | Aedan Mangan, Spencer Teetaert, Chengnan Shentu, Michael G. Brandel et al. | [Abstract](https://arxiv.org/abs/2611.28521) · [PDF](https://arxiv.org/pdf/2611.28521) | rule-assigned |
+| 2026-11-20 | NormFlowSDE: Normalizing Flows for Amortized Bayesian State Estimation | Yi Zhang, Lars Mikelsons | [Abstract](https://arxiv.org/abs/2611.27362) · [PDF](https://arxiv.org/pdf/2611.27362) | rule-assigned |
 | 2026-11-18 | Communications-free Collective Intelligence Via Allocentric Belief | Cameron Mehlman, Arjun Mulchandani, Hovik Grigoryan, Anurag Koyyada et al. | [Abstract](https://arxiv.org/abs/2611.24858) · [PDF](https://arxiv.org/pdf/2611.24858) | rule-assigned |
 | 2026-11-18 | A Synthetic Multi-Modal Testbed for Security Stress Testing of Agentic Counter-UAS Systems | Ivan A. Fernandez, Jingdao Chen | [Abstract](https://arxiv.org/abs/2611.25249) · [PDF](https://arxiv.org/pdf/2611.25249) | rule-assigned |
 | 2026-11-09 | Particle Filtering with Generative Trajectory Models for State Estimation and Control | Lukas Lao Beyer, Samvit Das, Sertac Karaman | [Abstract](https://arxiv.org/abs/2611.11732) · [PDF](https://arxiv.org/pdf/2611.11732) | rule-assigned |
@@ -81,7 +85,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-18 | Robust Structureless Monocular Visual Inertial Initialization Exploiting Line Features and Vanishing Points | Junwan Choi, Woongrae Jo, Dong-Uk Seo, Jinwoo Jeon et al. | [Abstract](https://arxiv.org/abs/2609.21186) · [PDF](https://arxiv.org/pdf/2609.21186) | rule-assigned |
 | 2026-09-17 | Bayesian Continuum Robot Dynamics and State Estimation | James M. Ferguson, Tucker Hermans, Alan Kuntz | [Abstract](https://arxiv.org/abs/2609.20605) · [PDF](https://arxiv.org/pdf/2609.20605) | rule-assigned |
 | 2026-09-15 | Differentiable Mesh State Estimation via Factor Graph Inference for Deformable Object Reconstruction | Lidia Al-Zogbi, Fangjie Li, Samuel Tobin, James Ferguson et al. | [Abstract](https://arxiv.org/abs/2609.16686) · [PDF](https://arxiv.org/pdf/2609.16686) | rule-assigned |
-| 2026-09-15 | Bridging Learned Visual Perception and Symbolic Belief-Space Planning | Guy Azran, Michael Navat, Sarah Keren | [Abstract](https://arxiv.org/abs/2609.16884) · [PDF](https://arxiv.org/pdf/2609.16884) | rule-assigned |
+| 2026-09-15 | Bridging Learned Visual Perception and Symbolic Belief-Space Planning via Probabilistic Grounding | Guy Azran, Michael Navat, Sarah Keren | [Abstract](https://arxiv.org/abs/2609.16884) · [PDF](https://arxiv.org/pdf/2609.16884) | rule-assigned |
 | 2026-09-11 | The Iterative Equivariant Filter | Pieter van Goor, James Richard Forbes | [Abstract](https://arxiv.org/abs/2609.12328) · [PDF](https://arxiv.org/pdf/2609.12328) | rule-assigned |
 | 2026-09-08 | MFVINS: Multiple Fisheye Camera-Based Visual Inertial System | Eunseong Jang, YuJin Chung, Sang Jun Lee, Jihyun Yoon et al. | [Abstract](https://arxiv.org/abs/2609.08626) · [PDF](https://arxiv.org/pdf/2609.08626) | rule-assigned |
 | 2026-09-07 | MAC-I$^2$: Learned Metrics-Aware Covariance for Robust Visual-Inertial Fusion in Initialization and Calibration | Xiang Fei, Yuheng Qiu, Can Xu, Yutian Chen et al. | [Abstract](https://arxiv.org/abs/2609.07116) · [PDF](https://arxiv.org/pdf/2609.07116) | rule-assigned |
@@ -289,7 +293,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-14 | A Computationally Efficient Maximum A Posteriori Sequence Estimation via Stein Variational Inference | Min-Won Seo, Solmaz S. Kia | [Abstract](https://arxiv.org/abs/2312.08684) · [PDF](https://arxiv.org/pdf/2312.08684) | rule-assigned |
 | 2023-12-11 | Data-Driven Modeling and Verification of Perception-Based Autonomous Systems | Thomas Waite, Alexander Robey, Hassani Hamed, George J. Pappas et al. | [Abstract](https://arxiv.org/abs/2312.06848) · [PDF](https://arxiv.org/pdf/2312.06848) | rule-assigned |
 | 2023-12-06 | Weathering Ongoing Uncertainty: Learning and Planning in a Time-Varying Partially Observable Environment | Gokul Puthumanaillam, Xiangyu Liu, Negar Mehr, Melkior Ornik | [Abstract](https://arxiv.org/abs/2312.03263) · [PDF](https://arxiv.org/pdf/2312.03263) | rule-assigned |
-| 2023-11-30 | Event-based Visual Inertial Velometer | Xiuyuan Lu, Yi Zhou, Junkai Niu, Sheng Zhong et al. | [Abstract](https://arxiv.org/abs/2311.18189) · [PDF](https://arxiv.org/pdf/2311.18189) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation&specialty=Pending%20specialty%20review#research-workbench)
 
-> 81 conference papers · 227 recent arXiv papers
+> 81 conference papers · 232 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -106,10 +106,18 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Development and Control of Robot Hand with Finger Camera for Garment Handling Tasks | IROS · Robot Hand | [Paper](https://doi.org/10.1109/IROS47612.2022.9982134) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982134) | needs-review |
 | 2022 | Large-Scale ADMM-based Co-Design of Legged Robots | IROS · Legged | [Paper](https://doi.org/10.1109/IROS47612.2022.9981641) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981641) | needs-review |
 
-## Recent arXiv papers (227)
+## Recent arXiv papers (232)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-01 | Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators | Enes Ulas Dincer, Gokay Toga, Atilla Alp Yavuz, Alexandra Nick et al. | [Abstract](https://arxiv.org/abs/2612.02316) · [PDF](https://arxiv.org/pdf/2612.02316) | needs-review |
+| 2026-11-30 | Which Configuration Can Do the Job? Certified Capability Prediction for Modular Robots That Split and Merge | Liam Bray, Nicholas Cheng | [Abstract](https://arxiv.org/abs/2611.41702) · [PDF](https://arxiv.org/pdf/2611.41702) | needs-review |
+| 2026-11-27 | CMC-WAM: Causal Mechanism Coupling for World Action Models | Yao Zhou, Fengge Wu, Changwen Zheng, Wenwen Qiang | [Abstract](https://arxiv.org/abs/2611.37450) · [PDF](https://arxiv.org/pdf/2611.37450) | needs-review |
+| 2026-11-25 | WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration | Kwunhang Wong, Yang Bai, Qingyang Bao, Liudi Yang et al. | [Abstract](https://arxiv.org/abs/2611.34043) · [PDF](https://arxiv.org/pdf/2611.34043) | needs-review |
+| 2026-11-25 | Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents | Yuxiang Lai, Jike Zhong, Yu-Jhe Li, Lan Wang et al. | [Abstract](https://arxiv.org/abs/2611.34778) · [PDF](https://arxiv.org/pdf/2611.34778) | needs-review |
+| 2026-11-24 | Design, Control, and Teleoperation of a Dexterous Robotic Hand with Soft-Rigid Hybrid Fingers | Chao Liu, Wil J. Norton, Branden Romero, Daniela Rus | [Abstract](https://arxiv.org/abs/2611.32582) · [PDF](https://arxiv.org/pdf/2611.32582) | needs-review |
+| 2026-11-23 | UnderGrasp: Envelopment-Oriented Grasp Refinement for an Underactuated Gripper | Zhiwen Song, Ruidi Liu, Guanglu Jia, Zuowei Chen et al. | [Abstract](https://arxiv.org/abs/2611.29907) · [PDF](https://arxiv.org/pdf/2611.29907) | needs-review |
+| 2026-11-20 | Mechanism Parity for Simulation-Based Validation of Autonomous-Driving Perception | Danial Safaei, Siddartha Khastgir, Matthew D. Higgins, Jeroen Ploeg et al. | [Abstract](https://arxiv.org/abs/2611.27447) · [PDF](https://arxiv.org/pdf/2611.27447) | needs-review |
 | 2026-11-18 | RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop | Ghadi Nehme, Dahyun Nam, Akshay Govind Srinivasan, Faez Ahmed | [Abstract](https://arxiv.org/abs/2611.23855) · [PDF](https://arxiv.org/pdf/2611.23855) | needs-review |
 | 2026-11-17 | HandUMI: A Modular Hand-Worn Parallel-Jaw Interface for Robot-Free Bimanual Data Capture | Brik Meza, Leonardo Perez, Alvaro Mendoza-Li, Aniela Ubillus et al. | [Abstract](https://arxiv.org/abs/2611.22146) · [PDF](https://arxiv.org/pdf/2611.22146) | needs-review |
 | 2026-11-06 | Agibot: An Open-Source Modular Swerve-Drive Robot Platform for Agricultural Robotics Research and Education | Moeen Ul Islam, Bishal Adhikari, Kori Edwards, Lorien Harvey et al. | [Abstract](https://arxiv.org/abs/2611.10235) · [PDF](https://arxiv.org/pdf/2611.10235) | needs-review |
@@ -334,9 +342,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-21 | Modular Neural Network Policies for Learning In-Flight Object Catching with a Robot Hand-Arm System | Wenbin Hu, Fernando Acero, Eleftherios Triantafyllidis, Zhaocheng Liu et al. | [Abstract](https://arxiv.org/abs/2312.13987) · [PDF](https://arxiv.org/pdf/2312.13987) | needs-review |
 | 2023-12-12 | Daily Assistive View Control Learning of Low-Cost Low-Rigidity Robot via Large-Scale Vision-Language Model | Kento Kawaharazuka, Naoaki Kanazawa, Yoshiki Obinata, Kei Okada et al. | [Abstract](https://arxiv.org/abs/2312.07451) · [PDF](https://arxiv.org/pdf/2312.07451) | needs-review |
 | 2023-12-11 | One Size Does not Fit All: Personalised Affordance Design for Social Robots | Guanyu Huang, Roger K. Moore | [Abstract](https://arxiv.org/abs/2312.06566) · [PDF](https://arxiv.org/pdf/2312.06566) | needs-review |
-| 2023-12-02 | Swarm-GPT: Combining Large Language Models with Safe Motion Planning for Robot Choreography Design | Aoran Jiao, Tanmay P. Patel, Sanjmi Khurana, Anna-Mariya Korol et al. | [Abstract](https://arxiv.org/abs/2312.01059) · [PDF](https://arxiv.org/pdf/2312.01059) | needs-review |
-| 2023-11-28 | Integration of Robotics, Computer Vision, and Algorithm Design: A Chinese Poker Self-Playing Robot | Kuan-Huang Yu | [Abstract](https://arxiv.org/abs/2312.09455) · [PDF](https://arxiv.org/pdf/2312.09455) | needs-review |
-| 2023-11-28 | Design and trajectory tracking control of CuRobot: A Cubic Reversible Robot | Kai Yang, Jiahui Wang, Yuchen Weng, Baolei Wu et al. | [Abstract](https://arxiv.org/abs/2311.16809) · [PDF](https://arxiv.org/pdf/2311.16809) | needs-review |
 
 ---
 

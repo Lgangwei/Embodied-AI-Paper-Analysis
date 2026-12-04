@@ -1,12 +1,12 @@
 # Robot Hardware & Systems · 机器人硬件与系统
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Conference census](../README.md)
 
-> 218 conference papers · 1,155 recent arXiv papers · 2022–2026
+> 218 conference papers · 1,183 recent arXiv papers · 2022–2026
 
 What is the primary contribution to robot hardware & systems?
 
@@ -18,16 +18,16 @@ What is the primary contribution to robot hardware & systems?
 
 **Venues:** CoRL · ICCV · ICLR · ICML · ICRA · IROS · RSS
 
-**Recent arXiv layer:** [1,155 papers from 2023-11-22–2026-11-22](../arxiv/robot-hardware-systems/README.md)
+**Recent arXiv layer:** [1,183 papers from 2023-12-04–2026-12-04](../arxiv/robot-hardware-systems/README.md)
 
 ## Subfield map · 二级子领域
 
 | Level-2 subfield | Conference | arXiv | Level-3 leaf catalogs |
 |---|---:|---:|---|
-| [Mechanisms & Actuation · 机器人机构与驱动](../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation#research-workbench) | 136 | 633 | [Hands, Grippers & Arms · 手、夹爪与机械臂设计](../taxonomy/robot-hardware-systems/mechanisms-actuation/hands-grippers-arms/README.md) — C 2 · A 21<br>[Legged & Whole-body Mechanisms · 腿式与全身机构](../taxonomy/robot-hardware-systems/mechanisms-actuation/legged-whole-body-mechanisms/README.md) — C 6 · A 38<br>[Actuators & Transmission · 执行器与传动](../taxonomy/robot-hardware-systems/mechanisms-actuation/actuators-transmission/README.md) — C 47 · A 347<br>[Pending specialty review · 待审专题](../taxonomy/robot-hardware-systems/mechanisms-actuation/pending-specialty-review/README.md) — C 81 · A 227 |
-| [Sensors & Human Interfaces · 传感器与人机接口](../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Sensors%20%26%20Human%20Interfaces#research-workbench) | 57 | 174 | [Tactile & Force Sensors · 触觉与力传感器](../taxonomy/robot-hardware-systems/sensors-human-interfaces/tactile-force-sensors/README.md) — C 46 · A 66<br>[Motion Capture & Wearables · 动作捕捉与可穿戴设备](../taxonomy/robot-hardware-systems/sensors-human-interfaces/motion-capture-wearables/README.md) — C 2 · A 50<br>[Haptic Feedback Devices · 触觉反馈设备](../taxonomy/robot-hardware-systems/sensors-human-interfaces/haptic-feedback-devices/README.md) — C 1 · A 9<br>[Pending specialty review · 待审专题](../taxonomy/robot-hardware-systems/sensors-human-interfaces/pending-specialty-review/README.md) — C 8 · A 49 |
-| [Soft & Specialized Robots · 软体与特殊机器人](../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Soft%20%26%20Specialized%20Robots#research-workbench) | 16 | 168 | [Soft Mechanisms & Actuation · 软体机构与驱动](../taxonomy/robot-hardware-systems/soft-specialized-robots/soft-mechanisms-actuation/README.md) — C 4 · A 63<br>[Bio-inspired Robots · 仿生机器人](../taxonomy/robot-hardware-systems/soft-specialized-robots/bio-inspired-robots/README.md) — C 9 · A 79<br>[Special-environment Robots · 特殊环境机器人](../taxonomy/robot-hardware-systems/soft-specialized-robots/special-environment-robots/README.md) — C 3 · A 26<br>[Pending specialty review · 待审专题](../taxonomy/robot-hardware-systems/soft-specialized-robots/pending-specialty-review/README.md) — C 0 · A 0 |
-| [Computing & Deployment Systems · 计算与部署系统](../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Computing%20%26%20Deployment%20Systems#research-workbench) | 9 | 180 | [Real-time & On-device Inference · 实时与端侧推理](../taxonomy/robot-hardware-systems/computing-deployment-systems/real-time-on-device-inference/README.md) — C 3 · A 59<br>[Control & Communication Architecture · 控制与通信架构](../taxonomy/robot-hardware-systems/computing-deployment-systems/control-communication-architecture/README.md) — C 2 · A 76<br>[Software Frameworks & Integration · 软件框架与系统集成](../taxonomy/robot-hardware-systems/computing-deployment-systems/software-frameworks-integration/README.md) — C 4 · A 45<br>[Pending specialty review · 待审专题](../taxonomy/robot-hardware-systems/computing-deployment-systems/pending-specialty-review/README.md) — C 0 · A 0 |
+| [Mechanisms & Actuation · 机器人机构与驱动](../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation#research-workbench) | 136 | 648 | [Hands, Grippers & Arms · 手、夹爪与机械臂设计](../taxonomy/robot-hardware-systems/mechanisms-actuation/hands-grippers-arms/README.md) — C 2 · A 21<br>[Legged & Whole-body Mechanisms · 腿式与全身机构](../taxonomy/robot-hardware-systems/mechanisms-actuation/legged-whole-body-mechanisms/README.md) — C 6 · A 41<br>[Actuators & Transmission · 执行器与传动](../taxonomy/robot-hardware-systems/mechanisms-actuation/actuators-transmission/README.md) — C 47 · A 354<br>[Pending specialty review · 待审专题](../taxonomy/robot-hardware-systems/mechanisms-actuation/pending-specialty-review/README.md) — C 81 · A 232 |
+| [Sensors & Human Interfaces · 传感器与人机接口](../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Sensors%20%26%20Human%20Interfaces#research-workbench) | 57 | 178 | [Tactile & Force Sensors · 触觉与力传感器](../taxonomy/robot-hardware-systems/sensors-human-interfaces/tactile-force-sensors/README.md) — C 46 · A 68<br>[Motion Capture & Wearables · 动作捕捉与可穿戴设备](../taxonomy/robot-hardware-systems/sensors-human-interfaces/motion-capture-wearables/README.md) — C 2 · A 50<br>[Haptic Feedback Devices · 触觉反馈设备](../taxonomy/robot-hardware-systems/sensors-human-interfaces/haptic-feedback-devices/README.md) — C 1 · A 9<br>[Pending specialty review · 待审专题](../taxonomy/robot-hardware-systems/sensors-human-interfaces/pending-specialty-review/README.md) — C 8 · A 51 |
+| [Soft & Specialized Robots · 软体与特殊机器人](../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Soft%20%26%20Specialized%20Robots#research-workbench) | 16 | 171 | [Soft Mechanisms & Actuation · 软体机构与驱动](../taxonomy/robot-hardware-systems/soft-specialized-robots/soft-mechanisms-actuation/README.md) — C 4 · A 64<br>[Bio-inspired Robots · 仿生机器人](../taxonomy/robot-hardware-systems/soft-specialized-robots/bio-inspired-robots/README.md) — C 9 · A 80<br>[Special-environment Robots · 特殊环境机器人](../taxonomy/robot-hardware-systems/soft-specialized-robots/special-environment-robots/README.md) — C 3 · A 27<br>[Pending specialty review · 待审专题](../taxonomy/robot-hardware-systems/soft-specialized-robots/pending-specialty-review/README.md) — C 0 · A 0 |
+| [Computing & Deployment Systems · 计算与部署系统](../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Computing%20%26%20Deployment%20Systems#research-workbench) | 9 | 186 | [Real-time & On-device Inference · 实时与端侧推理](../taxonomy/robot-hardware-systems/computing-deployment-systems/real-time-on-device-inference/README.md) — C 3 · A 62<br>[Control & Communication Architecture · 控制与通信架构](../taxonomy/robot-hardware-systems/computing-deployment-systems/control-communication-architecture/README.md) — C 2 · A 77<br>[Software Frameworks & Integration · 软件框架与系统集成](../taxonomy/robot-hardware-systems/computing-deployment-systems/software-frameworks-integration/README.md) — C 4 · A 47<br>[Pending specialty review · 待审专题](../taxonomy/robot-hardware-systems/computing-deployment-systems/pending-specialty-review/README.md) — C 0 · A 0 |
 
 ## 2026 (25)
 

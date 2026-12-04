@@ -1,12 +1,12 @@
 # Failure Detection & Replanning · 失败检测、纠错与重规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Memory%20%26%20Autonomous%20Execution&specialty=Failure%20Detection%20%26%20Replanning#research-workbench)
 
-> 11 conference papers · 168 recent arXiv papers
+> 11 conference papers · 175 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -36,10 +36,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | VerifyLLM: LLM-Based Pre-Execution Task Plan Verification for Robots | IROS · Llm | [Paper](https://arxiv.org/pdf/2507.05118) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246320) | rule-assigned |
 | 2023 | BITS: Bi-level Imitation for Traffic Simulation | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2208.12403) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161167) | rule-assigned |
 
-## Recent arXiv papers (168)
+## Recent arXiv papers (175)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models | Fengcheng Yu, Dhruv Parikh, Thang Vu, Maulik Bhatt et al. | [Abstract](https://arxiv.org/abs/2612.05381) · [PDF](https://arxiv.org/pdf/2612.05381) | rule-assigned |
+| 2026-12-02 | SimSure: Towards Behavior Guarantees for Interactive 3D Assets | Snehal Jauhri, Katharina Schmid, Matthias Nießner, Angela Dai | [Abstract](https://arxiv.org/abs/2612.04156) · [PDF](https://arxiv.org/pdf/2612.04156) | rule-assigned |
+| 2026-12-02 | AnyH: One Action-Chunking Policy for Any Execution Horizon | Guian Fang, Hai Ci, Mike Zheng Shou | [Abstract](https://arxiv.org/abs/2612.04360) · [PDF](https://arxiv.org/pdf/2612.04360) | rule-assigned |
+| 2026-11-30 | Towards Autonomous Mobile Testing with LLM-Guided Non-Invasive Interaction | Davi Freitas, Breno Miranda, Juliano Iyoda | [Abstract](https://arxiv.org/abs/2612.02517) · [PDF](https://arxiv.org/pdf/2612.02517) | rule-assigned |
+| 2026-11-30 | RoboVerify: A Self-Verification Framework for Agentic Robotics | Yize Liu, Jacky Kwok, Yining Hong, Luis Pabon et al. | [Abstract](https://arxiv.org/abs/2611.40769) · [PDF](https://arxiv.org/pdf/2611.40769) | rule-assigned |
+| 2026-11-26 | SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models | Ruiqi Xie, Tianchen Zhao, Yiran Shi, Feng Gao et al. | [Abstract](https://arxiv.org/abs/2611.36361) · [PDF](https://arxiv.org/pdf/2611.36361) | rule-assigned |
+| 2026-11-25 | HESTIA: Temporally Consistent 3D Annotation of Dense Urban Traffic with Vision Language Verification | Zamiul Rashid, Mollah Md Saif, Hironmoy Roy Rudra, Debjoty Bhowmik et al. | [Abstract](https://arxiv.org/abs/2611.35146) · [PDF](https://arxiv.org/pdf/2611.35146) | rule-assigned |
+| 2026-11-24 | ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification | Xingjian Ran, Xiaoye Mo, Sihao Liu, Li Luo et al. | [Abstract](https://arxiv.org/abs/2611.33143) · [PDF](https://arxiv.org/pdf/2611.33143) | rule-assigned |
+| 2026-11-23 | Trustworthy agentic lunar robotics: safety-constrained contingent planning with a foundation-model planner | Bingqi Huang, Bingchuan Wei, Yingkai Cai, Zhaokui Wang | [Abstract](https://arxiv.org/abs/2611.30179) · [PDF](https://arxiv.org/pdf/2611.30179) | rule-assigned |
 | 2026-11-17 | RFW-S: Everyday Deformable Objects with Independent Simulation Verification | Jiarui Guo, Saining Zhang, Jiaying Wan, Jiawei Weng et al. | [Abstract](https://arxiv.org/abs/2611.23056) · [PDF](https://arxiv.org/pdf/2611.23056) | rule-assigned |
 | 2026-11-15 | Aerial Person Detection under Edge Constraints: Held-Out Evaluation and Edge-Ground Verification | Raghu Venkat, Tricha Anjali | [Abstract](https://arxiv.org/abs/2611.20127) · [PDF](https://arxiv.org/pdf/2611.20127) | rule-assigned |
 | 2026-11-14 | Refinement vs. Replanning: Inference Compute Allocation in Robot Policies | Alba Maria Tellez Fernandez | [Abstract](https://arxiv.org/abs/2611.19034) · [PDF](https://arxiv.org/pdf/2611.19034) | rule-assigned |
@@ -54,7 +63,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-22 | Progress Probes $P^2$: Lightweight Runtime Monitoring for Vision-Language-Action Models | Atiksh Bhardwaj, Edward W. Duan, Junwon Seo, Prithwish Dan et al. | [Abstract](https://arxiv.org/abs/2610.31613) · [PDF](https://arxiv.org/pdf/2610.31613) | reviewed |
 | 2026-10-22 | LAST-V2X: Language-Driven Adaptive Scenario Synthesis and Testing for Communication-Induced Failures in V2X Safety Applications | Keshu Wu, Hao Zhang, Rui Gan, Pei Li et al. | [Abstract](https://arxiv.org/abs/2610.30979) · [PDF](https://arxiv.org/pdf/2610.30979) | rule-assigned |
 | 2026-10-21 | CausGround: Causal Interaction Grounding for Adaptive Embodied Planning | Yijun Shen, Diqi He, Jinbang Guo, Wanyue Zhang et al. | [Abstract](https://arxiv.org/abs/2610.29702) · [PDF](https://arxiv.org/pdf/2610.29702) | rule-assigned |
-| 2026-10-17 | Refuse the Harm, Complete the Task via Graph-of-Rules Planning for LLM-Enabled Robots | Ali Taheri, Alireza Taban, Qizhou Wang, Wanhua Li | [Abstract](https://arxiv.org/abs/2610.24603) · [PDF](https://arxiv.org/pdf/2610.24603) | rule-assigned |
 | 2026-10-13 | YUBI-Real2Sim: 3DGS Scene Verification for Reliable Policy Evaluation | Hiroki Nishizawa, Takehiko Ohkawa, Nicola Scianca, Tatsuya Matsushima et al. | [Abstract](https://arxiv.org/abs/2610.17521) · [PDF](https://arxiv.org/pdf/2610.17521) | rule-assigned |
 | 2026-10-13 | Assessing the Quality of Concrete Scenarios Generated from Scenario Classes for Automated Driving | Lina Putze, Thies de Graaff, Jan Steffen Becker, Christian Neurohr | [Abstract](https://arxiv.org/abs/2610.18169) · [PDF](https://arxiv.org/pdf/2610.18169) | rule-assigned |
 | 2026-10-09 | Robot-WATCHDOG : failure detection through object-centric graph representation | Quentin Rolland, Fabrice Mayran de Chamisso, Jean-Baptiste Mouret | [Abstract](https://arxiv.org/abs/2610.13403) · [PDF](https://arxiv.org/pdf/2610.13403) | rule-assigned |
@@ -207,7 +215,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-06 | Task Success is not Enough: Investigating the Use of Video-Language Models as Behavior Critics for Catching Undesirable Agent Behaviors | Lin Guan, Yifan Zhou, Denis Liu, Yantian Zha et al. | [Abstract](https://arxiv.org/abs/2402.04210) · [PDF](https://arxiv.org/pdf/2402.04210) | rule-assigned |
 | 2024-02-06 | Mission Planning and Safety Assessment for Pipeline Inspection Using Autonomous Underwater Vehicles: A Framework based on Behavior Trees | Martin Aubard, Sergio Quijano, Olaya Álvarez-Tuñón, László Antal et al. | [Abstract](https://arxiv.org/abs/2402.04045) · [PDF](https://arxiv.org/pdf/2402.04045) | rule-assigned |
 | 2024-01-24 | Towards an Autonomous Compost Turner: Current State of Research | Max Cichocki, Eva Reitbauer, Fabian Theurl, Christoph Schmied | [Abstract](https://arxiv.org/abs/2401.13493) · [PDF](https://arxiv.org/pdf/2401.13493) | rule-assigned |
-| 2023-11-30 | OpenMORE: an open-source tool for sampling-based path replanning in ROS | Cesare Tonola, Manuel Beschi, Marco Faroni, Nicola Pedrocchi | [Abstract](https://arxiv.org/abs/2311.18406) · [PDF](https://arxiv.org/pdf/2311.18406) | rule-assigned |
 
 ---
 

@@ -1,7 +1,7 @@
 # Force, Contact & Slip Estimation · 力、接触与滑移估计
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Tactile%20%26%20Multimodal%20Perception&specialty=Force%2C%20Contact%20%26%20Slip%20Estimation#research-workbench)
@@ -39,6 +39,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-11-29 | Trading Sensing for Structure: Sparse IMU-EMG Fingertip Force Estimation via Neuro-inspired Structured Modeling | Yang Gao, Yingjing Xiao, Junbin Ren, Chenxu Zhang et al. | [Abstract](https://arxiv.org/abs/2611.39611) · [PDF](https://arxiv.org/pdf/2611.39611) | rule-assigned |
 | 2026-11-06 | Mechanical Interaction Sensing for Robotic Kiwifruit Handling with an Optoelectronic Soft Suction Cup | Romina Adhami, Ebrahim Shahabi, Alessio Mondini, Samuel M. Youssef et al. | [Abstract](https://arxiv.org/abs/2611.09468) · [PDF](https://arxiv.org/pdf/2611.09468) | reviewed |
 | 2026-10-28 | Proprioceptive Finger Force Estimation for Reliable Box Manipulation | Junha Cha, Chanwoo Kim, Kisang Park, Yeoncheol Jang et al. | [Abstract](https://arxiv.org/abs/2610.38351) · [PDF](https://arxiv.org/pdf/2610.38351) | rule-assigned |
 | 2026-10-26 | 3D-Force Estimation for Dual-arm Manipulation of Deformable Linear Objects via Factor Graphs | Annika Delucchi, Vincenzo Di Paola, Bruno Marco Quadrelli, Matteo Zoppi | [Abstract](https://arxiv.org/abs/2610.35058) · [PDF](https://arxiv.org/pdf/2610.35058) | rule-assigned |
@@ -52,13 +53,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-07-25 | Pose-Aware Modeling to Mitigate Pose-Related Artifacts in Tactile Gloves | Tianhong Catherine Yu, Ziyi Kou, Mia Huang, Taylor Niehues et al. | [Abstract](https://arxiv.org/abs/2607.22964) · [PDF](https://arxiv.org/pdf/2607.22964) | rule-assigned |
 | 2026-07-13 | NeuralActuator: Neural Actuation Modeling for Robot Dynamics and External Force Perception | Zhiyang Dou, John U. Onyemelukwe, Hangxing Zhang, Heng Zhang et al. | [Abstract](https://arxiv.org/abs/2607.11734) · [PDF](https://arxiv.org/pdf/2607.11734) | rule-assigned |
 | 2026-07-08 | Context-Aware Force Estimation for Deformable Tool Manipulation in Robotic Environmental Swabbing via Few-Shot Continual Adaptation | Siavash Mahmoudi, Chaitainya Kuppar Reddy, Yang Tian, Dongyi Wang | [Abstract](https://arxiv.org/abs/2607.07574) · [PDF](https://arxiv.org/pdf/2607.07574) | rule-assigned |
-| 2026-06-28 | Multi-Contact Force Estimation for Continuum Robots via Gaussian-Parameterized Factor Graphs | Aditya Prakash, Patricio A. Vela, Panagiotis Tsiotras | [Abstract](https://arxiv.org/abs/2606.29165) · [PDF](https://arxiv.org/pdf/2606.29165) | rule-assigned |
 | 2026-06-08 | Dense Force Estimation with an Event-based Optical Tactile Sensor | Agis Politis, René Zurbrügg, Valentina Cavinato | [Abstract](https://arxiv.org/abs/2606.09451) · [PDF](https://arxiv.org/pdf/2606.09451) | rule-assigned |
 | 2026-04-28 | Improving Sensing Coverage and Compliance of 3D-Printed Artificial Skins Through Multi-Modal Sensing and Soft Materials | Carson Kohlbrenner, Caleb Escobedo, Sayak Ray, Alexander Dickhans et al. | [Abstract](https://arxiv.org/abs/2604.25563) · [PDF](https://arxiv.org/pdf/2604.25563) | rule-assigned |
 | 2026-03-19 | Contact Status Recognition and Slip Detection with a Bio-inspired Tactile Hand | Chengxiao He, Wenhui Yang, Hongliang Zhao, Jiacheng Lv et al. | [Abstract](https://arxiv.org/abs/2603.18370) · [PDF](https://arxiv.org/pdf/2603.18370) | rule-assigned |
 | 2026-03-12 | A Learning-Based Approach for Contact Detection, Localization, and Force Estimation of Continuum Manipulators With Integrated OFDR Optical Fiber | Mobina Tavangarifard, Jonathan S. Kacines, Qiyu Li, Farshid Alambeigi | [Abstract](https://arxiv.org/abs/2603.12347) · [PDF](https://arxiv.org/pdf/2603.12347) | rule-assigned |
 | 2026-03-10 | TATIC: Task-Aware Temporal Learning for Human Intent Inference from Physical Corrections in Human-Robot Collaboration | Jiurun Song, Xiao Liang, Minghui Zheng | [Abstract](https://arxiv.org/abs/2603.11077) · [PDF](https://arxiv.org/pdf/2603.11077) | rule-assigned |
 | 2026-02-22 | FruitTouch: A Perceptive Gripper for Gentle and Scalable Fruit Harvesting | Ruohan Zhang, Mohammad Amin Mirzaee, Wenzhen Yuan | [Abstract](https://arxiv.org/abs/2602.18991) · [PDF](https://arxiv.org/pdf/2602.18991) | rule-assigned |
+| 2026-02-02 | A Nonlinear Complementarity Formulation of Frictional Contact for Implicit Material Point Method | Etienne Ménager, Justin Carpentier | [Abstract](https://arxiv.org/abs/2602.02038) · [PDF](https://arxiv.org/pdf/2602.02038) | rule-assigned |
 | 2026-02-01 | Estimating Force Interactions of Deformable Linear Objects from their Shapes | Qi Jing Chen, Shilin Shan, Timothy Bretl, Quang-Cuong Pham | [Abstract](https://arxiv.org/abs/2602.01085) · [PDF](https://arxiv.org/pdf/2602.01085) | rule-assigned |
 | 2025-12-15 | K-VARK: Kernelized Variance-Aware Residual Kalman Filter for Sensorless Force Estimation in Collaborative Robots | Oğuzhan Akbıyık, Naseem Alhousani, Fares J. Abu-Dakka | [Abstract](https://arxiv.org/abs/2512.13009) · [PDF](https://arxiv.org/pdf/2512.13009) | rule-assigned |
 | 2025-11-24 | Head Stabilization for Wheeled Bipedal Robots via Force-Estimation-Based Admittance Control | Tianyu Wang, Chunxiang Yan, Xuanhong Liao, Tao Zhang et al. | [Abstract](https://arxiv.org/abs/2511.18712) · [PDF](https://arxiv.org/pdf/2511.18712) | rule-assigned |
@@ -79,7 +80,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-04-01 | Force-EvT: A Closer Look at Robotic Gripper Force Measurement with Event-based Vision Transformer | Qianyu Guo, Ziqing Yu, Jiaming Fu, Yawen Lu et al. | [Abstract](https://arxiv.org/abs/2404.01170) · [PDF](https://arxiv.org/pdf/2404.01170) | rule-assigned |
 | 2024-03-02 | Automated Continuous Force-Torque Sensor Bias Estimation | Philippe Nadeau, Miguel Rogel Garcia, Emmett Wise, Jonathan Kelly | [Abstract](https://arxiv.org/abs/2403.01068) · [PDF](https://arxiv.org/pdf/2403.01068) | rule-assigned |
 | 2023-12-13 | Integrated Path Tracking with DYC and MPC using LSTM Based Tire Force Estimator for Four-wheel Independent Steering and Driving Vehicle | Sungjin Lim, Bilal Sadiq, Yongsik Jin, Sangho Lee et al. | [Abstract](https://arxiv.org/abs/2312.07826) · [PDF](https://arxiv.org/pdf/2312.07826) | rule-assigned |
-| 2023-11-24 | Multi-tap Resistive Sensing and FEM Modeling enables Shape and Force Estimation in Soft Robots | Sizhe Tian, Barnabas Gavin Cangan, Stefan Escaida Navarro, Artem Beger et al. | [Abstract](https://arxiv.org/abs/2311.14566) · [PDF](https://arxiv.org/pdf/2311.14566) | rule-assigned |
 
 ---
 

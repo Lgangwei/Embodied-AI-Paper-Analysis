@@ -1,12 +1,12 @@
 # Imagination & Model-based RL · 想象训练与模型式 RL
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-11-22** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-11-22** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Model-based%20Decision%20Making&specialty=Imagination%20%26%20Model-based%20RL#research-workbench)
 
-> 4 conference papers · 55 recent arXiv papers
+> 4 conference papers · 58 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Model-based Adversarial Imitation Learning from Demonstrations and Human Reward | IROS · Imitation Learning | [Paper](https://doi.org/10.1109/IROS55552.2023.10341411) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341411) | rule-assigned |
 | 2022 | SAM-RL: Sensing-aware model-based reinforcement learning via differentiable physics-based simulation and rendering | RSS · Simulation | [Paper](https://arxiv.org/pdf/2210.15185) · [Publisher](https://doi.org/10.1177/02783649241284653) | rule-assigned |
 
-## Recent arXiv papers (55)
+## Recent arXiv papers (58)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models | Bofang Jia, Xinyang Song, Runxu He, Wei Xiao et al. | [Abstract](https://arxiv.org/abs/2612.06153) · [PDF](https://arxiv.org/pdf/2612.06153) | rule-assigned |
+| 2026-12-01 | LeanWAM: Lean Imagination for Efficient World Action Model Training | Ruonan Yu, Junyi Hu, Zigeng Chen, Zhenxiong Tan et al. | [Abstract](https://arxiv.org/abs/2612.02077) · [PDF](https://arxiv.org/pdf/2612.02077) | rule-assigned |
+| 2026-11-24 | SplatWAM: Splatting World Action Models for Real-Time 3D Imagination | Frank Tsu-Fang Lu, Karthik Sundar Senthilkumar, Christopher Thirgood, Oscar Mendez et al. | [Abstract](https://arxiv.org/abs/2611.33467) · [PDF](https://arxiv.org/pdf/2611.33467) | rule-assigned |
 | 2026-11-11 | Bind-WAM: Binding-Uncertainty-Guided Selective Future Imagination in World Action Models | Chenhao Qiu, Shuyi Chen, Songen Gu, Shufeng Nan et al. | [Abstract](https://arxiv.org/abs/2611.15368) · [PDF](https://arxiv.org/pdf/2611.15368) | rule-assigned |
 | 2026-11-10 | Koopman Model-Based Reinforcement Learning | Wenjian Hao, Paulo C. Heredia, Shaoshuai Mou | [Abstract](https://arxiv.org/abs/2611.14186) · [PDF](https://arxiv.org/pdf/2611.14186) | rule-assigned |
 | 2026-11-10 | Elastic-WAM: Adaptive Spatiotemporal Imagination for Efficient Robot Control | Haitian Li, Tianfu Li, Xuxi Zhao, Zizheng Liu et al. | [Abstract](https://arxiv.org/abs/2611.14257) · [PDF](https://arxiv.org/pdf/2611.14257) | rule-assigned |
