@@ -12,7 +12,7 @@
 
 其中会议层 **1,360 条来源记录**，arXiv 层 **5,772 条来源记录**；**582 条规范标题**同时出现在两层。两层来源数量可相加，标题阅读数量不可直接相加。
 
-[完整会议目录](conference/README.md) · [完整 arXiv 目录](arxiv/README.md) · [在线筛选](https://dld0621.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html)
+[完整会议目录](conference/README.md) · [完整 arXiv 目录](arxiv/README.md) · [在线筛选](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html)
 
 [下载完整 JSON](../../../data/dexterous-retargeting-contact.json) · [下载完整 CSV](../../../data/dexterous-retargeting-contact.csv) · [回到全库分类](../../taxonomy/README.md)
 

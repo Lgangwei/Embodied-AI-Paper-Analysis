@@ -446,7 +446,7 @@ def render_markdown(focus: dict, root: Path) -> dict[Path, str]:
              f"范围：会议快照 **{focus['source_snapshots']['conference']}**，arXiv 快照 **{focus['source_snapshots']['arxiv']}**；最近一批人工来源核查日期 **{focus['curation_checked_on']}**，各条核查日期分别保留。", "",
              f"当前共 **{counts['reading_records']:,} 条规范标题去重阅读记录**，保留 **{counts['source_records']:,} 条会议／预印本来源记录**。这不是全网论文总数；不同标题仍可能属于同一工作。", "",
              f"其中会议层 **{counts['conference_source_records']:,} 条来源记录**，arXiv 层 **{counts['arxiv_source_records']:,} 条来源记录**；**{counts['conference_arxiv_overlap_reading_records']:,} 条规范标题**同时出现在两层。两层来源数量可相加，标题阅读数量不可直接相加。", "",
-             "[完整会议目录](conference/README.md) · [完整 arXiv 目录](arxiv/README.md) · [在线筛选](https://dld0621.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html)", "",
+             "[完整会议目录](conference/README.md) · [完整 arXiv 目录](arxiv/README.md) · [在线筛选](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html)", "",
              "[下载完整 JSON](../../../data/dexterous-retargeting-contact.json) · [下载完整 CSV](../../../data/dexterous-retargeting-contact.csv) · [回到全库分类](../../taxonomy/README.md)", "",
              "## 阅读层级", "", "| 层级 | 阅读记录 | 含义 |", "|---|---:|---|"]
     explanations = {"reviewed": "有明确的一手来源核查记录；仍须查看其审核基础与实验边界。",

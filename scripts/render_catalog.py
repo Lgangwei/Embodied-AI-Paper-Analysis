@@ -23,7 +23,7 @@ TRACK_DIR = PAPERS_DIR / "tracks"
 ARXIV_DIR = PAPERS_DIR / "arxiv"
 TAXONOMY_DIR = PAPERS_DIR / "taxonomy"
 MAX_RENDER_BYTES = 390_000
-WORKBENCH_URL = "https://dld0621.github.io/Embodied-AI-Paper-Analysis/"
+WORKBENCH_URL = "https://lgangwei.github.io/Embodied-AI-Paper-Analysis/"
 
 
 def slugify(value: str) -> str:
@@ -903,19 +903,21 @@ def render_root_readme(catalog: dict, arxiv: dict, language: str) -> str:
             "",
             f"> 面向科研工作者的可审计论文工作台：{conference_count:,} 篇近五年顶会论文、{arxiv_count:,} 篇近三年 arXiv 预印本，按 9 个一级方向、{taxonomy['subcategory_count']} 个二级子领域和 {leaf_count} 个最细论文目录组织。",
             "",
-            "[![在线工作台](https://img.shields.io/badge/在线科研工作台-打开-2563eb?style=flat-square)](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?lang=zh)",
+            "[![论文目录](https://img.shields.io/badge/论文目录-打开-2563eb?style=flat-square)](papers/README.md)",
             f"[![顶会论文](https://img.shields.io/badge/顶会论文-{conference_badge}-111827?style=flat-square)](data/papers.json)",
             f"[![arXiv](https://img.shields.io/badge/arXiv-{arxiv_badge}-b31b1b?style=flat-square)](data/arxiv_recent.json)",
             f"[![三级分类](https://img.shields.io/badge/分类-{taxonomy_badge}-0891b2?style=flat-square)](papers/taxonomy/README.md)",
             "",
             "## 快速入口",
             "",
+            "在线入口需此仓库启用 GitHub Pages。也可在仓库根目录运行 `python3 -m http.server 8000`，再访问 `http://localhost:8000/?lang=zh`。",
+            "",
             "| 目标 | 入口 |",
             "|---|---|",
-            "| 搜索、筛选、保存与导出论文 | [在线科研工作台](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?lang=zh#research-workbench) |",
+            "| 搜索、筛选、保存与导出论文 | [在线科研工作台](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?lang=zh#research-workbench) |",
             "| 从 9 个方向逐级浏览到最细专题 | [三级研究分类图](papers/taxonomy/README.md) |",
             "| 浏览近五年顶会层 | [顶会论文总览](papers/README.md) |",
-            "| 接触方法、灵巧操作与重定向文献 | [专题完整目录](papers/focus/dexterous-retargeting-contact/README.md) · [会议来源](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv 来源](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [在线筛选](https://dld0621.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |",
+            "| 接触方法、灵巧操作与重定向文献 | [专题完整目录](papers/focus/dexterous-retargeting-contact/README.md) · [会议来源](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv 来源](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [在线筛选](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |",
             "| 跨分类重定向检索、分类依据与待审 | [关联主题](papers/topics/README.md) · [分类说明](docs/taxonomy-guide.md) · [待审清单](papers/classification-review/README.md) |",
             f"| 查看更新内容、实际日期与完整性边界 | [最近更新重点]({latest_highlights}) · [更新日期与覆盖报告](docs/coverage-report.md) |",
             "| 使用机器可读数据 | [`papers.json`](data/papers.json) · [`arxiv_recent.json`](data/arxiv_recent.json) |",
@@ -1013,19 +1015,21 @@ def render_root_readme(catalog: dict, arxiv: dict, language: str) -> str:
             "",
             f"> An auditable research workbench for {conference_count:,} five-year conference papers and {arxiv_count:,} recent arXiv preprints, organized into 9 directions, {taxonomy['subcategory_count']} level-2 subfields, and {leaf_count} finest-grained paper catalogs.",
             "",
-            "[![Workbench](https://img.shields.io/badge/Research_workbench-open-2563eb?style=flat-square)](https://dld0621.github.io/Embodied-AI-Paper-Analysis/)",
+            "[![Paper index](https://img.shields.io/badge/Paper_index-open-2563eb?style=flat-square)](papers/README.md)",
             f"[![Conference](https://img.shields.io/badge/Conference-{conference_badge}-111827?style=flat-square)](data/papers.json)",
             f"[![arXiv](https://img.shields.io/badge/arXiv-{arxiv_badge}-b31b1b?style=flat-square)](data/arxiv_recent.json)",
             f"[![Taxonomy](https://img.shields.io/badge/Taxonomy-{taxonomy_badge}-0891b2?style=flat-square)](papers/taxonomy/README.md)",
             "",
             "## Start here",
             "",
+            "Hosted links require GitHub Pages to be enabled for this repository. To use the workbench locally, run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`.",
+            "",
             "| Goal | Entry point |",
             "|---|---|",
-            "| Search, filter, save, and export papers | [Interactive research workbench](https://dld0621.github.io/Embodied-AI-Paper-Analysis/#research-workbench) |",
+            "| Search, filter, save, and export papers | [Interactive research workbench](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/#research-workbench) |",
             "| Browse from nine directions to the finest specialty | [Three-level taxonomy](papers/taxonomy/README.md) |",
             "| Browse the five-year conference layer | [Conference paper overview](papers/README.md) |",
-            "| Contact methods, dexterous manipulation, and retargeting | [Complete focused catalog](papers/focus/dexterous-retargeting-contact/README.md) · [Conference sources](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv sources](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [Interactive view](https://dld0621.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |",
+            "| Contact methods, dexterous manipulation, and retargeting | [Complete focused catalog](papers/focus/dexterous-retargeting-contact/README.md) · [Conference sources](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv sources](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [Interactive view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |",
             "| Cross-topic retargeting, evidence and review | [Topic views](papers/topics/README.md) · [Classification guide](docs/taxonomy-guide.md) · [Review queue](papers/classification-review/README.md) |",
             f"| Check changes, actual freshness, and coverage boundaries | [Latest update highlights]({latest_highlights}) · [Freshness and coverage report](docs/coverage-report.md) |",
             "| Use machine-readable data | [`papers.json`](data/papers.json) · [`arxiv_recent.json`](data/arxiv_recent.json) |",

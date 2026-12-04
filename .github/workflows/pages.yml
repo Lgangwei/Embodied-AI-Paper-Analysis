@@ -16,6 +16,7 @@ concurrency:
 
 jobs:
   validate:
+    if: ${{ github.event.repository.has_pages }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

@@ -147,7 +147,7 @@
     } catch (error) {
       $('#focus-snapshots').textContent = '专题数据暂不可用，请稍后重新加载，或打开 GitHub 完整目录。';
       $('#focus-result-status').textContent = '未读取到可核对的专题数据。';
-      $('#focus-results').innerHTML = `<p class="df-error">载入失败：${escape(error.message)}。<a href="https://github.com/Dld0621/Embodied-AI-Paper-Analysis/tree/main/papers/focus/dexterous-retargeting-contact">打开 GitHub 目录 ↗</a></p>`;
+      $('#focus-results').innerHTML = `<p class="df-error">载入失败：${escape(error.message)}。<a href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/tree/main/papers/focus/dexterous-retargeting-contact">打开 GitHub 目录 ↗</a></p>`;
     }
   }
   $('#focus-controls').addEventListener('submit', event => event.preventDefault());

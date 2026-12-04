@@ -8,19 +8,21 @@
 
 > 面向科研工作者的可审计论文工作台：4,535 篇近五年顶会论文、27,291 篇近三年 arXiv 预印本，按 9 个一级方向、42 个二级子领域和 168 个最细论文目录组织。
 
-[![在线工作台](https://img.shields.io/badge/在线科研工作台-打开-2563eb?style=flat-square)](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?lang=zh)
+[![论文目录](https://img.shields.io/badge/论文目录-打开-2563eb?style=flat-square)](papers/README.md)
 [![顶会论文](https://img.shields.io/badge/顶会论文-4%2C535-111827?style=flat-square)](data/papers.json)
 [![arXiv](https://img.shields.io/badge/arXiv-27%2C291-b31b1b?style=flat-square)](data/arxiv_recent.json)
 [![三级分类](https://img.shields.io/badge/分类-9%E2%86%9242%E2%86%92168-0891b2?style=flat-square)](papers/taxonomy/README.md)
 
 ## 快速入口
 
+在线入口需此仓库启用 GitHub Pages。也可在仓库根目录运行 `python3 -m http.server 8000`，再访问 `http://localhost:8000/?lang=zh`。
+
 | 目标 | 入口 |
 |---|---|
-| 搜索、筛选、保存与导出论文 | [在线科研工作台](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?lang=zh#research-workbench) |
+| 搜索、筛选、保存与导出论文 | [在线科研工作台](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?lang=zh#research-workbench) |
 | 从 9 个方向逐级浏览到最细专题 | [三级研究分类图](papers/taxonomy/README.md) |
 | 浏览近五年顶会层 | [顶会论文总览](papers/README.md) |
-| 接触方法、灵巧操作与重定向文献 | [专题完整目录](papers/focus/dexterous-retargeting-contact/README.md) · [会议来源](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv 来源](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [在线筛选](https://dld0621.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |
+| 接触方法、灵巧操作与重定向文献 | [专题完整目录](papers/focus/dexterous-retargeting-contact/README.md) · [会议来源](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv 来源](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [在线筛选](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |
 | 跨分类重定向检索、分类依据与待审 | [关联主题](papers/topics/README.md) · [分类说明](docs/taxonomy-guide.md) · [待审清单](papers/classification-review/README.md) |
 | 查看更新内容、实际日期与完整性边界 | [最近更新重点](docs/catalog-refresh-2026-11-22-highlights.md) · [更新日期与覆盖报告](docs/coverage-report.md) |
 | 使用机器可读数据 | [`papers.json`](data/papers.json) · [`arxiv_recent.json`](data/arxiv_recent.json) |
@@ -50,7 +52,7 @@
 
 **研究流程：** 观测 → 策略学习 → 动作策略 → 机器人执行
 
-[打开合并论文视图](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models#research-workbench) · [顶会目录](papers/tracks/policy-learning-embodied-foundation-models.md) · [arXiv 目录](papers/arxiv/policy-learning-embodied-foundation-models/README.md)
+[打开合并论文视图](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models#research-workbench) · [顶会目录](papers/tracks/policy-learning-embodied-foundation-models.md) · [arXiv 目录](papers/arxiv/policy-learning-embodied-foundation-models/README.md)
 
 | 二级子领域 | 顶会 | arXiv | 三级专题与论文目录 |
 |---|---:|---:|---|
@@ -69,7 +71,7 @@
 
 **研究流程：** 物体 → 任务约束 → 规划 → 操作
 
-[打开合并论文视图](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?track=Arm%20%26%20General%20Object%20Manipulation#research-workbench) · [顶会目录](papers/tracks/arm-general-object-manipulation.md) · [arXiv 目录](papers/arxiv/arm-general-object-manipulation/README.md)
+[打开合并论文视图](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Arm%20%26%20General%20Object%20Manipulation#research-workbench) · [顶会目录](papers/tracks/arm-general-object-manipulation.md) · [arXiv 目录](papers/arxiv/arm-general-object-manipulation/README.md)
 
 | 二级子领域 | 顶会 | arXiv | 三级专题与论文目录 |
 |---|---:|---:|---|
@@ -87,7 +89,7 @@
 
 **研究流程：** 人类或机器人观测 → 交互表征 → 手部映射与控制 → 灵巧执行
 
-[打开合并论文视图](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation#research-workbench) · [顶会目录](papers/tracks/dexterous-hands-retargeting-teleoperation.md) · [arXiv 目录](papers/arxiv/dexterous-hands-retargeting-teleoperation/README.md)
+[打开合并论文视图](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation#research-workbench) · [顶会目录](papers/tracks/dexterous-hands-retargeting-teleoperation.md) · [arXiv 目录](papers/arxiv/dexterous-hands-retargeting-teleoperation/README.md)
 
 | 二级子领域 | 顶会 | arXiv | 三级专题与论文目录 |
 |---|---:|---:|---|
@@ -106,7 +108,7 @@
 
 **研究流程：** 传感数据 → 地图与目标 → 规划 → 导航
 
-[打开合并论文视图](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination#research-workbench) · [顶会目录](papers/tracks/navigation-localization-multi-robot-coordination.md) · [arXiv 目录](papers/arxiv/navigation-localization-multi-robot-coordination/README.md)
+[打开合并论文视图](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination#research-workbench) · [顶会目录](papers/tracks/navigation-localization-multi-robot-coordination.md) · [arXiv 目录](papers/arxiv/navigation-localization-multi-robot-coordination/README.md)
 
 | 二级子领域 | 顶会 | arXiv | 三级专题与论文目录 |
 |---|---:|---:|---|
@@ -124,7 +126,7 @@
 
 **研究流程：** 参考动作 → 接触与地形 → 全身控制 → 运动
 
-[打开合并论文视图](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?track=Legged%20Locomotion%20%26%20Whole-body%20Control#research-workbench) · [顶会目录](papers/tracks/legged-locomotion-whole-body-control.md) · [arXiv 目录](papers/arxiv/legged-locomotion-whole-body-control/README.md)
+[打开合并论文视图](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Legged%20Locomotion%20%26%20Whole-body%20Control#research-workbench) · [顶会目录](papers/tracks/legged-locomotion-whole-body-control.md) · [arXiv 目录](papers/arxiv/legged-locomotion-whole-body-control/README.md)
 
 | 二级子领域 | 顶会 | arXiv | 三级专题与论文目录 |
 |---|---:|---:|---|
@@ -143,7 +145,7 @@
 
 **研究流程：** 传感观测 → 表征 → 状态估计 → 任务信息
 
-[打开合并论文视图](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?track=Perception%2C%20Representation%20%26%20State%20Estimation#research-workbench) · [顶会目录](papers/tracks/perception-representation-state-estimation.md) · [arXiv 目录](papers/arxiv/perception-representation-state-estimation/README.md)
+[打开合并论文视图](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Perception%2C%20Representation%20%26%20State%20Estimation#research-workbench) · [顶会目录](papers/tracks/perception-representation-state-estimation.md) · [arXiv 目录](papers/arxiv/perception-representation-state-estimation/README.md)
 
 | 二级子领域 | 顶会 | arXiv | 三级专题与论文目录 |
 |---|---:|---:|---|
@@ -162,7 +164,7 @@
 
 **研究流程：** 经验 → 预测模型与知识 → 推理与规划 → 闭环决策
 
-[打开合并论文视图](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning#research-workbench) · [顶会目录](papers/tracks/world-models-planning-embodied-reasoning.md) · [arXiv 目录](papers/arxiv/world-models-planning-embodied-reasoning/README.md)
+[打开合并论文视图](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning#research-workbench) · [顶会目录](papers/tracks/world-models-planning-embodied-reasoning.md) · [arXiv 目录](papers/arxiv/world-models-planning-embodied-reasoning/README.md)
 
 | 二级子领域 | 顶会 | arXiv | 三级专题与论文目录 |
 |---|---:|---:|---|
@@ -180,7 +182,7 @@
 
 **研究流程：** 数据或环境 → 生成与验证 → 实验 → 证据
 
-[打开合并论文视图](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?track=Data%2C%20Simulation%20%26%20Evaluation#research-workbench) · [顶会目录](papers/tracks/data-simulation-evaluation.md) · [arXiv 目录](papers/arxiv/data-simulation-evaluation/README.md)
+[打开合并论文视图](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Data%2C%20Simulation%20%26%20Evaluation#research-workbench) · [顶会目录](papers/tracks/data-simulation-evaluation.md) · [arXiv 目录](papers/arxiv/data-simulation-evaluation/README.md)
 
 | 二级子领域 | 顶会 | arXiv | 三级专题与论文目录 |
 |---|---:|---:|---|
@@ -200,7 +202,7 @@
 
 **研究流程：** 软硬件需求 → 设计 → 集成 → 部署
 
-[打开合并论文视图](https://dld0621.github.io/Embodied-AI-Paper-Analysis/?track=Robot%20Hardware%20%26%20Systems#research-workbench) · [顶会目录](papers/tracks/robot-hardware-systems.md) · [arXiv 目录](papers/arxiv/robot-hardware-systems/README.md)
+[打开合并论文视图](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Robot%20Hardware%20%26%20Systems#research-workbench) · [顶会目录](papers/tracks/robot-hardware-systems.md) · [arXiv 目录](papers/arxiv/robot-hardware-systems/README.md)
 
 | 二级子领域 | 顶会 | arXiv | 三级专题与论文目录 |
 |---|---:|---:|---|
