@@ -1,12 +1,12 @@
 # Flexible & Soft Objects · 柔性与软体物体
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Deformable%20Object%20Manipulation&specialty=Flexible%20%26%20Soft%20Objects#research-workbench)
 
-> 15 conference papers · 59 recent arXiv papers
+> 16 conference papers · 59 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,13 +20,14 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (15)
+## Conference papers (16)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | Dual Quaternion based Compliant Movement Primitives for Deformable Object Manipulation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695696) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695696) | rule-assigned |
 | 2026 | LeHome: A Simulation Environment for Deformable Object Manipulation in Household Scenarios | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2604.22363) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696568) | rule-assigned |
 | 2026 | NovaFlow: Zero-Shot Manipulation via Actionable Flow from Generated Videos | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.08568) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696411) | rule-assigned |
+| 2026 | MrGrasp: A Multi-Rate Vision–Tactile–Language–Action Framework for Gentle Grasping of Fragile Deformable Objects | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS61738.2026.11776168) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776168) | rule-assigned |
 | 2025 | Deformpam: Data-Efficient Learning for Long-Horizon Deformable Object Manipulation Via Preference-Based Action Alignment | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2410.11584) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127926) | rule-assigned |
 | 2024 | Collaborative Manipulation of Deformable Objects with Predictive Obstacle Avoidance | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2401.16560) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10609995) | rule-assigned |
 | 2024 | DeformNet: Latent Space Modeling and Dynamics Prediction for Deformable Object Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2402.07648) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611243) | rule-assigned |
@@ -34,7 +35,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | SculptBot: Pre-Trained Models for 3D Deformable Object Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2309.08728) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610899) | rule-assigned |
 | 2023 | Autonomous Manipulation Learning for Similar Deformable Objects via Only One Demonstration | CVPR · Manipulation | [Paper](https://doi.org/10.1109/CVPR52729.2023.01637) · [Publisher](https://doi.org/10.1109/CVPR52729.2023.01637) | rule-assigned |
 | 2023 | Bi-Manual Manipulation of Multi-Component Garments towards Robot-Assisted Dressing | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161335) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161335) | rule-assigned |
-| 2023 | Goal-Conditioned Action Space Reduction for Deformable Object Manipulation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161541) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161541) | rule-assigned |
+| 2023 | Goal-Conditioned Action Space Reduction for Deformable Object Manipulation | ICRA · Manipulation | [Paper](https://eprints.whiterose.ac.uk/197058/1/ICRA23_1884_FI.pdf) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161541) | rule-assigned |
 | 2023 | Multi-Dimensional Deformable Object Manipulation Using Equivariant Models | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS55552.2023.10341618) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341618) | rule-assigned |
 | 2023 | SoftGPT: Learn Goal-Oriented Soft Object Manipulation Skills by Generative Pre-Trained Heterogeneous Graph Transformer | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2306.12677) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341846) | rule-assigned |
 | 2022 | ToolFlowNet: Robotic Manipulation with Tools via Predicting Tool Flow from Point Clouds | CoRL · Manipulation | [Paper](https://arxiv.org/abs/2211.09006) · [Index](https://dblp.org/rec/conf/corl/SeitaWSLEH22) | rule-assigned |

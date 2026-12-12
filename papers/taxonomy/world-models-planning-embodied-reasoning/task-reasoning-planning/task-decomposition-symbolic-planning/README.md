@@ -1,12 +1,12 @@
 # Task Decomposition & Symbolic Planning · 任务分解与符号规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Task%20Reasoning%20%26%20Planning&specialty=Task%20Decomposition%20%26%20Symbolic%20Planning#research-workbench)
 
-> 49 conference papers · 231 recent arXiv papers
+> 51 conference papers · 233 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (49)
+## Conference papers (51)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -30,6 +30,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Privacy-aware LLM-assisted Task Planning for Home Robots | ICRA · Llm | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696813) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696813) | rule-assigned |
 | 2026 | PSALM-V: Automating Symbolic Planning in Interactive Visual Environments with Large Language Models | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2506.20097) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695799) | rule-assigned |
 | 2026 | VeriGraph: Scene Graphs for Execution Verifiable Robot Planning | ICRA · Scene Graph | [Paper](https://arxiv.org/pdf/2411.10446) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697591) | rule-assigned |
+| 2026 | FISRF: Flexible Instructional Scaffolding Reflection Framework for Robotics Task Planning with Large Language Model | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2610.35686) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777396) | rule-assigned |
+| 2026 | LLM-Grounded Dynamic Task Planning with Hierarchical Temporal Logic for Human-Aware Multi-Robot Handover | IROS · Robot Hand | [Paper](https://arxiv.org/pdf/2602.09472) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776615) | rule-assigned |
 | 2025 | BadRobot: Jailbreaking Embodied LLM Agents in the Physical World | ICLR · Llm | [Paper](https://arxiv.org/abs/2407.20242) · [Index](https://dblp.org/rec/conf/iclr/ZhangZ00YLXWHLG25) | rule-assigned |
 | 2025 | MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Model for Embodied Task Planning | ICLR · Language Model | [Paper](https://arxiv.org/abs/2512.16909) · [Index](https://dblp.org/rec/journals/corr/abs-2512-16909) | rule-assigned |
 | 2025 | REI-Bench: Can Embodied Agents Understand Vague Human Instructions in Task Planning? | ICLR · Embodied Agent | [Paper](https://arxiv.org/abs/2505.10872) · [Index](https://dblp.org/rec/journals/corr/abs-2505-10872) | rule-assigned |
@@ -74,10 +76,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Robot Skill Learning with Identification of Preconditions and Postconditions via Level Set Estimation | IROS · Skill Learning | [Paper](https://doi.org/10.1109/IROS47612.2022.9981933) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981933) | rule-assigned |
 | 2022 | Toward Efficient Task Planning for Dual-Arm Tabletop Object Rearrangement | IROS · Object Rearrangement | [Paper](https://arxiv.org/pdf/2207.08078) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981715) | rule-assigned |
 
-## Recent arXiv papers (231)
+## Recent arXiv papers (233)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents | Siyuan Li, Zhiyong Lu, Taiyan Lang, Yichao Zhu et al. | [Abstract](https://arxiv.org/abs/2612.16165) · [PDF](https://arxiv.org/pdf/2612.16165) | rule-assigned |
+| 2026-12-09 | When and What to Query in Robot Task Planning under Partial Observability | Changmin Park, Seongah Park, Nayoung Kim, Sungjin Park et al. | [Abstract](https://arxiv.org/abs/2612.14322) · [PDF](https://arxiv.org/pdf/2612.14322) | rule-assigned |
 | 2026-12-01 | From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction | Haoyi Zheng, Daniel Sliwowski, Dongheui Lee | [Abstract](https://arxiv.org/abs/2612.01741) · [PDF](https://arxiv.org/pdf/2612.01741) | rule-assigned |
 | 2026-11-27 | Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments | Anqi Li, Yijia Weng, Yang You, Yining Hong et al. | [Abstract](https://arxiv.org/abs/2611.37955) · [PDF](https://arxiv.org/pdf/2611.37955) | rule-assigned |
 | 2026-11-16 | WTR-Drive: World-Task Decomposition with Structured Risk Supervision for End-to-End Driving | Haoyu Xing, Shaobing Ding, Guanglei Zhao, Guanhua Zhao et al. | [Abstract](https://arxiv.org/abs/2611.20510) · [PDF](https://arxiv.org/pdf/2611.20510) | rule-assigned |

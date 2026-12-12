@@ -1,13 +1,67 @@
 # 机械臂接触操作与装配 · 18
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 分组入口](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [GelSight FlexiRay: Breaking Planar Limits by Harnessing Large Deformations for Flexible,Full-Coverage Multimodal Sensing](https://arxiv.org/abs/2411.18979) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配 |
+| [Generalizing 6-DoF Grasp Detection via Domain Prior Knowledge](https://arxiv.org/pdf/2404.01727) | 2024 · CVPR | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Grasping and Rolling In-plane Manipulation Using Deployable Tape spring Appendages](https://arxiv.org/abs/2412.00268) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Grasping Object: Challenges and Innovations in Robotics and Virtual Reality](https://arxiv.org/abs/2411.06244) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互 |
+| [Gravity-aware Grasp Generation with Implicit Grasp Mode Selection for Underactuated Hands](https://arxiv.org/pdf/2312.11804) | 2024 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [H-MaP: An Iterative and Hybrid Sequential Manipulation Planner](https://arxiv.org/abs/2403.10436) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [HACMan++: Spatially-Grounded Motion Primitives for Manipulation](https://arxiv.org/abs/2407.08585) | 2024 · RSS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [HAGrasp: Hybrid Action Grasp Control in Cluttered Scenes using Deep Reinforcement Learning](https://doi.org/10.1109/ICRA57147.2024.10610852) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [Haptics in Micro- and Nano-Manipulation](https://arxiv.org/abs/2412.06917) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [Harnessing with Twisting: Single-Arm Deformable Linear Object Manipulation for Industrial Harnessing Task](https://arxiv.org/pdf/2410.10729) | 2024 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [HASHI: Highly Adaptable Seafood Handling Instrument for Manipulation in Industrial Settings](https://arxiv.org/pdf/2311.02277) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
+| [Hierarchical Adaptive Motion Planning with Nonlinear Model Predictive Control for Safety-Critical Collaborative Loco-Manipulation](https://arxiv.org/abs/2411.10699) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC、足式与全身多接触 |
+| [Highly-Efficient Differentiable Simulation for Robotics](https://arxiv.org/abs/2409.07107) | 2024 · arXiv | 宽范围待审候选 | 数据集、仿真与数据生成、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [How Physics and Background Attributes Impact Video Transformers in Robotic Manipulation: A Case Study on Planar Pushing](https://arxiv.org/pdf/2310.02044) | 2024 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Human-inspired Grasping Strategies of Fresh Fruits and Vegetables Applied to Robotic Manipulation](https://arxiv.org/abs/2410.22893) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
+| [Human-Robot Interface for Teleoperated Robotized Planetary Sample Collection and Assembly](https://arxiv.org/abs/2406.08946) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [ICGNet: A Unified Approach for Instance-Centric Grasping](https://arxiv.org/pdf/2401.09939) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Immersive Human-in-the-Loop Control: Real-Time 3D Surface Meshing and Physics Simulation](https://arxiv.org/pdf/2412.13752) | 2024 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配、物理人机交互与触觉交互 |
+| [Impact-Aware Control using Time-Invariant Reference Spreading](https://arxiv.org/abs/2411.09870) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Impact-Aware Robotic Manipulation: Quantifying the Sim-To-Real Gap for Velocity Jumps](https://arxiv.org/abs/2411.06319) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [Improved M4M: Faster and Richer Planning for Manipulation Among Movable Objects in Cluttered 3D Workspaces](https://doi.org/10.1109/ICRA57147.2024.10611234) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [Kinematic-aware Prompting for Generalizable Articulated Object Manipulation with LLMs](https://arxiv.org/pdf/2311.02847) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [Learning Beyond Rigid Manipulation with Hybrid Soft-Rigid Robots](https://arxiv.org/abs/2410.07787) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Learning Bimanual Manipulation Policies for Bathing Bed-bound People](https://hdl.handle.net/10044/1/118859) | 2024 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配 |
+| [Learning Differentiable Tensegrity Dynamics using Graph Neural Networks](https://arxiv.org/abs/2410.12216) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、接触力学与物理可行性、机械臂接触操作与装配、足式与全身多接触 |
+| [Learning Extrinsic Dexterity with Parameterized Manipulation Primitives](https://arxiv.org/pdf/2310.17785) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [Learning Goal-Directed Object Pushing in Cluttered Scenes With Location-Based Attention](https://arxiv.org/abs/2403.17667) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Learning thin deformable object manipulation with a multi-sensory integrated soft hand](https://arxiv.org/abs/2411.13952) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
+| [Learning Visuotactile Estimation and Control for Non-prehensile Manipulation under Occlusions](https://arxiv.org/abs/2412.13157) | 2024 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
+| [Locomotion as Manipulation with ReachBot](https://arxiv.org/abs/2407.00973) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、足式与全身多接触 |
+| [LORIS: A Lightweight Free-Climbing Robot for Extreme Terrain Exploration](https://doi.org/10.1109/ICRA57147.2024.10611653) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [M2CURL: Sample-Efficient Multimodal Reinforcement Learning via Self-Supervised Representation Learning for Robotic Manipulation](https://arxiv.org/abs/2401.17032) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [ManipLLM: Embodied Multimodal Large Language Model for Object-Centric Robotic Manipulation](https://arxiv.org/pdf/2312.16217) | 2024 · CVPR | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI](https://arxiv.org/abs/2410.00425) | 2024 · arXiv | 宽范围待审候选 | 数据集、仿真与数据生成、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [ManiWAV: Learning Robot Manipulation from In-the-Wild Audio-Visual Data](https://arxiv.org/abs/2406.19464) | 2024 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [MANUS: Markerless Grasp Capture Using Articulated 3D Gaussians](https://arxiv.org/pdf/2312.02137) | 2024 · CVPR | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [MeshDMP: Motion Planning on Discrete Manifolds using Dynamic Movement Primitives](https://arxiv.org/abs/2410.15123) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [Micromanipulation System for Microscale Magnetic Component Alignment and Assembly](https://arxiv.org/abs/2410.00222) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [MORPHeus: a Multimodal One-armed Robot-assisted Peeling System with Human Users In-the-loop](https://arxiv.org/abs/2404.06570) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [Motion Planning for Object Manipulation by Edge-Rolling](https://arxiv.org/pdf/2410.09301) | 2024 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [Multi-GraspLLM: A Multimodal LLM for Multi-Hand Semantic Guided Grasp Generation](https://arxiv.org/abs/2412.08468) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
+| [Multi-layered Safety of Redundant Robot Manipulators via Task-oriented Planning and Control](https://arxiv.org/abs/2410.17742) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
+| [MultiPLY: A Multisensory Object-Centric Embodied Large Language Model in 3D World](https://arxiv.org/abs/2401.08577) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
+| [NaturalVLM: Leveraging Fine-grained Natural Language for Affordance-Guided Visual Manipulation](https://arxiv.org/abs/2403.08355) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Navigation and 3D Surface Reconstruction from Passive Whisker Sensing](https://arxiv.org/abs/2406.06038) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Non-Prehensile Aerial Manipulation using Model-Based Deep Reinforcement Learning](https://arxiv.org/abs/2407.00889) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Novel Non-Prehensile Rolling Problem: Modelling and Balance Control of Pendulum-Driven Reconfigurable Disks Motion with Magnetic Coupling in Simulation](https://arxiv.org/abs/2411.04279) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配 |
+| [On performing non-prehensile rolling manipulations: Stabilizing synchronous motions of Butterfly robots⋆](https://doi.org/10.1109/IROS58592.2024.10801522) | 2024 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Online Elasticity Estimation and Material Sorting Using Standard Robot Grippers](https://arxiv.org/abs/2401.08298) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Online Learning of Continuous Signed Distance Fields Using Piecewise Polynomials](https://arxiv.org/abs/2401.07698) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [Opt2Skill: Imitating Dynamically-feasible Whole-Body Trajectories for Versatile Humanoid Loco-Manipulation](https://arxiv.org/abs/2409.20514) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、足式与全身多接触 |
+| [Optimization-Driven Design of Monolithic Soft-Rigid Grippers](https://arxiv.org/abs/2412.07556) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
+| [PANDORA: The Open-Source, Structurally Elastic Humanoid Robot](https://arxiv.org/abs/2407.18558) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
+| [PaperBot: Learning to Design Real-World Tools Using Paper](https://arxiv.org/abs/2403.09566) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
 | [Pedipulate: Enabling Manipulation Skills using a Quadruped Robot’s Leg](https://arxiv.org/abs/2402.10837) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
 | [phloSAR: a Portable, High-Flow Pressure Supply and Regulator Enabling Untethered Operation of Large Pneumatic Soft Robots](https://arxiv.org/abs/2403.01086) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
 | [Physics-Aware Iterative Learning and Prediction of Saliency Map for Bimanual Grasp Planning](https://arxiv.org/abs/2404.08944) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC、灵巧操作与手内任务 |
@@ -54,62 +108,494 @@
 | [The Fractal Hand-II: Reviving a Classic Mechanism for Contemporary Grasping Challenges](https://arxiv.org/pdf/2309.08766) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
 | [The Power of the Senses: Generalizable Manipulation from Vision and Touch through Masked Multimodal Learning](https://arxiv.org/pdf/2311.00924) | 2024 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
 | [Torsion Resistant Strain Limiting Layers Enable High Grip Strength of Electrically-Driven Handed Shearing Auxetic Grippers](https://arxiv.org/abs/2412.07976) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配 |
-| [Towards human-like kinematics in industrial robotic arms: a case study on a UR3 robot](https://arxiv.org/abs/2409.17114) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、物理人机交互与触觉交互 |
-| [Towards Natural Language-Driven Assembly Using Foundation Models](https://arxiv.org/abs/2406.16093) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Towards Open-World Grasping with Large Vision-Language Models](https://arxiv.org/abs/2406.18722) | 2024 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
-| [Towards Robotic Tree Manipulation: Leveraging Graph Representations](https://arxiv.org/pdf/2311.07479) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [TRANSIC: Sim-to-Real Policy Transfer by Learning from Online Correction](https://arxiv.org/abs/2405.10315) | 2024 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、残差方法与执行修正、机械臂接触操作与装配 |
-| [Triplane Grasping: Efficient 6-DoF Grasping with Single RGB Images](https://arxiv.org/abs/2410.15879) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Two-Finger Soft Gripper Force Modulation via Kinesthetic Feedback](https://arxiv.org/abs/2410.01078) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配 |
-| [Uncovering the Secrets of Human-Like Movement: A Fresh Perspective on Motion Planning](https://arxiv.org/abs/2409.10747) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC |
-| [Under-actuated Robotic Gripper with Multiple Grasping Modes Inspired by Human Finger](https://arxiv.org/pdf/2403.12502) | 2024 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Underactuated Control of Multiple Soft Pneumatic Actuators via Stable Inversion](https://arxiv.org/abs/2406.04666) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Use the Force, Bot! -- Force-Aware ProDMP with Event-Based Replanning](https://arxiv.org/abs/2409.11144) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Variable-Speed Teaching-Playback as Real-World Data Augmentation for Imitation Learning](https://arxiv.org/abs/2412.03252) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配 |
-| [Vision-based Manipulation of Transparent Plastic Bags in Industrial Setups](https://arxiv.org/abs/2411.09623) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Visual Feedback Control of an Underactuated Hand for Grasping Brittle and Soft Foods](https://doi.org/10.1109/ICRA57147.2024.10610649) | 2024 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
-| [Visual Manipulation with Legs](https://arxiv.org/abs/2410.11345) | 2024 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、足式与全身多接触 |
-| [Visual Servoing Based on 3D Features: Design and Implementation for Robotic Insertion Tasks](https://arxiv.org/abs/2405.18830) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Wheelchair Maneuvering with a Single-Spherical-Wheeled Balancing Mobile Manipulator](https://arxiv.org/abs/2404.13206) | 2024 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触、物理人机交互与触觉交互 |
-| [Active Acoustic Sensing for Robot Manipulation](https://arxiv.org/pdf/2308.01600) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
-| [Active Planar Mass Distribution Estimation with Robotic Manipulation](https://doi.org/10.1109/IROS55552.2023.10342506) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Bagging by Learning to Singulate Layers Using Interactive Perception](https://arxiv.org/pdf/2303.16898) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [BaRiFlex: A Robotic Gripper with Versatility and Collision Robustness for Robot Learning](https://arxiv.org/abs/2312.05323) | 2023 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
-| [Bi-Manual Manipulation of Multi-Component Garments towards Robot-Assisted Dressing](https://doi.org/10.1109/ICRA48891.2023.10161335) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
-| [Bootstrapping the Dynamic Gait Controller of the Soft Robot Arm](https://doi.org/10.1109/ICRA48891.2023.10160579) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Code as Policies: Language Model Programs for Embodied Control](https://arxiv.org/pdf/2209.07753) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [CoGrasp: 6-DoF Grasp Generation for Human-Robot Collaboration](https://arxiv.org/pdf/2210.03173) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、物理人机交互与触觉交互 |
-| [Decoupling Skill Learning from Robotic Control for Generalizable Object Manipulation](https://arxiv.org/pdf/2303.04016) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
-| [Demonstration-guided Optimal Control for Long-term Non-prehensile Planar Manipulation](https://arxiv.org/pdf/2212.12814) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
-| [Employing Multi-Layer, Sensorised Kirigami Grippers for Single-Grasp Based Identification of Objects and Force Exertion Estimation](https://doi.org/10.1109/IROS55552.2023.10341390) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
-| [Fast Whole-Body Strain Regulation in Continuum Robots](https://arxiv.org/abs/2312.06039) | 2023 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
-| [Fast, Reliable Constrained Manipulation Using a VSA Driven Planar Robot](https://doi.org/10.1109/ICRA48891.2023.10160318) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
-| [Geometry Matching for Multi-Embodiment Grasping](https://arxiv.org/abs/2312.03864) | 2023 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Grasp Stability Assessment Through Attention-Guided Cross-Modality Fusion and Transfer Learning](https://arxiv.org/pdf/2308.00980) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
-| [Grasp State Classification in Agricultural Manipulation](https://doi.org/10.1109/IROS55552.2023.10341881) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Grey-Box Learning of Adaptive Manipulation Primitives for Robotic Assembly](https://doi.org/10.1109/ICRA48891.2023.10161077) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Hardware-in-the-Loop Simulation of Vehicle-Manipulator Systems for Physical Interaction Tasks](https://repositum.tuwien.at/bitstream/20.500.12708/193765/1/Das-2023-Hardware-in-the-Loop%20Simulation%20of%20Vehicle-Manipulator%20Systems%20fo...-am.pdf) | 2023 · IROS | 宽范围待审候选 | 数据集、仿真与数据生成、机械臂接触操作与装配 |
-| [Hardware-in-the-Loop Simulator with Low-Thrust Actuator for Free-Flying Robot's Omni-Directional Control](https://doi.org/10.1109/ICRA48891.2023.10161499) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配 |
-| [Hierarchical Adaptive Control for Collaborative Manipulation of a Rigid Object by Quadrupedal Robots](https://arxiv.org/pdf/2303.06741) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
-| [Hierarchical Whole-body Control of the cable-Suspended Aerial Manipulator endowed with Winch-based Actuation](https://arxiv.org/pdf/2305.16466) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
-| [Human-in-the-Loop Task and Motion Planning for Imitation Learning](https://arxiv.org/abs/2310.16014) | 2023 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
-| [Human-Robot Collaboration for Unknown Flexible Surface Exploration and Treatment Based on Mesh Iterative Learning Control](https://figshare.com/articles/conference_contribution/Human-robot_collaboration_for_unknown_flexible_surface_exploration_and_treatment_based_on_mesh_iterative_learning_control/24470761) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、物理人机交互与触觉交互 |
-| [Image-Based Visual Servo Control for Aerial Manipulation Using a Fully-Actuated UAV](https://arxiv.org/pdf/2306.16530) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Immersive Demonstrations are the Key to Imitation Learning](https://arxiv.org/pdf/2301.09157) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务 |
-| [Labelling Lightweight Robot Energy Consumption: A Mechatronics-Based Benchmarking Metric Set](https://portal.findresearcher.sdu.dk/da/publications/de0bdfdf-d10d-489c-8b05-c0af5c9aaea5) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Learning Arm-Assisted Fall Damage Reduction and Recovery for Legged Mobile Manipulators](https://arxiv.org/pdf/2303.05486) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触 |
-| [Learning Hybrid Actor-Critic Maps for 6D Non-Prehensile Manipulation](https://arxiv.org/pdf/2305.03942) | 2023 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Learning Reusable Manipulation Strategies](https://arxiv.org/abs/2311.03293) | 2023 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
-| [Learning-Free Grasping of Unknown Objects Using Hidden Superquadrics](https://arxiv.org/abs/2305.06591) | 2023 · RSS | 宽范围待审候选 | 接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配 |
-| [M2T2: Multi-Task Masked Transformer for Object-centric Pick and Place](https://arxiv.org/abs/2311.00926) | 2023 · CoRL | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Manipulator control of the Robotized TMS System with Incurved TMS Coil Case](https://arxiv.org/abs/2312.04868) | 2023 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
-| [Multi-Layered Reasoning from a Single Viewpoint for Learning See-Through Grasping](https://arxiv.org/abs/2312.09822) | 2023 · arXiv | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Natural Language Instruction Understanding for Robotic Manipulation: a Multisensory Perception Approach](https://doi.org/10.1109/ICRA48891.2023.10160906) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互 |
-| [Nonprehensile Planar Manipulation through Reinforcement Learning with Multimodal Categorical Exploration](https://arxiv.org/pdf/2308.02459) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务 |
-| [Optimal Decision Making in Robotic Assembly and Other Trial-and-Error Tasks](https://arxiv.org/pdf/2301.10846) | 2023 · IROS | 宽范围待审候选 | 接触、力与阻抗控制、机械臂接触操作与装配 |
-| [Planning for Complex Non-prehensile Manipulation Among Movable Objects by Interleaving Multi-Agent Pathfinding and Physics-Based Simulation](https://arxiv.org/pdf/2303.13352) | 2023 · ICRA | 宽范围待审候选 | 接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配、接触规划、优化与 MPC |
 
 ## 逐条纳入证据
+
+### GelSight FlexiRay: Breaking Planar Limits by Harnessing Large Deformations for Flexible,Full-Coverage Multimodal Sensing
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.18979)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, tactile, compliance, compliant, contact force, tactile sensor, tactile sensors, force, grippers。
+
+### Generalizing 6-DoF Grasp Detection via Domain Prior Knowledge
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[CVPR / conference](https://doi.org/10.1109/CVPR52733.2024.01714) · [arXiv / arxiv](https://arxiv.org/abs/2404.01727)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, benchmark。
+
+### Grasping and Rolling In-plane Manipulation Using Deployable Tape spring Appendages
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2412.00268)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, robot arm, manipulator, manipulators。
+
+### Grasping Object: Challenges and Innovations in Robotics and Virtual Reality
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.06244)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: haptic, simulation, haptic feedback。
+
+### Gravity-aware Grasp Generation with Implicit Grasp Mode Selection for Underactuated Hands
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10801600) · [arXiv / arxiv](https://arxiv.org/abs/2312.11804)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, dataset, data generation, simulation, force。
+
+### H-MaP: An Iterative and Hybrid Sequential Manipulation Planner
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2403.10436)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: planner；abstract: contact, simulation, tool use, planning, planner, contact mode。
+
+### HACMan++: Spatially-Grounded Motion Primitives for Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[RSS / conference](https://dblp.org/rec/conf/rss/JiangWZ0H24) · [arXiv / arxiv](https://arxiv.org/abs/2407.08585)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, gripper。
+
+### HAGrasp: Hybrid Action Grasp Control in Cluttered Scenes using Deep Reinforcement Learning
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10610852)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, robotic arm, gripper, planning。
+
+### Haptics in Micro- and Nano-Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2412.06917)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, haptic, manipulators。
+
+### Harnessing with Twisting: Single-Arm Deformable Linear Object Manipulation for Industrial Harnessing Task
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802801) · [arXiv / arxiv](https://arxiv.org/abs/2410.10729)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: tactile, force torque, force, torque, robot arm, insertion, planner, model predictive control, mpc。
+
+### HASHI: Highly Adaptable Seafood Handling Instrument for Manipulation in Industrial Settings
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10611022)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dexterous, in hand manipulation, force torque, force, torque, gripper。
+
+### Hierarchical Adaptive Motion Planning with Nonlinear Model Predictive Control for Safety-Critical Collaborative Loco-Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC、足式与全身多接触。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.10699)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: planning, model predictive control；abstract: contact, forces, planning, planner, model predictive control, legged, locomotion。
+
+### Highly-Efficient Differentiable Simulation for Robotics
+
+- 阅读层级：**宽范围待审候选**；分组：数据集、仿真与数据生成、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2409.07107)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: simulation；abstract: contact, friction, frictional, benchmark, simulation, manipulator, trajectory optimization。
+
+### How Physics and Background Attributes Impact Video Transformers in Robotic Manipulation: A Case Study on Planar Pushing
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802583)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: friction, dataset, data collection。
+
+### Human-inspired Grasping Strategies of Fresh Fruits and Vegetables Applied to Robotic Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.22893)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: multi fingered, compliant, gripper。
+
+### Human-Robot Interface for Teleoperated Robotized Planetary Sample Collection and Assembly
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2406.08946)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: assembly；abstract: haptic, forces, assembly。
+
+### ICGNet: A Unified Approach for Instance-Centric Grasping
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10611725) · [arXiv / arxiv](https://arxiv.org/abs/2401.09939)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: compliant, datasets, assembly。
+
+### Immersive Human-in-the-Loop Control: Real-Time 3D Surface Meshing and Physics Simulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配、物理人机交互与触觉交互。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802748) · [arXiv / arxiv](https://arxiv.org/abs/2412.13752)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: simulation；abstract: haptic, simulator, robot arm, haptic feedback。
+
+### Impact-Aware Control using Time-Invariant Reference Spreading
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.09870)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact。
+
+### Impact-Aware Robotic Manipulation: Quantifying the Sim-To-Real Gap for Velocity Jumps
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.06319)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, simulation, planning。
+
+### Improved M4M: Faster and Richer Planning for Manipulation Among Movable Objects in Cluttered 3D Workspaces
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10611234)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: planning；abstract: friction, simulator, simulation。
+
+### Kinematic-aware Prompting for Generalizable Articulated Object Manipulation with LLMs
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10610744)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, data collection, simulation, planning, planner。
+
+### Learning Beyond Rigid Manipulation with Hybrid Soft-Rigid Robots
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.07787)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: compliance, manipulator, manipulators。
+
+### Learning Bimanual Manipulation Policies for Bathing Bed-bound People
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10801478)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, impedance, force tracking, contact force, simulation, force。
+
+### Learning Differentiable Tensegrity Dynamics using Graph Neural Networks
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、数据集、仿真与数据生成、接触力学与物理可行性、机械臂接触操作与装配、足式与全身多接触。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.12216)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, compliance, contact dynamics, simulator, simulation, assembly, locomotion。
+
+### Learning Extrinsic Dexterity with Parameterized Manipulation Primitives
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10611431)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, friction, contact dynamics, gripper, planning。
+
+### Learning Goal-Directed Object Pushing in Cluttered Scenes With Location-Based Attention
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2403.17667)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, simulation, robot arm。
+
+### Learning thin deformable object manipulation with a multi-sensory integrated soft hand
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.13952)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dexterous, tactile, slip, compliance, force torque, force, torque。
+
+### Learning Visuotactile Estimation and Control for Non-prehensile Manipulation under Occlusions
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务。
+- 来源记录：[CoRL / conference](https://dblp.org/rec/conf/corl/Ferrandis0V24) · [arXiv / arxiv](https://arxiv.org/abs/2412.13157)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dexterous, contact, frictional, simulation。
+
+### Locomotion as Manipulation with ReachBot
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、足式与全身多接触。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2407.00973)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: locomotion；abstract: multi fingered, contact, force closure, force control, simulation, force, gripper, grippers, planning, planner, legged, locomotion。
+
+### LORIS: A Lightweight Free-Climbing Robot for Extreme Terrain Exploration
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10611653)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: force control, force, forces, gripper, grippers。
+
+### M2CURL: Sample-Efficient Multimodal Reinforcement Learning via Self-Supervised Representation Learning for Robotic Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2401.17032)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: tactile, simulator。
+
+### ManipLLM: Embodied Multimodal Large Language Model for Object-Centric Robotic Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[CVPR / conference](https://doi.org/10.1109/CVPR52733.2024.01710) · [arXiv / arxiv](https://arxiv.org/abs/2312.16217)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, impedance, simulator。
+
+### ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI
+
+- 阅读层级：**宽范围待审候选**；分组：数据集、仿真与数据生成、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.00425)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: simulation；abstract: contact, simulator, simulation, planning。
+
+### ManiWAV: Learning Robot Manipulation from In-the-Wild Audio-Visual Data
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[CoRL / conference](https://dblp.org/rec/conf/corl/LiuCCKBS24) · [arXiv / arxiv](https://arxiv.org/abs/2406.19464)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: human demonstrations, contact, data collection。
+
+### MANUS: Markerless Grasp Capture Using Articulated 3D Gaussians
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[CVPR / conference](https://doi.org/10.1109/CVPR52733.2024.00214)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: hand object, contact, contacts, dataset, datasets。
+
+### MeshDMP: Motion Planning on Discrete Manifolds using Dynamic Movement Primitives
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.15123)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: planning；abstract: contact, simulation, manipulator, polishing。
+
+### Micromanipulation System for Microscale Magnetic Component Alignment and Assembly
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.00222)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: assembly；abstract: contact, assembly。
+
+### MORPHeus: a Multimodal One-armed Robot-assisted Peeling System with Human Users In-the-loop
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2404.06570)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: compliant, robotic arm, planning, planner。
+
+### Motion Planning for Object Manipulation by Edge-Rolling
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802581) · [arXiv / arxiv](https://arxiv.org/abs/2410.09301)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: planning；abstract: contact, manipulator。
+
+### Multi-GraspLLM: A Multimodal LLM for Multi-Hand Semantic Guided Grasp Generation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2412.08468)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: robotic hand, robotic hands, contact, dataset, datasets, simulator。
+
+### Multi-layered Safety of Redundant Robot Manipulators via Task-oriented Planning and Control
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.17742)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: manipulators, planning；abstract: contacts, torque, manipulators, planning, planner, model predictive control, mpc。
+
+### MultiPLY: A Multisensory Object-Centric Embodied Large Language Model in 3D World
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2401.08577)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: tactile, dataset, tool use。
+
+### NaturalVLM: Leveraging Fine-grained Natural Language for Affordance-Guided Visual Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2403.08355)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, benchmark。
+
+### Navigation and 3D Surface Reconstruction from Passive Whisker Sensing
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2406.06038)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact, robot arm。
+
+### Non-Prehensile Aerial Manipulation using Model-Based Deep Reinforcement Learning
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2407.00889)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: friction。
+
+### Novel Non-Prehensile Rolling Problem: Modelling and Balance Control of Pendulum-Driven Reconfigurable Disks Motion with Magnetic Coupling in Simulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.04279)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: simulation；abstract: frictional, simulation。
+
+### On performing non-prehensile rolling manipulations: Stabilizing synchronous motions of Butterfly robots⋆
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10801522)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: slipping, benchmark。
+
+### Online Elasticity Estimation and Material Sorting Using Standard Robot Grippers
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2401.08298)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: grippers；abstract: force torque, force, torque, gripper, grippers, parallel jaw。
+
+### Online Learning of Continuous Signed Distance Fields Using Piecewise Polynomials
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2401.07698)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: contact。
+
+### Opt2Skill: Imitating Dynamically-feasible Whole-Body Trajectories for Versatile Humanoid Loco-Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、足式与全身多接触。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2409.20514)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: dynamically feasible, whole body；abstract: human demonstrations, contact, force tracking, contact force, contact sensing, force, torque, wiping, trajectory optimization, whole body。
+
+### Optimization-Driven Design of Monolithic Soft-Rigid Grippers
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2412.07556)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: grippers；abstract: compliant。
+
+### PANDORA: The Open-Source, Structurally Elastic Humanoid Robot
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2407.18558)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: compliant, assembly, whole body。
+
+### PaperBot: Learning to Design Real-World Tools Using Paper
+
+- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2403.09566)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: friction, simulation, force, gripper, grippers。
 
 ### Pedipulate: Enabling Manipulation Skills using a Quadruped Robot’s Leg
 
@@ -186,7 +672,7 @@
 ### PolyFit: A Peg-in-hole Assembly Framework for Unseen Polygon Shapes via Sim-to-real Adaptation
 
 - 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802554) · [arXiv / arxiv](https://arxiv.org/abs/2312.02531)。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802554)。
 - 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
@@ -525,490 +1011,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：title: grippers；abstract: grasp force, slipping, simulation, force, gripper, grippers。
-
-### Towards human-like kinematics in industrial robotic arms: a case study on a UR3 robot
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、物理人机交互与触觉交互。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2409.17114)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact, robotic arm, assembly, human robot interaction。
-
-### Towards Natural Language-Driven Assembly Using Foundation Models
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2406.16093)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: assembly；abstract: contact, friction, force, torque, insertion, assembly。
-
-### Towards Open-World Grasping with Large Vision-Language Models
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/journals/corr/abs-2406-18722) · [arXiv / arxiv](https://arxiv.org/abs/2406.18722)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact, datasets, simulation, planning。
-
-### Towards Robotic Tree Manipulation: Leveraging Graph Representations
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10611327)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact。
-
-### TRANSIC: Sim-to-Real Policy Transfer by Learning from Online Correction
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、数据集、仿真与数据生成、残差方法与执行修正、机械臂接触操作与装配。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/conf/corl/0001WZ0024) · [arXiv / arxiv](https://arxiv.org/abs/2405.10315)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 残差作用位置：action/control phrase; locus needs source review。
-- 元数据命中：abstract: contact, residual policies, simulation, assembly。
-
-### Triplane Grasping: Efficient 6-DoF Grasping with Single RGB Images
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.15879)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contacts, datasets, parallel jaw。
-
-### Two-Finger Soft Gripper Force Modulation via Kinesthetic Feedback
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、接触力学与物理可行性、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.01078)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: force, gripper；abstract: contact, tactile, contact force, contact forces, contact detection, tactile sensors, force, forces, gripper。
-
-### Uncovering the Secrets of Human-Like Movement: A Fresh Perspective on Motion Planning
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2409.10747)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: planning；abstract: compliance, compliant, compliant control, robotic arm, manipulator, planning。
-
-### Under-actuated Robotic Gripper with Multiple Grasping Modes Inspired by Human Finger
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS58592.2024.10802532) · [arXiv / arxiv](https://arxiv.org/abs/2403.12502)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: gripper；abstract: contact, gripper, grippers。
-
-### Underactuated Control of Multiple Soft Pneumatic Actuators via Stable Inversion
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2406.04666)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: compliance, compliant, simulation, gripper, grippers。
-
-### Use the Force, Bot! -- Force-Aware ProDMP with Event-Based Replanning
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2409.11144)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: force；abstract: human demonstrations, contact, force, forces, insertion, peg in hole, assembly, polishing。
-
-### Variable-Speed Teaching-Playback as Real-World Data Augmentation for Imitation Learning
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2412.03252)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human demonstrations, force control, datasets, simulation, force, wiping。
-
-### Vision-based Manipulation of Transparent Plastic Bags in Industrial Setups
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2411.09623)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: compliance, robot arm。
-
-### Visual Feedback Control of an Underactuated Hand for Grasping Brittle and Soft Foods
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA57147.2024.10610649)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact, tactile, tactile sensors, force, robotic arm。
-
-### Visual Manipulation with Legs
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、足式与全身多接触。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/journals/corr/abs-2410-11345) · [arXiv / arxiv](https://arxiv.org/abs/2410.11345)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: impedance, impedance control, simulation, manipulator, model predictive control, mpc, quadruped, legged, locomotion。
-
-### Visual Servoing Based on 3D Features: Design and Implementation for Robotic Insertion Tasks
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2405.18830)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: insertion；abstract: contact, insertion。
-
-### Wheelchair Maneuvering with a Single-Spherical-Wheeled Balancing Mobile Manipulator
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触、物理人机交互与触觉交互。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2404.13206)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: manipulator；abstract: compliance, manipulator, manipulators, whole body, physical human robot, human robot interaction。
-
-### Active Acoustic Sensing for Robot Manipulation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10342481)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact, haptic, simulation, gripper。
-
-### Active Planar Mass Distribution Estimation with Robotic Manipulation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10342506)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: force torque, force, torque。
-
-### Bagging by Learning to Singulate Layers Using Interactive Perception
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10341634)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: slip, grippers, parallel jaw, insertion。
-
-### BaRiFlex: A Robotic Gripper with Versatility and Collision Robustness for Robot Learning
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2312.05323)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: gripper；abstract: robot hand, contact, compliance, compliant, robotic arm, gripper。
-
-### Bi-Manual Manipulation of Multi-Component Garments towards Robot-Assisted Dressing
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10161335)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: force feedback, glove, gloves, force。
-
-### Bootstrapping the Dynamic Gait Controller of the Soft Robot Arm
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10160579)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: robot arm；abstract: compliance, robot arm, manipulators。
-
-### Code as Policies: Language Model Programs for Embodied Control
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10160591)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: impedance, benchmark。
-
-### CoGrasp: 6-DoF Grasp Generation for Human-Robot Collaboration
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、物理人机交互与触觉交互。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10160623)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: human robot collaboration；abstract: compliant, human robot collaboration。
-
-### Decoupling Skill Learning from Robotic Control for Generalizable Object Manipulation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10160332)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: compliant, manipulator, whole body。
-
-### Demonstration-guided Optimal Control for Long-term Non-prehensile Planar Manipulation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10161496)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human demonstrations, contact, simulation, planning。
-
-### Employing Multi-Layer, Sensorised Kirigami Grippers for Single-Grasp Based Identification of Objects and Force Exertion Estimation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10341390)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: force, grippers；abstract: dexterous, contact, force estimation, force, gripper, grippers。
-
-### Fast Whole-Body Strain Regulation in Continuum Robots
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2312.06039)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: whole body；abstract: compliance, robot arm, whole body。
-
-### Fast, Reliable Constrained Manipulation Using a VSA Driven Planar Robot
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10160318)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: dexterous, compliance, forces。
-
-### Geometry Matching for Multi-Embodiment Grasping
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/journals/corr/abs-2312-03864) · [arXiv / arxiv](https://arxiv.org/abs/2312.03864)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact。
-
-### Grasp Stability Assessment Through Attention-Guided Cross-Modality Fusion and Transfer Learning
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10342411)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: tactile, dataset, datasets, simulation, force。
-
-### Grasp State Classification in Agricultural Manipulation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10341881)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: slip。
-
-### Grey-Box Learning of Adaptive Manipulation Primitives for Robotic Assembly
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10161077)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: assembly；abstract: contact, compliant, assembly。
-
-### Hardware-in-the-Loop Simulation of Vehicle-Manipulator Systems for Physical Interaction Tasks
-
-- 阅读层级：**宽范围待审候选**；分组：数据集、仿真与数据生成、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10342250)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: simulation, manipulator；abstract: contact, impedance, simulation, simulation framework, forces, torques, manipulator。
-
-### Hardware-in-the-Loop Simulator with Low-Thrust Actuator for Free-Flying Robot's Omni-Directional Control
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10161499)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: simulator；abstract: force torque, simulator, force, torque, robotic arm。
-
-### Hierarchical Adaptive Control for Collaborative Manipulation of a Rigid Object by Quadrupedal Robots
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10341700)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact, simulation, force, quadruped。
-
-### Hierarchical Whole-body Control of the cable-Suspended Aerial Manipulator endowed with Winch-based Actuation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10160718)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: manipulator, whole body；abstract: wrench, torque, robotic arm, manipulator, whole body。
-
-### Human-in-the-Loop Task and Motion Planning for Imitation Learning
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/journals/corr/abs-2310-16014)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: planning；abstract: human demonstrations, contact, data collection, planning。
-
-### Human-Robot Collaboration for Unknown Flexible Surface Exploration and Treatment Based on Mesh Iterative Learning Control
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配、接触规划、优化与 MPC、物理人机交互与触觉交互。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10341612)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: human robot collaboration；abstract: contact, contact force, simulation, force, polishing, planning, human robot collaboration。
-
-### Image-Based Visual Servo Control for Aerial Manipulation Using a Fully-Actuated UAV
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10342145)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: impedance, force control, force。
-
-### Immersive Demonstrations are the Key to Imitation Learning
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、灵巧操作与手内任务。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10160560)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: dexterous, fingertip, force feedback, glove, force, forces, robot arm, grippers。
-
-### Labelling Lightweight Robot Energy Consumption: A Mechatronics-Based Benchmarking Metric Set
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10341484)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: compliance, manipulators。
-
-### Learning Arm-Assisted Fall Damage Reduction and Recovery for Legged Mobile Manipulators
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、足式与全身多接触。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10160582)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: manipulators, legged；abstract: contact, forces, robot arm, manipulators, legged。
-
-### Learning Hybrid Actor-Critic Maps for 6D Non-Prehensile Manipulation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/conf/corl/ZhouJYPH23)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact, simulation, gripper。
-
-### Learning Reusable Manipulation Strategies
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/conf/corl/MaoLTK23)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact, planners。
-
-### Learning-Free Grasping of Unknown Objects Using Hidden Superquadrics
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、接触力学与物理可行性、机械臂接触操作与装配。
-- 来源记录：[RSS / conference](https://dblp.org/rec/journals/corr/abs-2305-06591)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: force closure, force。
-
-### M2T2: Multi-Task Masked Transformer for Object-centric Pick and Place
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[CoRL / conference](https://dblp.org/rec/journals/corr/abs-2311-00926)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: contact, dataset, datasets, simulation, gripper。
-
-### Manipulator control of the Robotized TMS System with Incurved TMS Coil Case
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2312.04868)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: manipulator；abstract: contact, friction, force control, force torque, hybrid position force, force, torque, planning。
-
-### Multi-Layered Reasoning from a Single Viewpoint for Learning See-Through Grasping
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2312.09822)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: fingertips, contact, force torque, force, torque。
-
-### Natural Language Instruction Understanding for Robotic Manipulation: a Multisensory Perception Approach
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配、物理人机交互与触觉交互。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10160906)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: tactile, human robot interaction。
-
-### Nonprehensile Planar Manipulation through Reinforcement Learning with Multimodal Categorical Exploration
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配、灵巧操作与手内任务。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10341629)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: dexterous, contact, frictional, simulation, robot arm。
-
-### Optimal Decision Making in Robotic Assembly and Other Trial-and-Error Tasks
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、机械臂接触操作与装配。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS55552.2023.10341863)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: assembly；abstract: force torque, force, torque, peg in hole, assembly。
-
-### Planning for Complex Non-prehensile Manipulation Among Movable Objects by Interleaving Multi-Agent Pathfinding and Physics-Based Simulation
-
-- 阅读层级：**宽范围待审候选**；分组：接触、力与阻抗控制、数据集、仿真与数据生成、机械臂接触操作与装配、接触规划、优化与 MPC。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA48891.2023.10161006)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: simulation, planning；abstract: contacts, simulator, planning, planner。

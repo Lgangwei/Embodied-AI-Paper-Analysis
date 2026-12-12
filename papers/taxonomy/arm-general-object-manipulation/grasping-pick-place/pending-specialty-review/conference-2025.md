@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题 · Conference 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -94,7 +94,7 @@
 | 2025 | Automatic Alignment of the Micropipette for Efficient and Precise Cell Micromanipulation | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS60139.2025.11246524) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246524) | needs-review |
 | 2025 | Automatic Real-to-Sim-to-Real System through Iterative Interactions for Robust Robot Manipulation Policy Learning with Unseen Objects | IROS · Sim To Real | [Paper](https://doi.org/10.1109/IROS60139.2025.11247488) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247488) | needs-review |
 | 2025 | CageCoOpt: Enhancing Manipulation Robustness through Caging-Guided Morphology and Policy Co-Optimization | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2409.11113) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246485) | needs-review |
-| 2025 | Celebi’s Choice: Causality-Guided Skill Optimisation for Granular Manipulation via Differentiable Simulation | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS60139.2025.11247432) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247432) | needs-review |
+| 2025 | Celebi’s Choice: Causality-Guided Skill Optimisation for Granular Manipulation via Differentiable Simulation | IROS · Simulation | [Paper](https://orca.cardiff.ac.uk/id/eprint/183170/1/7_Celebi_s_Choice_Causality_Gu.pdf) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247432) | needs-review |
 | 2025 | CLAP: A Closed-Loop Diffusion Transformer Action Foundation Model for Robotic Manipulation | IROS · Foundation Model | [Paper](https://doi.org/10.1109/IROS60139.2025.11246478) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246478) | needs-review |
 | 2025 | Complex Robotic Manipulation via Hindsight Goal Diffusion and Graph-based Experience Replay | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS60139.2025.11247131) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247131) | needs-review |
 | 2025 | Consensus-Driven Uncertainty for Robotic Grasping based on RGB Perception | IROS · Grasp | [Paper](https://arxiv.org/pdf/2506.20045) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247333) | needs-review |

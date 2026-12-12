@@ -1,13 +1,54 @@
 # 重定向与示教迁移 · 8
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 分组入口](README.md) · [专题总览](../README.md)
 
 | 论文 | 年份／优先来源 | 层级 | 关联专题 |
 |---|---|---|---|
+| [ZETA: A Controlled Study of Zero-Shot Cross-Embodiment VLA Transfer for Tabletop Manipulation](https://arxiv.org/abs/2609.02546) | 2026 · arXiv | 宽范围待审候选 | 重定向与示教迁移、灵巧操作与手内任务 |
+| [3DFlowAction: Learning Cross-Embodiment Manipulation from 3D Flow World Model](https://arxiv.org/abs/2506.06199) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [6D Object Pose Tracking in Internet Videos for Robotic Manipulation](https://arxiv.org/abs/2503.10307) | 2025 · ICLR | 宽范围待审候选 | 重定向与示教迁移 |
+| [A Cross-Embodiment Gripper Benchmark for Rigid-Object Manipulation in Aerial and Industrial Robotics](https://arxiv.org/abs/2512.01598) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成 |
+| [A Cross-Environment and Cross-Embodiment Path Planning Framework via a Conditional Diffusion Model](https://arxiv.org/abs/2510.19128) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [A Whole-Body Motion Imitation Framework from Human Data for Full-Size Humanoid Robot](https://arxiv.org/abs/2508.00362) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、接触、力与阻抗控制、足式与全身多接触 |
+| [Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance](https://arxiv.org/abs/2509.02055) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [Anticipatory and Adaptive Footstep Streaming for Teleoperated Bipedal Robots](https://arxiv.org/abs/2508.11802) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [AnyBody: A Benchmark Suite for Cross-Embodiment Manipulation](https://arxiv.org/abs/2505.14986) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成 |
+| [ArtGS: 3D Gaussian Splatting for Interactive Visual-Physical Modeling and Manipulation of Articulated Objects](https://arxiv.org/abs/2507.02600) | 2025 · IROS | 宽范围待审候选 | 重定向与示教迁移 |
+| [ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills](https://www.roboticsproceedings.org/rss21/p066.pdf) | 2025 · RSS | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成、残差方法与执行修正 |
+| [BiNoMaP: Learning Category-Level Bimanual Non-Prehensile Manipulation Primitives](https://arxiv.org/abs/2509.21256) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、接触、力与阻抗控制、机械臂接触操作与装配 |
+| [BLM$_1$: A Boundless Large Model for Cross-Space, Cross-Task, and Cross-Embodiment Learning](https://arxiv.org/abs/2510.24161) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [CaFe-TeleVision: A Coarse-to-Fine Teleoperation System with Immersive Situated Visualization for Enhanced Ergonomics](https://arxiv.org/abs/2512.14270) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [CE-Nav: Flow-Guided Reinforcement Refinement for Cross-Embodiment Local Navigation](https://arxiv.org/abs/2509.23203) | 2025 · ICLR | 宽范围待审候选 | 重定向与示教迁移 |
+| [Commanding Humanoid by Free-form Language: A Large Language Action Model with Unified Motion Vocabulary](https://arxiv.org/abs/2511.22963) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [COMPASS: Cross-embodiment Mobility Policy via Residual RL and Skill Synthesis](https://arxiv.org/abs/2502.16372) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、残差方法与执行修正 |
+| [Cross-Embodiment Robotic Manipulation Synthesis via Guided Demonstrations through CycleVAE and Human Behavior Transformer](https://arxiv.org/pdf/2503.08622) | 2025 · IROS | 宽范围待审候选 | 重定向与示教迁移、灵巧操作与手内任务 |
+| [Deep Sensorimotor Control by Imitating Predictive Models of Human Motion](https://arxiv.org/abs/2508.18691) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [DemoDiffusion: One-Shot Human Imitation using pre-trained Diffusion Policy](https://arxiv.org/abs/2506.20668) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [Depth Restoration of Hand-Held Transparent Objects for Human-to-Robot Handover](https://arxiv.org/pdf/2408.14997) | 2025 · ICRA | 宽范围待审候选 | 重定向与示教迁移 |
+| [DexVLA: Vision-Language Model with Plug-In Diffusion Expert for General Robot Control](https://arxiv.org/abs/2502.05855) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、灵巧操作与手内任务 |
+| [DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies](https://arxiv.org/abs/2505.07813) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、灵巧操作与手内任务 |
+| [Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy](https://arxiv.org/abs/2503.19757) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [Do You Need Proprioceptive States in Visuomotor Policies?](https://arxiv.org/abs/2509.18644) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [Early Detection of Human Handover Intentions in Human-Robot Collaboration: Comparing EEG, Gaze, and Hand Motion](https://arxiv.org/abs/2502.11752) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data](https://arxiv.org/abs/2509.19626) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [Embodied Navigation Foundation Model](https://arxiv.org/abs/2509.12129) | 2025 · ICLR | 宽范围待审候选 | 重定向与示教迁移 |
+| [Embodiment Transfer Learning for Vision-Language-Action Models](https://arxiv.org/abs/2511.01224) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [Emergence of Human to Robot Transfer in Vision-Language-Action Models](https://arxiv.org/abs/2512.22414) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [EMP: Executable Motion Prior for Humanoid Robot Standing Upper-body Motion Imitation](https://arxiv.org/abs/2507.15649) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [FASTer: Toward Efficient Autoregressive Vision Language Action Modeling via Neural Action Tokenization](https://arxiv.org/abs/2512.04952) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [From Generated Human Videos to Physically Plausible Robot Trajectories](https://arxiv.org/abs/2512.05094) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [Fully Autonomous Dual Arm Aerial Delivery Robot for Intralogistics: the euROBIN Nancy Competition Flight Dataset](https://doi.org/10.1109/IROS60139.2025.11246384) | 2025 · IROS | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成 |
+| [Galaxea Open-World Dataset and G0 Dual-System VLA Model](https://arxiv.org/abs/2509.00576) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成 |
+| [GBC: Generalized Behavior-Cloning Framework for Whole-Body Humanoid Imitation](https://arxiv.org/abs/2508.09960) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer](https://arxiv.org/abs/2510.03342) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [GenFlowRL: Shaping Rewards with Generative Object-Centric Flow in Visual Reinforcement Learning](https://arxiv.org/abs/2508.11049) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [GR-Dexter Technical Report](https://arxiv.org/abs/2512.24210) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、灵巧操作与手内任务 |
+| [H-RDT: Human Manipulation Enhanced Bimanual Robotic Manipulation](https://arxiv.org/abs/2507.23523) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
+| [H2R: A Human-to-Robot Data Augmentation for Robot Pre-training from Videos](https://arxiv.org/abs/2505.11920) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、灵巧操作与手内任务 |
 | [Hand-Object Interaction Pretraining from Videos](https://arxiv.org/pdf/2409.08273) | 2025 · ICRA | 宽范围待审候选 | 重定向与示教迁移 |
 | [HDMI: Learning Interactive Humanoid Whole-Body Control from Human Videos](https://arxiv.org/abs/2509.16757) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、足式与全身多接触 |
 | [HL-IK: A Lightweight Implementation of Human-Like Inverse Kinematics in Humanoid Arms](https://arxiv.org/abs/2509.20263) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
@@ -67,49 +108,378 @@
 | [Semantic Co-Speech Gesture Synthesis and Real-Time Control for Humanoid Robots](https://arxiv.org/abs/2512.17183) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
 | [Shadow: Leveraging Segmentation Masks for Cross-Embodiment Policy Transfer](https://arxiv.org/abs/2503.00774) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
 | [SKIL: Semantic Keypoint Imitation Learning for Generalizable Data-efficient Manipulation](https://arxiv.org/abs/2501.14400) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [SkillBlender: Towards Versatile Humanoid Whole-Body Loco-Manipulation via Skill Blending](https://arxiv.org/abs/2506.09366) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [SMAP: Self-supervised Motion Adaptation for Physically Plausible Humanoid Whole-body Control](https://arxiv.org/abs/2505.19463) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [SPOT: SE(3) Pose Trajectory Diffusion for Object-Centric Manipulation](https://arxiv.org/pdf/2411.00965) | 2025 · ICRA | 宽范围待审候选 | 重定向与示教迁移 |
-| [Switch-JustDance: Benchmarking Whole Body Motion Tracking Controllers Using a Commercial Console Game](https://arxiv.org/abs/2511.17925) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Switch4EAI: Leveraging Console Game Platform for Benchmarking Robotic Athletics](https://arxiv.org/abs/2508.13444) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成 |
-| [Tenma: Robust Cross-Embodiment Robot Manipulation with Diffusion Transformer](https://arxiv.org/abs/2509.11865) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [The Unreasonable Effectiveness of Discrete-Time Gaussian Process Mixtures for Robot Policy Learning](https://arxiv.org/abs/2505.03296) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Think on Your Feet: Seamless Transition Between Human-Like Locomotion in Response to Changing Commands](https://arxiv.org/pdf/2502.18901) | 2025 · ICRA | 宽范围待审候选 | 重定向与示教迁移 |
-| [Toward Human-Robot Teaming: Learning Handover Behaviors from 3D Scenes](https://arxiv.org/abs/2508.09855) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Towards Embodiment Scaling Laws in Robot Locomotion](https://arxiv.org/abs/2505.05753) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [TraceGen: World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos](https://arxiv.org/abs/2511.21690) | 2025 · CVPR | 宽范围待审候选 | 重定向与示教迁移 |
-| [Traj2Action: A Co-Denoising Framework for Trajectory-Guided Human-to-Robot Skill Transfer](https://arxiv.org/abs/2510.00491) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Trajectory Conditioned Cross-embodiment Skill Transfer](https://arxiv.org/abs/2510.07773) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Transferring Kinesthetic Demonstrations across Diverse Objects for Manipulation Planning](https://arxiv.org/pdf/2503.10904) | 2025 · IROS | 宽范围待审候选 | 重定向与示教迁移 |
-| [Translating Flow to Policy via Hindsight Online Imitation](https://arxiv.org/abs/2512.19269) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [TwinVLA: Data-Efficient Bimanual Manipulation with Twin Single-Arm Vision-Language-Action Models](https://arxiv.org/abs/2511.05275) | 2025 · ICLR | 宽范围待审候选 | 重定向与示教迁移 |
-| [TWIST: Teleoperated Whole-Body Imitation System](https://arxiv.org/abs/2505.02833) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [UMIGen: A Unified Framework for Egocentric Point Cloud Generation and Cross-Embodiment Robotic Imitation Learning](https://arxiv.org/abs/2511.09302) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Unify Robot Actions in Camera Frame](https://arxiv.org/abs/2511.17001) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [UniPrototype: Humn-Robot Skill Learning with Uniform Prototypes](https://arxiv.org/abs/2509.23021) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [UniSkill: Imitating Human Videos via Cross-Embodiment Skill Representations](https://arxiv.org/abs/2505.08787) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Universal Actions for Enhanced Embodied Foundation Models](https://arxiv.org/pdf/2501.10105) | 2025 · CVPR | 宽范围待审候选 | 重定向与示教迁移 |
-| [UniVLA: Learning to Act Anywhere with Task-centric Latent Actions](https://arxiv.org/abs/2505.06111) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Vidarc: Embodied Video Diffusion Model for Closed-loop Control](https://arxiv.org/abs/2512.17661) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Vision-Language-Policy Model for Dynamic Robot Task Planning](https://arxiv.org/abs/2512.19178) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [VLBiMan: Vision-Language Anchored One-Shot Demonstration Enables Generalizable Bimanual Robotic Manipulation](https://arxiv.org/abs/2509.21723) | 2025 · ICLR | 宽范围待审候选 | 重定向与示教迁移 |
-| [VLM See, Robot Do: Human Demo Video to Robot Action Plan via Vision Language Model](https://arxiv.org/pdf/2410.08792) | 2025 · IROS | 宽范围待审候选 | 重定向与示教迁移 |
-| [Walk Like Dogs: Learning Steerable Imitation Controllers for Legged Robots from Unlabeled Motion Data](https://arxiv.org/abs/2507.00677) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [World In Your Hands: A Large-Scale and Open-Source Ecosystem for Learning Human-Centric Manipulation in the Wild](https://arxiv.org/abs/2512.24310) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [X-Diffusion: Training Diffusion Policies on Cross-Embodiment Human Demonstrations](https://arxiv.org/abs/2511.04671) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [X-MOBILITY: End-to-End Generalizable Navigation via World Modeling](https://arxiv.org/pdf/2410.17491) | 2025 · ICRA | 宽范围待审候选 | 重定向与示教迁移 |
-| [X-Nav: Learning End-to-End Cross-Embodiment Navigation for Mobile Robots](https://arxiv.org/abs/2507.14731) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real](https://arxiv.org/abs/2505.07096) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移、数据集、仿真与数据生成 |
-| [X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model](https://arxiv.org/abs/2510.10274) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [XMoP: Whole-Body Control Policy for Zero-Shot Cross-Embodiment Neural Motion Planning](https://arxiv.org/pdf/2409.15585) | 2025 · ICRA | 宽范围待审候选 | 重定向与示教迁移 |
-| [XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations](https://arxiv.org/abs/2511.02776) | 2025 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [A transparency-based action model implemented in a robotic physical trainer for improved HRI](https://arxiv.org/abs/2406.10848) | 2024 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [ARCap: Collecting High-quality Human Demonstrations for Robot Learning with Augmented Reality Feedback](https://arxiv.org/abs/2410.08464) | 2024 · arXiv | 宽范围待审候选 | 重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建 |
-| [Behavior Imitation for Manipulator Control and Grasping with Deep Reinforcement Learning](https://arxiv.org/abs/2405.01284) | 2024 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
-| [Bridging the Human to Robot Dexterity Gap through Object-Oriented Rewards](https://arxiv.org/abs/2410.23289) | 2024 · arXiv | 宽范围待审候选 | 重定向与示教迁移、灵巧操作与手内任务 |
-| [Cross-Embodied Affordance Transfer through Learning Affordance Equivalences](https://arxiv.org/abs/2404.15648) | 2024 · arXiv | 宽范围待审候选 | 重定向与示教迁移 |
 
 ## 逐条纳入证据
+
+### ZETA: A Controlled Study of Zero-Shot Cross-Embodiment VLA Transfer for Tabletop Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2609.02546)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dexterous, cross embodiment transfer, benchmark, data collection, simulation, grippers。
+
+### 3DFlowAction: Learning Cross-Embodiment Manipulation from 3D Flow World Model
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2506.06199)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dataset, datasets, planning。
+
+### 6D Object Pose Tracking in Internet Videos for Robotic Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[ICLR / conference](https://dblp.org/rec/conf/iclr/PonimatkinCSFLP25) · [arXiv / arxiv](https://arxiv.org/abs/2503.10307)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: retargeted, dataset, datasets, simulator, manipulator, trajectory optimization。
+
+### A Cross-Embodiment Gripper Benchmark for Rigid-Object Manipulation in Aerial and Industrial Robotics
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、数据集、仿真与数据生成。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.01598)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 仅有力／力矩线索时也可能是驱动或其他物理力，并未确认接触机制或接触力学贡献。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: benchmark, gripper；abstract: benchmark, benchmarks, force, manipulators, gripper, grippers。
+
+### A Cross-Environment and Cross-Embodiment Path Planning Framework via a Conditional Diffusion Model
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2510.19128)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: planning；abstract: manipulators, planning。
+
+### A Whole-Body Motion Imitation Framework from Human Data for Full-Size Humanoid Robot
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、接触、力与阻抗控制、足式与全身多接触。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2508.00362)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: whole body；abstract: retargeting, contact, simulation, torque, whole body。
+
+### Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2509.02055)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: datasets, simulation。
+
+### Anticipatory and Adaptive Footstep Streaming for Teleoperated Bipedal Robots
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2508.11802)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: bipedal, footstep；abstract: retarget, locomotion, footstep。
+
+### AnyBody: A Benchmark Suite for Cross-Embodiment Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、数据集、仿真与数据生成。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.14986)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: benchmark；abstract: benchmark, benchmarks, locomotion。
+
+### ArtGS: 3D Gaussian Splatting for Interactive Visual-Physical Modeling and Manipulation of Articulated Objects
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS60139.2025.11246522) · [arXiv / arxiv](https://arxiv.org/abs/2507.02600)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: simulation。
+
+### ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、数据集、仿真与数据生成、残差方法与执行修正。
+- 来源记录：[RSS / conference](https://www.roboticsproceedings.org/rss21/p066.html) · [arXiv / arxiv](https://arxiv.org/abs/2502.01143)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 残差作用位置：action/control phrase; locus needs source review。
+- 元数据命中：title: simulation, whole body；abstract: retargeted, residual action, simulator, simulation, whole body。
+
+### BiNoMaP: Learning Category-Level Bimanual Non-Prehensile Manipulation Primitives
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、接触、力与阻抗控制、机械臂接触操作与装配。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2509.21256)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: cross embodiment transfer, contact。
+
+### BLM$_1$: A Boundless Large Model for Cross-Space, Cross-Task, and Cross-Embodiment Learning
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2510.24161)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: benchmarks。
+
+### CaFe-TeleVision: A Coarse-to-Fine Teleoperation System with Immersive Situated Visualization for Enhanced Ergonomics
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.14270)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: retargeting, data collection。
+
+### CE-Nav: Flow-Guided Reinforcement Refinement for Cross-Embodiment Local Navigation
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[ICLR / conference](https://dblp.org/rec/journals/corr/abs-2509-23203) · [arXiv / arxiv](https://arxiv.org/abs/2509.23203)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dataset, planning, planner。
+
+### Commanding Humanoid by Free-form Language: A Large Language Action Model with Unified Motion Vocabulary
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2511.22963)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: simulation, whole body, human robot interaction。
+
+### COMPASS: Cross-embodiment Mobility Policy via Residual RL and Skill Synthesis
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、残差方法与执行修正。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2502.16372)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 残差作用位置：action/control phrase; locus needs source review。
+- 元数据命中：abstract: residual reinforcement learning。
+
+### Cross-Embodiment Robotic Manipulation Synthesis via Guided Demonstrations through CycleVAE and Human Behavior Transformer
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS60139.2025.11246736) · [arXiv / arxiv](https://arxiv.org/abs/2503.08622)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dexterous, robotic hand, datasets, demonstration generation, manipulator, planning。
+
+### Deep Sensorimotor Control by Imitating Predictive Models of Human Motion
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2508.18691)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: retargeting, datasets。
+
+### DemoDiffusion: One-Shot Human Imitation using pre-trained Diffusion Policy
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2506.20668)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: retargeting, retargeted, human demonstration。
+
+### Depth Restoration of Hand-Held Transparent Objects for Human-to-Robot Handover
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11128648) · [arXiv / arxiv](https://arxiv.org/abs/2408.14997)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: handover；abstract: hand object, dataset, data generation, human robot interaction, handover。
+
+### DexVLA: Vision-Language Model with Plug-In Diffusion Expert for General Robot Control
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2502.05855)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dexterous。
+
+### DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.07813)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: dexterous；abstract: dexterous, dataset, datasets。
+
+### Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2503.19757)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: datasets, benchmarks, simulation。
+
+### Do You Need Proprioceptive States in Visuomotor Policies?
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2509.18644)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: whole body。
+
+### Early Detection of Human Handover Intentions in Human-Robot Collaboration: Comparing EEG, Gaze, and Hand Motion
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2502.11752)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: human robot collaboration, handover；abstract: planning, human robot collaboration, handover, handovers。
+
+### EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2509.19626)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+
+### Embodied Navigation Foundation Model
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[ICLR / conference](https://dblp.org/rec/journals/corr/abs-2509-12129) · [arXiv / arxiv](https://arxiv.org/abs/2509.12129)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: benchmarks。
+
+### Embodiment Transfer Learning for Vision-Language-Action Models
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2511.01224)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: human demonstrations, benchmarks, data collection, simulation。
+
+### Emergence of Human to Robot Transfer in Vision-Language-Action Models
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.22414)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: datasets。
+
+### EMP: Executable Motion Prior for Humanoid Robot Standing Upper-body Motion Imitation
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2507.15649)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: retargeting, dataset, simulation。
+
+### FASTer: Toward Efficient Autoregressive Vision Language Action Modeling via Neural Action Tokenization
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.04952)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: benchmarks。
+
+### From Generated Human Videos to Physically Plausible Robot Trajectories
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.05094)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: retarget, dataset, benchmark, simulation, planners。
+
+### Fully Autonomous Dual Arm Aerial Delivery Robot for Intralogistics: the euROBIN Nancy Competition Flight Dataset
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、数据集、仿真与数据生成。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS60139.2025.11246384)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: dataset；abstract: dataset, planning。
+
+### Galaxea Open-World Dataset and G0 Dual-System VLA Model
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、数据集、仿真与数据生成。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2509.00576)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 数据、仿真或评测支撑不等于已完成机器人重定向或控制。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: dataset；abstract: dataset, benchmark, planning。
+
+### GBC: Generalized Behavior-Cloning Framework for Whole-Body Humanoid Imitation
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2508.09960)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: whole body；abstract: retarget。
+
+### Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2510.03342)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：title: motion transfer；abstract: dexterous, motion transfer, planning。
+
+### GenFlowRL: Shaping Rewards with Generative Object-Centric Flow in Visual Reinforcement Learning
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2508.11049)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: datasets, simulation。
+
+### GR-Dexter Technical Report
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.24210)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dexterous, robotic hand, hand object, datasets, data collection, grippers。
+
+### H-RDT: Human Manipulation Enhanced Bimanual Robotic Manipulation
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2507.23523)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: datasets, simulation。
+
+### H2R: A Human-to-Robot Data Augmentation for Robot Pre-training from Videos
+
+- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
+- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.11920)。
+- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
+- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。 灵巧任务未明确多指机器人手本体；不能将一般灵巧操作等同于手内或多指手实验。
+- 审核基础：automated metadata phrase matching; not full-paper review。
+- 元数据命中：abstract: dexterous, human hand, human hands, retargets, datasets, benchmark, simulation, gripper。
 
 ### Hand-Object Interaction Pretraining from Videos
 
@@ -645,370 +1015,3 @@
 - 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
 - 审核基础：automated metadata phrase matching; not full-paper review。
 - 元数据命中：abstract: data collection。
-
-### SkillBlender: Towards Versatile Humanoid Whole-Body Loco-Manipulation via Skill Blending
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2506.09366)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: whole body；abstract: benchmark, whole body。
-
-### SMAP: Self-supervised Motion Adaptation for Physically Plausible Humanoid Whole-body Control
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.19463)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: whole body；abstract: retargeted, simulation, whole body。
-
-### SPOT: SE(3) Pose Trajectory Diffusion for Object-Centric Manipulation
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11127562) · [arXiv / arxiv](https://arxiv.org/abs/2411.00965)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human hand, simulation, planning。
-
-### Switch-JustDance: Benchmarking Whole Body Motion Tracking Controllers Using a Commercial Console Game
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2511.17925)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: whole body；abstract: retargeting, datasets, benchmark, benchmarks, simulation, whole body, legged。
-
-### Switch4EAI: Leveraging Console Game Platform for Benchmarking Robotic Athletics
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、数据集、仿真与数据生成。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2508.13444)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: retargets, benchmarks, whole body, legged。
-
-### Tenma: Robust Cross-Embodiment Robot Manipulation with Diffusion Transformer
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2509.11865)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: benchmarks。
-
-### The Unreasonable Effectiveness of Discrete-Time Gaussian Process Mixtures for Robot Policy Learning
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.03296)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: cross embodiment transfer, datasets, benchmarks。
-
-### Think on Your Feet: Seamless Transition Between Human-Like Locomotion in Response to Changing Commands
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11127948) · [arXiv / arxiv](https://arxiv.org/abs/2502.18901)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: locomotion；abstract: motion transfer, simulator, locomotion。
-
-### Toward Human-Robot Teaming: Learning Handover Behaviors from 3D Scenes
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2508.09855)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: handover；abstract: human hand, datasets, data collection, simulation, gripper, handover, handovers。
-
-### Towards Embodiment Scaling Laws in Robot Locomotion
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.05753)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: locomotion；abstract: dataset, simulation, locomotion。
-
-### TraceGen: World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[CVPR / conference](https://dblp.org/rec/journals/corr/abs-2511-21690) · [arXiv / arxiv](https://arxiv.org/abs/2511.21690)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human demonstration。
-
-### Traj2Action: A Co-Denoising Framework for Trajectory-Guided Human-to-Robot Skill Transfer
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2510.00491)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human hand, gripper。
-
-### Trajectory Conditioned Cross-embodiment Skill Transfer
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2510.07773)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human demonstration, datasets, simulation, manipulators。
-
-### Transferring Kinesthetic Demonstrations across Diverse Objects for Manipulation Planning
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS60139.2025.11246024) · [arXiv / arxiv](https://arxiv.org/abs/2503.10904)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: planning；abstract: motion transfer, simulation。
-
-### Translating Flow to Policy via Hindsight Online Imitation
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.19269)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: simulation, planner, planners。
-
-### TwinVLA: Data-Efficient Bimanual Manipulation with Twin Single-Arm Vision-Language-Action Models
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[ICLR / conference](https://dblp.org/rec/journals/corr/abs-2511-05275) · [arXiv / arxiv](https://arxiv.org/abs/2511.05275)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: datasets, simulation。
-
-### TWIST: Teleoperated Whole-Body Imitation System
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.02833)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: whole body；abstract: retargeting, motion capture, whole body, legged, locomotion。
-
-### UMIGen: A Unified Framework for Egocentric Point Cloud Generation and Cross-Embodiment Robotic Imitation Learning
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2511.09302)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: data generation, data collection。
-
-### Unify Robot Actions in Camera Frame
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2511.17001)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: datasets, simulation。
-
-### UniPrototype: Humn-Robot Skill Learning with Uniform Prototypes
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2509.23021)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human demonstrations, dataset, motion capture, simulation。
-
-### UniSkill: Imitating Human Videos via Cross-Embodiment Skill Representations
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.08787)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: datasets, simulation。
-
-### Universal Actions for Enhanced Embodied Foundation Models
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[CVPR / conference](https://doi.org/10.1109/CVPR52734.2025.02096) · [arXiv / arxiv](https://arxiv.org/abs/2501.10105)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: datasets, simulation。
-
-### UniVLA: Learning to Act Anywhere with Task-centric Latent Actions
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.06111)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: benchmarks。
-
-### Vidarc: Embodied Video Diffusion Model for Closed-loop Control
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.17661)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: robotic arm。
-
-### Vision-Language-Policy Model for Dynamic Robot Task Planning
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.19178)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: planning；abstract: planning。
-
-### VLBiMan: Vision-Language Anchored One-Shot Demonstration Enables Generalizable Bimanual Robotic Manipulation
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[ICLR / conference](https://dblp.org/rec/journals/corr/abs-2509-21723) · [arXiv / arxiv](https://arxiv.org/abs/2509.21723)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human demonstrations, cross embodiment transfer, tool use。
-
-### VLM See, Robot Do: Human Demo Video to Robot Action Plan via Vision Language Model
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS60139.2025.11246682) · [arXiv / arxiv](https://arxiv.org/abs/2410.08792)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: video to robot；abstract: human demonstrations, human demonstration, benchmark, planning, simulation, robot arm。
-
-### Walk Like Dogs: Learning Steerable Imitation Controllers for Legged Robots from Unlabeled Motion Data
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2507.00677)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: legged；abstract: retargeting, dataset, legged, locomotion。
-
-### World In Your Hands: A Large-Scale and Open-Source Ecosystem for Learning Human-Centric Manipulation in the Wild
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2512.24310)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: dataset, benchmarks, data collection, motion capture。
-
-### X-Diffusion: Training Diffusion Policies on Cross-Embodiment Human Demonstrations
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2511.04671)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: human demonstrations。
-
-### X-MOBILITY: End-to-End Generalizable Navigation via World Modeling
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11128692) · [arXiv / arxiv](https://arxiv.org/abs/2410.17491)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-
-### X-Nav: Learning End-to-End Cross-Embodiment Navigation for Mobile Robots
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2507.14731)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-
-### X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、数据集、仿真与数据生成。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2505.07096)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: data collection, simulation。
-
-### X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2510.10274)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: datasets, benchmarks。
-
-### XMoP: Whole-Body Control Policy for Zero-Shot Cross-Embodiment Neural Motion Planning
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[ICRA / conference](https://doi.org/10.1109/ICRA55743.2025.11127979) · [arXiv / arxiv](https://arxiv.org/abs/2409.15585)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 本体含全身／夹爪／其他机器人线索，是接触领域相关方法；不能自动作为多指手成果。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: planning, whole body；abstract: benchmarks, manipulator, manipulators, planning, planners, whole body。
-
-### XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2511.02776)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human demonstrations, datasets。
-
-### A transparency-based action model implemented in a robotic physical trainer for improved HRI
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2406.10848)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: human robot interaction。
-
-### ARCap: Collecting High-quality Human Demonstrations for Robot Learning with Augmented Reality Feedback
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、接触、力与阻抗控制、触觉、接触感知与交互重建。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.08464)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: human demonstrations；abstract: human demonstrations, haptic, datasets, data collection。
-
-### Behavior Imitation for Manipulator Control and Grasping with Deep Reinforcement Learning
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2405.01284)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：title: manipulator；abstract: retargeted, manipulator。
-
-### Bridging the Human to Robot Dexterity Gap through Object-Oriented Rewards
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2410.23289)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。 灵巧手线索来自摘要语境，不能直接认定已完成多指手任务或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: multi fingered, robot hand, robot hands, human hands, allegro hand, grippers。
-
-### Cross-Embodied Affordance Transfer through Learning Affordance Equivalences
-
-- 阅读层级：**宽范围待审候选**；分组：重定向与示教迁移。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2404.15648)。
-- 纳入理由：接触／力触觉、灵巧操作或重定向／示教迁移词组命中；具体依据见标题／摘要证据。
-- 证据边界：机器筛选基于标题、摘要和已有分类，不证明该主题就是论文主要贡献，也不代表全文审阅或实机验证。
-- 审核基础：automated metadata phrase matching; not full-paper review。
-- 元数据命中：abstract: cross embodiment transfer, simulation。

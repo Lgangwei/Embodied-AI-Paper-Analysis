@@ -1215,6 +1215,11 @@ def render_outputs(updated_on: str | None = None) -> dict[Path, str]:
         "result-count": status["combined_unique_records"],
     }.items():
         content = re.sub(rf'(id="{element}">)[^<]*', lambda m: m.group(1) + str(value), content)
+    content = re.sub(
+        r'(data-i18n="eyebrow">)[^<]*',
+        lambda match: match.group(1) + f"Conference + arXiv census · index synced {status['documents_updated_on']}",
+        content,
+    )
     outputs[index] = content
     preview = ROOT / "assets" / "social-preview.svg"
     content = preview.read_text(encoding="utf-8")

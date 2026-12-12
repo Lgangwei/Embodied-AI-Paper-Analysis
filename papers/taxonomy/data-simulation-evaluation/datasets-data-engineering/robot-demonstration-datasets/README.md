@@ -1,12 +1,12 @@
 # Robot Demonstration Datasets · 机器人示教数据集
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Datasets%20%26%20Data%20Engineering&specialty=Robot%20Demonstration%20Datasets#research-workbench)
 
-> 14 conference papers · 76 recent arXiv papers
+> 16 conference papers · 81 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,11 +20,13 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (14)
+## Conference papers (16)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | RoboCade: Gamifying Robot Data Collection | ICRA · Data Collection | [Paper](https://arxiv.org/pdf/2512.21235) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696342) | rule-assigned |
+| 2026 | Augmenting Robot Imitation Learning with Human Videos without Additional Robot Data | IROS · Imitation Learning | [Paper](https://doi.org/10.1109/IROS61738.2026.11777446) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777446) | rule-assigned |
+| 2026 | Mag4D-SLAM Dataset: A Repeated-Traversal Multi-Modal 4D Geomagnetic Dataset for Localization and Mapping | IROS · Dataset | [Paper](https://arxiv.org/pdf/2607.21986) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777069) | rule-assigned |
 | 2025 | What Matters in Learning from Large-Scale Datasets for Robot Manipulation | ICLR · Dataset | [Paper](https://arxiv.org/abs/2506.13536) · [Index](https://dblp.org/rec/conf/iclr/SaxenaBAWSNMX25) | rule-assigned |
 | 2025 | DART: Dexterous Augmented Reality Teleoperation Platform for Large-Scale Robot Data Collection in Simulation | ICRA · Dexterous | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128299) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128299) | rule-assigned |
 | 2025 | Robo-DM: Data Management for Large Robot Datasets | ICRA · Dataset | [Paper](https://arxiv.org/pdf/2505.15558) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128693) | rule-assigned |
@@ -39,10 +41,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | SiT Dataset: Socially Interactive Pedestrian Trajectory Dataset for Social Navigation Robots | NeurIPS · Navigation | [Paper](https://doi.org/10.52202/075280-1067) · [Publisher](https://doi.org/10.52202/075280-1067) | rule-assigned |
 | 2022 | PATO: Policy Assisted TeleOperation for Scalable Robot Data Collection | RSS · Teleoperation | [Paper](https://arxiv.org/abs/2212.04708) · [Index](https://dblp.org/rec/journals/corr/abs-2212-04708) | rule-assigned |
 
-## Recent arXiv papers (76)
+## Recent arXiv papers (81)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | Dataset as Policy: Generalizing Dexterity through Agentic Composition | Jingliang Li, Daoyuan Zhu, Jindou Jia, Jiahua Dong et al. | [Abstract](https://arxiv.org/abs/2612.14378) · [PDF](https://arxiv.org/pdf/2612.14378) | rule-assigned |
+| 2026-12-09 | Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data | Xiaoquan Sun, Dongchen Zheng, Junyang Zheng, Xinyu Tong et al. | [Abstract](https://arxiv.org/abs/2612.15177) · [PDF](https://arxiv.org/pdf/2612.15177) | rule-assigned |
+| 2026-12-05 | FACET: An Efficient Toolkit for Robotics Dataset Filtering and Multimodal Annotation | Yu Liu, Feng Jiang, Zhengbang Zhu, Yufei Xue et al. | [Abstract](https://arxiv.org/abs/2612.08839) · [PDF](https://arxiv.org/pdf/2612.08839) | rule-assigned |
+| 2026-12-05 | Curating Synthetic Robot Data via Replay Consistency in Learned Dynamics | Haeone Lee, Kimin Lee, Sherry Yang | [Abstract](https://arxiv.org/abs/2612.08489) · [PDF](https://arxiv.org/pdf/2612.08489) | rule-assigned |
 | 2026-11-30 | Gravis: Embodied-Native Pretraining for Generalizable World Action Models | Shuhe Huang, Hengkai Tan, Gang Yue, Chendong Xiang et al. | [Abstract](https://arxiv.org/abs/2611.40617) · [PDF](https://arxiv.org/pdf/2611.40617) | rule-assigned |
 | 2026-11-27 | Attribute-Aware Crowd Generation | JunGyu Lee, Chaemin Hwang, Jisu Shin, Seunghyun Shin et al. | [Abstract](https://arxiv.org/abs/2611.37014) · [PDF](https://arxiv.org/pdf/2611.37014) | rule-assigned |
 | 2026-11-25 | DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering | Ruixiang Wang, Xinyue Yao, Xuanning Zhou, Yueci Deng et al. | [Abstract](https://arxiv.org/abs/2611.34671) · [PDF](https://arxiv.org/pdf/2611.34671) | rule-assigned |
@@ -76,6 +82,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-05-31 | Position: Good Embodied Reward Models Need Bad Behavior Data | Ran Tian, Yilin Wu, Andrea Bajcsy | [Abstract](https://arxiv.org/abs/2606.01036) · [PDF](https://arxiv.org/pdf/2606.01036) | rule-assigned |
 | 2026-05-29 | Modeling Robotics Dataset Construction as an Artifact-Based Build Process | Leon Pohl, Lukas Beer, George Sebastian, Mirko Maehlisch | [Abstract](https://arxiv.org/abs/2606.00162) · [PDF](https://arxiv.org/pdf/2606.00162) | rule-assigned |
 | 2026-05-18 | EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction | Ahmad Yehia, Abduallah Mohamed, Tianyi Wang, Jiseop Byeon et al. | [Abstract](https://arxiv.org/abs/2605.19004) · [PDF](https://arxiv.org/pdf/2605.19004) | rule-assigned |
+| 2026-04-01 | VRUD: A Drone-Based Naturalistic Driving Trajectory Dataset for Motor Vehicle-Vulnerable Road User Interactions in Space-Constrained Urban Mixed Traffic | Ziyu Wang, Yansong Chen, Zhenyan Huang, Cheng Wang et al. | [Abstract](https://arxiv.org/abs/2604.01134) · [PDF](https://arxiv.org/pdf/2604.01134) | rule-assigned |
 | 2026-03-18 | HRI-SA: A Multimodal Dataset for Online Assessment of Human Situational Awareness during Remote Human-Robot Teaming | Hashini Senaratne, Richard Attfield, Samith Widhanapathirana, David Howard et al. | [Abstract](https://arxiv.org/abs/2603.18344) · [PDF](https://arxiv.org/pdf/2603.18344) | rule-assigned |
 | 2026-03-12 | Diversity You Can Actually Measure: A Fast, Model-Free Diversity Metric for Robotics Datasets | Sreevardhan Sirigiri, Nathan Samuel de Lara, Christopher Agia, Florian Shkurti et al. | [Abstract](https://arxiv.org/abs/2603.11634) · [PDF](https://arxiv.org/pdf/2603.11634) | rule-assigned |
 | 2026-03-05 | Introducing the transitional autonomous vehicle lane-changing dataset: Empirical Experiments | Abhinav Sharma, Zijun He, Danjue Chen | [Abstract](https://arxiv.org/abs/2603.05716) · [PDF](https://arxiv.org/pdf/2603.05716) | rule-assigned |

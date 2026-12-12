@@ -1,12 +1,12 @@
 # Vision-Language Navigation · 视觉语言导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation&specialty=Vision-Language%20Navigation#research-workbench)
 
-> 37 conference papers · 299 recent arXiv papers
+> 45 conference papers · 307 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (37)
+## Conference papers (45)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -34,6 +34,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | SFCo-Nav: Efficient Zero-Shot Visual Language Navigation via Collaboration of Slow LLM and Fast Attributed Graph Alignment | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2603.01477) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697553) | rule-assigned |
 | 2026 | SINGER: An Onboard Generalist Vision-Language Navigation Policy for Drones | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2509.18610) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697135) | rule-assigned |
 | 2026 | Ventura: Adapting Image Diffusion Models for Unified Task Conditioned Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2510.01388) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696635) | rule-assigned |
+| 2026 | Gen-NAV: Generative Simulation with Gaussian Photorealistic Rendering for Evolving Environments | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777428) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777428) | rule-assigned |
+| 2026 | History-Conditioned Spatio-Temporal Visual Token Pruning for Efficient Vision-Language Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2603.06480) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777387) | rule-assigned |
+| 2026 | ImagiNav: Scalable Embodied Navigation via Generative Visual Prediction and Inverse Dynamics | IROS · Navigation | [Paper](https://arxiv.org/pdf/2603.13833) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776980) | rule-assigned |
+| 2026 | NavTrust: Benchmarking Trustworthiness for Embodied Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2603.19229) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776802) | rule-assigned |
+| 2026 | SoraNav: Adaptive UAV Task-Centric Navigation via Zero-shot VLM Reasoning | IROS · Navigation | [Paper](https://arxiv.org/pdf/2510.25191) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776333) | rule-assigned |
+| 2026 | SpatialAnt: Autonomous Zero-Shot Robot Navigation via Active Scene Reconstruction and Visual Anticipation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2603.26837) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777173) | rule-assigned |
+| 2026 | ViTL: Temporal Logic-Guided Zero-Shot Natural Language Navigation via Vision-Language Models | IROS · Language Model | [Paper](https://arxiv.org/pdf/2606.30696) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777002) | rule-assigned |
+| 2026 | VL-Nav: Neuro-Symbolic Reasoning-based Vision-Language Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2502.00931) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776319) | rule-assigned |
 | 2025 | monoVLN: Bridging the Observation Gap between Monocular and Panoramic Vision and Language Navigation | ICCV · Navigation | [Paper](https://doi.org/10.1109/ICCV51701.2025.00884) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00884) | rule-assigned |
 | 2025 | Rethinking the Embodied Gap in Vision-and-Language Navigation: A Holistic Study of Physical and Visual Disparities | ICCV · Navigation | [Paper](https://arxiv.org/pdf/2507.13019) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00882) | rule-assigned |
 | 2025 | Embodied Navigation Foundation Model | ICLR · Navigation | [Paper](https://arxiv.org/abs/2509.12129) · [Index](https://dblp.org/rec/journals/corr/abs-2509-12129) | rule-assigned |
@@ -62,10 +70,18 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Depth-Aware Vision-and-Language Navigation using Scene Query Attention Network | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra46639.2022.9811921) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811921) | rule-assigned |
 | 2022 | Weakly-Supervised Multi-Granularity Map Learning for Vision-and-Language Navigation | NeurIPS · Navigation | [Paper](https://arxiv.org/abs/2210.07506) · [Index](https://dblp.org/rec/conf/nips/ChenJLZLTG22) | rule-assigned |
 
-## Recent arXiv papers (299)
+## Recent arXiv papers (307)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness | Feinan Cheng, Dongliang Xu, Tang Xuehan, Ang Liu et al. | [Abstract](https://arxiv.org/abs/2612.16456) · [PDF](https://arxiv.org/pdf/2612.16456) | rule-assigned |
+| 2026-12-08 | Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation | Nan Song, Bozhou Zhang, Xiatian Zhu, Jiankang Deng et al. | [Abstract](https://arxiv.org/abs/2612.13021) · [PDF](https://arxiv.org/pdf/2612.13021) | rule-assigned |
+| 2026-12-08 | AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation | Yucong Wang, Zichen Yan, Yichao Gao, Rui Huang et al. | [Abstract](https://arxiv.org/abs/2612.12981) · [PDF](https://arxiv.org/pdf/2612.12981) | rule-assigned |
+| 2026-12-07 | GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation | Yohan Abeysinghe, Gershom Seneviratne, Jianyu An, Dinesh Manocha | [Abstract](https://arxiv.org/abs/2612.11564) · [PDF](https://arxiv.org/pdf/2612.11564) | rule-assigned |
+| 2026-12-06 | HumanWay: Human-Centric Social Reasoning and Trajectory-Guided Planning for Zero-Shot Vision-and-Language Navigation in Dynamic Multi-Human Environments | Liang Zhou, Zhuozhu Jian, Caojun Guo, Kangkang Dong et al. | [Abstract](https://arxiv.org/abs/2612.09913) · [PDF](https://arxiv.org/pdf/2612.09913) | rule-assigned |
+| 2026-12-06 | AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition | Shizhou Zhang, Zequan Wang, Yinghui Xing, Yang Jin et al. | [Abstract](https://arxiv.org/abs/2612.09613) · [PDF](https://arxiv.org/pdf/2612.09613) | rule-assigned |
+| 2026-12-05 | TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation | Haodong Lu, Zejian Kang, Zekai Chen, Xunkai Li et al. | [Abstract](https://arxiv.org/abs/2612.08977) · [PDF](https://arxiv.org/pdf/2612.08977) | rule-assigned |
+| 2026-12-04 | Which Errors Change the Stop? Exact Stopping Diagnostics for Vision-and-Language Navigation | Shilin Zhang | [Abstract](https://arxiv.org/abs/2612.07064) · [PDF](https://arxiv.org/pdf/2612.07064) | rule-assigned |
 | 2026-12-03 | NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation | Yunjie Wang, Jiahui Yang, Jinglong Wang, Jiawei He et al. | [Abstract](https://arxiv.org/abs/2612.05398) · [PDF](https://arxiv.org/pdf/2612.05398) | rule-assigned |
 | 2026-12-02 | SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation | Zhen Li, Zhongrui You, Junli Liu, Bin Zhao et al. | [Abstract](https://arxiv.org/abs/2612.04110) · [PDF](https://arxiv.org/pdf/2612.04110) | rule-assigned |
 | 2026-12-02 | ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation | Aathman Tharmasanthiran, Robin M. A. Eshraghi, Jayanth Srinivasa, Akshay Jajoo et al. | [Abstract](https://arxiv.org/abs/2612.02981) · [PDF](https://arxiv.org/pdf/2612.02981) | rule-assigned |

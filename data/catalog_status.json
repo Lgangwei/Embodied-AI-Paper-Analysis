@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "documents_updated_on": "2026-12-04",
+  "documents_updated_on": "2026-12-12",
   "timezone": "Asia/Hong_Kong",
-  "conference_snapshot_on": "2026-11-22",
-  "arxiv_snapshot_on": "2026-12-04",
+  "conference_snapshot_on": "2026-12-12",
+  "arxiv_snapshot_on": "2026-12-12",
   "arxiv_window": {
-    "start": "2023-12-04",
-    "end": "2026-12-04",
+    "start": "2023-12-12",
+    "end": "2026-12-12",
     "years": [
       2023,
       2024,
@@ -14,20 +14,20 @@
       2026
     ]
   },
-  "latest_arxiv_published": "2026-12-03",
-  "conference_records": 4535,
-  "arxiv_records": 28326,
-  "combined_unique_records": 30849,
-  "arxiv_candidates": 36002,
-  "arxiv_outside_admission_rules": 7676,
+  "latest_arxiv_published": "2026-12-10",
+  "conference_records": 5124,
+  "arxiv_records": 28748,
+  "combined_unique_records": 31499,
+  "arxiv_candidates": 36469,
+  "arxiv_outside_admission_rules": 7721,
   "api_candidate_count_verified": true,
-  "api_declared_candidate_records": 36002,
-  "conference_source_age_days": 12,
+  "api_declared_candidate_records": 36469,
+  "conference_source_age_days": 0,
   "arxiv_source_age_days": 0,
   "classification_status_counts": {
-    "rule-assigned": 25375,
-    "needs-review": 7348,
-    "reviewed": 138
+    "rule-assigned": 26153,
+    "needs-review": 7577,
+    "reviewed": 142
   },
   "coverage_claim": "Exhaustive only within the declared retrieval/admission boundary, not all embodied-AI literature.",
   "limitations": [

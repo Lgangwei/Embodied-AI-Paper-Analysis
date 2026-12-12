@@ -1,12 +1,12 @@
 # Motion Capture & Wearables · 动作捕捉与可穿戴设备
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Sensors%20%26%20Human%20Interfaces&specialty=Motion%20Capture%20%26%20Wearables#research-workbench)
 
-> 2 conference papers · 50 recent arXiv papers
+> 4 conference papers · 53 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,17 +20,22 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (2)
+## Conference papers (4)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | HumanoidExo: Scalable Whole-Body Humanoid Manipulation via Wearable Exoskeleton | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2510.03022) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695947) | rule-assigned |
+| 2026 | DexEXO: A Wearability-First Dexterous Exoskeleton for Operator-Agnostic Demonstration and Learning | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2603.17323) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776919) | rule-assigned |
+| 2026 | HaptiLink: One Glove, Two Roles — Low-Cost Shared Tactile Sensing for Contact-Rich Robot Learning | IROS · Contact Rich | [Paper](https://doi.org/10.1109/IROS61738.2026.11776961) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776961) | rule-assigned |
 | 2022 | On Wearable, Lightweight, Low-Cost Human Machine Interfaces for the Intuitive Collection of Robot Grasping and Manipulation Data | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra46639.2022.9812198) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812198) | rule-assigned |
 
-## Recent arXiv papers (50)
+## Recent arXiv papers (53)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Soft impedance learning in musculoskeletal simulation enables versatile knee exoskeleton control | Ilseung Park, Itak Choi, Rajiv Joshi, Jimin An et al. | [Abstract](https://arxiv.org/abs/2612.16077) · [PDF](https://arxiv.org/pdf/2612.16077) | rule-assigned |
+| 2026-12-09 | The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real | Sookwan Han, Junsu Kim, Sihun Lim, Hoseung Choi et al. | [Abstract](https://arxiv.org/abs/2612.14294) · [PDF](https://arxiv.org/pdf/2612.14294) | rule-assigned |
+| 2026-12-09 | Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration | Muhammad Bilal, D. Antony Chacon, Nir Lipovetzky, Denny Oetomo et al. | [Abstract](https://arxiv.org/abs/2612.14345) · [PDF](https://arxiv.org/pdf/2612.14345) | rule-assigned |
 | 2026-11-19 | Learning Ankle Exoskeleton Control for Reactive Standing Balance Through Neuromusculoskeletal Simulation | Maria T. Tagliaferri, Inseung Kang | [Abstract](https://arxiv.org/abs/2611.25480) · [PDF](https://arxiv.org/pdf/2611.25480) | rule-assigned |
 | 2026-11-09 | Compact and Wide-Force-Range Magnetorheological Hand Exoskeleton for Kinesthetic Feedback in Teleoperation | Xianlong Mai, Rui Yu, Rui Chen, Daniele Leonardis et al. | [Abstract](https://arxiv.org/abs/2611.12130) · [PDF](https://arxiv.org/pdf/2611.12130) | rule-assigned |
 | 2026-10-22 | Demonstration-Based Robotic Feeding Using Dynamic Movement Primitives | Kenzhi Iskandar Wong, Kitti Thamrongaphichartkul, Sri Harsha Turlapati, Yanshuo Lu et al. | [Abstract](https://arxiv.org/abs/2610.31020) · [PDF](https://arxiv.org/pdf/2610.31020) | rule-assigned |

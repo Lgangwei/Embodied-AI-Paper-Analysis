@@ -1,12 +1,12 @@
 # Multimodal Action Grounding · 多模态动作对齐
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=VLA%20%26%20Generalist%20Robot%20Policies&specialty=Multimodal%20Action%20Grounding#research-workbench)
 
-> 10 conference papers · 52 recent arXiv papers
+> 10 conference papers · 54 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -35,12 +35,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Robotic Skill Acquisition via Instruction Augmentation with Vision-Language Models | RSS · Language Model | [Paper](https://arxiv.org/abs/2211.11736) · [Index](https://dblp.org/rec/conf/rss/XiaoCSWBHLT23) | rule-assigned |
 | 2022 | Embodied Concept Learner: Self-supervised Learning of Concepts and Mapping through Instruction Following | CoRL · Instruction Following | [Paper](https://arxiv.org/abs/2304.03767) · [Index](https://dblp.org/rec/conf/corl/DingXCC0TG22) | rule-assigned |
 
-## Recent arXiv papers (52)
+## Recent arXiv papers (54)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
-| 2026-12-03 | SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation | Libo Long, Rui Hu, Dejie Yang, Xibo Ding et al. | [Abstract](https://arxiv.org/abs/2612.04911) · [PDF](https://arxiv.org/pdf/2612.04911) | rule-assigned |
+| 2026-12-05 | Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following | Wen Jiang, Meimei Zhang, Meijia Chen, Saisai Hu et al. | [Abstract](https://arxiv.org/abs/2612.08462) · [PDF](https://arxiv.org/pdf/2612.08462) | rule-assigned |
+| 2026-12-04 | JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control | Yanxu Meng, Yibin Yan, Ya Zhang, Weidi Xie | [Abstract](https://arxiv.org/abs/2612.10944) · [PDF](https://arxiv.org/pdf/2612.10944) | rule-assigned |
 | 2026-12-03 | SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning | Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu et al. | [Abstract](https://arxiv.org/abs/2612.06090) · [PDF](https://arxiv.org/pdf/2612.06090) | rule-assigned |
+| 2026-12-03 | MXI-SimWolrd: Simulation World as Policy | Libo Long, Rui Hu, Dejie Yang, Xibo Ding et al. | [Abstract](https://arxiv.org/abs/2612.04911) · [PDF](https://arxiv.org/pdf/2612.04911) | rule-assigned |
 | 2026-12-01 | ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration | Sreehari Rajan, Kunal Bhosikar, Charu Sharma, Nikos Athanasiou | [Abstract](https://arxiv.org/abs/2612.02234) · [PDF](https://arxiv.org/pdf/2612.02234) | rule-assigned |
 | 2026-11-27 | RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation | Xingyu Ji, Tutian Tang, Wanli Xing, Wensi Huang et al. | [Abstract](https://arxiv.org/abs/2611.38170) · [PDF](https://arxiv.org/pdf/2611.38170) | reviewed |
 | 2026-11-27 | MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation | Wen Xiao, Shihao Zhou, Jian Qiao, Wenyuan Sheng et al. | [Abstract](https://arxiv.org/abs/2611.37034) · [PDF](https://arxiv.org/pdf/2611.37034) | reviewed |

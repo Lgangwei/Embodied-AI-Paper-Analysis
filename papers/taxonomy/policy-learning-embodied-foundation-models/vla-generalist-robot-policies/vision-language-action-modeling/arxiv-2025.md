@@ -1,12 +1,12 @@
 # Vision-Language-Action Modeling · 视觉语言动作建模 · arXiv 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 351 papers · complete list for this taxonomy leaf
+> 350 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -209,7 +209,6 @@
 | 2025-09-18 | Robot Control Stack: A Lean Ecosystem for Robot Learning at Scale | Tobias Jülg, Pierre Krack, Seongjin Bien, Yannik Blei et al. | [Abstract](https://arxiv.org/abs/2509.14932) · [PDF](https://arxiv.org/pdf/2509.14932) | rule-assigned |
 | 2025-09-18 | RealMirror: A Comprehensive, Open-Source Vision-Language-Action Platform for Embodied AI | Cong Tai, Zhaoyu Zheng, Haixu Long, Hansheng Wu et al. | [Abstract](https://arxiv.org/abs/2509.14687) · [PDF](https://arxiv.org/pdf/2509.14687) | rule-assigned |
 | 2025-09-18 | CollabVLA: Self-Reflective Vision-Language-Action Model Dreaming Together with Human | Nan Sun, Yongchang Li, Chenxu Wang, Huiying Li et al. | [Abstract](https://arxiv.org/abs/2509.14889) · [PDF](https://arxiv.org/pdf/2509.14889) | rule-assigned |
-| 2025-09-17 | SeqVLA: Sequential Task Execution for Long-Horizon Manipulation with Completion-Aware Vision-Language-Action Model | Ran Yang, Zijian An, Lifeng ZHou, Yiming Feng | [Abstract](https://arxiv.org/abs/2509.14138) · [PDF](https://arxiv.org/pdf/2509.14138) | rule-assigned |
 | 2025-09-17 | GeoAware-VLA: Implicit Geometry Aware Vision-Language-Action Model | Ali Abouzeid, Malak Mansour, Qinbo Sun, Zezhou Sun et al. | [Abstract](https://arxiv.org/abs/2509.14117) · [PDF](https://arxiv.org/pdf/2509.14117) | rule-assigned |
 | 2025-09-17 | Dual-Actor Fine-Tuning of VLA Models: A Talk-and-Tweak Human-in-the-Loop Approach | Piaopiao Jin, Qi Wang, Guokang Sun, Ziwen Cai et al. | [Abstract](https://arxiv.org/abs/2509.13774) · [PDF](https://arxiv.org/pdf/2509.13774) | rule-assigned |
 | 2025-09-17 | CLAW: A Vision-Language-Action Framework for Weight-Aware Robotic Grasping | Zijian An, Ran Yang, Yiming Feng, Lifeng Zhou | [Abstract](https://arxiv.org/abs/2509.14143) · [PDF](https://arxiv.org/pdf/2509.14143) | rule-assigned |

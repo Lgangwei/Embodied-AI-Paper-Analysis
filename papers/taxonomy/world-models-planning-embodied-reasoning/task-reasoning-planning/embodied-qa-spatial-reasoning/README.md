@@ -1,12 +1,12 @@
 # Embodied QA & Spatial Reasoning · 具身问答与空间推理
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Task%20Reasoning%20%26%20Planning&specialty=Embodied%20QA%20%26%20Spatial%20Reasoning#research-workbench)
 
-> 16 conference papers · 122 recent arXiv papers
+> 18 conference papers · 124 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,16 +20,18 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (16)
+## Conference papers (18)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | When Robots Should Say "I Don't Know": Benchmarking Abstention in Embodied Question Answering | CVPR · Benchmark | [Paper](https://arxiv.org/abs/2512.04597) · [Index](https://dblp.org/rec/conf/cvpr/WuZZCPY26) | rule-assigned |
+| 2026 | Guide, Think, Act: Interactive Embodied Reasoning in Vision-Language-Action Models | ECCV · Vision Language Action | [Paper](https://arxiv.org/abs/2605.13632) · [Index](https://dblp.org/rec/conf/eccv/LingLLJZJLLZ26) | rule-assigned |
 | 2026 | Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation | ICLR · Manipulation | [Paper](https://www.semanticscholar.org/paper/98cb63795ad96df7955f39929546b81699937763) · [Index](https://dblp.org/rec/conf/iclr/YuanCHCNDLZTH26) | rule-assigned |
 | 2026 | Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes | ICLR · Language Model | [Paper](https://arxiv.org/abs/2510.19400) · [Index](https://dblp.org/rec/conf/iclr/FengKWDYSYLDLYA26) | rule-assigned |
 | 2026 | Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning | ICLR · Vision Language Action | [Paper](https://arxiv.org/abs/2510.11027) · [Index](https://dblp.org/rec/conf/iclr/YangZHWLWCCCSZQ26) | rule-assigned |
 | 2026 | CommCP: Efficient Multi-Agent Coordination via LLM-Based Communication with Conformal Prediction | ICRA · Llm | [Paper](https://arxiv.org/pdf/2602.06038) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696967) | rule-assigned |
 | 2025 | RoboSpatial: Teaching Spatial Understanding to 2D and 3D Vision-Language Models for Robotics | CVPR · Language Model | [Paper](https://arxiv.org/pdf/2411.16537) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01470) | rule-assigned |
+| 2025 | ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction | ICLR · World Model | [Paper](https://arxiv.org/abs/2511.20937) · [Index](https://dblp.org/rec/journals/corr/abs-2511-20937) | rule-assigned |
 | 2025 | 3D Spatial Understanding in MLLMs: Disambiguation and Evaluation | ICRA · Llm | [Paper](https://arxiv.org/pdf/2412.06613) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128559) | rule-assigned |
 | 2025 | Closed Loop Interactive Embodied Reasoning for Robot Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2404.15194) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127480) | rule-assigned |
 | 2025 | Leveraging LLMs for Mission Planning in Precision Agriculture | ICRA · Llm | [Paper](https://arxiv.org/pdf/2506.10093) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128633) | rule-assigned |
@@ -41,11 +43,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Explore until Confident: Efficient Exploration for Embodied Question Answering | RSS · Exploration | [Paper](https://arxiv.org/abs/2403.15941) · [Index](https://dblp.org/rec/conf/rss/RenCDIMS24) | rule-assigned |
 | 2022 | Inner Monologue: Embodied Reasoning through Planning with Language Models | CoRL · Language Model | [Paper](https://arxiv.org/abs/2207.05608) · [Index](https://dblp.org/rec/conf/corl/HuangXXCLFZTMCS22) | rule-assigned |
 
-## Recent arXiv papers (122)
+## Recent arXiv papers (124)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-05 | SwarmEQA: Multi-UAV Embodied Question Answering | Maojia Wu, Bairong Zhang, Hangzheng Yu, Qingle Wu et al. | [Abstract](https://arxiv.org/abs/2612.08833) · [PDF](https://arxiv.org/pdf/2612.08833) | rule-assigned |
 | 2026-12-03 | One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit | Haoxuan Jia, Yang Liu, Yingguang Yang, Feiyu Han et al. | [Abstract](https://arxiv.org/abs/2612.05638) · [PDF](https://arxiv.org/pdf/2612.05638) | rule-assigned |
+| 2026-12-03 | FAR-1: a robotics-native omni-model | FAR Technical Staff | [Abstract](https://arxiv.org/abs/2612.06623) · [PDF](https://arxiv.org/pdf/2612.06623) | rule-assigned |
 | 2026-12-01 | SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures | Like Liu, Shriram Damodaran, Soumyaratna Debnath, Jiayi Sun et al. | [Abstract](https://arxiv.org/abs/2612.02438) · [PDF](https://arxiv.org/pdf/2612.02438) | rule-assigned |
 | 2026-11-29 | EmbodiedBrain: 3D Visual Harness for Embodied Agents | Xinze Du, Haokai Zhang, Chi Zhang, Yunze Zhang et al. | [Abstract](https://arxiv.org/abs/2611.39655) · [PDF](https://arxiv.org/pdf/2611.39655) | rule-assigned |
 | 2026-11-28 | Robo3D-VLM: Grounding Embodied Reasoning in 3D for Robotic Manipulation | Mingchao Qi, Zihao Liu, Yuanjin Li, Jie Li et al. | [Abstract](https://arxiv.org/abs/2611.38702) · [PDF](https://arxiv.org/pdf/2611.38702) | rule-assigned |
@@ -93,7 +97,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-02-13 | RynnBrain: Open Embodied Foundation Models | Ronghao Dang, Jiayan Guo, Bohan Hou, Sicong Leng et al. | [Abstract](https://arxiv.org/abs/2602.14979) · [PDF](https://arxiv.org/pdf/2602.14979) | rule-assigned |
 | 2026-02-09 | Self-Supervised Bootstrapping of Action-Predictive Embodied Reasoning | Milan Ganai, Katie Luo, Jonas Frey, Clark Barrett et al. | [Abstract](https://arxiv.org/abs/2602.08167) · [PDF](https://arxiv.org/pdf/2602.08167) | rule-assigned |
 | 2026-02-05 | CommCP: Efficient Multi-Agent Coordination via LLM-Based Communication with Conformal Prediction | Xiaopan Zhang, Zejin Wang, Zhixu Li, Jianpeng Yao et al. | [Abstract](https://arxiv.org/abs/2602.06038) · [PDF](https://arxiv.org/pdf/2602.06038) | rule-assigned |
-| 2026-01-28 | Reducing Text Bias in Synthetically Generated MCQAs for VLMs in Autonomous Driving | Sutej Kulgod, Sean Ye, Sanchit Tanwar, Christoffer Heckman | [Abstract](https://arxiv.org/abs/2602.17677) · [PDF](https://arxiv.org/pdf/2602.17677) | rule-assigned |
+| 2026-01-28 | Reducing Text Bias in Synthetically Generated MCQAs for VLMs in Autonomous Driving | Sutej Kulgod, Zeyu Wang, Sanchit Tanwar, KiYoon Yoo et al. | [Abstract](https://arxiv.org/abs/2602.17677) · [PDF](https://arxiv.org/pdf/2602.17677) | rule-assigned |
 | 2026-01-22 | DextER: Language-driven Dexterous Grasp Generation with Embodied Reasoning | Junha Lee, Eunha Park, Minsu Cho | [Abstract](https://arxiv.org/abs/2601.16046) · [PDF](https://arxiv.org/pdf/2601.16046) | rule-assigned |
 | 2026-01-20 | RoboBrain 2.5: Depth in Sight, Time in Mind | Huajie Tan, Enshen Zhou, Zhiyu Li, Yijie Xu et al. | [Abstract](https://arxiv.org/abs/2601.14352) · [PDF](https://arxiv.org/pdf/2601.14352) | rule-assigned |
 | 2025-12-31 | DarkQA: Benchmarking Vision-Language Models on Visual-Primitive Question Answering in Low-Light Indoor Scenes | Yohan Park, Hyunwoo Ha, Wonjun Jo, Tae-Hyun Oh | [Abstract](https://arxiv.org/abs/2512.24985) · [PDF](https://arxiv.org/pdf/2512.24985) | rule-assigned |

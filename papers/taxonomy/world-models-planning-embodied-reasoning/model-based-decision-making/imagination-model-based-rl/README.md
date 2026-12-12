@@ -1,12 +1,12 @@
 # Imagination & Model-based RL · 想象训练与模型式 RL
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Model-based%20Decision%20Making&specialty=Imagination%20%26%20Model-based%20RL#research-workbench)
 
-> 4 conference papers · 58 recent arXiv papers
+> 4 conference papers · 62 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Model-based Adversarial Imitation Learning from Demonstrations and Human Reward | IROS · Imitation Learning | [Paper](https://doi.org/10.1109/IROS55552.2023.10341411) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341411) | rule-assigned |
 | 2022 | SAM-RL: Sensing-aware model-based reinforcement learning via differentiable physics-based simulation and rendering | RSS · Simulation | [Paper](https://arxiv.org/pdf/2210.15185) · [Publisher](https://doi.org/10.1177/02783649241284653) | rule-assigned |
 
-## Recent arXiv papers (58)
+## Recent arXiv papers (62)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Model-Based Reinforcement Learning Through Hybrid Transitions | Noam Smilovich, Daniel Polani, Stas Tiomkin | [Abstract](https://arxiv.org/abs/2612.17195) · [PDF](https://arxiv.org/pdf/2612.17195) | rule-assigned |
+| 2026-12-08 | What Do Continual World Action Models Actually Forget? | Vishal Thengane, Bin Zhu, Xilu Wang, Yunpeng Li et al. | [Abstract](https://arxiv.org/abs/2612.13298) · [PDF](https://arxiv.org/pdf/2612.13298) | rule-assigned |
+| 2026-12-05 | KIWI: An Adaptive Robot Policy with Key-Interval World Imagination | Zeyang Bai, Kaichen Zhou, Xinhai Chang, Feng Chen et al. | [Abstract](https://arxiv.org/abs/2612.08995) · [PDF](https://arxiv.org/pdf/2612.08995) | rule-assigned |
 | 2026-12-03 | Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models | Bofang Jia, Xinyang Song, Runxu He, Wei Xiao et al. | [Abstract](https://arxiv.org/abs/2612.06153) · [PDF](https://arxiv.org/pdf/2612.06153) | rule-assigned |
 | 2026-12-01 | LeanWAM: Lean Imagination for Efficient World Action Model Training | Ruonan Yu, Junyi Hu, Zigeng Chen, Zhenxiong Tan et al. | [Abstract](https://arxiv.org/abs/2612.02077) · [PDF](https://arxiv.org/pdf/2612.02077) | rule-assigned |
 | 2026-11-24 | SplatWAM: Splatting World Action Models for Real-Time 3D Imagination | Frank Tsu-Fang Lu, Karthik Sundar Senthilkumar, Christopher Thirgood, Oscar Mendez et al. | [Abstract](https://arxiv.org/abs/2611.33467) · [PDF](https://arxiv.org/pdf/2611.33467) | rule-assigned |
@@ -41,6 +44,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-10 | Elastic-WAM: Adaptive Spatiotemporal Imagination for Efficient Robot Control | Haitian Li, Tianfu Li, Xuxi Zhao, Zizheng Liu et al. | [Abstract](https://arxiv.org/abs/2611.14257) · [PDF](https://arxiv.org/pdf/2611.14257) | rule-assigned |
 | 2026-11-02 | W2A: Distilling World Priors into Action Models for Real-Time Robotic Control | Xiaopeng Zhang, Yongjin Mu, Yueyang Weng, Chengzhi Zhao et al. | [Abstract](https://arxiv.org/abs/2611.02600) · [PDF](https://arxiv.org/pdf/2611.02600) | rule-assigned |
 | 2026-10-27 | ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning | Chaehyun Kim, Chi-Pin Huang, Jisoo Kim, Min-Hung Chen et al. | [Abstract](https://arxiv.org/abs/2610.37666) · [PDF](https://arxiv.org/pdf/2610.37666) | rule-assigned |
+| 2026-10-27 | Selectable Headroom: How Much Best-of-N Can Gain in World Action Models and Where to Find It | Haojia Gao, Yue Cao, Yumin Liu, Haohua Que et al. | [Abstract](https://arxiv.org/abs/2610.37196) · [PDF](https://arxiv.org/pdf/2610.37196) | rule-assigned |
 | 2026-10-22 | DiffDreamer: Coupling World Models with Differentiable Simulation for Agile Quadrotor Control | Fanxing Li, Yuxiang Huang, Shengyang Wang, Fangyu Sun et al. | [Abstract](https://arxiv.org/abs/2610.31617) · [PDF](https://arxiv.org/pdf/2610.31617) | reviewed |
 | 2026-10-19 | Simulation Priors for Rapid Adaptation in Model-Based RL for Autonomous Racing | Adrian Remonda, Jiajun Xi, Nicklas Hansen, Marcus Greiff et al. | [Abstract](https://arxiv.org/abs/2610.26757) · [PDF](https://arxiv.org/pdf/2610.26757) | rule-assigned |
 | 2026-10-10 | Chunk-wise Model-based Policy Optimization | Weixi Song, Donglin Wang, Yong-Lu Li | [Abstract](https://arxiv.org/abs/2610.14564) · [PDF](https://arxiv.org/pdf/2610.14564) | rule-assigned |

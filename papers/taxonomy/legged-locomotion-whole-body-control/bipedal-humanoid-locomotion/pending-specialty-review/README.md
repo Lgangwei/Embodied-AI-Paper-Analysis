@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Bipedal%20%26%20Humanoid%20Locomotion&specialty=Pending%20specialty%20review#research-workbench)
 
-> 165 conference papers · 557 recent arXiv papers
+> 186 conference papers · 563 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (165)
+## Conference papers (186)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -51,6 +51,27 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | VividFace: Real-Time and Realistic Facial Expression Shadowing for Humanoid Robots | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2602.07506) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696970) | needs-review |
 | 2026 | When the Adversary Knows You Better: Adversarial Training for Learning-Based Legged Robots | ICRA · Legged | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696620) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696620) | needs-review |
 | 2026 | WiXus: A Wheeled-Legged Robot with Wire-Driven Environmental Utilizing to Integrate Mobility and Manipulation | ICRA · Legged | [Paper](https://arxiv.org/pdf/2605.20932) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696692) | needs-review |
+| 2026 | A Multi-Level Multimodal Dialogue System for Humanoid Robots | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2611.39407) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776977) | needs-review |
+| 2026 | A Residual Curriculum Framework with Exponentially-Weighted Learning Trends for Wheel-Legged Robots | IROS · Legged | [Paper](https://doi.org/10.1109/IROS61738.2026.11776263) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776263) | needs-review |
+| 2026 | A Soft Inchworm Robot Capable of Exploratory Locomotion via Deformable Body Dynamics | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776289) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776289) | needs-review |
+| 2026 | Autonomous Multimodal Locomotion Control of a Magnetic Strip Soft Robot | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776626) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776626) | needs-review |
+| 2026 | Bi-Level Optimization for Contact and Motion Planning in Rope-Assisted Legged Robots | IROS · Legged | [Paper](https://arxiv.org/pdf/2604.26910) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776906) | needs-review |
+| 2026 | Cadence-Gated Hardware-in-the-Loop Optimization of a Single-DoF Helix-Driven Locomotion Robot | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776322) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776322) | needs-review |
+| 2026 | DAMP: Humanoid Locomotion via Denoised Belief Learning and Adversarial Motion Priors | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2610.11505) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777051) | needs-review |
+| 2026 | Dense-Joint-Based Obstacle-Aided Locomotion with a Joint-Repositionable Snake Robot | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2609.29261) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776198) | needs-review |
+| 2026 | Failure Mechanisms and Risk Estimation for Legged Robot Locomotion on Granular Slopes | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2603.06928) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777112) | needs-review |
+| 2026 | FastDSAC: Enhancing Policy Plasticity via Constrained Exploration for Scalable Humanoid Locomotion | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2606.31691) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777557) | needs-review |
+| 2026 | From Sign Language Generation to Humanoid Execution: Vision–Language Guided Retargeting with Collision Mitigation | IROS · Retargeting | [Paper](https://arxiv.org/pdf/2607.17769) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776516) | needs-review |
+| 2026 | Inflatable Whole-Body Robotic Skin with Internal Time-of-Flight (ToF) Depth Sensing and Kinematics-Based Point-Cloud Prediction | IROS · Whole Body | [Paper](https://doi.org/10.1109/IROS61738.2026.11777542) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777542) | needs-review |
+| 2026 | KING: Embodiment-Aware Kinematic Graph Neural Network for Unified Motion Representation of Legged and Wheeled Robots | IROS · Legged | [Paper](https://arxiv.org/pdf/2608.01015) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776580) | needs-review |
+| 2026 | OPESKF: Overdetermined Prediction Error-State Kalman Filter for Proprioceptive State Estimation in Legged Robots | IROS · Legged | [Paper](https://doi.org/10.1109/IROS61738.2026.11777475) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777475) | needs-review |
+| 2026 | Programmable magnetic soft robots with controlled locomotion and directional liquid cargo release | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2606.21737) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776731) | needs-review |
+| 2026 | QuadHand: A Compact Quadrotor Aerial Manipulator with MRC-SDF-Based Whole-Body Motion Planning | IROS · Whole Body | [Paper](https://arxiv.org/pdf/2609.35094) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776439) | needs-review |
+| 2026 | QuietWalk: Physics-Informed Reinforcement Learning for Ground Reaction Force-Aware Humanoid Locomotion Under Diverse Footwear | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2604.23702) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777292) | needs-review |
+| 2026 | RAVEN: Reinforcement-Adaptive Visibility-Graph Planning for Robust Humanoid Navigation with Collision-Free MPC | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2607.15701) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776277) | needs-review |
+| 2026 | RHINO: Learning Real-Time Humanoid-Human-Object Interaction from Human Demonstrations | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2502.13134) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776259) | needs-review |
+| 2026 | Robot Drummer: Learning Rhythmic Skills for Humanoid Drumming | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2507.11498) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777494) | needs-review |
+| 2026 | Vertical Mobility and RL-based Locomotion of a Snake-Like Robot for Building Foundation Inspection | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776431) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776431) | needs-review |
 | 2025 | LookOut: Real-World Humanoid Egocentric Navigation | ICCV · Humanoid | [Paper](https://arxiv.org/pdf/2508.14466) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.02316) | needs-review |
 | 2025 | 3D Whole-Body Pose Estimation Using Graph High-Resolution Network for Humanoid Robot Teleoperation | ICRA · Humanoid | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128446) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128446) | needs-review |
 | 2025 | A Novel Underwater Robot with Carangiform Locomotion Achieved via Single Degree of Actuation and Magnetically Transmitted Traveling Wave | ICRA · Locomotion | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127395) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127395) | needs-review |
@@ -171,9 +192,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Introducing RH5 Manus: A Powerful Humanoid Upper Body Design for Dynamic Movements | ICRA · Humanoid | [Paper](https://doi.org/10.1109/icra46639.2022.9811843) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811843) | needs-review |
 | 2022 | Locomotion as a Risk-mitigating Behavior in Uncertain Environments: A Rapid Planning and Few-shot Failure Adaptation Approach | ICRA · Locomotion | [Paper](https://doi.org/10.1109/icra46639.2022.9812103) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812103) | needs-review |
 | 2022 | Perception Engine Using a Multi-Sensor Head to Enable High-level Humanoid Robot Behaviors | ICRA · Humanoid | [Paper](https://doi.org/10.1109/icra46639.2022.9812178) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812178) | needs-review |
-| 2022 | A Hybrid Primitive-Based Navigation Planner for the Wheeled-Legged Robot CENTAURO | IROS · Legged | [Paper](https://doi.org/10.1109/IROS47612.2022.9981188) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981188) | needs-review |
+| 2022 | A Hybrid Primitive-Based Navigation Planner for the Wheeled-Legged Robot CENTAURO | IROS · Legged | [Paper](https://zenodo.org/records/7531230/files/file.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981188) | needs-review |
 | 2022 | A new gripper that acts as an active and passive joint to facilitate prehensile grasping and locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS47612.2022.9981475) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981475) | needs-review |
-| 2022 | Automatic Tuning and Selection of Whole-Body Controllers | IROS · Whole Body | [Paper](https://hal.science/hal-03740361) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981058) | needs-review |
+| 2022 | Automatic Tuning and Selection of Whole-Body Controllers | IROS · Whole Body | [Paper](https://hal.science/hal-03740361v1/file/Automatic_Tuning_and_Selection_of_Whole_Body_Controllers.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981058) | needs-review |
 | 2022 | Bioinspired Antagonist-agonist Artificial Muscles for Humanoid Eyeball Motions | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS47612.2022.9982226) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982226) | needs-review |
 | 2022 | Comparison of EKF-Based Floating Base Estimators for Humanoid Robots with Flat Feet | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS47612.2022.9982275) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982275) | needs-review |
 | 2022 | Distributed Coach-Based Reinforcement Learning Controller for Snake Robot Locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS47612.2022.9981749) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981749) | needs-review |
@@ -190,10 +211,22 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Torque-Actuated Multimodal Locomotion of Ferrofluid Robot With Environment and Task Adaptability | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS47612.2022.9981041) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981041) | needs-review |
 | 2022 | Rapid locomotion via reinforcement learning | RSS · Locomotion | [Paper](https://arxiv.org/pdf/2205.02824) · [Publisher](https://doi.org/10.1177/02783649231224053) | needs-review |
 
-## Recent arXiv papers (557)
+## Recent arXiv papers (563)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation | Keqi Zhu, Zhengyao Wang, Zixuan Li, Chenhan Xiong et al. | [Abstract](https://arxiv.org/abs/2612.16075) · [PDF](https://arxiv.org/pdf/2612.16075) | needs-review |
+| 2026-12-10 | BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy | Zhen Yang, Peizhong Ge, Muzi Wang, Yihan Fang et al. | [Abstract](https://arxiv.org/abs/2612.16041) · [PDF](https://arxiv.org/pdf/2612.16041) | needs-review |
+| 2026-12-09 | Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning | Aabhash Bhandari, Jason Wakim Richards, Miguel Fernandez-Cortizas, Holger Voos | [Abstract](https://arxiv.org/abs/2612.15255) · [PDF](https://arxiv.org/pdf/2612.15255) | needs-review |
+| 2026-12-09 | Social touch from a humanoid robot can modulate medial frontal negativity | Haruaki Fukuda, Masahiro Shiomi, Kayako Nakagawa, Kazuhiro Ueda | [Abstract](https://arxiv.org/abs/2612.14267) · [PDF](https://arxiv.org/pdf/2612.14267) | needs-review |
+| 2026-12-09 | geomech: Symbolic Dynamics and Control on Configuration Manifolds | Prasanth Kotaru, Avinash Siravuru, Ayush Agrawal, Koushil Sreenath | [Abstract](https://arxiv.org/abs/2612.14156) · [PDF](https://arxiv.org/pdf/2612.14156) | needs-review |
+| 2026-12-09 | From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel | Aliasghar Arab, Farshad Khorrami | [Abstract](https://arxiv.org/abs/2612.14151) · [PDF](https://arxiv.org/pdf/2612.14151) | needs-review |
+| 2026-12-08 | WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos | Hok Wai Tsui, Yinhuai Wang, Ping Tan | [Abstract](https://arxiv.org/abs/2612.13359) · [PDF](https://arxiv.org/pdf/2612.13359) | needs-review |
+| 2026-12-07 | Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids | David D. Yuan, Juze Zhang, Heng Yu, Ali Sartaz Khan et al. | [Abstract](https://arxiv.org/abs/2612.12202) · [PDF](https://arxiv.org/pdf/2612.12202) | needs-review |
+| 2026-12-07 | A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots | Danyal Sarfraz, Ulugbek Vahobjon Ugli Ismatullaev, KwanMyung Kim | [Abstract](https://arxiv.org/abs/2612.11214) · [PDF](https://arxiv.org/pdf/2612.11214) | needs-review |
+| 2026-12-05 | ReLimb: Recovering Locomotion After Limb Loss with One Policy on a Wheel-Legged Robot | Zong Chen, Fei Pan, Xuebin Li, Xiang Zou et al. | [Abstract](https://arxiv.org/abs/2612.08960) · [PDF](https://arxiv.org/pdf/2612.08960) | needs-review |
+| 2026-12-05 | PhysBridge: Learning Humanoid Skill Transitions to Target Motion States | Jeongtae Lee, Seokju Lee, Jeonghyeok Lim, Doo-Yeol Koh et al. | [Abstract](https://arxiv.org/abs/2612.09024) · [PDF](https://arxiv.org/pdf/2612.09024) | needs-review |
+| 2026-12-04 | Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety | Jonas Kiemel, Minoru Asada, Erhan Öztop, Tamim Asfour | [Abstract](https://arxiv.org/abs/2612.06981) · [PDF](https://arxiv.org/pdf/2612.06981) | needs-review |
 | 2026-12-02 | State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots | Kenya Mori, Shoichi Matsuda, Taiki Ishigaki, Mehdi Benallegue et al. | [Abstract](https://arxiv.org/abs/2612.03166) · [PDF](https://arxiv.org/pdf/2612.03166) | needs-review |
 | 2026-12-02 | SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain | Aneesh Chavan, Claudia Castagna, Rohan Chandra | [Abstract](https://arxiv.org/abs/2612.03074) · [PDF](https://arxiv.org/pdf/2612.03074) | needs-review |
 | 2026-12-02 | Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control | Chenhao Liu, Ningyuan Tian, Leyun Jiang, Kairan Yao et al. | [Abstract](https://arxiv.org/abs/2612.03794) · [PDF](https://arxiv.org/pdf/2612.03794) | needs-review |
@@ -745,12 +778,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-15 | Nonlinear In-situ Calibration of Strain-Gauge Force/Torque Sensors for Humanoid Robots | Hosameldin Awadalla Omer Mohamed, Gabriele Nava, Punith Reddy Vanteddu, Francesco Braghin et al. | [Abstract](https://arxiv.org/abs/2312.09846) · [PDF](https://arxiv.org/pdf/2312.09846) | needs-review |
 | 2023-12-14 | Safety-Critical Coordination of Legged Robots via Layered Controllers and Forward Reachable Set based Control Barrier Functions | Jeeseop Kim, Jaemin Lee, Aaron D. Ames | [Abstract](https://arxiv.org/abs/2312.08689) · [PDF](https://arxiv.org/pdf/2312.08689) | needs-review |
 | 2023-12-12 | Codesign of Humanoid Robots for Ergonomy Collaboration with Multiple Humans via Genetic Algorithms and Nonlinear Optimization | Carlotta Sartore, Lorenzo Rapetti, Fabio Bergonti, Stefano Dafarra et al. | [Abstract](https://arxiv.org/abs/2312.07459) · [PDF](https://arxiv.org/pdf/2312.07459) | needs-review |
-| 2023-12-11 | From Text to Motion: Grounding GPT-4 in a Humanoid Robot "Alter3" | Takahide Yoshida, Atsushi Masumori, Takashi Ikegami | [Abstract](https://arxiv.org/abs/2312.06571) · [PDF](https://arxiv.org/pdf/2312.06571) | needs-review |
-| 2023-12-11 | Development of the Lifelike Head Unit for a Humanoid Cybernetic Avatar `Yui' and Its Operation Interface | Mizuki Nakajima, Kaoruko Shinkawa, Yoshihiro Nakata | [Abstract](https://arxiv.org/abs/2312.06310) · [PDF](https://arxiv.org/pdf/2312.06310) | needs-review |
-| 2023-12-10 | Fast Whole-Body Strain Regulation in Continuum Robots | Lekan Molu | [Abstract](https://arxiv.org/abs/2312.06039) · [PDF](https://arxiv.org/pdf/2312.06039) | needs-review |
-| 2023-12-10 | Explosive Legged Robotic Hopping: Energy Accumulation and Power Amplification via Pneumatic Augmentation | Yifei Chen, Arturo Gamboa-Gonzalez, Michael Wehner, Xiaobin Xiong | [Abstract](https://arxiv.org/abs/2312.05773) · [PDF](https://arxiv.org/pdf/2312.05773) | needs-review |
-| 2023-12-07 | PhysHOI: Physics-Based Imitation of Dynamic Human-Object Interaction | Yinhuai Wang, Jing Lin, Ailing Zeng, Zhengyi Luo et al. | [Abstract](https://arxiv.org/abs/2312.04393) · [PDF](https://arxiv.org/pdf/2312.04393) | needs-review |
-| 2023-12-05 | HARMONIOUS -- Human-like reactive motion control and multimodal perception for humanoid robots | Jakub Rozlivek, Alessandro Roncone, Ugo Pattacini, Matej Hoffmann | [Abstract](https://arxiv.org/abs/2312.02711) · [PDF](https://arxiv.org/pdf/2312.02711) | needs-review |
 
 ---
 

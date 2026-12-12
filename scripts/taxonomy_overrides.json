@@ -1444,5 +1444,28 @@
     ],
     "reason": "Primary arXiv source checked 2026-12-04. 以8台同步400Hz相机记录人手物体高速操作。272段、17项任务、约1,100万帧，提供手重建、物体动力学预测和机器人学习基准。 https://arxiv.org/abs/2611.39826",
     "related_topics": []
+  },
+  "dexcore hand only dexterous retargeting from offline hand object interactions": {
+    "title": "DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "Dexterous Hand Retargeting",
+      "Contact & Functional Retargeting"
+    ],
+    "reason": "Object-contact-consistent simulation pairs supervise hand-only online retargeting and constrained decoding. https://arxiv.org/html/2612.14623v1",
+    "related_topics": [
+      "Hand Retargeting",
+      "Contact-rich"
+    ]
+  },
+  "generative action synthesis inferring robot actions from kinematic demonstrations": {
+    "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+    "path": [
+      "Dexterous Hands, Retargeting & Teleoperation",
+      "Human Demonstrations to Dexterous Skills",
+      "Demonstration Refinement & Skill Transfer"
+    ],
+    "reason": "The action synthesizer uses teleoperation supervision to infer robot command residuals and relabel already retargeted demonstration motion offline. https://arxiv.org/html/2612.17334v1",
+    "related_topics": []
   }
 }

@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题 · Conference 2022
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -66,14 +66,14 @@
 | 2022 | Learning to Grasp on the Moon from 3D Octree Observations with Deep Reinforcement Learning | IROS · Grasp | [Paper](https://vbn.aau.dk/da/publications/02da444c-b2e1-4928-8567-bf5acb6abcae) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981661) | needs-review |
 | 2022 | Leveraging Publicly Available Textual Object Descriptions for Anthropomorphic Robotic Grasp Predictions | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS47612.2022.9981541) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981541) | needs-review |
 | 2022 | MasKGrasp: Mask-based Grasping for Scenes with Multiple General Real-world Objects | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS47612.2022.9982130) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982130) | needs-review |
-| 2022 | Multi-fingered Tactile Servoing for Grasping Adjustment under Partial Observation | IROS · Multi Finger | [Paper](https://uwe-repository.worktribe.com/preview/10552154/Multi-fingered%20tactile%20servoing%20for%20grasping%20adjustment%20under%20partial%20observation.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981464) | needs-review |
+| 2022 | Multi-fingered Tactile Servoing for Grasping Adjustment under Partial Observation | IROS · Multi Finger | [Paper](https://uwe-repository.worktribe.com/file/10344571/1/Multi-fingered%20tactile%20servoing%20for%20grasping%20adjustment%20under%20partial%20observation) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981464) | needs-review |
 | 2022 | Multi-Level Task Learning Based on Intention and Constraint Inference for Autonomous Robotic Manipulation | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981288) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981288) | needs-review |
 | 2022 | Multi-Object Grasping - Efficient Robotic Picking and Transferring Policy for Batch Picking | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS47612.2022.9981799) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981799) | needs-review |
 | 2022 | On a Balanced Delta Robot for Precise Aerial Manipulation: Implementation, Testing, and Lessons for Future Designs | IROS · Manipulation | [Paper](https://www.dora.lib4ri.ch/empa/dload/empa:32283/PDF2/view) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981736) | needs-review |
 | 2022 | Optimizing Demonstrated Robot Manipulation Skills for Temporal Logic Constraints | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2209.03001) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981384) | needs-review |
 | 2022 | Predicting fruit-pick success using a grasp classifier trained on a physical proxy | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS47612.2022.9981716) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981716) | needs-review |
 | 2022 | Real-time Acoustic Holography with Physics-based Deep Learning for Acoustic Robotic Manipulation | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981395) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981395) | needs-review |
-| 2022 | Recognizing object surface material from impact sounds for robot manipulation | IROS · Manipulation | [Paper](https://hdl.handle.net/2117/385200) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981578) | needs-review |
+| 2022 | Recognizing object surface material from impact sounds for robot manipulation | IROS · Manipulation | [Paper](https://upcommons.upc.edu/bitstream/2117/385200/1/2619-Recognizing-object-surface-material-from-impact-sounds-for-robot-manipulation.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981578) | needs-review |
 | 2022 | Relationship Oriented Semantic Scene Understanding for Daily Manipulation Tasks | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981960) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981960) | needs-review |
 | 2022 | SKILL-IL: Disentangling Skill and Knowledge in Multitask Imitation Learning | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2205.03130) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981375) | needs-review |
 | 2022 | Understanding Acoustic Patterns of Human Teachers Demonstrating Manipulation Tasks to Robots | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2211.00352) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981053) | needs-review |

@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=World%20%26%20Dynamics%20Modeling&specialty=Pending%20specialty%20review#research-workbench)
 
-> 17 conference papers · 100 recent arXiv papers
+> 17 conference papers · 104 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -38,14 +38,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Copilot4D: Learning Unsupervised World Models for Autonomous Driving via Discrete Diffusion | ICLR · World Model | [Paper](https://arxiv.org/abs/2311.01017) · [Index](https://dblp.org/rec/conf/iclr/ZhangX000U24) | needs-review |
 | 2024 | VisualPredicator: Learning Abstract World Models with Neuro-Symbolic Predicates for Robot Planning | ICLR · World Model | [Paper](https://arxiv.org/abs/2410.23156) · [Index](https://dblp.org/rec/journals/corr/abs-2410-23156) | needs-review |
 | 2024 | RoboDreamer: Learning Compositional World Models for Robot Imagination | ICML · Robot world models | [Paper](https://arxiv.org/abs/2404.12377) · [Official](https://proceedings.mlr.press/v235/) | needs-review |
-| 2024 | Automatic Configuration of Multi-Agent Model Predictive Controllers based on Semantic Graph World Models | ICRA · World Model | [Paper](https://pure.tue.nl/ws/files/321509011/2311.01180v1.pdf) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610708) | needs-review |
+| 2024 | Automatic Configuration of Multi-Agent Model Predictive Controllers based on Semantic Graph World Models | ICRA · World Model | [Paper](https://research.tue.nl/files/339720134/Automatic_Configuration_of_Multi-Agent_Model_Predictive_Controllers_based_on_Semantic_Graph_World_Models_1_.pdf) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610708) | needs-review |
 | 2023 | Multi-View Masked World Models for Visual Robotic Manipulation | ICML · Multi-view world models | [Paper](https://proceedings.mlr.press/v202/seo23a.html) · [Official](https://proceedings.mlr.press/v202/seo23a.html) | needs-review |
 | 2022 | Masked World Models for Visual Control | CoRL · Visual world models | [Paper](https://proceedings.mlr.press/v205/seo23a.html) · [Official](https://proceedings.mlr.press/v205/seo23a.html) | needs-review |
 
-## Recent arXiv papers (100)
+## Recent arXiv papers (104)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-07 | WorldTruth: Benchmarking Failure Fidelity in Robotic World Models | WorldMind Team | [Abstract](https://arxiv.org/abs/2612.11851) · [PDF](https://arxiv.org/pdf/2612.11851) | needs-review |
+| 2026-12-06 | Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation | Abhiroop Ajith, Constantinos Chamzas | [Abstract](https://arxiv.org/abs/2612.09464) · [PDF](https://arxiv.org/pdf/2612.09464) | needs-review |
+| 2026-12-06 | Decoupling Spatial Memory in Navigation World Models | Wangtian Shen, Mingkun Zhang, Zihao Pei, Haijian Qin et al. | [Abstract](https://arxiv.org/abs/2612.09794) · [PDF](https://arxiv.org/pdf/2612.09794) | needs-review |
+| 2026-12-06 | Adaptive Residual Transport for Counterfactual World Models | Ning Ning | [Abstract](https://arxiv.org/abs/2612.09871) · [PDF](https://arxiv.org/pdf/2612.09871) | needs-review |
+| 2026-12-04 | Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models | Jing Li, Ziying Song | [Abstract](https://arxiv.org/abs/2612.07779) · [PDF](https://arxiv.org/pdf/2612.07779) | needs-review |
 | 2026-12-01 | Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation | Mohsen Kaboli | [Abstract](https://arxiv.org/abs/2612.00636) · [PDF](https://arxiv.org/pdf/2612.00636) | needs-review |
 | 2026-11-30 | WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation | Chengzhi Wang, Yuke Zhao, Zanyang Huang, Zeyu Zhang et al. | [Abstract](https://arxiv.org/abs/2611.41757) · [PDF](https://arxiv.org/pdf/2611.41757) | needs-review |
 | 2026-11-30 | Interpreting Driving World Models with Spatial Block-Sparse Features | Yide Tao, Yichen Liu, Weize Cai, Maple Shao et al. | [Abstract](https://arxiv.org/abs/2611.41523) · [PDF](https://arxiv.org/pdf/2611.41523) | needs-review |
@@ -145,7 +150,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-05-09 | Probing Multimodal LLMs as World Models for Driving | Shiva Sreeram, Tsun-Hsuan Wang, Alaa Maalouf, Guy Rosman et al. | [Abstract](https://arxiv.org/abs/2405.05956) · [PDF](https://arxiv.org/pdf/2405.05956) | needs-review |
 | 2024-03-05 | World Models for Autonomous Driving: An Initial Survey | Yanchen Guan, Haicheng Liao, Zhenning Li, Jia Hu et al. | [Abstract](https://arxiv.org/abs/2403.02622) · [PDF](https://arxiv.org/pdf/2403.02622) | needs-review |
 | 2024-02-06 | The Essential Role of Causality in Foundation World Models for Embodied AI | Tarun Gupta, Wenbo Gong, Chao Ma, Nick Pawlowski et al. | [Abstract](https://arxiv.org/abs/2402.06665) · [PDF](https://arxiv.org/pdf/2402.06665) | needs-review |
-| 2023-12-08 | Language Models, Agent Models, and World Models: The LAW for Machine Reasoning and Planning | Zhiting Hu, Tianmin Shu | [Abstract](https://arxiv.org/abs/2312.05230) · [PDF](https://arxiv.org/pdf/2312.05230) | needs-review |
 
 ---
 

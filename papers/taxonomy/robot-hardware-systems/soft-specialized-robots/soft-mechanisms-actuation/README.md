@@ -1,12 +1,12 @@
 # Soft Mechanisms & Actuation · 软体机构与驱动
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Soft%20%26%20Specialized%20Robots&specialty=Soft%20Mechanisms%20%26%20Actuation#research-workbench)
 
-> 4 conference papers · 64 recent arXiv papers
+> 6 conference papers · 64 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,10 +20,12 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (4)
+## Conference papers (6)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | GPU Accelerated Soft Robot Simulation and Control | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776588) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776588) | rule-assigned |
+| 2026 | SOFTMAP: Sim2Real Soft Robot Forward Modeling via Topological Mesh Alignment and Physics Prior | IROS · Sim2Real | [Paper](https://arxiv.org/pdf/2603.19384) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777027) | rule-assigned |
 | 2025 | Design of a Novel Pneumatic Soft Gripper for Robust Adaptive Grasping | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127397) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127397) | rule-assigned |
 | 2024 | Design and Modeling of a Nested Bi-cavity-based Soft Growing Robot for Grasping in Constrained Environments | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610986) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610986) | rule-assigned |
 | 2024 | Strong Compliant Grasps Using a Cable-Driven Soft Gripper | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS58592.2024.10801693) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801693) | rule-assigned |
@@ -33,6 +35,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation | Mohammed Tarnini, Mrunal Kanti Mishra, Tobias Cook, Francesco Giorgio-Serchi et al. | [Abstract](https://arxiv.org/abs/2612.14937) · [PDF](https://arxiv.org/pdf/2612.14937) | rule-assigned |
 | 2026-11-30 | Controlling Pose, Trajectory, and Stiffness of PCC-Modeled Soft Arms with Virtual Model Control | Lorenzo Vignoli, Ittirath Wiwatwanont, Kyle L. Walker, Fulvio Forni et al. | [Abstract](https://arxiv.org/abs/2611.40736) · [PDF](https://arxiv.org/pdf/2611.40736) | rule-assigned |
 | 2026-10-28 | Controlling Continuum Robot Shape in Enclosed Space with Embedded Sensing using IMU and Actuator Feedback | Jiahe Wang, Sultan Haidar Ali, Eric Weissman, Jiefeng Sun | [Abstract](https://arxiv.org/abs/2610.39055) · [PDF](https://arxiv.org/pdf/2610.39055) | rule-assigned |
 | 2026-10-19 | A Probabilistic, Rotation-Preserving Kernel Operator Surrogate for Continuum-Robot Design Spaces | Branden Frieden, Alan Kuntz, Varun Shankar | [Abstract](https://arxiv.org/abs/2610.26605) · [PDF](https://arxiv.org/pdf/2610.26605) | rule-assigned |
@@ -96,7 +99,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-03-16 | GAgent: An Adaptive Rigid-Soft Gripping Agent with Vision Language Models for Complex Lighting Environments | Zhuowei Li, Miao Zhang, Xiaotian Lin, Meng Yin et al. | [Abstract](https://arxiv.org/abs/2403.10850) · [PDF](https://arxiv.org/pdf/2403.10850) | rule-assigned |
 | 2024-03-10 | Hybrid Soft Electrostatic Metamaterial Gripper for Multi-surface, Multi-object Adaptation | Ryo Kanno, Pham H. Nguyen, Joshua Pinskier, David Howard et al. | [Abstract](https://arxiv.org/abs/2403.06327) · [PDF](https://arxiv.org/pdf/2403.06327) | rule-assigned |
 | 2024-01-30 | 3D-Printed Hydraulic Fluidic Logic Circuitry for Soft Robots | Yuxin Lin, Xinyi Zhou, Wenhan Cao | [Abstract](https://arxiv.org/abs/2401.16827) · [PDF](https://arxiv.org/pdf/2401.16827) | rule-assigned |
-| 2023-12-08 | Fluidic FlowBots: Intelligence embodied in the characteristics of recirculating fluid flow | Maks Gepner, Jonah Mack, Francesco Giorgio-Serchi, Adam A. Stokes | [Abstract](https://arxiv.org/abs/2312.05198) · [PDF](https://arxiv.org/pdf/2312.05198) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Cross-robot Transfer · 跨机器人迁移
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generalization%20%26%20Adaptation&specialty=Cross-robot%20Transfer#research-workbench)
 
-> 2 conference papers · 74 recent arXiv papers
+> 3 conference papers · 77 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,18 +20,22 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (2)
+## Conference papers (3)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | Motion-Focused Latent Action Enables Cross-Embodiment VLA Training from Human EgoVideos | IROS · Vla | [Paper](https://arxiv.org/pdf/2606.18955) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777101) | rule-assigned |
 | 2025 | TraceGen: World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos | CVPR · World Model | [Paper](https://arxiv.org/abs/2511.21690) · [Index](https://dblp.org/rec/journals/corr/abs-2511-21690) | rule-assigned |
 | 2025 | Universal Actions for Enhanced Embodied Foundation Models | CVPR · Foundation Model | [Paper](https://arxiv.org/pdf/2501.10105) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.02096) | rule-assigned |
 
-## Recent arXiv papers (74)
+## Recent arXiv papers (77)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations | Weijie Zhou, Yuyang Zhang, Zibo Zhang, Chengwei Zhu et al. | [Abstract](https://arxiv.org/abs/2612.13810) · [PDF](https://arxiv.org/pdf/2612.13810) | rule-assigned |
+| 2026-12-07 | ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer | Yichen Liu, Guodong Lv, Yintianrun Zhang, Quanwei Zhang et al. | [Abstract](https://arxiv.org/abs/2612.11007) · [PDF](https://arxiv.org/pdf/2612.11007) | rule-assigned |
 | 2026-12-03 | WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning | Zhihao Sun, Xinjiang Wang, Yujian Hu, Liu Liu et al. | [Abstract](https://arxiv.org/abs/2612.06185) · [PDF](https://arxiv.org/pdf/2612.06185) | rule-assigned |
+| 2026-12-03 | DOLA: Latent Action Representation Learning from Delta Observations | Zichen Jeff Cui, Gaoyue Zhou, Pierrick Rugery, Hengkai Pan et al. | [Abstract](https://arxiv.org/abs/2612.06391) · [PDF](https://arxiv.org/pdf/2612.06391) | rule-assigned |
 | 2026-11-25 | X-World: Transferring Video Priors to Cross-Embodiment Robot Control | Chun Gu, Xiaofei Wei, Yiming Chen, Juntong Zhang et al. | [Abstract](https://arxiv.org/abs/2611.33914) · [PDF](https://arxiv.org/pdf/2611.33914) | rule-assigned |
 | 2026-11-18 | RoboMorpher: Scaling Robot Morphology Representations for Cross-Embodiment Action Prediction | Wenwei Lin, Yan Qin, Weiliang Deng, Zixuan Li et al. | [Abstract](https://arxiv.org/abs/2611.24816) · [PDF](https://arxiv.org/pdf/2611.24816) | rule-assigned |
 | 2026-11-18 | Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models | Yupeng Zheng, Chaoyue Li, Linbo Wang, Xiang Li et al. | [Abstract](https://arxiv.org/abs/2611.24938) · [PDF](https://arxiv.org/pdf/2611.24938) | rule-assigned |

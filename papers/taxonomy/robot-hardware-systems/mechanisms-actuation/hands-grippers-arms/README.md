@@ -1,12 +1,12 @@
 # Hands, Grippers & Arms · 手、夹爪与机械臂设计
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation&specialty=Hands%2C%20Grippers%20%26%20Arms#research-workbench)
 
-> 2 conference papers · 21 recent arXiv papers
+> 2 conference papers · 22 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,10 +27,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | A Novel Soft Gripper Design Integrating a Unilateral Fingernail-like Mechanism for Grasping Flat Objects | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696803) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696803) | rule-assigned |
 | 2024 | EyeSight Hand: Design of a Fully-Actuated Dexterous Robot Hand with Integrated Vision-Based Tactile Sensors and Compliant Actuation | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2408.06265) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802778) | rule-assigned |
 
-## Recent arXiv papers (21)
+## Recent arXiv papers (22)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity | Yirui Yuan, Chenxu Zhang, Wolin Liang, Zhanpeng Jin et al. | [Abstract](https://arxiv.org/abs/2612.16065) · [PDF](https://arxiv.org/pdf/2612.16065) | rule-assigned |
+| 2026-12-08 | Task-conditioned Generative Design of Robotic Hands with Simulation in the Loop | Yanyuan Qiao, Valentin Yuryev, Kieran Gilday, Andrew Wilhelm et al. | [Abstract](https://arxiv.org/abs/2612.13247) · [PDF](https://arxiv.org/pdf/2612.13247) | rule-assigned |
 | 2026-11-11 | DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation | Liman Wang, Hanyang Zhong, Sun Zhaole, Wenting Cao et al. | [Abstract](https://arxiv.org/abs/2611.15981) · [PDF](https://arxiv.org/pdf/2611.15981) | reviewed |
 | 2026-11-02 | MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning | Qilong Cheng, Rooholla Khorrambakht, Mohamed Yassine Kabouri, Quang Nam Nguyen et al. | [Abstract](https://arxiv.org/abs/2611.04083) · [PDF](https://arxiv.org/pdf/2611.04083) | reviewed |
 | 2026-10-29 | SwapBot: Tool-Centric Robot Manipulation via Interchangeable End-Effectors and Tactile Sensing | Yunchu Zhang, Ray Song, Junhan Jiao, Liyiming Ke et al. | [Abstract](https://arxiv.org/abs/2610.40646) · [PDF](https://arxiv.org/pdf/2610.40646) | reviewed |
@@ -51,7 +53,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-08-12 | EyeSight Hand: Design of a Fully-Actuated Dexterous Robot Hand with Integrated Vision-Based Tactile Sensors and Compliant Actuation | Branden Romero, Hao-Shu Fang, Pulkit Agrawal, Edward Adelson | [Abstract](https://arxiv.org/abs/2408.06265) · [PDF](https://arxiv.org/pdf/2408.06265) | rule-assigned |
 | 2024-02-23 | Dynamics-Guided Diffusion Model for Sensor-less Robot Manipulator Design | Xiaomeng Xu, Huy Ha, Shuran Song | [Abstract](https://arxiv.org/abs/2402.15038) · [PDF](https://arxiv.org/pdf/2402.15038) | rule-assigned |
 | 2024-01-19 | G.O.G: A Versatile Gripper-On-Gripper Design for Bimanual Cloth Manipulation with a Single Robotic Arm | Dongmyoung Lee, Wei Chen, Xiaoshuai Chen, Nicolas Rojas | [Abstract](https://arxiv.org/abs/2401.10702) · [PDF](https://arxiv.org/pdf/2401.10702) | rule-assigned |
-| 2023-12-08 | BaRiFlex: A Robotic Gripper with Versatility and Collision Robustness for Robot Learning | Gu-Cheol Jeong, Arpit Bahety, Gabriel Pedraza, Ashish D. Deshpande et al. | [Abstract](https://arxiv.org/abs/2312.05323) · [PDF](https://arxiv.org/pdf/2312.05323) | rule-assigned |
 
 ---
 

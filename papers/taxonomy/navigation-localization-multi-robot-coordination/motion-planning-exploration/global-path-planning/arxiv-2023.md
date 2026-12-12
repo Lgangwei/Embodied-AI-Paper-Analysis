@@ -1,12 +1,12 @@
 # Global Path Planning · 全局路径规划 · arXiv 2023
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 19 papers · complete list for this taxonomy leaf
+> 14 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -24,8 +24,3 @@
 | 2023-12-13 | Adaptive Robot Coordination: A Subproblem-based Approach for Hybrid Multi-Robot Motion Planning | Irving Solis, James Motes, Mike Qin, Marco Morales et al. | [Abstract](https://arxiv.org/abs/2312.08554) · [PDF](https://arxiv.org/pdf/2312.08554) | rule-assigned |
 | 2023-12-12 | Scalarizing Multi-Objective Robot Planning Problems using Weighted Maximization | Nils Wilde, Stephen L. Smith, Javier Alonso-Mora | [Abstract](https://arxiv.org/abs/2312.07227) · [PDF](https://arxiv.org/pdf/2312.07227) | rule-assigned |
 | 2023-12-12 | Motion Planning and Control of A Morphing Quadrotor in Restricted Scenarios | Guiyang Cui, Ruihao Xia, Xin Jin, Yang Tang | [Abstract](https://arxiv.org/abs/2312.07075) · [PDF](https://arxiv.org/pdf/2312.07075) | rule-assigned |
-| 2023-12-08 | UAV Path Planning for Object Observation with Quality Constraints: A Dynamic Programming Approach | Jiawei Wang, Weiwei Wu, Yijing Wang, Yan Lyu et al. | [Abstract](https://arxiv.org/abs/2312.04943) · [PDF](https://arxiv.org/pdf/2312.04943) | rule-assigned |
-| 2023-12-07 | Semi-Supervised Active Learning for Semantic Segmentation in Unknown Environments Using Informative Path Planning | Julius Rückin, Federico Magistri, Cyrill Stachniss, Marija Popović | [Abstract](https://arxiv.org/abs/2312.04402) · [PDF](https://arxiv.org/pdf/2312.04402) | rule-assigned |
-| 2023-12-06 | Hierarchical RL-Guided Large-scale Navigation of a Snake Robot | Shuo Jiang, Adarsh Salagame, Alireza Ramezani, Lawson Wong | [Abstract](https://arxiv.org/abs/2312.03223) · [PDF](https://arxiv.org/pdf/2312.03223) | rule-assigned |
-| 2023-12-05 | Automatic Robot Path Planning for Visual Inspection from Object Shape | O. Tasneem, R. Pieters | [Abstract](https://arxiv.org/abs/2312.02603) · [PDF](https://arxiv.org/pdf/2312.02603) | rule-assigned |
-| 2023-12-04 | Efficient Collision Detection Oriented Motion Primitives for Path Planning | Fabio DallaLibera, Shinya Abe, Takeshi Ando | [Abstract](https://arxiv.org/abs/2312.01583) · [PDF](https://arxiv.org/pdf/2312.01583) | rule-assigned |

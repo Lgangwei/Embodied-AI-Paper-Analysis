@@ -1,12 +1,12 @@
 # Depth & Point Clouds · 深度与点云
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=Depth%20%26%20Point%20Clouds#research-workbench)
 
-> 16 conference papers · 469 recent arXiv papers
+> 21 conference papers · 474 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (16)
+## Conference papers (21)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -28,7 +28,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | FRESHR-GSI: A Generalized Safety Model and Evaluation Framework for Mobile Robots in Multi-Human Environments | ICRA · Mobile Robot | [Paper](https://arxiv.org/pdf/2501.03467) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696627) | rule-assigned |
 | 2026 | InvariantCloud: A Globally Invariant, Uniquely Indexed Point Cloud Framework for Robust 6-DoF Tactile Pose Tracking | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2605.25216) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696184) | rule-assigned |
 | 2026 | ROPA: Synthetic Robot Pose Generation for RGB-D Bimanual Data Augmentation | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2509.19454) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697378) | rule-assigned |
-| 2025 | Boosting Omnidirectional Stereo Matching with a Pre-trained Depth Foundation Model | IROS · Foundation Model | [Paper](https://infoscience.epfl.ch/handle/20.500.14299/252124) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246233) | rule-assigned |
+| 2026 | AsyncMDE: Real-Time Monocular Depth Estimation via Asynchronous Spatial Memory | IROS · Spatial Memory | [Paper](https://arxiv.org/pdf/2603.10438) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777479) | rule-assigned |
+| 2026 | Physics-Incorporated Sim-to-Real Image Synthesis for Pose and Depth Estimation of Microrobots | IROS · Sim To Real | [Paper](https://doi.org/10.1109/IROS61738.2026.11776219) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776219) | rule-assigned |
+| 2026 | Repurposing RGB-based Foundation Model for Depth Estimation on Thermal Images Using Hierarchical Supervision | IROS · Foundation Model | [Paper](https://arxiv.org/pdf/2608.11564) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776790) | rule-assigned |
+| 2026 | RoboRetriever: Single-Camera Robot Object Retrieval via Active and Interactive Perception with Dynamic Scene Graph | IROS · Active Perception | [Paper](https://arxiv.org/pdf/2508.12916) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777622) | rule-assigned |
+| 2026 | Understanding Fire Through Thermal Radiation Fields for Mobile Robots | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2602.19108) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776325) | rule-assigned |
+| 2025 | Boosting Omnidirectional Stereo Matching with a Pre-trained Depth Foundation Model | IROS · Foundation Model | [Paper](https://arxiv.org/abs/2503.23502) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246233) | rule-assigned |
 | 2025 | Hyperbolic Transformers with LLMs for Multimodal Human Activity Recognition | IROS · Llm | [Paper](https://doi.org/10.1109/IROS60139.2025.11247069) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247069) | rule-assigned |
 | 2025 | PAVLM: Advancing Point Cloud based Affordance Understanding Via Vision-Language Model | IROS · Language Model | [Paper](https://arxiv.org/pdf/2410.11564) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247667) | rule-assigned |
 | 2025 | Set Phasers to Stun: Beaming Power and Control to Mobile Robots with Laser Light | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2504.17865) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247512) | rule-assigned |
@@ -41,10 +46,18 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Any2Policy: Learning Visuomotor Policy with Any-Modality | NeurIPS · Visuomotor | [Paper](https://doi.org/10.52202/079017-4244) · [Publisher](https://doi.org/10.52202/079017-4244) | rule-assigned |
 | 2022 | f-Cal: Aleatoric uncertainty quantification for robot perception via calibrated neural regression | ICRA · Robot Perception | [Paper](https://arxiv.org/pdf/2109.13913) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811903) | rule-assigned |
 
-## Recent arXiv papers (469)
+## Recent arXiv papers (474)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch | Xiaoyi Hu, Guoan Liu, Wenbo Ma, Yufei Li et al. | [Abstract](https://arxiv.org/abs/2612.16210) · [PDF](https://arxiv.org/pdf/2612.16210) | rule-assigned |
+| 2026-12-09 | How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control | A. H. Abdul Hafez | [Abstract](https://arxiv.org/abs/2612.15817) · [PDF](https://arxiv.org/pdf/2612.15817) | rule-assigned |
+| 2026-12-08 | Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data | Jui-Te Huang, Parv Maheshwari, Tianshu Huang, Jihwan Kim et al. | [Abstract](https://arxiv.org/abs/2612.14077) · [PDF](https://arxiv.org/pdf/2612.14077) | rule-assigned |
+| 2026-12-08 | Spatiotemporal Synchronisation of an Onboard Multisensor System for Railway Perception and Mapping | Yiqing Liu, Zejing Xu, Mingze Liu, Siyuan Liu et al. | [Abstract](https://arxiv.org/abs/2612.12579) · [PDF](https://arxiv.org/pdf/2612.12579) | rule-assigned |
+| 2026-12-07 | PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations | Guohao Peng, Yichen Zhou, Heshan Li, Zhipeng Gu et al. | [Abstract](https://arxiv.org/abs/2612.11085) · [PDF](https://arxiv.org/pdf/2612.11085) | rule-assigned |
+| 2026-12-07 | FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots | Zhenhao Chen, Shuo Yang, Dawei Li, Hao Xu | [Abstract](https://arxiv.org/abs/2612.11304) · [PDF](https://arxiv.org/pdf/2612.11304) | rule-assigned |
+| 2026-12-04 | STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning | Yuanfan Xu, Zhehao Xu, Shurui Zheng, Chendianer Feng et al. | [Abstract](https://arxiv.org/abs/2612.07222) · [PDF](https://arxiv.org/pdf/2612.07222) | rule-assigned |
+| 2026-12-04 | LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision | Toyozo Shimada, Kenji Koide, Aoki Takanose, Taku Okawara et al. | [Abstract](https://arxiv.org/abs/2612.07129) · [PDF](https://arxiv.org/pdf/2612.07129) | rule-assigned |
 | 2026-12-02 | PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects | Junhyeok Lee, Yuseong Cheon, Sangwoo Han, Chihun Yu et al. | [Abstract](https://arxiv.org/abs/2612.02921) · [PDF](https://arxiv.org/pdf/2612.02921) | rule-assigned |
 | 2026-12-02 | OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements | Junshan Huang, Xiyu Ke, Jintong Li, Litao Liu et al. | [Abstract](https://arxiv.org/abs/2612.04581) · [PDF](https://arxiv.org/pdf/2612.04581) | rule-assigned |
 | 2026-12-02 | Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios | Zhichao Gou, Mingyuan Wang, Fangtai Guo, Wenwu Lu et al. | [Abstract](https://arxiv.org/abs/2612.03804) · [PDF](https://arxiv.org/pdf/2612.03804) | rule-assigned |
@@ -73,6 +86,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-27 | A Singularity Avoiding Track Model for Race Car Optimization | Adwait Verulkar, Behzad Danaei, Srikanth Sivaramakrishnan, Ryan Trinter | [Abstract](https://arxiv.org/abs/2610.36430) · [PDF](https://arxiv.org/pdf/2610.36430) | rule-assigned |
 | 2026-10-25 | Robust Single-Parameter Point Cloud Registration using Truncated Lp Functions | Seong Hun Lee, Patrick Vandewalle, Javier Civera | [Abstract](https://arxiv.org/abs/2610.34271) · [PDF](https://arxiv.org/pdf/2610.34271) | rule-assigned |
 | 2026-10-24 | Real-Time Human Trajectory Prediction from RGB-D for Mobile Robots Using Bi-Mamba | Basheer Al-Tawil, Magnus Jung, Ayoub Al-Hamadi | [Abstract](https://arxiv.org/abs/2610.33916) · [PDF](https://arxiv.org/pdf/2610.33916) | rule-assigned |
+| 2026-10-20 | MARE: Shadow-Aware Simulation and Ground Truth for Lunar Rover Perception Under Low Sun | Raúl Castilla-Arquillo, Miguel Olivares-Mendez | [Abstract](https://arxiv.org/abs/2610.28465) · [PDF](https://arxiv.org/pdf/2610.28465) | rule-assigned |
 | 2026-10-19 | On Maximum Clique and Maximum Consensus Formulations in Point Cloud Registration | Abolfazl Babanazari, Kaveh Fathian | [Abstract](https://arxiv.org/abs/2610.27275) · [PDF](https://arxiv.org/pdf/2610.27275) | rule-assigned |
 | 2026-10-16 | Multimodal Interaction Estimation for Contact-Aware Adaptive Impedance Control | Mateusz Jaszczuk, Paris Perdikaris, Nadia Figueroa | [Abstract](https://arxiv.org/abs/2610.24235) · [PDF](https://arxiv.org/pdf/2610.24235) | rule-assigned |
 | 2026-10-11 | Harnessing SPAD Noise: Test-Time Gated Attention for Indoor Depth Estimation | Yiquan Gao | [Abstract](https://arxiv.org/abs/2610.15431) · [PDF](https://arxiv.org/pdf/2610.15431) | rule-assigned |
@@ -266,7 +280,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-08-07 | Analyzing the Impact of Multimodal Perception on Sample Complexity and Optimization Landscapes in Imitation Learning | Luai Abuelsamen, Temitope Lukman Adebanjo | [Abstract](https://arxiv.org/abs/2508.05077) · [PDF](https://arxiv.org/pdf/2508.05077) | rule-assigned |
 | 2025-08-06 | BridgeDepth: Bridging Monocular and Stereo Reasoning with Latent Alignment | Tongfan Guan, Jiaxin Guo, Chen Wang, Yun-Hui Liu | [Abstract](https://arxiv.org/abs/2508.04611) · [PDF](https://arxiv.org/pdf/2508.04611) | rule-assigned |
 | 2025-08-04 | Correspondence-Free Fast and Robust Spherical Point Pattern Registration | Anik Sarker, Alan T. Asbeck | [Abstract](https://arxiv.org/abs/2508.02339) · [PDF](https://arxiv.org/pdf/2508.02339) | rule-assigned |
-| 2025-08-02 | 3DRot: Rediscovering the Missing Primitive for RGB-Based 3D Augmentation | Shitian Yang, Deyu Li, Xiaoke Jiang, Lei Zhang | [Abstract](https://arxiv.org/abs/2508.01423) · [PDF](https://arxiv.org/pdf/2508.01423) | rule-assigned |
+| 2025-08-02 | 3DRot: Training-Free Joint Image--Geometry Augmentation for 3D Perception | Shitian Yang, Deyu Li, Xiaoke Jiang, Lei Zhang | [Abstract](https://arxiv.org/abs/2508.01423) · [PDF](https://arxiv.org/pdf/2508.01423) | rule-assigned |
 | 2025-07-30 | Recognizing Actions from Robotic View for Natural Human-Robot Interaction | Ziyi Wang, Peiming Li, Hong Liu, Zhichao Deng et al. | [Abstract](https://arxiv.org/abs/2507.22522) · [PDF](https://arxiv.org/pdf/2507.22522) | rule-assigned |
 | 2025-07-28 | Sparse 3D Perception for Rose Harvesting Robots: A Two-Stage Approach Bridging Simulation and Real-World Applications | Taha Samavati, Mohsen Soryani, Sina Mansouri | [Abstract](https://arxiv.org/abs/2508.00900) · [PDF](https://arxiv.org/pdf/2508.00900) | rule-assigned |
 | 2025-07-26 | PlaneHEC: Efficient Hand-Eye Calibration for Multi-view Robotic Arm via Any Point Cloud Plane Detection | Ye Wang, Haodong Jing, Yang Liao, Yongqiang Ma et al. | [Abstract](https://arxiv.org/abs/2507.19851) · [PDF](https://arxiv.org/pdf/2507.19851) | rule-assigned |
@@ -510,10 +524,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-14 | FAPP: Fast and Adaptive Perception and Planning for UAVs in Dynamic Cluttered Environments | Minghao Lu, Xiyu Fan, Han Chen, Peng Lu | [Abstract](https://arxiv.org/abs/2312.08743) · [PDF](https://arxiv.org/pdf/2312.08743) | rule-assigned |
 | 2023-12-13 | Three-Filters-to-Normal+: Revisiting Discontinuity Discrimination in Depth-to-Normal Translation | Jingwei Yang, Bohuan Xue, Yi Feng, Deming Wang et al. | [Abstract](https://arxiv.org/abs/2312.07964) · [PDF](https://arxiv.org/pdf/2312.07964) | rule-assigned |
 | 2023-12-12 | RMS: Redundancy-Minimizing Point Cloud Sampling for Real-Time Pose Estimation | Pavel Petracek, Kostas Alexis, Martin Saska | [Abstract](https://arxiv.org/abs/2312.07337) · [PDF](https://arxiv.org/pdf/2312.07337) | rule-assigned |
-| 2023-12-10 | GenDepth: Generalizing Monocular Depth Estimation for Arbitrary Camera Parameters via Ground Plane Embedding | Karlo Koledić, Luka Petrović, Ivan Petrović, Ivan Marković | [Abstract](https://arxiv.org/abs/2312.06021) · [PDF](https://arxiv.org/pdf/2312.06021) | rule-assigned |
-| 2023-12-07 | Camera Height Doesn't Change: Unsupervised Training for Metric Monocular Road-Scene Depth Estimation | Genki Kinoshita, Ko Nishino | [Abstract](https://arxiv.org/abs/2312.04530) · [PDF](https://arxiv.org/pdf/2312.04530) | rule-assigned |
-| 2023-12-05 | MGTR: Multi-Granular Transformer for Motion Prediction with LiDAR | Yiqian Gan, Hao Xiao, Yizhe Zhao, Ethan Zhang et al. | [Abstract](https://arxiv.org/abs/2312.02409) · [PDF](https://arxiv.org/pdf/2312.02409) | rule-assigned |
-| 2023-12-04 | Unsupervised Change Detection for Space Habitats Using 3D Point Clouds | Jamie Santos, Holly Dinkel, Julia Di, Paulo V. K. Borges et al. | [Abstract](https://arxiv.org/abs/2312.02396) · [PDF](https://arxiv.org/pdf/2312.02396) | rule-assigned |
 
 ---
 

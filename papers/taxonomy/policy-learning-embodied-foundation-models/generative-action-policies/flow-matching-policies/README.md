@@ -1,12 +1,12 @@
 # Flow-matching Policies · Flow Matching 策略
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generative%20Action%20Policies&specialty=Flow-matching%20Policies#research-workbench)
 
-> 4 conference papers · 149 recent arXiv papers
+> 7 conference papers · 151 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,19 +20,25 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (4)
+## Conference papers (7)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | Efficient Hybrid SE(3)-Equivariant Visuomotor Flow Policy via Spherical Harmonics for Robot Manipulation | CVPR · Manipulation | [Paper](https://arxiv.org/abs/2603.23227) · [Index](https://dblp.org/rec/conf/cvpr/ZhangCDFLL26) | rule-assigned |
+| 2026 | One-Step Flow Policy: Self-Distillation for Fast Visuomotor Policies | ECCV · Visuomotor | [Paper](https://arxiv.org/abs/2603.12480) · [Index](https://dblp.org/rec/journals/corr/abs-2603-12480) | rule-assigned |
 | 2026 | ABPolicy: Asynchronous B-Spline Flow Policy for Real-Time and Smooth Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2602.23901) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697047) | rule-assigned |
 | 2026 | Flow with the Force Field: Learning 3D Compliant Flow Matching Policies from Force and Demonstration-Guided Simulation Data | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2510.02738) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697008) | rule-assigned |
 | 2026 | Shifted Flow Policy: Uncertainty-aware Time Reparameterization for Visuomotor Learning | ICRA · Visuomotor | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696791) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696791) | rule-assigned |
+| 2026 | EdgeFlow-VLA: Efficient Flow Matching Policy for Real-Time Mobile Manipulation in Unstructured Environments | IROS · Mobile Manipulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776862) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776862) | rule-assigned |
+| 2026 | Trajectory-Consistent Flow Matching for Robust Visuomotor Policy Learning | IROS · Visuomotor | [Paper](https://arxiv.org/pdf/2605.08511) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777429) | rule-assigned |
 
-## Recent arXiv papers (149)
+## Recent arXiv papers (151)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions | Youchao Zhang, Wenqun Wang, Bingye Chen, Xinyi Xie et al. | [Abstract](https://arxiv.org/abs/2612.12251) · [PDF](https://arxiv.org/pdf/2612.12251) | rule-assigned |
+| 2026-12-08 | Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies | Denis Liu, Johnathan Tucker, Hang Liu, Shaoting Peng et al. | [Abstract](https://arxiv.org/abs/2612.13884) · [PDF](https://arxiv.org/pdf/2612.13884) | rule-assigned |
+| 2026-12-04 | Physics-Aware Generative Trajectory Planning at the Limits of Vehicle Handling | Seokjun Lee, Seung-Hyun Kong | [Abstract](https://arxiv.org/abs/2612.06910) · [PDF](https://arxiv.org/pdf/2612.06910) | rule-assigned |
 | 2026-11-30 | DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space | Davood Soleymanzadeh, Zuoxu Wang, Zhiyuan Zhang, Zhiwen Fan et al. | [Abstract](https://arxiv.org/abs/2611.41489) · [PDF](https://arxiv.org/pdf/2611.41489) | rule-assigned |
 | 2026-11-29 | DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training | Yitian Liu, Yuhao Wu, Weijie Shen, Zhixuan Liang et al. | [Abstract](https://arxiv.org/abs/2611.39651) · [PDF](https://arxiv.org/pdf/2611.39651) | rule-assigned |
 | 2026-11-25 | iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control | Lisiyu Pan, Ting Huang, Zeyu Zhang, Hao Tang | [Abstract](https://arxiv.org/abs/2611.33922) · [PDF](https://arxiv.org/pdf/2611.33922) | rule-assigned |
@@ -50,7 +56,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-05 | GPWM: Modeling the World as 3D Particle Motion | Robert Ren, Matthew Bronars, He Zhu, Yikai Tang et al. | [Abstract](https://arxiv.org/abs/2611.08338) · [PDF](https://arxiv.org/pdf/2611.08338) | rule-assigned |
 | 2026-11-05 | CS-Pi: Constraint-Satisfying Flow Policy Sampling | Soumojit Bhattacharya, Oliver Kroemer, Shubham Tulsiani | [Abstract](https://arxiv.org/abs/2611.08654) · [PDF](https://arxiv.org/pdf/2611.08654) | rule-assigned |
 | 2026-11-03 | Aero-VPA: Few-Step Flow-Matching Control over Non-Reconstructive JEPA Latents for Agile Flight on Edge Hardware | Yeonseok Lee | [Abstract](https://arxiv.org/abs/2611.04392) · [PDF](https://arxiv.org/pdf/2611.04392) | rule-assigned |
-| 2026-10-31 | DriftingPlanner: Drifting Generative Models for One-Step Trajectory Planning in End-to-End Autonomous Driving | Ziming Liu, Yizhan Qu, Leichen Wang, Hao Sun | [Abstract](https://arxiv.org/abs/2611.01283) · [PDF](https://arxiv.org/pdf/2611.01283) | rule-assigned |
 | 2026-10-29 | Learning Safe Flow Matching Robot Policies from Binary Feasibility Oracles | Jianming Ma, Rongjun Jin, Yizhi Chen, Yue Gao | [Abstract](https://arxiv.org/abs/2610.40075) · [PDF](https://arxiv.org/pdf/2610.40075) | rule-assigned |
 | 2026-10-29 | Coupled Guidance for Flow Matching | Mateo Clémente, Léo Maxime Brunswic, Rui Heng Yang, Amir Rasouli | [Abstract](https://arxiv.org/abs/2610.40109) · [PDF](https://arxiv.org/pdf/2610.40109) | rule-assigned |
 | 2026-10-23 | Coupling Execution Horizon and Sampling Depth in Flow-Matching VLA Policies | Jiabing Yang, Yuan Xu, Yixiang Chen, Qisen Ma et al. | [Abstract](https://arxiv.org/abs/2610.32102) · [PDF](https://arxiv.org/pdf/2610.32102) | rule-assigned |

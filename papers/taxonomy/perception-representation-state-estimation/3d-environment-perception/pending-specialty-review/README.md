@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=Pending%20specialty%20review#research-workbench)
 
-> 26 conference papers · 479 recent arXiv papers
+> 31 conference papers · 480 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,13 +20,18 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (26)
+## Conference papers (31)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | Bootstrap Dynamic-Aware 3D Visual Representation for Scalable Robot Learning | CVPR · Visual Representation | [Paper](https://www.semanticscholar.org/paper/ac2baad4dba9b1cfdc1c03edf156396db82e5cfe) · [Index](https://dblp.org/rec/conf/cvpr/LiangCLZLQYLX26) | needs-review |
 | 2026 | A Counterfactual Reasoning Framework for Fault Diagnosis in Robot Perception Systems | ICRA · Robot Perception | [Paper](https://arxiv.org/pdf/2509.18460) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697565) | needs-review |
 | 2026 | Compose by Focus: Scene Graph-based Atomic Skills | ICRA · Scene Graph | [Paper](https://arxiv.org/pdf/2509.16053) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696519) | needs-review |
+| 2026 | Autonomous Berry-Level Grape Thinning Using a Single-Arm Bimanual-Equivalent End-Effector and Motion-Aware Perception | IROS · Bimanual | [Paper](https://doi.org/10.1109/IROS61738.2026.11777473) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777473) | needs-review |
+| 2026 | Communication-Efficient Relative Pose Estimation with Vision Foundation Models for Ephemeral Collaborative Perception | IROS · Foundation Model | [Paper](https://arxiv.org/pdf/2607.14539) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777541) | needs-review |
+| 2026 | ProAct-VLM: Pre-Failure Vision-Language Task Replanning with Continuous Perception Feedback | IROS · Vlm | [Paper](https://arxiv.org/pdf/2609.37681) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776993) | needs-review |
+| 2026 | SG-DOR: Learning Scene Graphs with Direction-Conditioned Occlusion Reasoning for Pepper Plants | IROS · Scene Graph | [Paper](https://arxiv.org/pdf/2603.06512) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776364) | needs-review |
+| 2026 | Vision-Conditioned Variational Bayesian Last Layer Dynamics Models | IROS · Dynamics Model | [Paper](https://arxiv.org/pdf/2601.09178) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776887) | needs-review |
 | 2025 | DVS-Aware Visual Perception for Pose Estimation of Mobile Robots with Neuromorphic Implementation | ICRA · Mobile Robot | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128155) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128155) | needs-review |
 | 2025 | GazeTarget360: Towards Gaze Target Estimation in 360-Degree for Robot Perception | IROS · Robot Perception | [Paper](https://vbn.aau.dk/da/publications/aea0585d-efb7-4f14-940a-3f466b40c7bd) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246230) | needs-review |
 | 2025 | Towards the Benchmarking of Embodied Sensors for Pose Tracking in Octopus-inspired Robotic Arms | IROS · Benchmark | [Paper](https://doi.org/10.1109/IROS60139.2025.11246390) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246390) | needs-review |
@@ -44,17 +49,22 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | SGTM 2.0: Autonomously Untangling Long Cables using Interactive Perception | ICRA · Active Perception | [Paper](https://arxiv.org/pdf/2209.13706) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160574) | needs-review |
 | 2023 | A Comparison Between Framed-Based and Event-Based Cameras for Flapping-Wing Robot Perception | IROS · Robot Perception | [Paper](https://arxiv.org/pdf/2309.05450) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342500) | needs-review |
 | 2023 | Bagging by Learning to Singulate Layers Using Interactive Perception | IROS · Active Perception | [Paper](https://arxiv.org/pdf/2303.16898) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341634) | needs-review |
-| 2022 | Adaptive Gradient-Descent Extended Kalman Filter for Pose Estimation of Mobile Robots with Sparse Reference Signals | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS47612.2022.9981893) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981893) | needs-review |
+| 2022 | Adaptive Gradient-Descent Extended Kalman Filter for Pose Estimation of Mobile Robots with Sparse Reference Signals | IROS · Mobile Robot | [Paper](https://publicatio.bibl.u-szeged.hu/28209/1/1216.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981893) | needs-review |
 | 2022 | Efficient Learning of Inverse Dynamics Models for Adaptive Computed Torque Control | IROS · Dynamics Model | [Paper](https://arxiv.org/pdf/2205.04796) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981744) | needs-review |
 | 2022 | ParaPose: Parameter and Domain Randomization Optimization for Pose Estimation using Synthetic Data | IROS · Synthetic Data | [Paper](https://findresearcher.sdu.dk/ws/files/220065804/parapose.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981511) | needs-review |
 | 2022 | Uniform Global Exponential Stabilizing Passivity-Based Tracking Controller Applied to Planar Biped Robots | IROS · Biped | [Paper](https://doi.org/10.1109/IROS47612.2022.9981206) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981206) | needs-review |
 | 2022 | End-to-End Learning of Hybrid Inverse Dynamics Models for Precise and Compliant Impedance Control | RSS · Dynamics Model | [Paper](https://arxiv.org/pdf/2205.13804) · [Index](https://dblp.org/rec/conf/rss/ReussD0BSN22) | needs-review |
 | 2022 | iSDF: Real-Time Neural Signed Distance Fields for Robot Perception | RSS · Robot Perception | [Paper](https://arxiv.org/abs/2204.02296) · [Index](https://dblp.org/rec/journals/corr/abs-2204-02296) | needs-review |
 
-## Recent arXiv papers (479)
+## Recent arXiv papers (480)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Efficient mmWave Perception for Through-Occlusion Robotic Retrieval | Jiacheng Cheng, Aliaa Mahgoub, Tara Boroushaki | [Abstract](https://arxiv.org/abs/2612.16163) · [PDF](https://arxiv.org/pdf/2612.16163) | needs-review |
+| 2026-12-09 | Evolving Gaussian Subspace: Physics-Based Deformation Reconstruction with Adaptive Skinning Weights | Yuhan Wu, Ruihan Gao, Yiyi Cai, Minchen Li et al. | [Abstract](https://arxiv.org/abs/2612.14247) · [PDF](https://arxiv.org/pdf/2612.14247) | needs-review |
+| 2026-12-06 | SpotOn: From Visual Perception to Precise Physical Contact with a Mobile Billiards Robot | Zi Wang, Bike Zhang, Haoru Xue, Wenli Xiao et al. | [Abstract](https://arxiv.org/abs/2612.09420) · [PDF](https://arxiv.org/pdf/2612.09420) | needs-review |
+| 2026-12-06 | Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot | Huy Quang Dao, Le Chuong Nguyen | [Abstract](https://arxiv.org/abs/2612.09601) · [PDF](https://arxiv.org/pdf/2612.09601) | needs-review |
+| 2026-12-05 | Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim | Hao Lou, Chengyu Zhang | [Abstract](https://arxiv.org/abs/2612.08678) · [PDF](https://arxiv.org/pdf/2612.08678) | needs-review |
 | 2026-12-03 | Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching | Jianxun Cui, Ping Wu, Tianhao Yang, Xiaoji Zhou et al. | [Abstract](https://arxiv.org/abs/2612.05187) · [PDF](https://arxiv.org/pdf/2612.05187) | needs-review |
 | 2026-12-03 | FWC-WAM: Learning Action-Relevant Perception from Future World Changes | Xin Jin, Haisheng Su, Xin Zhang, Jingcheng Zhang et al. | [Abstract](https://arxiv.org/abs/2612.05117) · [PDF](https://arxiv.org/pdf/2612.05117) | needs-review |
 | 2026-12-02 | Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition | Jiazhe Hu, Donghai Hong, Jingqi Wang, Chenlong Song et al. | [Abstract](https://arxiv.org/abs/2612.03235) · [PDF](https://arxiv.org/pdf/2612.03235) | needs-review |
@@ -138,6 +148,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-27 | Relaxation-Aware Multimodal Sensing of Soft Gripper Driven by Structure-Perception-Learning | Yanzhe Wang, Hao Wu, Ziyi Zheng, Huixu Dong | [Abstract](https://arxiv.org/abs/2608.26622) · [PDF](https://arxiv.org/pdf/2608.26622) | needs-review |
 | 2026-08-27 | Beyond Relative Geometry: Metric-Aware Geometry Perception for Robotics | Fengjun Zhong, Congjia Chen, Zhaoxu Liu, Jinyang Du et al. | [Abstract](https://arxiv.org/abs/2608.27497) · [PDF](https://arxiv.org/pdf/2608.27497) | needs-review |
 | 2026-08-26 | Phantom Navigator: Stealthy and Precise Unmanned Aerial Vehicle Redirection with Real-Time Tracking and GPS Spoofing | Haocheng Meng, Shaocheng Luo, Songqiao Xie, Miroslav Pajic | [Abstract](https://arxiv.org/abs/2608.26011) · [PDF](https://arxiv.org/pdf/2608.26011) | needs-review |
+| 2026-08-25 | Constraint-Induced Estimation Sheaves for Decentralized Load-Pose Estimation in GNSS-Denied Multi-Vessel Towing | Hadi Hajieghrary | [Abstract](https://arxiv.org/abs/2612.15523) · [PDF](https://arxiv.org/pdf/2612.15523) | needs-review |
 | 2026-08-09 | Protection Levels for Vision-Based Pose Estimation | Olivia Beyer Bruvik, Romeo Valentin, Marc R. Schlichting, Don Walker et al. | [Abstract](https://arxiv.org/abs/2608.10023) · [PDF](https://arxiv.org/pdf/2608.10023) | needs-review |
 | 2026-08-08 | Parameter-Dependent LMI Synthesis for Semi-Global Differential ISS Trajectory Tracking of Nonholonomic Mobile Robots Under Multiplicative Wheel Slip | Mohammad Sabouri | [Abstract](https://arxiv.org/abs/2608.08049) · [PDF](https://arxiv.org/pdf/2608.08049) | needs-review |
 | 2026-08-08 | Diminishing Returns of Intelligence: The Non-Linear Relationship Between LLM Scale and User Perception in Short-Duration Open-Ended Social Human-Robot Interactions | Amanda Rasille Røn Volf, Morten Roed Frederiksen | [Abstract](https://arxiv.org/abs/2608.08320) · [PDF](https://arxiv.org/pdf/2608.08320) | needs-review |
@@ -529,11 +540,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-18 | Underwater Robot Pose Estimation Using Acoustic Methods and Intermittent Position Measurements at the Surface | Vicu-Mihalis Maer, Levente Tamas, Lucian Busoniu | [Abstract](https://arxiv.org/abs/2312.11401) · [PDF](https://arxiv.org/pdf/2312.11401) | needs-review |
 | 2023-12-14 | Trajectory Planning and Tracking of Hybrid Flying-Crawling Quadrotors | Dongnan Hu, Ruihao Xia, Xin Jin, Yang Tang | [Abstract](https://arxiv.org/abs/2312.08718) · [PDF](https://arxiv.org/pdf/2312.08718) | needs-review |
 | 2023-12-13 | A PnP Algorithm for Two-Dimensional Pose Estimation | Joshua Wang | [Abstract](https://arxiv.org/abs/2312.08488) · [PDF](https://arxiv.org/pdf/2312.08488) | needs-review |
-| 2023-12-11 | System-level Safety Guard: Safe Tracking Control through Uncertain Neural Network Dynamics Models | Xiao Li, Yutong Li, Anouck Girard, Ilya Kolmanovsky | [Abstract](https://arxiv.org/abs/2312.06810) · [PDF](https://arxiv.org/pdf/2312.06810) | needs-review |
-| 2023-12-07 | Deep Dynamics: Vehicle Dynamics Modeling with a Physics-Constrained Neural Network for Autonomous Racing | John Chrosniak, Jingyun Ning, Madhur Behl | [Abstract](https://arxiv.org/abs/2312.04374) · [PDF](https://arxiv.org/pdf/2312.04374) | needs-review |
-| 2023-12-06 | Optimal Wildfire Escape Route Planning for Drones under Dynamic Fire and Smoke | Chang Liu, Tamas Sziranyi | [Abstract](https://arxiv.org/abs/2312.03521) · [PDF](https://arxiv.org/pdf/2312.03521) | needs-review |
-| 2023-12-06 | From Detection to Action Recognition: An Edge-Based Pipeline for Robot Human Perception | Petros Toupas, Georgios Tsamis, Dimitrios Giakoumis, Konstantinos Votis et al. | [Abstract](https://arxiv.org/abs/2312.03477) · [PDF](https://arxiv.org/pdf/2312.03477) | needs-review |
-| 2023-12-05 | Synergistic Perception and Control Simplex for Verifiable Safe Vertical Landing | Ayoosh Bansal, Yang Zhao, James Zhu, Sheng Cheng et al. | [Abstract](https://arxiv.org/abs/2312.02937) · [PDF](https://arxiv.org/pdf/2312.02937) | needs-review |
 
 ---
 

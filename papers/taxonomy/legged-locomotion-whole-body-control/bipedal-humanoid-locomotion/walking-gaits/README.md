@@ -1,12 +1,12 @@
 # Walking & Gaits · 行走与步态
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Bipedal%20%26%20Humanoid%20Locomotion&specialty=Walking%20%26%20Gaits#research-workbench)
 
-> 168 conference papers · 381 recent arXiv papers
+> 186 conference papers · 390 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (168)
+## Conference papers (186)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -42,6 +42,24 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | TOLEBI: Learning Fault-Tolerant Bipedal Locomotion via Online Status Estimation and Fallibility Rewards | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2602.05596) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696600) | rule-assigned |
 | 2026 | TrajBooster: Boosting Humanoid Whole-Body Manipulation via Trajectory-Centric Learning | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2509.11839) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697174) | rule-assigned |
 | 2026 | Whole-Body Model-Predictive Control of Legged Robots with MuJoCo | ICRA · Legged | [Paper](https://arxiv.org/pdf/2503.04613) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696981) | rule-assigned |
+| 2026 | APEX: Learning Adaptive High-Platform Traversal for Humanoid Robots | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2602.11143) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777431) | rule-assigned |
+| 2026 | Bio-inspired Thrust-Assisted Trotting on a legged-Aerial Robot via Real-Time QP-MPC | IROS · Legged | [Paper](https://arxiv.org/pdf/2610.26810) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776526) | rule-assigned |
+| 2026 | Biomechanically Constrained Real-Time Detection of Human Locomotion Transitions | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776131) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776131) | rule-assigned |
+| 2026 | Bridging Deep Learning and Gait Physiology: A Neuro-Symbolic Framework for Reliable Locomotion Classification | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11777220) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777220) | rule-assigned |
+| 2026 | Capturability-Supervised Training-Time Teacher for Deployment-Ready PPO Point-Foot Biped Locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11777311) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777311) | rule-assigned |
+| 2026 | Disturbance-Observer-like Reinforcement Learning Control for Stable Bipedal Locomotion on Moving Platforms | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776941) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776941) | rule-assigned |
+| 2026 | Gait switching enables body pitch modulation in a self-burrowing robot | IROS · Gait | [Paper](https://doi.org/10.1109/IROS61738.2026.11777249) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777249) | rule-assigned |
+| 2026 | GeoLoco: Leveraging 3D Geometric Priors from Visual Foundation Model for Robust RGB-Only Humanoid Locomotion | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2603.07624) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777064) | rule-assigned |
+| 2026 | Humanoid Walking Stabilization via Full Stepping Strategy based on Three-Dimensional Divergent Component of Motion | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS61738.2026.11776310) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776310) | rule-assigned |
+| 2026 | KoopGait: Koopman Operator Learning on Plantar Pressure for Parkinsonian Gait Perception | IROS · Gait | [Paper](https://doi.org/10.1109/IROS61738.2026.11777411) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777411) | rule-assigned |
+| 2026 | Large Language Model Guided Teacher-Student Reinforcement Learning for Terrain-Aware Bipedal Locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776902) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776902) | rule-assigned |
+| 2026 | Learning Fault-Tolerant Locomotion with Adaptive Gait Timing | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2608.07328) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777386) | rule-assigned |
+| 2026 | Model-Informed Safe Reinforcement Learning for Bipedal Locomotion via Step-to-Step Prediction | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2609.34486) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776638) | rule-assigned |
+| 2026 | MoRE: Mixture of Residual Experts for Learning Multiple Vision-based Humanoid Gaits | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS61738.2026.11776974) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776974) | rule-assigned |
+| 2026 | Safe Navigation of Bipedal Robots via Koopman Operator-Based Model Predictive Control | IROS · Biped | [Paper](https://arxiv.org/pdf/2409.14736) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777240) | rule-assigned |
+| 2026 | SKooP: Symmetric Koopman Predictions for Faster and More Generalizable Legged Robot Locomotion with Reinforcement Learning | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2607.11624) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777257) | rule-assigned |
+| 2026 | Towards Autonomy From Within: Onboard Proprioception-Driven Gait Synthesis in Soft Robots | IROS · Gait | [Paper](https://doi.org/10.1109/IROS61738.2026.11776111) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776111) | rule-assigned |
+| 2026 | Walk the PLANC: Physics-Guided RL for Agile Humanoid LocomotioN on Constrained Footholds | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2601.06286) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776947) | rule-assigned |
 | 2025 | OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera | CVPR · Legged | [Paper](https://arxiv.org/abs/2511.03571) · [Index](https://dblp.org/rec/journals/corr/abs-2511-03571) | rule-assigned |
 | 2025 | A Learning Framework for Diverse Legged Robot Locomotion Using Barrier-Based Style Rewards | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2409.15780) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128517) | rule-assigned |
 | 2025 | A Novel Telelocomotion Framework with CoM Estimation for Scalable Locomotion on Humanoid Robots | ICRA · Humanoid | [Paper](https://vtechworks.lib.vt.edu/bitstreams/1e9290e7-e8c2-41b0-a160-8c0b2e249821/download) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127761) | rule-assigned |
@@ -168,7 +186,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning to Rock-and-Walk: Dynamic, Non-Prehensile, and Underactuated Object Locomotion Through Reinforcement Learning | ICRA · Locomotion | [Paper](https://doi.org/10.1109/icra46639.2022.9811554) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811554) | rule-assigned |
 | 2022 | Monte Carlo Tree Search Gait Planner for Non-Gaited Legged System Control | ICRA · Legged | [Paper](https://arxiv.org/pdf/2205.14277) · [Index](https://dblp.org/rec/conf/icra/AmatucciKHP22) | rule-assigned |
 | 2022 | Online Assistance Control of a Pneumatic Gait Assistive Suit Using Physical Reservoir Computing Exploiting Air Dynamics | ICRA · Gait | [Paper](https://doi.org/10.1109/icra46639.2022.9812377) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812377) | rule-assigned |
-| 2022 | Online Learning of Centroidal Angular Momentum towards Enhancing DCM-based Locomotion | ICRA · Locomotion | [Paper](https://doi.org/10.1109/icra46639.2022.9811708) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811708) | rule-assigned |
+| 2022 | Online Learning of Centroidal Angular Momentum towards Enhancing DCM-based Locomotion | ICRA · Locomotion | [Paper](https://elib.dlr.de/186198/1/Schuller2022_Online_Learning_of_Centroidal_Angular_Momentum_Towards_Enhancing_DCM-Based_Locomotion.pdf) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811708) | rule-assigned |
 | 2022 | Online Non-linear Centroidal MPC for Humanoid Robot Locomotion with Step Adjustment | ICRA · Humanoid | [Paper](https://arxiv.org/abs/2203.04489) · [Index](https://dblp.org/rec/journals/corr/abs-2203-04489) | rule-assigned |
 | 2022 | Periodic SLAM: Using Cyclic Constraints to Improve the Performance of Visual-Inertial SLAM on Legged Robots | ICRA · Legged | [Paper](https://doi.org/10.1109/icra46639.2022.9811634) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811634) | rule-assigned |
 | 2022 | Planning Natural Locomotion for Articulated Soft Quadrupeds | ICRA · Locomotion | [Paper](https://doi.org/10.1109/icra46639.2022.9812416) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812416) | rule-assigned |
@@ -193,10 +211,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Simultaneous Contact-Rich Grasping and Locomotion via Distributed Optimization Enabling Free-Climbing for Multi-Limbed Robots | IROS · Grasp | [Paper](https://arxiv.org/pdf/2207.01418) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981579) | rule-assigned |
 | 2022 | Three-Dimensional Dynamic Running with a Point-Foot Biped based on Differentially Flat SLIP | IROS · Biped | [Paper](https://doi.org/10.1109/IROS47612.2022.9981516) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981516) | rule-assigned |
 
-## Recent arXiv papers (381)
+## Recent arXiv papers (390)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation | Tongye Xu, Yumeng Liu, Yijun Fan, Jian Deng et al. | [Abstract](https://arxiv.org/abs/2612.16207) · [PDF](https://arxiv.org/pdf/2612.16207) | rule-assigned |
+| 2026-12-09 | A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility | Tanmay Dokania, Varun Chitiveli, Amani Siddiqi, Ananya Padmanabhan et al. | [Abstract](https://arxiv.org/abs/2612.15687) · [PDF](https://arxiv.org/pdf/2612.15687) | rule-assigned |
+| 2026-12-07 | Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion | Hangjun Liu, Xiyuan Wang, Grigoriy Blekherman, Baxi Chong | [Abstract](https://arxiv.org/abs/2612.11540) · [PDF](https://arxiv.org/pdf/2612.11540) | rule-assigned |
+| 2026-12-07 | Scalable Simulation of Humanoid Walking on Sand with Learned Contact | Mohammad Amin Nabian, Mohammadmehdi Ataei, Junnosuke Kamohara, Clemens Schwarke et al. | [Abstract](https://arxiv.org/abs/2612.12146) · [PDF](https://arxiv.org/pdf/2612.12146) | rule-assigned |
+| 2026-12-07 | Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal | Duarte Santos, Rita Cunha, Pedro U. Lima | [Abstract](https://arxiv.org/abs/2612.11355) · [PDF](https://arxiv.org/pdf/2612.11355) | rule-assigned |
+| 2026-12-07 | Inferring person-specific physiological controllers from gait and using them to predict changes with a body-aware CVAE | Giacomo Severini | [Abstract](https://arxiv.org/abs/2612.10739) · [PDF](https://arxiv.org/pdf/2612.10739) | rule-assigned |
+| 2026-12-07 | C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation | Xing He, Jiatao Ding, Liang Hu | [Abstract](https://arxiv.org/abs/2612.11178) · [PDF](https://arxiv.org/pdf/2612.11178) | rule-assigned |
+| 2026-12-04 | Real-time estimation of vertical ground reaction force from a 3D-printed piezoelectret insole using causal nonlinear regression | Omid Mohseni, Julian Seiler, Mark Suppelt, Bastian Latsch et al. | [Abstract](https://arxiv.org/abs/2612.07176) · [PDF](https://arxiv.org/pdf/2612.07176) | rule-assigned |
+| 2026-12-04 | GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity | Damián Benasco, Abián Torres, David Rodriguez-Cianca, Pablo Lanillos | [Abstract](https://arxiv.org/abs/2612.07329) · [PDF](https://arxiv.org/pdf/2612.07329) | rule-assigned |
 | 2026-12-03 | StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion | David Müller, Sammy Christen, Dario Mylonopoulos, Moritz Bächer | [Abstract](https://arxiv.org/abs/2612.06111) · [PDF](https://arxiv.org/pdf/2612.06111) | rule-assigned |
 | 2026-12-03 | Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion | Vaughn Gzenda, Robin Chhabra | [Abstract](https://arxiv.org/abs/2612.06272) · [PDF](https://arxiv.org/pdf/2612.06272) | rule-assigned |
 | 2026-12-02 | What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid | Ariel Bowen Hu, Ishneet Sukhvinder Singh, Jasshan Kumeresh, Zhi Yoong Lim et al. | [Abstract](https://arxiv.org/abs/2612.03747) · [PDF](https://arxiv.org/pdf/2612.03747) | rule-assigned |
@@ -226,6 +253,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-31 | HALO-LP: A Homogeneous All-Shifted Non-Interior-Point Method for Linear Programming | Jose Rojas, Ana Aguilar, Eusebio Bugarin | [Abstract](https://arxiv.org/abs/2611.01038) · [PDF](https://arxiv.org/pdf/2611.01038) | rule-assigned |
 | 2026-10-27 | REACH: An RL-based Hierarchical Humanoid Crawling Framework for Adaptable Confined Space Traversal | Shengzhang Xu, Yuning Guo, Weiyi Hu, Yifeng Xu et al. | [Abstract](https://arxiv.org/abs/2610.36546) · [PDF](https://arxiv.org/pdf/2610.36546) | rule-assigned |
 | 2026-10-27 | METATRON: A Promptable Whole-Body Execution Layer for Humanoids | Chen Tessler, Yifeng Jiang, Alec Otto, Yi Shi et al. | [Abstract](https://arxiv.org/abs/2610.38027) · [PDF](https://arxiv.org/pdf/2610.38027) | rule-assigned |
+| 2026-10-26 | Improving Human Traversal-Time Prediction by Learning Context-Dependent Walking Speed Dynamics | Kristian Dalland, Chen Wang, Karthik Dantu, Souma Chowdhury et al. | [Abstract](https://arxiv.org/abs/2612.13013) · [PDF](https://arxiv.org/pdf/2612.13013) | rule-assigned |
+| 2026-10-25 | Learning Virtual Passive Dynamic Walking Using the Kneed Walker Model for Guiding Policies | Cong-Thanh Vu, Chi-Cheng Lai, Yen-Chen Liu | [Abstract](https://arxiv.org/abs/2612.08048) · [PDF](https://arxiv.org/pdf/2612.08048) | rule-assigned |
 | 2026-10-23 | RAIWAY: A Large-Wheeled Bipedal Robot with Contact-Informed Blind Locomotion | Kyungmin Nam, Jiseong Lee, Donghyuk Choi, Jeongsoo Park et al. | [Abstract](https://arxiv.org/abs/2610.33172) · [PDF](https://arxiv.org/pdf/2610.33172) | rule-assigned |
 | 2026-10-21 | Watch Your Step: Anticipated Perception for Humanoid Locomotion | Matthias Heyrman, Chenhao Li, Ioannis Dadiotis, Marco Hutter | [Abstract](https://arxiv.org/abs/2610.29612) · [PDF](https://arxiv.org/pdf/2610.29612) | rule-assigned |
 | 2026-10-21 | S-Rolling: Steerable Rolling Gaits for Twistable Snake Robots in Low-Clearance Environments | Qingling Fan, Zhongqiang Ren | [Abstract](https://arxiv.org/abs/2610.29478) · [PDF](https://arxiv.org/pdf/2610.29478) | rule-assigned |
@@ -576,8 +605,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-16 | Deriving Rewards for Reinforcement Learning from Symbolic Behaviour Descriptions of Bipedal Walking | Daniel Harnack, Christoph Lüth, Lukas Gross, Shivesh Kumar et al. | [Abstract](https://arxiv.org/abs/2312.10328) · [PDF](https://arxiv.org/pdf/2312.10328) | rule-assigned |
 | 2023-12-15 | Benchmarking the Full-Order Model Optimization Based Imitation in the Humanoid Robot Reinforcement Learning Walk | Ekaterina Chaikovskaya, Inna Minashina, Vladimir Litvinenko, Egor Davydenko et al. | [Abstract](https://arxiv.org/abs/2312.09757) · [PDF](https://arxiv.org/pdf/2312.09757) | rule-assigned |
 | 2023-12-15 | A wearable Gait Assessment Method for Lumbar Disc Herniation Based on Adaptive Kalman Filtering | Yongsong Wang, Zhixin Li, Zhaohui Guo, Yin Ding et al. | [Abstract](https://arxiv.org/abs/2312.09517) · [PDF](https://arxiv.org/pdf/2312.09517) | rule-assigned |
-| 2023-12-07 | Modeling and Numerical Analysis of Kangaroo Lower Body based on Constrained Dynamics of Hybrid Serial-Parallel Floating-Base Systems | Enrico Mingo Hoffman, Andrea Curti, Narcis Miguel, Sai Kishor Kothakota et al. | [Abstract](https://arxiv.org/abs/2312.04161) · [PDF](https://arxiv.org/pdf/2312.04161) | rule-assigned |
-| 2023-12-07 | A Cost-Effective Test Bench for Evaluating Safe Human-Robot Interaction in Mobile Robotics | Atefeh Fereydooni, Armin Azarakhsh, Ayda Shafiei, Hesam Zandi et al. | [Abstract](https://arxiv.org/abs/2312.04056) · [PDF](https://arxiv.org/pdf/2312.04056) | rule-assigned |
 
 ---
 

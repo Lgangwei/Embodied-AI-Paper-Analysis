@@ -1,12 +1,12 @@
 # Cross-hand Generalization · 跨手形态泛化
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Multifinger%20Grasping%20%26%20Control&specialty=Cross-hand%20Generalization#research-workbench)
 
-> 1 conference papers · 6 recent arXiv papers
+> 1 conference papers · 7 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,10 +26,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2023 | GenDexGrasp: Generalizable Dexterous Grasping | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2210.00722) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160667) | rule-assigned |
 
-## Recent arXiv papers (6)
+## Recent arXiv papers (7)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-06 | TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models | Jianyi Zhou, Yunhao Li, Jiangbo Pei, Feiyang Hong et al. | [Abstract](https://arxiv.org/abs/2612.09653) · [PDF](https://arxiv.org/pdf/2612.09653) | rule-assigned |
 | 2026-11-15 | DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping | Lixin Xu, Ke Zhang, Xinyu Liu, Jie Tan et al. | [Abstract](https://arxiv.org/abs/2611.20273) · [PDF](https://arxiv.org/pdf/2611.20273) | reviewed |
 | 2026-10-14 | Coordi-pi: Coordination-Aware Dual-Hand Action Representation for Bimanual Dexterous Manipulation | Yiming Meng, Yanming Shao, Weijie Shen, Kunyang Lin et al. | [Abstract](https://arxiv.org/abs/2610.19753) · [PDF](https://arxiv.org/pdf/2610.19753) | rule-assigned |
 | 2026-10-02 | DexJoCo-X: Benchmarking Action Representations for Multi-Hand Dexterous Manipulation | Xiangwei Jiang, Yao Mu, Lixin Duan, Wen Li | [Abstract](https://arxiv.org/abs/2610.03278) · [PDF](https://arxiv.org/pdf/2610.03278) | rule-assigned |

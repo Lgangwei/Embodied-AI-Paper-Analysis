@@ -1,12 +1,12 @@
 # Shared Autonomy & Assistance · 共享自主与辅助控制
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Teleoperation%20%26%20Shared%20Control&specialty=Shared%20Autonomy%20%26%20Assistance#research-workbench)
 
-> 7 conference papers · 67 recent arXiv papers
+> 9 conference papers · 69 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,10 +20,12 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (7)
+## Conference papers (9)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | Context-Aware Adaptive Shared Control for Magnetically-Driven Bimanual Dexterous Micromanipulation | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2603.14388) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776345) | rule-assigned |
+| 2026 | NeuroCommitSSM: Decision-Centric Shared Autonomy for Safe Assistive Manipulation via EEG–EMG–ET Commit Readiness | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2607.15395) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776545) | rule-assigned |
 | 2025 | Landmark-Based Goal Recognition for Shared Autonomy: A Framework for Enhanced Teleoperation | IROS · Teleoperation | [Paper](https://doi.org/10.1109/IROS60139.2025.11245815) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245815) | rule-assigned |
 | 2025 | Uncertainty-Aware Shared Control for Vision-Based Micromanipulation | IROS · Manipulation | [Paper](https://kclpure.kcl.ac.uk/ws/files/342204454/IROS_2025_Huanyu_shared_control_and_calibration_under_uncertain-10.pdf) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247762) | rule-assigned |
 | 2023 | HAT: Head-Worn Assistive Teleoperation of Mobile Manipulators | ICRA · Teleoperation | [Paper](https://arxiv.org/pdf/2209.13097) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160431) | rule-assigned |
@@ -32,10 +34,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Blending Primitive Policies in Shared Control for Assisted Teleoperation | ICRA · Teleoperation | [Paper](https://arxiv.org/abs/2204.07026) · [Index](https://dblp.org/rec/journals/corr/abs-2204-07026) | rule-assigned |
 | 2022 | Skill-CPD: Real-time Skill Refinement for Shared Autonomy in Manipulator Teleoperation | IROS · Teleoperation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982077) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982077) | rule-assigned |
 
-## Recent arXiv papers (67)
+## Recent arXiv papers (69)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation | Miguel Gil-Castilla, Mrunal Sarvaiya, Guillermo Heredia, Anibal Ollero et al. | [Abstract](https://arxiv.org/abs/2612.15907) · [PDF](https://arxiv.org/pdf/2612.15907) | rule-assigned |
+| 2026-12-07 | SPARE: Learning Safety-Aware Shared Control of Quadrotors | Haotian Wang, Zhonghan Tang, Chenhui Li, Yubo Dong et al. | [Abstract](https://arxiv.org/abs/2612.11025) · [PDF](https://arxiv.org/pdf/2612.11025) | rule-assigned |
+| 2026-12-04 | Belief-Based Geometric Policy Composition for Shared Autonomy | Kay Pompetzki, Cristiana de Farias, Joao Carvalho, Yaonan Zhu et al. | [Abstract](https://arxiv.org/abs/2612.07790) · [PDF](https://arxiv.org/pdf/2612.07790) | rule-assigned |
 | 2026-12-03 | A Shared Control Architecture for In-Space Satellite Servicing | Maximilian Mühlbauer, Michael Panzirsch, Bernhard Brunner, Roberto Lampariello et al. | [Abstract](https://arxiv.org/abs/2612.05862) · [PDF](https://arxiv.org/pdf/2612.05862) | rule-assigned |
 | 2026-11-27 | Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence | Huseyin Tugcan Dinc, Johannes Heidersberger, Christos Kyriazis, Tobias Wagner et al. | [Abstract](https://arxiv.org/abs/2611.37248) · [PDF](https://arxiv.org/pdf/2611.37248) | rule-assigned |
 | 2026-11-13 | Toward Resilient Self-Driving Laboratories through Telerobotic Interventions | Ziheng Wu, Adrian Vecina Tercero, Andre A. Fatehi, Abhik Sarkar et al. | [Abstract](https://arxiv.org/abs/2611.18496) · [PDF](https://arxiv.org/pdf/2611.18496) | rule-assigned |
@@ -102,7 +107,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-01 | Neural Style Transfer with Twin-Delayed DDPG for Shared Control of Robotic Manipulators | Raul Fernandez-Fernandez, Marco Aggravi, Paolo Robuffo Giordano, Juan G. Victores et al. | [Abstract](https://arxiv.org/abs/2402.00722) · [PDF](https://arxiv.org/pdf/2402.00722) | rule-assigned |
 | 2024-01-22 | A System for Human-Robot Teaming through End-User Programming and Shared Autonomy | Michael Hagenow, Emmanuel Senft, Robert Radwin, Michael Gleicher et al. | [Abstract](https://arxiv.org/abs/2401.12380) · [PDF](https://arxiv.org/pdf/2401.12380) | rule-assigned |
 | 2024-01-05 | Integrating Open-World Shared Control in Immersive Avatars | Patrick Naughton, James Seungbum Nam, Andrew Stratton, Kris Hauser | [Abstract](https://arxiv.org/abs/2401.03079) · [PDF](https://arxiv.org/pdf/2401.03079) | rule-assigned |
-| 2023-12-05 | Design and Evaluation of an Uncertainty-Aware Shared-Autonomy System with Hierarchical Conservative Skill Inference | Taewoo Kim, Donghyung Kim, Minsu Jang, Jaehong Kim | [Abstract](https://arxiv.org/abs/2312.02488) · [PDF](https://arxiv.org/pdf/2312.02488) | rule-assigned |
 
 ---
 

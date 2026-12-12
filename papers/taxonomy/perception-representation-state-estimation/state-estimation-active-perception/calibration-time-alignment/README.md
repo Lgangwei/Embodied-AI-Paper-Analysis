@@ -1,12 +1,12 @@
 # Calibration & Time Alignment · 标定与时间对齐
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=State%20Estimation%20%26%20Active%20Perception&specialty=Calibration%20%26%20Time%20Alignment#research-workbench)
 
-> 4 conference papers · 170 recent arXiv papers
+> 4 conference papers · 171 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | MEMROC: Multi-Eye to Mobile RObot Calibration | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2410.08805) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801771) | rule-assigned |
 | 2023 | Ego-Noise Reduction of a Mobile Robot Using Noise Spatial Covariance Matrix Learning and Minimum Variance Distortionless Response | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2303.00829) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342193) | rule-assigned |
 
-## Recent arXiv papers (170)
+## Recent arXiv papers (171)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints | Leon Sievers, Berthold Bäuml | [Abstract](https://arxiv.org/abs/2612.06487) · [PDF](https://arxiv.org/pdf/2612.06487) | rule-assigned |
 | 2026-12-01 | RACE: Real-Time Adaptive Camera Calibration via Control Theory | Hemant Kumar, Kaustubh Joshi, Nikhil Chopra | [Abstract](https://arxiv.org/abs/2612.02807) · [PDF](https://arxiv.org/pdf/2612.02807) | rule-assigned |
 | 2026-11-29 | SoftCorr: Differentiable Local Correlation for Single-Frame Targetless LiDAR-Camera Calibration | Yuhyun Kim, Junseong Park, Dong-Geol Choi | [Abstract](https://arxiv.org/abs/2611.39839) · [PDF](https://arxiv.org/pdf/2611.39839) | rule-assigned |
 | 2026-11-28 | RoboStep: Robot Rewards Benefit from Tracking Task Progress Step by Step | Shujie Zhang, Jingkun Yi, Zirui Zhou, Xudong Xu et al. | [Abstract](https://arxiv.org/abs/2611.39097) · [PDF](https://arxiv.org/pdf/2611.39097) | rule-assigned |

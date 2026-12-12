@@ -1,12 +1,12 @@
 # Tactile & Force Sensors · 触觉与力传感器
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Sensors%20%26%20Human%20Interfaces&specialty=Tactile%20%26%20Force%20Sensors#research-workbench)
 
-> 46 conference papers · 68 recent arXiv papers
+> 49 conference papers · 69 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,12 +20,15 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (46)
+## Conference papers (49)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | OcTac: An Octopus Sucker-Inspired Vision-Based Tactile Sensor with Self-Adaptive Adhesion | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697372) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697372) | rule-assigned |
 | 2026 | Zero-shot Sim2Real Transfer for Magnet-Based Tactile Sensor on Insertion Tasks | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2505.02915) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696106) | rule-assigned |
+| 2026 | Bio-inspired Event-frame Dual-modal Tactile Sensor for Texture and Stiffness Classification | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS61738.2026.11776148) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776148) | rule-assigned |
+| 2026 | Data-Driven Optimization of Tactile Sensor Configurations for Dexterous Manipulation | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS61738.2026.11776141) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776141) | rule-assigned |
+| 2026 | Robust Slip Detection and Material Classification via Spatiotemporal Transformers on a Uniformly-Illuminated Visuo-Tactile Sensor | IROS · Tactile | [Paper](https://arxiv.org/pdf/2608.24162) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776227) | rule-assigned |
 | 2025 | FeelAnyForce: Estimating Contact Force Feedback from Tactile Sensation for Vision-Based Tactile Sensors | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2410.02048) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127723) | rule-assigned |
 | 2025 | High-Resolution Reconstruction of Non-Planar Tactile Patterns From Low-Resolution Taxel-Based Tactile Sensors | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127544) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127544) | rule-assigned |
 | 2025 | HumanFT: A Human-Like Fingertip Multimodal Visuo-Tactile Sensor | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2410.10353) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128300) | rule-assigned |
@@ -71,10 +74,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Load-sensitive Data Acquisition for a Tactile Sensor System of Multi-fingered Robotic Hands | ICRA · Multi Finger | [Paper](https://doi.org/10.1109/icra46639.2022.9812260) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812260) | rule-assigned |
 | 2022 | Slip Anticipation for Grasping Deformable Objects Using a Soft Force Sensor | IROS · Grasp | [Paper](https://infoscience.epfl.ch/bitstreams/47b1a145-38bb-433b-ae3b-66dc9a0765f9/download) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981174) | rule-assigned |
 
-## Recent arXiv papers (68)
+## Recent arXiv papers (69)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-04 | Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor | Yu Sum Chen, Yanguang Chen, Chunyu Liu, Shuohan Chen et al. | [Abstract](https://arxiv.org/abs/2612.07406) · [PDF](https://arxiv.org/pdf/2612.07406) | rule-assigned |
 | 2026-11-27 | EddyTac: A 6-Axis Inductive Tactile Sensor Using Coplanar PCB Coils and a Passive Conductive Plate | Jinho So, Ankush K. Dhawan, Max Burns, Monroe Kennedy | [Abstract](https://arxiv.org/abs/2611.37143) · [PDF](https://arxiv.org/pdf/2611.37143) | rule-assigned |
 | 2026-11-26 | Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands | Haoran Guo, Sicheng Xiong, Ruilin Zhang, Haoyang Wang et al. | [Abstract](https://arxiv.org/abs/2611.35402) · [PDF](https://arxiv.org/pdf/2611.35402) | rule-assigned |
 | 2026-11-21 | T-Tac: A Soft and Thin Active Thermal Tactile Sensor for Robotic In-Grasp Material Identification | Jiankun Li, Yu Feng, Yehui Liu, Meng Chen et al. | [Abstract](https://arxiv.org/abs/2611.28939) · [PDF](https://arxiv.org/pdf/2611.28939) | rule-assigned |

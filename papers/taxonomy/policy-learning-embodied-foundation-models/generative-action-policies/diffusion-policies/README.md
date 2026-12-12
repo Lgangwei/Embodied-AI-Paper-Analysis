@@ -1,12 +1,12 @@
 # Diffusion Policies · 扩散策略
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generative%20Action%20Policies&specialty=Diffusion%20Policies#research-workbench)
 
-> 25 conference papers · 254 recent arXiv papers
+> 27 conference papers · 256 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,17 +20,19 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (25)
+## Conference papers (27)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | ADM-DP: Adaptive Dynamic Modality Diffusion Policy through Vision-Tactile-Graph Fusion for Multi-Agent Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2602.21622) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696800) | rule-assigned |
-| 2026 | M4Diffuser: Multi-View Diffusion Policy with Manipulability-Aware Control for Robust Mobile Manipulation | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/abs/2509.14980) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696010) | rule-assigned |
+| 2026 | M4Diffuser: Multi-View Diffusion Policy with Manipulability-Aware Control for Robust Mobile Manipulation | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2509.14980) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696010) | rule-assigned |
 | 2026 | MetaDP: Meta-manipulation Diffusion Policy for Robotic Manipulation | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695724) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695724) | rule-assigned |
 | 2026 | MoE-DP: An MoE-Enhanced Diffusion Policy for Robust Long-Horizon Robotic Manipulation with Skill Decomposition and Failure Recovery | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2511.05007) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696770) | rule-assigned |
-| 2026 | Planning-Guided Diffusion Policy Learning for Contact-Rich Bimanual Object Reorientation | ICRA · Bimanual | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697318) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697318) | rule-assigned |
+| 2026 | Planning-Guided Diffusion Policy Learning for Contact-Rich Bimanual Object Reorientation | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2412.02676) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697318) | rule-assigned |
 | 2026 | Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.13324) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695850) | rule-assigned |
 | 2026 | VO-DP: Semantic-Geometric Adaptive Diffusion Policy for Vision-Only Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.15530) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696763) | rule-assigned |
+| 2026 | eVGGT: An Efficient Geometry-Aware Vision Encoder for Visuomotor Policies | IROS · Visuomotor | [Paper](https://arxiv.org/pdf/2509.15880) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777050) | rule-assigned |
+| 2026 | From Code to Action: Hierarchical Learning of Diffusion-VLM Policies | IROS · Vlm | [Paper](https://arxiv.org/pdf/2509.24917) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776476) | rule-assigned |
 | 2025 | AffordDP: Generalizable Diffusion Policy with Transferable Affordance | CVPR · Affordance | [Paper](https://arxiv.org/pdf/2412.03142) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.00654) | rule-assigned |
 | 2025 | Spatial-Temporal Graph Diffusion Policy with Kinematic Modeling for Bimanual Robotic Manipulation | CVPR · Bimanual | [Paper](https://arxiv.org/pdf/2503.10743) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01621) | rule-assigned |
 | 2025 | Spatial-Temporal Aware Visuomotor Diffusion Policy Learning | ICCV · Visuomotor | [Paper](https://arxiv.org/pdf/2507.06710) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00669) | rule-assigned |
@@ -50,11 +52,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Consistency Policy: Accelerated Visuomotor Policies via Consistency Distillation | RSS · Visuomotor | [Paper](https://arxiv.org/abs/2405.07503) · [Index](https://dblp.org/rec/conf/rss/PrasadLWZB24) | rule-assigned |
 | 2023 | Diffusion Policy: Visuomotor Policy Learning via Action Diffusion | RSS · Diffusion policy | [Paper](https://arxiv.org/abs/2303.04137) · [Official](https://roboticsproceedings.org/rss19/p026.html) · [Code](https://github.com/real-stanford/diffusion_policy) | rule-assigned |
 
-## Recent arXiv papers (254)
+## Recent arXiv papers (256)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
-| 2026-12-03 | When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT | Aniello Raffaele Patrone | [Abstract](https://arxiv.org/abs/2612.05650) · [PDF](https://arxiv.org/pdf/2612.05650) | rule-assigned |
+| 2026-12-07 | CleanGuide: Clean-Action-Aligned Guidance for Deployment-Time Adaptation of Diffusion Policies | Seunghun Oh, Chong Han, Chen Tang | [Abstract](https://arxiv.org/abs/2612.10453) · [PDF](https://arxiv.org/pdf/2612.10453) | rule-assigned |
+| 2026-12-06 | Vicinal Diffusion Policy: Learning Diverse Robot Trajectories with Noise-Gated Action Neighborhoods | Sumin Shim, Junseok Kim, Jiajun Li, Jae Won Cho | [Abstract](https://arxiv.org/abs/2612.09979) · [PDF](https://arxiv.org/pdf/2612.09979) | rule-assigned |
+| 2026-12-03 | When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA | Aniello Raffaele Patrone | [Abstract](https://arxiv.org/abs/2612.05650) · [PDF](https://arxiv.org/pdf/2612.05650) | rule-assigned |
 | 2026-12-03 | What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control | Junyang Shu, Yongtao Wang | [Abstract](https://arxiv.org/abs/2612.05151) · [PDF](https://arxiv.org/pdf/2612.05151) | rule-assigned |
 | 2026-12-01 | TickTac: Long-Context Tactile Diffusion Policy | Rahul Krishna, Cosima du Pasquier | [Abstract](https://arxiv.org/abs/2612.00926) · [PDF](https://arxiv.org/pdf/2612.00926) | rule-assigned |
 | 2026-12-01 | Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies | Rui Zhu, Gaoyuan Du, Ivy Liang, Ruixuan Liu et al. | [Abstract](https://arxiv.org/abs/2612.02664) · [PDF](https://arxiv.org/pdf/2612.02664) | rule-assigned |

@@ -1,12 +1,12 @@
 # Behavior Cloning & Sequence Modeling · 行为克隆与序列建模
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Imitation%20Learning&specialty=Behavior%20Cloning%20%26%20Sequence%20Modeling#research-workbench)
 
-> 14 conference papers · 143 recent arXiv papers
+> 14 conference papers · 149 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -39,10 +39,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Render and Diffuse: Aligning Image and Action Spaces for Diffusion-based Behaviour Cloning | RSS · Behaviour Cloning | [Paper](https://arxiv.org/abs/2405.18196) · [Index](https://dblp.org/rec/conf/rss/VosyliusSUJ24) | rule-assigned |
 | 2023 | A Framework for Few-Shot Policy Transfer Through Observation Mapping and Behavior Cloning | IROS · Behavior Cloning | [Paper](https://arxiv.org/pdf/2310.08836) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342477) | rule-assigned |
 
-## Recent arXiv papers (143)
+## Recent arXiv papers (149)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | STARFlow Policy: Learning Robot Actions with Normalizing Flows | Ruichen Deng, Mutian Tong, Qinyu Zhao, Wanxi Dong et al. | [Abstract](https://arxiv.org/abs/2612.16334) · [PDF](https://arxiv.org/pdf/2612.16334) | rule-assigned |
+| 2026-12-10 | CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies | Jinhe Tang, Yuhao Wei, Ruixiao Dai, Yanan Zhou et al. | [Abstract](https://arxiv.org/abs/2612.16912) · [PDF](https://arxiv.org/pdf/2612.16912) | rule-assigned |
+| 2026-12-07 | The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies | Hanyun Cui, Lingwei Cao, Kangye Ji, Yuan Meng et al. | [Abstract](https://arxiv.org/abs/2612.10781) · [PDF](https://arxiv.org/pdf/2612.10781) | rule-assigned |
+| 2026-12-04 | One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning | Ibrahim Ibrahim, Wilm Decré | [Abstract](https://arxiv.org/abs/2612.07732) · [PDF](https://arxiv.org/pdf/2612.07732) | rule-assigned |
 | 2026-12-03 | Learning Reusable Actions from Demonstrations via Sparse Coding | Yeonwoo Seo, Jeongsol Kim, Yoojin Oh, Jong Chul Ye | [Abstract](https://arxiv.org/abs/2612.05023) · [PDF](https://arxiv.org/pdf/2612.05023) | rule-assigned |
 | 2026-12-01 | A Policy That Has Never Seen Its Robot: Action Fields for Visuomotor Imitation | Qilin Zhong, Xuji Zhang, Zichen Zhang, Jian Di et al. | [Abstract](https://arxiv.org/abs/2612.01430) · [PDF](https://arxiv.org/pdf/2612.01430) | rule-assigned |
 | 2026-11-30 | AirwayView: Learning to Improve and Hold Decision-Sufficient Views at Airway Junctions | Chi Kit Ng, Lintao Song, Jinsong Lin, Xinxin Liu et al. | [Abstract](https://arxiv.org/abs/2611.41256) · [PDF](https://arxiv.org/pdf/2611.41256) | rule-assigned |
@@ -59,9 +63,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-09 | The Relative Value of Demonstration Data: Execution Time Limits and Operator Mixtures in Behavior Cloning | Jiaxuan Guo, Xingyu Ren, Youran Sun, Jingxin Yang et al. | [Abstract](https://arxiv.org/abs/2611.11947) · [PDF](https://arxiv.org/pdf/2611.11947) | rule-assigned |
 | 2026-11-02 | RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation | Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian et al. | [Abstract](https://arxiv.org/abs/2611.03850) · [PDF](https://arxiv.org/pdf/2611.03850) | rule-assigned |
 | 2026-10-29 | JEDI: Joint-Embedding Demonstration Compression for In-Context Imitation Learning | Jiazhao Liang, Zhewen He, Shuaihang Yuan, Hao Huang et al. | [Abstract](https://arxiv.org/abs/2610.40356) · [PDF](https://arxiv.org/pdf/2610.40356) | reviewed |
+| 2026-10-26 | Phaseformer: Minimum Requirements for Multimodal Behavior Cloning | Joseph C. Liechty, Tucker Hermans | [Abstract](https://arxiv.org/abs/2612.08054) · [PDF](https://arxiv.org/pdf/2612.08054) | rule-assigned |
 | 2026-10-25 | AdaPolicy: Action-Driven Anticipatory Robot Policies via Next-Chunk Prediction | Fan Yang, Yuting Su, Chen Zhao, Fugui Fan et al. | [Abstract](https://arxiv.org/abs/2610.34280) · [PDF](https://arxiv.org/pdf/2610.34280) | rule-assigned |
 | 2026-10-23 | Tiny Recursive Policy: Recursive Latent Refinement for Visuomotor Control | Hakan Aktas, Cengiz Oztireli | [Abstract](https://arxiv.org/abs/2610.33288) · [PDF](https://arxiv.org/pdf/2610.33288) | rule-assigned |
 | 2026-10-23 | DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning | Minho Park, Kinam Kim, Donghu Kim, Byungkun Lee et al. | [Abstract](https://arxiv.org/abs/2610.32093) · [PDF](https://arxiv.org/pdf/2610.32093) | rule-assigned |
+| 2026-10-23 | Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation | Maria Saibaa, Claudio Zito | [Abstract](https://arxiv.org/abs/2612.08042) · [PDF](https://arxiv.org/pdf/2612.08042) | rule-assigned |
+| 2026-10-23 | Awomo-0.5 Technical Report | Awomo-WAM Team | [Abstract](https://arxiv.org/abs/2612.11741) · [PDF](https://arxiv.org/pdf/2612.11741) | rule-assigned |
 | 2026-10-20 | T-WLA: Bridging Slow Vision and Fast Touch with a World-Language-Action Model | Kaichen Zhou, Yuzhen Chen, Hannah Yao, Chonghe Jiang et al. | [Abstract](https://arxiv.org/abs/2610.28814) · [PDF](https://arxiv.org/pdf/2610.28814) | rule-assigned |
 | 2026-10-19 | ALIGN: Aligning Condition Estimation and Expression in Advantage-Conditioned Behavior Cloning | Zechen Wang, Zhenqi Qiu, Houlong Xiong, Suohang Zhang et al. | [Abstract](https://arxiv.org/abs/2610.26455) · [PDF](https://arxiv.org/pdf/2610.26455) | rule-assigned |
 | 2026-10-18 | TILDE: Teacher-in-the-Loop Distillation from Embodied Foundation Models | Yuxiang Lu, Yantong Liu, Jinghua Hou, Xueli Sun et al. | [Abstract](https://arxiv.org/abs/2610.25376) · [PDF](https://arxiv.org/pdf/2610.25376) | rule-assigned |
@@ -185,7 +192,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-12 | Task-conditioned adaptation of visual features in multi-task policy learning | Pierre Marza, Laetitia Matignon, Olivier Simonin, Christian Wolf | [Abstract](https://arxiv.org/abs/2402.07739) · [PDF](https://arxiv.org/pdf/2402.07739) | rule-assigned |
 | 2024-01-17 | DiffClone: Enhanced Behaviour Cloning in Robotics with Diffusion-Driven Policy Learning | Sabariswaran Mani, Sreyas Venkataraman, Abhranil Chandra, Adyan Rizvi et al. | [Abstract](https://arxiv.org/abs/2401.09243) · [PDF](https://arxiv.org/pdf/2401.09243) | rule-assigned |
 | 2024-01-08 | DDM-Lag : A Diffusion-based Decision-making Model for Autonomous Vehicles with Lagrangian Safety Enhancement | Jiaqi Liu, Peng Hang, Xiaocong Zhao, Jianqiang Wang et al. | [Abstract](https://arxiv.org/abs/2401.03629) · [PDF](https://arxiv.org/pdf/2401.03629) | rule-assigned |
-| 2023-12-07 | Trajeglish: Traffic Modeling as Next-Token Prediction | Jonah Philion, Xue Bin Peng, Sanja Fidler | [Abstract](https://arxiv.org/abs/2312.04535) · [PDF](https://arxiv.org/pdf/2312.04535) | rule-assigned |
 
 ---
 

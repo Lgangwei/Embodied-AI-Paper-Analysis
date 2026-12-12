@@ -1,12 +1,12 @@
 # Fall Prevention & Recovery · 跌倒预防与恢复
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Coordination%20%26%20Balance&specialty=Fall%20Prevention%20%26%20Recovery#research-workbench)
 
-> 8 conference papers · 35 recent arXiv papers
+> 9 conference papers · 36 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (8)
+## Conference papers (9)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -28,17 +28,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Mixture-of-Experts Policy for Smooth and Stable Multi-Posture Fall Recovery in Bipedal Robot | ICRA · Biped | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696734) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696734) | rule-assigned |
 | 2026 | MUJICA: Multi-skill Unified Joint Integration of Control Architecture for Wheeled-Legged Robots | ICRA · Legged | [Paper](https://arxiv.org/pdf/2605.13058) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696604) | rule-assigned |
 | 2026 | Unified Humanoid Fall-Safety Policy from A Few Demonstrations | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2511.07407) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696999) | rule-assigned |
+| 2026 | EM-Fall: Embodied mmWave Sensing for Day-and-Night Fall Detection on Humanoid Robots | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2606.11109) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777325) | rule-assigned |
 | 2025 | FRASA: An End-to-End Reinforcement Learning Agent for Fall Recovery and Stand Up of Humanoid Robots | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2410.08655) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128664) | rule-assigned |
 | 2025 | HiFAR: Multi-Stage Curriculum Learning for High-Dynamics Humanoid Fall Recovery | IROS · Humanoid | [Paper](https://arxiv.org/abs/2502.20061) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245953) | rule-assigned |
 | 2024 | Efficient, Dynamic Locomotion through Step Placement with Straight Legs and Rolling Contacts | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2310.13134) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611056) | rule-assigned |
 | 2024 | HumanMimic: Learning Natural Locomotion and Transitions for Humanoid Robot via Wasserstein Adversarial Imitation | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2309.14225) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610449) | rule-assigned |
 
-## Recent arXiv papers (35)
+## Recent arXiv papers (36)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
 | 2026-11-28 | Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids | Jeonghyeon Kim, Jaesang Kim, Shinsuk Park | [Abstract](https://arxiv.org/abs/2611.38538) · [PDF](https://arxiv.org/pdf/2611.38538) | rule-assigned |
 | 2026-11-18 | ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors | Lequn Fu, Yufeng Hu, Yijun Zhong, Jie Zhang et al. | [Abstract](https://arxiv.org/abs/2611.23916) · [PDF](https://arxiv.org/pdf/2611.23916) | rule-assigned |
+| 2026-10-30 | Ukemi-SafeFall: An Ukemi-inspired Injury-Aware Falling and Recovery | Tran Duc Anh, Quang-Anh Vu, Hieu T. Nguyen, Loc Pham et al. | [Abstract](https://arxiv.org/abs/2612.08058) · [PDF](https://arxiv.org/pdf/2612.08058) | rule-assigned |
 | 2026-10-30 | ROOF: Learning Humanoid Fall Recovery under Overhead Constraints | Yidan Lu, Jiayuan Yu, Zongrui Cai, Jingwen Sun et al. | [Abstract](https://arxiv.org/abs/2610.42097) · [PDF](https://arxiv.org/pdf/2610.42097) | rule-assigned |
 | 2026-10-21 | Test-Time Motion Steering for Perceptive Humanoid Fall Recovery | Osher Azulay, Cheng-Lin Hsieh, Stella X. Yu | [Abstract](https://arxiv.org/abs/2610.30061) · [PDF](https://arxiv.org/pdf/2610.30061) | rule-assigned |
 | 2026-10-08 | FallGown: A Soft Pneumatic Wearable Device for Fall Prevention | Megan C. Coram, Haoran Lei, Steven H. Collins, Steve B. Cousins et al. | [Abstract](https://arxiv.org/abs/2610.12706) · [PDF](https://arxiv.org/pdf/2610.12706) | rule-assigned |

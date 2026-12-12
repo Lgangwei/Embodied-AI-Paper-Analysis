@@ -1,12 +1,12 @@
 # Control & Communication Architecture · 控制与通信架构
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Computing%20%26%20Deployment%20Systems&specialty=Control%20%26%20Communication%20Architecture#research-workbench)
 
-> 2 conference papers · 77 recent arXiv papers
+> 2 conference papers · 76 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,7 +27,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Image to Patterning: Density-specified Patterning of Micro-structured Surfaces with a Mobile Robot | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS58592.2024.10802317) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802317) | rule-assigned |
 | 2022 | ROS-PyBullet Interface: A Framework for Reliable Contact Simulation and Human-Robot Interaction | CoRL · Simulation | [Paper](https://arxiv.org/abs/2210.06887) · [Index](https://dblp.org/rec/conf/corl/MowerS0RYBGVBV22) | rule-assigned |
 
-## Recent arXiv papers (77)
+## Recent arXiv papers (76)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -107,7 +107,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-29 | Genie: Smart ROS-based Caching for Connected Autonomous Robots | Zexin Li, Soroush Bateni, Cong Liu | [Abstract](https://arxiv.org/abs/2402.19410) · [PDF](https://arxiv.org/pdf/2402.19410) | rule-assigned |
 | 2024-02-25 | ROS-Causal: A ROS-based Causal Analysis Framework for Human-Robot Interaction Applications | Luca Castri, Gloria Beraldo, Sariah Mghames, Marc Hanheide et al. | [Abstract](https://arxiv.org/abs/2402.16068) · [PDF](https://arxiv.org/pdf/2402.16068) | rule-assigned |
 | 2024-02-25 | Controlling Deformable Objects with Non-negligible Dynamics: a Shape-Regulation Approach to End-Point Positioning | Sebastien Tiburzio, Tomás Coleman, Daniel Feliu-Talegon, Cosimo Della Santina | [Abstract](https://arxiv.org/abs/2402.16114) · [PDF](https://arxiv.org/pdf/2402.16114) | rule-assigned |
-| 2023-12-11 | Stoch BiRo: Design and Control of a low cost bipedal robot | GVS Mothish, Karthik Rajgopal, Ravi Kola, Manan Tayal et al. | [Abstract](https://arxiv.org/abs/2312.06512) · [PDF](https://arxiv.org/pdf/2312.06512) | rule-assigned |
 
 ---
 

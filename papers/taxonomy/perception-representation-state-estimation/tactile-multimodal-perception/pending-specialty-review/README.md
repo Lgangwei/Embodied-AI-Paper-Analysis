@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Tactile%20%26%20Multimodal%20Perception&specialty=Pending%20specialty%20review#research-workbench)
 
-> 42 conference papers · 107 recent arXiv papers
+> 48 conference papers · 107 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (42)
+## Conference papers (48)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -31,8 +31,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | OCRA: Object-Centric Learning with 3D and Tactile Priors for Human-to-Robot Action Transfer | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2603.14401) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696205) | needs-review |
 | 2026 | SuckTac: Camera-based Tactile Sucker for Unstructured Surface Perception and Interaction | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2511.02294) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696453) | needs-review |
 | 2026 | Tactile Hide and Seek: Bimanual Object Blind Search and Retrieval via Tactile-Only Feedback | ICRA · Bimanual | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696735) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696735) | needs-review |
+| 2026 | Active Tactile Pattern Reconstruction with Reinforcement Learning | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS61738.2026.11777219) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777219) | needs-review |
+| 2026 | Anchoring Touch to Large-scale Vision Model: Dual-path Cross-modal Alignment of Directly Fusable Tactile and Visual Representations | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS61738.2026.11776417) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776417) | needs-review |
+| 2026 | Investigation on Non-Uniform Conductivity Distribution in EIT-Based Tactile Skins for Enhanced Localized Sensitivity | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS61738.2026.11777083) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777083) | needs-review |
+| 2026 | Robot-to-Robot Tactile Communication in Resource-Limited, Small-Scale Robots | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS61738.2026.11776644) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776644) | needs-review |
+| 2026 | Spatially Variant Point Spread Function for Taxel-Based Tactile Super-Resolution on Multi-Curvature Surfaces | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS61738.2026.11776152) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776152) | needs-review |
+| 2026 | TaCauchy: An Extensible FEM Framework for Vision-Based Tactile Simulation | IROS · Simulation | [Paper](https://arxiv.org/pdf/2606.20426) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776096) | needs-review |
 | 2025 | Learning Active Tactile Perception Through Belief-Space Control | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2312.00215) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127425) | needs-review |
-| 2025 | ShadowTac: Dense Measurement of Shear and Normal Deformation of a Tactile Membrane from Colored Shadows | ICRA · Tactile | [Paper](https://infoscience.epfl.ch/handle/20.500.14299/254682) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128441) | needs-review |
+| 2025 | ShadowTac: Dense Measurement of Shear and Normal Deformation of a Tactile Membrane from Colored Shadows | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128441) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128441) | needs-review |
 | 2025 | Whisker-Based Active Tactile Perception for Contour Reconstruction | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2507.23305) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128114) | needs-review |
 | 2024 | A Robust Model Predictive Controller for Tactile Servoing | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611317) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611317) | needs-review |
 | 2024 | Tactile Estimation of Extrinsic Contact Patch for Stable Placement | ICRA · Tactile | [Paper](https://arxiv.org/pdf/2309.14552) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611504) | needs-review |
@@ -71,6 +77,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | Enhancing Shower Independence Through Pseudo-Static Balancing and Accessible Tactile Controls | Zhiyu Ren, Jianyu Zhang, Girish Krishnan | [Abstract](https://arxiv.org/abs/2612.12329) · [PDF](https://arxiv.org/pdf/2612.12329) | needs-review |
 | 2026-11-28 | Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision | Zhuoran Li, Yizhe Wu, Rui Li, Hao Ma et al. | [Abstract](https://arxiv.org/abs/2611.38632) · [PDF](https://arxiv.org/pdf/2611.38632) | needs-review |
 | 2026-11-27 | TouchAtlas: World-Registered Tactile Maps with a Wearable Glove | Gongbo Yang, Saeid Soltanian, Jay Chung, Amir Servati et al. | [Abstract](https://arxiv.org/abs/2611.37083) · [PDF](https://arxiv.org/pdf/2611.37083) | needs-review |
 | 2026-11-20 | Mechanistic Analysis of Unified Proximity-Tactile Observation by a Capacitive Fingertip Array Constrained by a Metal Phalanx | Shun Cheng | [Abstract](https://arxiv.org/abs/2611.26950) · [PDF](https://arxiv.org/pdf/2611.26950) | needs-review |
@@ -95,7 +102,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-26 | TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback | Jianbo Zhou, Boyuan Zhao, Yuzheng Zhang, Yiyang Chen et al. | [Abstract](https://arxiv.org/abs/2608.25798) · [PDF](https://arxiv.org/pdf/2608.25798) | needs-review |
 | 2026-08-16 | Tactile Sim2Real without Tactile Simulation via Bottlenecked Latent Reconstruction | Fan Yang, Youngsun Wi, Jinhao Yu, Nima Fazeli et al. | [Abstract](https://arxiv.org/abs/2608.15897) · [PDF](https://arxiv.org/pdf/2608.15897) | needs-review |
 | 2026-08-15 | EgoTac: In-the-wild Tactile Prediction from Egocentric Vision | Wenkang Zhang, Chengbo Yuan, Zicheng Zhang, Zhengxue Cheng et al. | [Abstract](https://arxiv.org/abs/2608.15060) · [PDF](https://arxiv.org/pdf/2608.15060) | needs-review |
-| 2026-08-13 | High-Bandwidth Biomimetic Finger for Tactile-Transparent Remote Texture Sensing | Shuang Yang, Fuyuan Liu, Yitian Shao | [Abstract](https://arxiv.org/abs/2609.26256) · [PDF](https://arxiv.org/pdf/2609.26256) | needs-review |
 | 2026-08-10 | Intuitive Hand Positional Guidance Using McKibben-Based Surface Tactile Sensations to Shoulder and Elbow | Kenta Yokoe, Yuki Funabora, Tadayoshi Aoyama | [Abstract](https://arxiv.org/abs/2608.09167) · [PDF](https://arxiv.org/pdf/2608.09167) | needs-review |
 | 2026-08-04 | Feasibility of Embedded Photoplethysmography Sensing in Short-Duration Tactile Interactions With Pocket-Sized Robots Using IMU- and Confidence-Based Filtering | Turjja Datta, Morten Roed Frederiksen | [Abstract](https://arxiv.org/abs/2608.04242) · [PDF](https://arxiv.org/pdf/2608.04242) | needs-review |
 | 2026-08-02 | Learning Physical Interaction: A Survey of Tactile- and Force-aware Robot Learning | Shilin Shan, Chuhao Zhou, Ruize Wang, Xinyan Chen et al. | [Abstract](https://arxiv.org/abs/2608.07558) · [PDF](https://arxiv.org/pdf/2608.07558) | needs-review |

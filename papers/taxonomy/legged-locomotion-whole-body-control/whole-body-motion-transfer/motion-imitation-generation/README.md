@@ -1,12 +1,12 @@
 # Motion Imitation & Generation · 动作模仿与生成
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Motion%20Transfer&specialty=Motion%20Imitation%20%26%20Generation#research-workbench)
 
-> 25 conference papers · 323 recent arXiv papers
+> 34 conference papers · 332 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (25)
+## Conference papers (34)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -30,6 +30,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | MAKP: Multi-mode Accurate Kicking Policy for Humanoid Robots | ICRA · Humanoid | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697574) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697574) | rule-assigned |
 | 2026 | PMG: Parameterized Motion Generator for Human-like Locomotion Control | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2602.12656) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696988) | rule-assigned |
 | 2026 | Unveiling the Impact of Data and Model Scaling on High-Level Control for Humanoid Robots | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2511.09241) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696742) | rule-assigned |
+| 2026 | APEX: Action Priors Enable Efficient Exploration for Robust Motion Tracking on Legged Robots | IROS · Legged | [Paper](https://arxiv.org/pdf/2505.10022) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776377) | rule-assigned |
+| 2026 | Closing Sim-to-Real Gap for Heavy-loaded Humanoid Agile Motion Skills via Differentiable Simulation | IROS · Simulation | [Paper](https://arxiv.org/pdf/2603.15084) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776388) | rule-assigned |
+| 2026 | DreamControl-v2: Simpler and Scalable Autonomous Humanoid Skills via Trainable Guided Diffusion Priors | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2604.00202) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776940) | rule-assigned |
+| 2026 | EBUG: Elastic-beam Buckling and Undulating Generation for Multi-modal Robot Locomotion in Environmental Exploration | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776182) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776182) | rule-assigned |
+| 2026 | HybridMimic: Hybrid RL-Centroidal Control for Humanoid Motion Mimicking | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2603.06775) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776531) | rule-assigned |
+| 2026 | Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2603.12686) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776936) | rule-assigned |
+| 2026 | Learning Humanoid Agile and Contact-Rich Control From Latent Predictive Motion Priors | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS61738.2026.11776774) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776774) | rule-assigned |
+| 2026 | MIWA: Marionette-Inspired Wrench Assistance Method for Effective Motion Tracking of Humanoid Robots | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS61738.2026.11776132) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776132) | rule-assigned |
+| 2026 | PhyGile: Physics-Prefix Guided Motion Generation for Agile General Humanoid Motion Tracking | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2603.19305) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776859) | rule-assigned |
 | 2025 | Enhancing Context-Aware Human Motion Prediction for Efficient Robot Handovers | IROS · Robot Hand | [Paper](https://hdl.handle.net/2117/459520) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246683) | rule-assigned |
 | 2025 | Natural Humanoid Robot Locomotion with Generative Motion Prior | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2503.09015) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247682) | rule-assigned |
 | 2025 | Physics-Informed Learning for Human Whole-Body Kinematics Prediction via Sparse IMUs | IROS · Whole Body | [Paper](https://arxiv.org/abs/2509.25704) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246792) | rule-assigned |
@@ -50,10 +59,19 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Learning a Single Policy for Diverse Behaviors on a Quadrupedal Robot Using Scalable Motion Imitation | IROS · Quadruped | [Paper](https://arxiv.org/pdf/2303.15331) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341709) | rule-assigned |
 | 2022 | A Riemannian Take on Human Motion Analysis and Retargeting | IROS · Retargeting | [Paper](https://arxiv.org/pdf/2208.01372) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982127) | rule-assigned |
 
-## Recent arXiv papers (323)
+## Recent arXiv papers (332)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Flow Model Post-Training as Representation Distribution Matching | Lan Feng, Peter Karkus, Maximilian Igl, Yuxiao Chen et al. | [Abstract](https://arxiv.org/abs/2612.16508) · [PDF](https://arxiv.org/pdf/2612.16508) | rule-assigned |
+| 2026-12-10 | DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering | Clinton Enwerem, John S. Baras, Calin Belta | [Abstract](https://arxiv.org/abs/2612.17331) · [PDF](https://arxiv.org/pdf/2612.17331) | rule-assigned |
+| 2026-12-10 | CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids | Gaoxiang Zhao, Geng Chen, Lingjie Liu | [Abstract](https://arxiv.org/abs/2612.17317) · [PDF](https://arxiv.org/pdf/2612.17317) | rule-assigned |
+| 2026-12-08 | RAPID: Route-Conditioned Diffusion for Controllable Motion Generation | Wenxing Lan, Qingquan Zhang, Jialin Liu, Bo Yuan et al. | [Abstract](https://arxiv.org/abs/2612.12293) · [PDF](https://arxiv.org/pdf/2612.12293) | rule-assigned |
+| 2026-12-08 | HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning | Wei Zhu, Zhongkai Gu, Irfan Tito Kurniawan, Mitsuhiro Hayashibe | [Abstract](https://arxiv.org/abs/2612.12609) · [PDF](https://arxiv.org/pdf/2612.12609) | rule-assigned |
+| 2026-12-07 | Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots | Shichao Zhou, Yulin Wang | [Abstract](https://arxiv.org/abs/2612.11864) · [PDF](https://arxiv.org/pdf/2612.11864) | rule-assigned |
+| 2026-12-05 | Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense | Kai S. Yun, Andrea Goertzen, Zeyang Li, Sunbochen Tang et al. | [Abstract](https://arxiv.org/abs/2612.08611) · [PDF](https://arxiv.org/pdf/2612.08611) | rule-assigned |
+| 2026-12-05 | Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports | Kaiyan Zhang, Yumin Guo, Jinrui Han, Kai Han | [Abstract](https://arxiv.org/abs/2612.08939) · [PDF](https://arxiv.org/pdf/2612.08939) | rule-assigned |
+| 2026-12-04 | Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder | Ali Ashary, Jordan Dowdy, Payman SharafianArdakani, Andrew Frye et al. | [Abstract](https://arxiv.org/abs/2612.08327) · [PDF](https://arxiv.org/pdf/2612.08327) | rule-assigned |
 | 2026-12-03 | In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments | Jaewon Bae, Ue-Hwan Kim | [Abstract](https://arxiv.org/abs/2612.04994) · [PDF](https://arxiv.org/pdf/2612.04994) | rule-assigned |
 | 2026-12-02 | Safety-Conditioned Motion Tracking for Humanoid Robots | Daniel Morton, Marco Pavone, Carmelo Sferrazza, Koushil Sreenath | [Abstract](https://arxiv.org/abs/2612.03087) · [PDF](https://arxiv.org/pdf/2612.03087) | rule-assigned |
 | 2026-12-01 | RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation | Wenshuo Chen, Kan Cheng, Zhenhao Wang, Junze Zhu et al. | [Abstract](https://arxiv.org/abs/2612.02003) · [PDF](https://arxiv.org/pdf/2612.02003) | rule-assigned |

@@ -1,12 +1,12 @@
 # Few-shot & Test-time Adaptation · 少样本与测试时适配
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Generalization%20%26%20Adaptation&specialty=Few-shot%20%26%20Test-time%20Adaptation#research-workbench)
 
-> 24 conference papers · 310 recent arXiv papers
+> 25 conference papers · 317 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (24)
+## Conference papers (25)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -32,6 +32,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | SafeNet: A Neural-Symbolic Network for Safe Planning in Robotic Systems using Formal Method-Guided LLM Fine-Tuning | ICRA · Llm | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697001) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697001) | rule-assigned |
 | 2026 | SHAF: Small Language Model Integrated with Motion Modality for Multimodal Interaction | ICRA · Language Model | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697346) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697346) | rule-assigned |
 | 2026 | ViSA-Flow: Accelerating Robot Skill Learning via Large-Scale Video Semantic Action Flow | ICRA · Skill Learning | [Paper](https://arxiv.org/pdf/2505.01288) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695753) | rule-assigned |
+| 2026 | REFLEX: Metacognitive Reasoning for Reflective Zero-Shot Robotic Planning with Large Language Models | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2505.14899) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776457) | rule-assigned |
 | 2025 | Tartan IMU: A Light Foundation Model for Inertial Positioning in Robotics | CVPR · Foundation Model | [Paper](https://doi.org/10.1109/CVPR52734.2025.02097) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.02097) | rule-assigned |
 | 2025 | Can We Trust Embodied Agents? Exploring Backdoor Attacks against Embodied LLM-Based Decision-Making Systems | ICLR · Embodied Agent | [Paper](https://arxiv.org/abs/2405.20774) · [Index](https://dblp.org/rec/conf/iclr/JiaoXYSWWC025) | rule-assigned |
 | 2025 | AnyCar to Anywhere: Learning Universal Dynamics Model for Agile and Adaptive Mobility | ICRA · Dynamics Model | [Paper](https://arxiv.org/pdf/2409.15783) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128396) | rule-assigned |
@@ -49,10 +50,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | TidyBot: Personalized Robot Assistance with Large Language Models | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2305.05658) · [Publisher](https://doi.org/10.1007/s10514-023-10139-z) | rule-assigned |
 | 2023 | Where2Explore: Few-shot Affordance Learning for Unseen Novel Categories of Articulated Objects | NeurIPS · Affordance | [Paper](https://arxiv.org/pdf/2309.07473) · [Index](https://dblp.org/rec/journals/corr/abs-2309-07473) | rule-assigned |
 
-## Recent arXiv papers (310)
+## Recent arXiv papers (317)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing | Zirui Li, Zhiqi Mao, Dongming Wu, Qihang Huang et al. | [Abstract](https://arxiv.org/abs/2612.16385) · [PDF](https://arxiv.org/pdf/2612.16385) | rule-assigned |
+| 2026-12-10 | Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware | Liangzhi Shi, Yinghan Wang, Yitao Wang, Bingwen Wei et al. | [Abstract](https://arxiv.org/abs/2612.16584) · [PDF](https://arxiv.org/pdf/2612.16584) | rule-assigned |
+| 2026-12-09 | SLA-TriMix: A RoboSynChallenge Technical Report | Yinuo Ge, Yifan Liu, Wei Shan, Zepeng Lin et al. | [Abstract](https://arxiv.org/abs/2612.14281) · [PDF](https://arxiv.org/pdf/2612.14281) | rule-assigned |
+| 2026-12-09 | Large Language Models Can Edit Robot Policies in Weight Space | Sungmin Cho, Jangwon Kim, Soohee Han | [Abstract](https://arxiv.org/abs/2612.14417) · [PDF](https://arxiv.org/pdf/2612.14417) | rule-assigned |
+| 2026-12-09 | Improving Obstacle Avoidance in NoMaD: Training-Free and Expert-Guided Fine-Tuning | Tzuhsuan Huang, Yi-Tian Hong, Zihao Wang | [Abstract](https://arxiv.org/abs/2612.14329) · [PDF](https://arxiv.org/pdf/2612.14329) | rule-assigned |
+| 2026-12-08 | Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience | Akash Karthikeyan, Tianwei Ni, Pierre-Luc Bacon | [Abstract](https://arxiv.org/abs/2612.13513) · [PDF](https://arxiv.org/pdf/2612.13513) | rule-assigned |
 | 2026-12-03 | Point Clustering Encoders | Evangelos Chatzipantazis, Guillem Brasó, Cristiano Saltori, Sérgio Agostinho et al. | [Abstract](https://arxiv.org/abs/2612.06017) · [PDF](https://arxiv.org/pdf/2612.06017) | rule-assigned |
 | 2026-12-02 | On-Policy Distillation for Compact VLM Planners in Physical Harnesses | Junhong Li, Yifan Niu, Han Xiao, Dongyi Liu et al. | [Abstract](https://arxiv.org/abs/2612.03077) · [PDF](https://arxiv.org/pdf/2612.03077) | rule-assigned |
 | 2026-12-02 | LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps | Michal Lewkowicz, Aryan Naveen, Nick Walker, Nicholas Roy et al. | [Abstract](https://arxiv.org/abs/2612.04646) · [PDF](https://arxiv.org/pdf/2612.04646) | rule-assigned |
@@ -88,6 +95,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-10 | Game-Enhanced Embodied Learning with Event and Foresight Pretraining | Linhao Zhou, Lianlei Shan, Han Jin, Yaunchao Ma et al. | [Abstract](https://arxiv.org/abs/2611.13819) · [PDF](https://arxiv.org/pdf/2611.13819) | rule-assigned |
 | 2026-11-09 | Library of Hands: Fix the Hands, Not the World Model | Hasaan Ahmad, Qizhen Ying, Yuxuan Sun, Tianjin Huang et al. | [Abstract](https://arxiv.org/abs/2611.12678) · [PDF](https://arxiv.org/pdf/2611.12678) | reviewed |
 | 2026-11-09 | GAP: Generalized Adaptation Prior for Dexterous Piano Playing | Jinyi Chen, Hongyi Li, Lei Jiang, Xianwei Liu et al. | [Abstract](https://arxiv.org/abs/2611.12111) · [PDF](https://arxiv.org/pdf/2611.12111) | reviewed |
+| 2026-11-06 | Implementation of AI-Based Autonomous Vehicle Platooning, Attack, and Countermeasure | Istiak Mahmud, Ahmed Abdelhadi | [Abstract](https://arxiv.org/abs/2612.08070) · [PDF](https://arxiv.org/pdf/2612.08070) | rule-assigned |
 | 2026-11-05 | Generate-then-Rank: Learning Symbolic Goal Interpretation for Embodied Agents | Jisen Lei, Huizhi Liang | [Abstract](https://arxiv.org/abs/2611.07825) · [PDF](https://arxiv.org/pdf/2611.07825) | rule-assigned |
 | 2026-11-03 | DRAP: Dynamics-Risk Adaptive Plasticity for Continual Learning in Physical AI | Oswaldo Ludwig | [Abstract](https://arxiv.org/abs/2611.05029) · [PDF](https://arxiv.org/pdf/2611.05029) | rule-assigned |
 | 2026-10-29 | AquaProbe: Efficient Adaptation of Frozen Vision Models for Underwater Images | Md Shihabul Islam Shovo, Nishi Kanta Paul, Trung Dong, Xiaomin Lin | [Abstract](https://arxiv.org/abs/2610.40900) · [PDF](https://arxiv.org/pdf/2610.40900) | rule-assigned |
@@ -236,6 +244,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-09-18 | ExT: Towards Scalable Autonomous Excavation via Large-Scale Multi-Task Pretraining and Fine-Tuning | Yifan Zhai, Lorenzo Terenzi, Patrick Frey, Diego Garcia Soto et al. | [Abstract](https://arxiv.org/abs/2509.14992) · [PDF](https://arxiv.org/pdf/2509.14992) | rule-assigned |
 | 2025-09-18 | Ask-to-Clarify: Resolving Instruction Ambiguity through Multi-turn Dialogue | Xingyao Lin, Xinghao Zhu, Tianyi Lu, Guojin Zhong et al. | [Abstract](https://arxiv.org/abs/2509.15061) · [PDF](https://arxiv.org/pdf/2509.15061) | rule-assigned |
 | 2025-09-17 | RLBind: Adversarial-Invariant Cross-Modal Alignment for Unified Robust Embeddings | Yuhong Lu | [Abstract](https://arxiv.org/abs/2509.14383) · [PDF](https://arxiv.org/pdf/2509.14383) | rule-assigned |
+| 2025-09-16 | Rapid generative design of task-tailored manipulators | Jonathan Külz, Sehoon Ha, Matthias Althoff | [Abstract](https://arxiv.org/abs/2509.13077) · [PDF](https://arxiv.org/pdf/2509.13077) | rule-assigned |
 | 2025-09-04 | In-Context Policy Adaptation via Cross-Domain Skill Diffusion | Minjong Yoo, Woo Kyung Kim, Honguk Woo | [Abstract](https://arxiv.org/abs/2509.04535) · [PDF](https://arxiv.org/pdf/2509.04535) | rule-assigned |
 | 2025-08-28 | Learning on the Fly: Rapid Policy Adaptation via Differentiable Simulation | Jiahe Pan, Jiaxu Xing, Rudolf Reiter, Yifan Zhai et al. | [Abstract](https://arxiv.org/abs/2508.21065) · [PDF](https://arxiv.org/pdf/2508.21065) | rule-assigned |
 | 2025-08-26 | An LLM-powered Natural-to-Robotic Language Translation Framework with Correctness Guarantees | ZhenDong Chen, ZhanShang Nie, ShiXing Wan, JunYi Li et al. | [Abstract](https://arxiv.org/abs/2508.19074) · [PDF](https://arxiv.org/pdf/2508.19074) | rule-assigned |
@@ -362,7 +371,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-06 | MOTO: Offline Pre-training to Online Fine-tuning for Model-based Robot Learning | Rafael Rafailov, Kyle Hatch, Victor Kolev, John D. Martin et al. | [Abstract](https://arxiv.org/abs/2401.03306) · [PDF](https://arxiv.org/pdf/2401.03306) | rule-assigned |
 | 2023-12-21 | Domain-Specific Fine-Tuning of Large Language Models for Interactive Robot Programming | Benjamin Alt, Urs Keßner, Aleksandar Taranovic, Darko Katic et al. | [Abstract](https://arxiv.org/abs/2312.13905) · [PDF](https://arxiv.org/pdf/2312.13905) | rule-assigned |
 | 2023-12-14 | LLM-MARS: Large Language Model for Behavior Tree Generation and NLP-enhanced Dialogue in Multi-Agent Robot Systems | Artem Lykov, Maria Dronova, Nikolay Naglov, Mikhail Litvinov et al. | [Abstract](https://arxiv.org/abs/2312.09348) · [PDF](https://arxiv.org/pdf/2312.09348) | rule-assigned |
-| 2023-12-04 | LLM A*: Human in the Loop Large Language Models Enabled A* Search for Robotics | Hengjia Xiao, Peng Wang, Mingzhe Yu, Mattia Robbiani | [Abstract](https://arxiv.org/abs/2312.01797) · [PDF](https://arxiv.org/pdf/2312.01797) | rule-assigned |
 
 ---
 

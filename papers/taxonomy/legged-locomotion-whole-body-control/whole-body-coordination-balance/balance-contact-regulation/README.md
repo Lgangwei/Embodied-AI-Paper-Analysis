@@ -1,12 +1,12 @@
 # Balance & Contact Regulation · 平衡与接触调节
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Coordination%20%26%20Balance&specialty=Balance%20%26%20Contact%20Regulation#research-workbench)
 
-> 12 conference papers · 75 recent arXiv papers
+> 16 conference papers · 77 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,14 +20,18 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (12)
+## Conference papers (16)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | Adaptive Friction-based Inchworm-like Locomotion | ICRA · Locomotion | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696680) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696680) | rule-assigned |
-| 2026 | COLA: Learning Human-Humanoid Coordination for Collaborative Object Carrying | ICRA · Humanoid | [Paper](https://arxiv.org/abs/2510.14293) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696713) | rule-assigned |
+| 2026 | COLA: Learning Human-Humanoid Coordination for Collaborative Object Carrying | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2510.14293) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696713) | rule-assigned |
 | 2026 | Hydrodynamic Optimization of a Spherical Amphibious Robot’s Paddle-Wheel for Effective Water Surface Locomotion * | ICRA · Locomotion | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696365) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696365) | rule-assigned |
 | 2026 | SCU-Hand with Integrated Single-Sheet Valve: A Funnel-Shaped Robotic Hand for Milligram-Scale Powder Handling | ICRA · Robotic Hand | [Paper](https://arxiv.org/pdf/2512.07091) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697543) | rule-assigned |
+| 2026 | Decision-Driven Semantic Object Exploration for Legged Robots via Confidence-Calibrated Perception and Topological Subgoal Selection | IROS · Legged | [Paper](https://arxiv.org/pdf/2509.20739) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776293) | rule-assigned |
+| 2026 | Energy-Aware Morphing: Adaptive Curriculum-based DRL for Obstacle Traversal in Transformable Wheeled-Legged Robots | IROS · Legged | [Paper](https://doi.org/10.1109/IROS61738.2026.11776194) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776194) | rule-assigned |
+| 2026 | Estimating Three-dimensional Human Poses through Multimodal Latent Representations from Limited Observations during Humanoid Sit-to-Stand Assistance | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS61738.2026.11776162) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776162) | rule-assigned |
+| 2026 | Learning Safe-Stoppability Monitors for Humanoid Robots | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2603.22703) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776524) | rule-assigned |
 | 2025 | Human-Robot Collaboration for the Remote Control of Mobile Humanoid Robots With Torso-Arm Coordination | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2505.05773) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128048) | rule-assigned |
 | 2025 | Humanoid Whole-Body Locomotion on Narrow Terrain via Dynamic Balance and Reinforcement Learning | IROS · Humanoid | [Paper](https://arxiv.org/abs/2502.17219) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246060) | rule-assigned |
 | 2025 | Optimal Trajectory Planning in a Vertically Undulating Snake Locomotion using Contact-implicit Optimization | IROS · Locomotion | [Paper](https://arxiv.org/abs/2508.02953) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247246) | rule-assigned |
@@ -37,10 +41,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Admittance Model Optimization for Gait Balance Assistance of a Robotic Walker: Passive Model-based Mechanical Assessment | ICRA · Gait | [Paper](https://doi.org/10.1109/icra46639.2022.9811594) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811594) | rule-assigned |
 | 2022 | Humanoid Arm Motion Planning for Improved Disturbance Recovery Using Model Hierarchy Predictive Control | ICRA · Humanoid | [Paper](https://doi.org/10.1109/icra46639.2022.9811878) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811878) | rule-assigned |
 
-## Recent arXiv papers (75)
+## Recent arXiv papers (77)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback | Tianyu Xiong, Yi Lu, Qingrui Zhao, Xiao-Xiao Long et al. | [Abstract](https://arxiv.org/abs/2612.16392) · [PDF](https://arxiv.org/pdf/2612.16392) | rule-assigned |
+| 2026-12-09 | Genius-Holo: Unified Robot Learning with Semantic World Prediction | Jianyu Wang, Qian Ye, Xinlin Wang, Siran Xianyu et al. | [Abstract](https://arxiv.org/abs/2612.15208) · [PDF](https://arxiv.org/pdf/2612.15208) | rule-assigned |
 | 2026-12-03 | Autonomous Archery with a Humanoid Robot | Brooke Zita Vrbanic, MengCheng Lau | [Abstract](https://arxiv.org/abs/2612.06032) · [PDF](https://arxiv.org/pdf/2612.06032) | rule-assigned |
 | 2026-11-30 | Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot | Saeed Ghorbani | [Abstract](https://arxiv.org/abs/2612.00551) · [PDF](https://arxiv.org/pdf/2612.00551) | rule-assigned |
 | 2026-11-29 | RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving | Jingxiang Guo, Jiaqi Bai, Weize Li, Yujie Zang et al. | [Abstract](https://arxiv.org/abs/2611.39431) · [PDF](https://arxiv.org/pdf/2611.39431) | rule-assigned |

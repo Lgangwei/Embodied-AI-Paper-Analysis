@@ -1,12 +1,12 @@
 # Local Avoidance & Trajectory Optimization · 局部避障与轨迹优化
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Motion%20Planning%20%26%20Exploration&specialty=Local%20Avoidance%20%26%20Trajectory%20Optimization#research-workbench)
 
-> 36 conference papers · 519 recent arXiv papers
+> 42 conference papers · 521 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,13 +20,19 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (36)
+## Conference papers (42)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | From VO to NAO: Reactive Robot Navigation using Velocity and Acceleration Obstacles | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695859) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695859) | rule-assigned |
 | 2026 | Gaussian Process Implicit Surfaces as Control Barrier Functions for Safe Robot Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2510.12919) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695796) | rule-assigned |
 | 2026 | Simulation-Driven Evolutionary Motion Parameterization for Contact-Rich Granular Scooping with a Soft Conical Robotic Hand | ICRA · Robotic Hand | [Paper](https://arxiv.org/pdf/2604.05531) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697467) | rule-assigned |
+| 2026 | CORAL: COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring | IROS · Vlm | [Paper](https://arxiv.org/pdf/2603.14786) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776754) | rule-assigned |
+| 2026 | Elliptic Repulsive Field for Haptic Navigation on a Load Transport Robot with a Dual-Adaptive Response Matching Layer | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776828) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776828) | rule-assigned |
+| 2026 | Navigating the Crowd: Non-linear MPC with Social Forces Dynamics for Human-Aware Robot Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2607.10374) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777444) | rule-assigned |
+| 2026 | Real-Time FEM Simulation and Force-Aware Local Planning of Soft Robots via Model Order Reduction | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776080) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776080) | rule-assigned |
+| 2026 | Towards Capability-Aware Traversability Navigation for Unstructured Environments | IROS · Navigation | [Paper](https://arxiv.org/pdf/2607.20679) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776418) | rule-assigned |
+| 2026 | ViDi-Nav: Fast and Robust Obstacle-Aware Vision-Based Navigation on Uneven Terrain via Differentiable Physics | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777504) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777504) | rule-assigned |
 | 2025 | Data-Driven Sampling Based Stochastic MPC for Skid-Steer Mobile Robot Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2411.03289) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127456) | rule-assigned |
 | 2025 | Differentiable Composite Neural Signed Distance Fields for Robot Navigation in Dynamic Indoor Environments | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2502.02664) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128172) | rule-assigned |
 | 2025 | FlightForge: Advancing UAV Research with Procedural Generation of High-Fidelity Simulation and Integrated Autonomy | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2502.05038) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127704) | rule-assigned |
@@ -61,10 +67,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | CoMBiNED: Multi-Constrained Model Based Planning for Navigation in Dynamic Environments | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981479) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981479) | rule-assigned |
 | 2022 | Imitation Learning and Model Integrated Excavator Trajectory Planning | IROS · Imitation Learning | [Paper](https://doi.org/10.1109/IROS47612.2022.9981220) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981220) | rule-assigned |
 
-## Recent arXiv papers (519)
+## Recent arXiv papers (521)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Bi-level Trajectory Optimization and Robustness Evaluation | Ying Zhang, An T. Le, Lars Lindemann, Meng Guo | [Abstract](https://arxiv.org/abs/2612.16277) · [PDF](https://arxiv.org/pdf/2612.16277) | rule-assigned |
+| 2026-12-10 | A Feasibility-Aware Attitude Trajectory Planner for Small Satellites | Patrick McKeen, Niclas Scheuer, Kerri Cahoy | [Abstract](https://arxiv.org/abs/2612.16983) · [PDF](https://arxiv.org/pdf/2612.16983) | rule-assigned |
 | 2026-12-03 | Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation | Eunjin Son, Sang Jun Lee | [Abstract](https://arxiv.org/abs/2612.04982) · [PDF](https://arxiv.org/pdf/2612.04982) | rule-assigned |
 | 2026-12-03 | CAMEO: Context-Aware Multimodal End-to-End Optimal Control | Tianyu Zhou, Zihao Liang, Zehui Lu, Shunan Yin et al. | [Abstract](https://arxiv.org/abs/2612.05069) · [PDF](https://arxiv.org/pdf/2612.05069) | rule-assigned |
 | 2026-12-03 | Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles | Michele Bolognini, Danilo Saccani, Fabrizio Cirillo, Lorenzo Fagiano | [Abstract](https://arxiv.org/abs/2612.06188) · [PDF](https://arxiv.org/pdf/2612.06188) | rule-assigned |

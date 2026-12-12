@@ -1,12 +1,12 @@
 # Gripper & Suction Grasp Planning · 夹爪与吸盘抓取规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Grasping%20%26%20Pick-place&specialty=Gripper%20%26%20Suction%20Grasp%20Planning#research-workbench)
 
-> 90 conference papers · 150 recent arXiv papers
+> 98 conference papers · 150 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (90)
+## Conference papers (98)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -31,6 +31,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Point2Act: Efficient 3D Distillation of Multimodal LLMs for Zero-Shot Context-Aware Grasping | ICRA · Llm | [Paper](https://arxiv.org/pdf/2508.03099) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697250) | rule-assigned |
 | 2026 | SE(3)-PoseFlow: Estimating 6D Pose Distributions for Uncertainty-Aware Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2511.01501) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696956) | rule-assigned |
 | 2026 | Tool-Grasp: A 6-DoF Functional Grasping Framework for General-Purpose Hand Tools | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697570) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697570) | rule-assigned |
+| 2026 | Beyond Visual Grasping: Benchmarking Complex Grasping from Detection to Execution | IROS · Benchmark | [Paper](https://arxiv.org/pdf/2607.14341) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777486) | rule-assigned |
+| 2026 | Disentangling Noisy 6-DoF Grasps: A Synergistic Strategy of Manifold Rectification and Orientation Arbitration | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS61738.2026.11776474) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776474) | rule-assigned |
+| 2026 | OSR-Grasp: One-shot 3D Grasp Pose Estimation via Reordering for Robotic Manipulation | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777297) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777297) | rule-assigned |
+| 2026 | Probe-to-Grasp Manipulation Using Self-Sensing Pneumatic Variable-Stiffness Joints | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2603.27808) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776683) | rule-assigned |
+| 2026 | Robust Underwater Grasping of Sloped Objects with a Waterproof Passive Adaptive Gripper | IROS · Grasp | [Paper](https://arxiv.org/pdf/2609.12927) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777205) | rule-assigned |
+| 2026 | UniGraspNet: Robust 6-DoF Grasp Detection via Maximal Coding Rate Reduction and Differentiable QP Optimization | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS61738.2026.11776972) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776972) | rule-assigned |
+| 2026 | VCoT-Grasp: Grasp Foundation Models with Visual Chain-of-Thought Reasoning for Language-driven Grasp Generation | IROS · Foundation Model | [Paper](https://arxiv.org/pdf/2510.05827) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777443) | rule-assigned |
+| 2026 | VLAD-Grasp: Zero-shot Grasp Detection via Vision-Language Models | IROS · Vla | [Paper](https://arxiv.org/pdf/2511.05791) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776514) | rule-assigned |
 | 2025 | ActiveGrasp: Information-Guided Active Grasping with Calibrated Energy-based Model | CVPR · Grasp | [Paper](https://arxiv.org/abs/2511.12795) · [Index](https://dblp.org/rec/journals/corr/abs-2511-12795) | rule-assigned |
 | 2025 | ZeroGrasp: Zero-Shot Shape Reconstruction Enabled Robotic Grasping | CVPR · Grasp | [Paper](https://arxiv.org/pdf/2504.10857) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01622) | rule-assigned |
 | 2025 | Evolvinggrasp: Evolutionary Grasp Generation Via Efficient Preference Alignment | ICCV · Grasp | [Paper](https://arxiv.org/pdf/2503.14329) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01085) | rule-assigned |
@@ -96,7 +104,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | A Grasp Pose is All You Need: Learning Multi-Fingered Grasping with Deep Reinforcement Learning from Vision and Touch | IROS · Multi Finger | [Paper](https://arxiv.org/pdf/2306.03484) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341776) | rule-assigned |
 | 2023 | GraNet: A Multi-Level Graph Network for 6-DoF Grasp Pose Generation in Cluttered Scenes | IROS · Grasp | [Paper](https://arxiv.org/pdf/2312.03345) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341549) | rule-assigned |
 | 2023 | KGNv2: Separating Scale and Pose Prediction for Keypoint-Based 6-DoF Grasp Synthesis on RGB-D Input | IROS · Grasp | [Paper](https://arxiv.org/pdf/2303.05617) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342514) | rule-assigned |
-| 2023 | Multi-Source Fusion for Voxel-Based 7-DoF Grasping Pose Estimation | IROS · Grasp | [Paper](https://infoscience.epfl.ch/handle/20.500.14299/206311) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341840) | rule-assigned |
+| 2023 | Multi-Source Fusion for Voxel-Based 7-DoF Grasping Pose Estimation | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS55552.2023.10341840) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341840) | rule-assigned |
 | 2023 | Refining 6-DoF Grasps with Context-Specific Classifiers | IROS · Grasp | [Paper](https://arxiv.org/pdf/2308.06928) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341671) | rule-assigned |
 | 2023 | VL-Grasp: a 6-Dof Interactive Grasp Policy for Language-Oriented Objects in Cluttered Indoor Scenes | IROS · Grasp | [Paper](https://arxiv.org/pdf/2308.00640) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341379) | rule-assigned |
 | 2022 | TransGrasp: Grasp Pose Estimation of a Category of Objects by Transferring Grasps from Only One Labeled Instance | ECCV · Grasp | [Paper](https://arxiv.org/abs/2207.07861) · [Index](https://dblp.org/rec/journals/corr/abs-2207-07861) | rule-assigned |
@@ -108,7 +116,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Object Relations with Graph Neural Networks for Target-Driven Grasping in Dense Clutter | ICRA · Grasp | [Paper](https://arxiv.org/abs/2203.00875) · [Index](https://dblp.org/rec/conf/icra/Lou0C22) | rule-assigned |
 | 2022 | TransGrasp: A Multi-Scale Hierarchical Point Transformer for 7-DoF Grasp Detection | ICRA · Grasp | [Paper](https://doi.org/10.1109/icra46639.2022.9812001) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812001) | rule-assigned |
 | 2022 | Uncertainty-based Exploring Strategy in Densely Cluttered Scenes for Vacuum Cup Grasping | ICRA · Grasp | [Paper](https://doi.org/10.1109/icra46639.2022.9811599) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811599) | rule-assigned |
-| 2022 | A Two-stage Learning Architecture that Generates High-Quality Grasps for a Multi-Fingered Hand | IROS · Multi Finger | [Paper](https://doi.org/10.1109/IROS47612.2022.9981133) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981133) | rule-assigned |
+| 2022 | A Two-stage Learning Architecture that Generates High-Quality Grasps for a Multi-Fingered Hand | IROS · Multi Finger | [Paper](https://elib.dlr.de/191780/1/winkelbauer2022.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981133) | rule-assigned |
 | 2022 | Bio-Inspired Grasping Controller for Sensorized 2-DoF Grippers | IROS · Grasp | [Paper](https://arxiv.org/pdf/2311.07257) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981819) | rule-assigned |
 | 2022 | CPQNet: Contact Points Quality Network for Robotic Grasping | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS47612.2022.9981372) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981372) | rule-assigned |
 | 2022 | Learning 6-DoF Task-oriented Grasp Detection via Implicit Estimation and Visual Affordance | IROS · Grasp | [Paper](https://arxiv.org/pdf/2210.08537) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981900) | rule-assigned |
@@ -119,6 +127,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | LOD-Grasp: Language-Aligned Diffusion with Part-Orientation Conditioning for Task-Oriented Grasping | Yupeng Zhou, Deyun Qin, Hanqian Luo, Zezhi Liu et al. | [Abstract](https://arxiv.org/abs/2612.13117) · [PDF](https://arxiv.org/pdf/2612.13117) | rule-assigned |
 | 2026-12-02 | Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms | Alessandro Tarsi, Mohamed Amine Marnissi, Mahdi Khoramshahi, Stephane Doncieux | [Abstract](https://arxiv.org/abs/2612.04702) · [PDF](https://arxiv.org/pdf/2612.04702) | rule-assigned |
 | 2026-11-27 | Hand2Robot: An End-user Friendly Demonstration Collection Framework to Facilitate Home Deployment of Imitation Learning | Moniruzzaman Akash, Sujosh Nag, Sajay Arthanat, Momotaz Begum | [Abstract](https://arxiv.org/abs/2611.36978) · [PDF](https://arxiv.org/pdf/2611.36978) | rule-assigned |
 | 2026-11-18 | LAGR: Language-Aware Grasp Re-Ranking for Task Oriented Grasping | Manav Kulshrestha, Shreyans Jain, Apoorva Vashisth, Ankush Gupta et al. | [Abstract](https://arxiv.org/abs/2611.23858) · [PDF](https://arxiv.org/pdf/2611.23858) | rule-assigned |
@@ -268,7 +277,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-19 | Gravity-aware Grasp Generation with Implicit Grasp Mode Selection for Underactuated Hands | Tianyi Ko, Takuya Ikeda, Thomas Stewart, Robert Lee et al. | [Abstract](https://arxiv.org/abs/2312.11804) · [PDF](https://arxiv.org/pdf/2312.11804) | rule-assigned |
 | 2023-12-18 | GraspLDM: Generative 6-DoF Grasp Synthesis using Latent Diffusion Models | Kuldeep R Barad, Andrej Orsula, Antoine Richard, Jan Dentler et al. | [Abstract](https://arxiv.org/abs/2312.11243) · [PDF](https://arxiv.org/pdf/2312.11243) | rule-assigned |
 | 2023-12-13 | CenterGrasp: Object-Aware Implicit Representation Learning for Simultaneous Shape Reconstruction and 6-DoF Grasp Estimation | Eugenio Chisari, Nick Heppert, Tim Welschehold, Wolfram Burgard et al. | [Abstract](https://arxiv.org/abs/2312.08240) · [PDF](https://arxiv.org/pdf/2312.08240) | rule-assigned |
-| 2023-12-06 | GraNet: A Multi-Level Graph Network for 6-DoF Grasp Pose Generation in Cluttered Scenes | Haowen Wang, Wanhao Niu, Chungang Zhuang | [Abstract](https://arxiv.org/abs/2312.03345) · [PDF](https://arxiv.org/pdf/2312.03345) | rule-assigned |
 
 ---
 

@@ -1,15 +1,21 @@
 # Global Path Planning · 全局路径规划 · arXiv 2026
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 412 papers · complete list for this taxonomy leaf
+> 418 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Learning Vacancy Flow Fields for Clearance-Aware Online 3D Navigation with Directional Continuity | Lu-Ching Wang, Ying-Sheng Luo, Sicong Pan, Jeng-Lin Li et al. | [Abstract](https://arxiv.org/abs/2612.16977) · [PDF](https://arxiv.org/pdf/2612.16977) | rule-assigned |
+| 2026-12-10 | FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources | Rabea Rogge, Ahmed Abdelgayed, Erik Liu, Markus Fossdal et al. | [Abstract](https://arxiv.org/abs/2612.16809) · [PDF](https://arxiv.org/pdf/2612.16809) | rule-assigned |
+| 2026-12-10 | Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video | Maxim Mednikov, Oren Gal | [Abstract](https://arxiv.org/abs/2612.16265) · [PDF](https://arxiv.org/pdf/2612.16265) | rule-assigned |
+| 2026-12-09 | Tube Certified Motion Planning with Bounded Disturbances via Graphs of Convex Sets | Zhiheng Lai, Yu Chen, Xiao Yu, Xiang Yin | [Abstract](https://arxiv.org/abs/2612.14810) · [PDF](https://arxiv.org/pdf/2612.14810) | rule-assigned |
+| 2026-12-04 | Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids | Ibrahim Ibrahim, Wilm Decré, Jan Swevers | [Abstract](https://arxiv.org/abs/2612.07939) · [PDF](https://arxiv.org/pdf/2612.07939) | rule-assigned |
+| 2026-12-04 | Annealed Particle Consensus for Multimodal Motion Planning | Mizuho Aoki, Taku Okawara, Aoki Takanose, Kenji Koide et al. | [Abstract](https://arxiv.org/abs/2612.07001) · [PDF](https://arxiv.org/pdf/2612.07001) | rule-assigned |
 | 2026-12-02 | A Principled Methodology for Motion Planning of Novel Robots: A Case Study on the Multi-Stable Robot | Eyal Weiss, Yoav Harpaz, Lior Salem, Oren Salzman | [Abstract](https://arxiv.org/abs/2612.03681) · [PDF](https://arxiv.org/pdf/2612.03681) | rule-assigned |
 | 2026-11-30 | Trajectory-Optimization Proximal Guidance for ADMM-Decoupled Motion Planning Diffusion | Tianyu Liu, Yoshihiko Nakamura, Anqing Duan | [Abstract](https://arxiv.org/abs/2611.41140) · [PDF](https://arxiv.org/pdf/2611.41140) | rule-assigned |
 | 2026-11-30 | Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene | Aoxiang Gu, Wenlong Dong, Chao Tang, Dehao Huang et al. | [Abstract](https://arxiv.org/abs/2612.00289) · [PDF](https://arxiv.org/pdf/2612.00289) | rule-assigned |

@@ -1,12 +1,12 @@
 # Physics Engines & Parallel Simulation · 物理引擎与并行仿真
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Physics%20Engines%20%26%20Parallel%20Simulation#research-workbench)
 
-> 16 conference papers · 143 recent arXiv papers
+> 20 conference papers · 146 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (16)
+## Conference papers (20)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -28,6 +28,10 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | ROOM: A Physics-Based Continuum Robot Simulator for Photorealistic Medical Datasets Generation | ICRA · Simulator | [Paper](https://arxiv.org/pdf/2509.13177) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696113) | rule-assigned |
 | 2026 | The iMETRO Dynamic Simulation: An Open-Source Simulator for Intravehicular Space Robotics Research | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696400) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696400) | rule-assigned |
 | 2026 | Unreal Robotics Lab: A High-Fidelity Robotics Simulator with Advanced Physics and Rendering | ICRA · Simulator | [Paper](https://arxiv.org/pdf/2504.14135) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696537) | rule-assigned |
+| 2026 | DeformX: A Versatile Co-Simulation Framework for Deformable Linear Objects | IROS · Simulation | [Paper](https://arxiv.org/pdf/2606.22116) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777544) | rule-assigned |
+| 2026 | GPUSimBench: Towards Scalable and Reliable GPU-Accelerated Simulators in Embodied AI | IROS · Simulator | [Paper](https://arxiv.org/pdf/2607.13059) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777149) | rule-assigned |
+| 2026 | LOTUSim: Multi-Domain Simulator for Marine Robotics | IROS · Simulator | [Paper](https://arxiv.org/pdf/2607.03072) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777234) | rule-assigned |
+| 2026 | RoboCareSim: A Unity-Based Multimodal HRI Simulation Platform for Cognitive Impairment Support Scenarios | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776758) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776758) | rule-assigned |
 | 2025 | MetaUrban: An Embodied AI Simulation Platform for Urban Micromobility | ICLR · Urban simulation | [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/file/ad63cdaffe7c95c5f9c12276cdd893f9-Paper-Conference.pdf) · [Official](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ad63cdaffe7c95c5f9c12276cdd893f9-Abstract-Conference.html) | rule-assigned |
 | 2025 | Dynamic Tube MPC: Learning Tube Dynamics with Massively Parallel Simulation for Robust Safety in Practice | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2411.15350) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127279) | rule-assigned |
 | 2025 | Sim4EndoR: A Reinforcement Learning Centered Simulation Platform for Task Automation of Endovascular Robotics | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2504.05330) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127627) | rule-assigned |
@@ -41,10 +45,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Out-of-Dynamics Imitation Learning from Multimodal Demonstrations | CoRL · Imitation Learning | [Paper](https://arxiv.org/abs/2211.06839) · [Index](https://dblp.org/rec/conf/corl/Qiu0CL22) | rule-assigned |
 | 2022 | Gazebo Fluids: SPH-based simulation of fluid interaction with articulated rigid body dynamics | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982036) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982036) | rule-assigned |
 
-## Recent arXiv papers (143)
+## Recent arXiv papers (146)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-07 | LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator | Hongyu Yan, Jiahang Cao, Hang Lai, Hangjun Ye et al. | [Abstract](https://arxiv.org/abs/2612.10559) · [PDF](https://arxiv.org/pdf/2612.10559) | rule-assigned |
+| 2026-12-06 | EquiModel: Gentle Object Placement through Local Equilibrium Identification | Xiantao Lin, Zejian Kang, Zekai Chen, Zhao Shu et al. | [Abstract](https://arxiv.org/abs/2612.09872) · [PDF](https://arxiv.org/pdf/2612.09872) | rule-assigned |
 | 2026-12-03 | A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling and Robot-Centric Streaming | Shimin Yu, Can Xue, Changhong He, Kesuan Gong et al. | [Abstract](https://arxiv.org/abs/2612.05073) · [PDF](https://arxiv.org/pdf/2612.05073) | rule-assigned |
 | 2026-11-30 | RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds? | Junhao Wu, Haoyun Yang, Yixiao Huo, Alex Zhou et al. | [Abstract](https://arxiv.org/abs/2611.41314) · [PDF](https://arxiv.org/pdf/2611.41314) | rule-assigned |
 | 2026-11-29 | $\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients | Weyl Lu, Gao Zhu, Weijie Lai, Zaishuo Xia et al. | [Abstract](https://arxiv.org/abs/2611.39503) · [PDF](https://arxiv.org/pdf/2611.39503) | rule-assigned |
@@ -62,6 +68,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-05 | TactileLab: Sim-to-Real Dexterous Robot Manipulation with Efficient Shear-Sensitive Tactile Simulation | Yijiong Lin, Wenhao He, Toby Jack, Max Yang et al. | [Abstract](https://arxiv.org/abs/2611.07881) · [PDF](https://arxiv.org/pdf/2611.07881) | reviewed |
 | 2026-11-01 | Dual Path Following for an Aerial Manipulator Under State and Input Constraints via Transverse Feedback Linearization | Hamza Tariq, Adeel Akhtar | [Abstract](https://arxiv.org/abs/2611.01442) · [PDF](https://arxiv.org/pdf/2611.01442) | rule-assigned |
 | 2026-10-29 | FlapSim: A Composable MuJoCo Simulation Platform and Reduced-Order Aerodynamic Model Hierarchy for Flapping-Wing Robotics | Mingshan He | [Abstract](https://arxiv.org/abs/2610.40902) · [PDF](https://arxiv.org/pdf/2610.40902) | rule-assigned |
+| 2026-10-26 | osim2mujoco: Validated Conversion of Lower-Limb Musculoskeletal Models from OpenSim to MuJoCo | Wafi Sharif | [Abstract](https://arxiv.org/abs/2612.12688) · [PDF](https://arxiv.org/pdf/2612.12688) | rule-assigned |
 | 2026-10-25 | Enabling Motion-Induced WiFi-CSI Sensing in Multi-Robot Systems: A Simulation Framework | Brendan Dijkstra, Ninad Jadhav, Maurice Stoffijn, Stephanie Gil et al. | [Abstract](https://arxiv.org/abs/2610.34034) · [PDF](https://arxiv.org/pdf/2610.34034) | rule-assigned |
 | 2026-10-16 | Where Planning Changes the Outcome of Orbital Games | Duncan Eddy, Mahdi Al-Husseini, Mykel J. Kochenderfer | [Abstract](https://arxiv.org/abs/2610.37686) · [PDF](https://arxiv.org/pdf/2610.37686) | rule-assigned |
 | 2026-10-14 | A Master-to-Simulation Interface with Demonstration-Trajectory Guidance for Vascular Intervention | Mingyu Zou, Shuxiang Guo, Sheng Cao, Pengcheng Li et al. | [Abstract](https://arxiv.org/abs/2610.19395) · [PDF](https://arxiv.org/pdf/2610.19395) | rule-assigned |
@@ -95,7 +102,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-07-28 | SONG: A Photorealistic 3D Gaussian Simulation Platform for Benchmarking Social Navigation | Weiqi Huang, Dianyi Yang, Jiaxin Li, Shuangyi Dong et al. | [Abstract](https://arxiv.org/abs/2607.25219) · [PDF](https://arxiv.org/pdf/2607.25219) | rule-assigned |
 | 2026-07-23 | GS-Agent: Creating 4D Physical Worlds With Generative Simulation | Hongxin Zhang, Chunru Lin, Junyan Li, Zhou Xian et al. | [Abstract](https://arxiv.org/abs/2607.21522) · [PDF](https://arxiv.org/pdf/2607.21522) | rule-assigned |
 | 2026-07-18 | A BIM-enabled, Agent-based Discrete-event Simulation Platform for Robotic Studies: A Method based on Graph Theory | Ping Xu, Xinghua Gao | [Abstract](https://arxiv.org/abs/2607.16920) · [PDF](https://arxiv.org/pdf/2607.16920) | rule-assigned |
-| 2026-07-09 | EVIS: Real-Time Event Camera Simulation with Multimodal Supervision in NVIDIA Isaac Sim | Linli Shi, Ruijun Zhang, Ziyun Wang | [Abstract](https://arxiv.org/abs/2607.08098) · [PDF](https://arxiv.org/pdf/2607.08098) | rule-assigned |
+| 2026-07-09 | EVIS: Real-Time Event Camera Simulation with Multimodal Supervision in NVIDIA Isaac Sim | Linli Shi, Ruijun Zhang, Ziyue Zheng, Ziyun Wang | [Abstract](https://arxiv.org/abs/2607.08098) · [PDF](https://arxiv.org/pdf/2607.08098) | rule-assigned |
 | 2026-07-07 | SPEAR: A Simulator for Photorealistic Embodied AI Research | Mike Roberts, Renhan Wang, Rushikesh Zawar, Rachith Dey-Prakash et al. | [Abstract](https://arxiv.org/abs/2607.06701) · [PDF](https://arxiv.org/pdf/2607.06701) | rule-assigned |
 | 2026-07-06 | GPUSimBench: Towards Scalable and Reliable GPU-Accelerated Simulators in Embodied AI | Huzhenyu Zhang, Shenghai Yuan, Wenrui Yan, Li Ma et al. | [Abstract](https://arxiv.org/abs/2607.13059) · [PDF](https://arxiv.org/pdf/2607.13059) | rule-assigned |
 | 2026-07-03 | LOTUSim: Multi-Domain Simulator for Marine Robotics | Cédric Buche, Juliette Grosset, Hélène Lechêne, Marie Dubromel et al. | [Abstract](https://arxiv.org/abs/2607.03072) · [PDF](https://arxiv.org/pdf/2607.03072) | rule-assigned |
@@ -117,7 +124,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-17 | BrickSim: A Physics-Based Simulator for Manipulating Interlocking Brick Assemblies | Haowei Wen, Ruixuan Liu, Weiyi Piao, Siyu Li et al. | [Abstract](https://arxiv.org/abs/2603.16853) · [PDF](https://arxiv.org/pdf/2603.16853) | rule-assigned |
 | 2026-03-16 | Dual Quaternion Based Contact Modeling for Fast and Smooth Collision Recovery of Quadrotors | Valentin Gaucher, Wenlong Zhang | [Abstract](https://arxiv.org/abs/2603.14698) · [PDF](https://arxiv.org/pdf/2603.14698) | rule-assigned |
 | 2026-03-15 | Physically Accurate Rigid-Body Dynamics in Particle-Based Simulation | Ava Abderezaei, Nataliya Nechyporenko, Joseph Miceli, Gilberto Briscoe-Martinez et al. | [Abstract](https://arxiv.org/abs/2603.14634) · [PDF](https://arxiv.org/pdf/2603.14634) | rule-assigned |
-| 2026-03-12 | ComFree-Sim: A GPU-Parallelized Analytical Contact Physics Engine for Scalable Contact-Rich Robotics Simulation and Control | Chetan Borse, Zhixian Xie, Wei-Cheng Huang, Wanxin Jin | [Abstract](https://arxiv.org/abs/2603.12185) · [PDF](https://arxiv.org/pdf/2603.12185) | rule-assigned |
+| 2026-03-12 | ComFree-Sim: A Solver-Free and GPU-Native Physics Engine for Scalable Contact-Rich Robotics Simulation and Control | Chetan Borse, Zhixian Xie, Wei-Cheng Huang, Wanxin Jin | [Abstract](https://arxiv.org/abs/2603.12185) · [PDF](https://arxiv.org/pdf/2603.12185) | rule-assigned |
 | 2026-03-08 | Reasoning Knowledge-Gap in Drone Planning via LLM-based Active Elicitation | Zeyu Fang, Beomyeol Yu, Cheng Liu, Zeyuan Yang et al. | [Abstract](https://arxiv.org/abs/2603.07824) · [PDF](https://arxiv.org/pdf/2603.07824) | rule-assigned |
 | 2026-03-08 | Knowing When to Ask: Resolving Uncertainty in Human-Robot Joint Planning via Explicit Dialogue and Implicit Intent Cues | Zeyu Fang, Yuxin Lin, Cheng Liu, Beomyeol Yu et al. | [Abstract](https://arxiv.org/abs/2603.07822) · [PDF](https://arxiv.org/pdf/2603.07822) | rule-assigned |
 | 2026-03-06 | CAR: Cross-Vehicle Kinodynamics Adaptation via Mobility Representation | Tong Xu, Chenhui Pan, Xuesu Xiao | [Abstract](https://arxiv.org/abs/2603.06866) · [PDF](https://arxiv.org/pdf/2603.06866) | rule-assigned |

@@ -1,12 +1,12 @@
 # Generative Data Augmentation · 生成模型辅助数据
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Synthetic%20%26%20Augmented%20Data&specialty=Generative%20Data%20Augmentation#research-workbench)
 
-> 13 conference papers · 115 recent arXiv papers
+> 14 conference papers · 114 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,12 +20,13 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (13)
+## Conference papers (14)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | Video2Robo: 3DGS-based Synthetic Data from One Video Enables Scalable Robot Learning | CVPR · Synthetic Data | [Paper](https://www.semanticscholar.org/paper/69ce1f1f7d6799a7dcd2c34ab7868ce499f41f28) · [Index](https://dblp.org/rec/conf/cvpr/DengHCDWZAYY26) | rule-assigned |
 | 2026 | OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2509.26633) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696487) | rule-assigned |
+| 2026 | Scalable Multi-Task Data Generation via Reinforcement Learning for Language-Conditioned Bimanual Dexterous Manipulation | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2606.22471) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776864) | rule-assigned |
 | 2025 | H2OFlow: Grounding Human-Object Affordances with 3D Generative Models and Dense Diffused Flows | ICLR · Affordance | [Paper](https://arxiv.org/abs/2510.21769) · [Index](https://dblp.org/rec/journals/corr/abs-2510-21769) | rule-assigned |
 | 2025 | Visually Robust Adversarial Imitation Learning from Videos with Contrastive Learning | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2407.12792) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127595) | rule-assigned |
 | 2025 | Synthetica: Large Scale Synthetic Data Generation for Robot Perception | IROS · Synthetic Data | [Paper](https://arxiv.org/pdf/2410.21153) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247126) | rule-assigned |
@@ -38,7 +39,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | GenAug: Retargeting behaviors to unseen situations via Generative Augmentation | RSS · Retargeting | [Paper](https://arxiv.org/abs/2302.06671) · [Index](https://dblp.org/rec/journals/corr/abs-2302-06671) | rule-assigned |
 | 2022 | Learning-based Ellipse Detection for Robotic Grasps of Cylinders and Ellipsoids | ICRA · Grasp | [Paper](https://doi.org/10.1109/icra46639.2022.9812363) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812363) | rule-assigned |
 
-## Recent arXiv papers (115)
+## Recent arXiv papers (114)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -156,7 +157,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-11 | Improving Pallet Detection Using Synthetic Data | Henry Gann, Josiah Bull, Trevor Gee, Mahla Nejati | [Abstract](https://arxiv.org/abs/2402.07098) · [PDF](https://arxiv.org/pdf/2402.07098) | rule-assigned |
 | 2024-01-18 | WindSeer: Real-time volumetric wind prediction over complex terrain aboard a small UAV | Florian Achermann, Thomas Stastny, Bogdan Danciu, Andrey Kolobov et al. | [Abstract](https://arxiv.org/abs/2401.09944) · [PDF](https://arxiv.org/pdf/2401.09944) | rule-assigned |
 | 2024-01-16 | A Study on Training and Developing Large Language Models for Behavior Tree Generation | Fu Li, Xueying Wang, Bin Li, Yunlong Wu et al. | [Abstract](https://arxiv.org/abs/2401.08089) · [PDF](https://arxiv.org/pdf/2401.08089) | rule-assigned |
-| 2023-12-04 | Using human and robot synthetic data for training smart hand tools | Jose Bendana, Sundar Sripada V. S., Carlos D. Salazar, Sandeep Chinchali et al. | [Abstract](https://arxiv.org/abs/2312.01550) · [PDF](https://arxiv.org/pdf/2312.01550) | rule-assigned |
 
 ---
 

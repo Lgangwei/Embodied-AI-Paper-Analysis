@@ -1,12 +1,12 @@
 # Object Rotation & Repositioning · 物体旋转与重定位
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=In-hand%20Manipulation&specialty=Object%20Rotation%20%26%20Repositioning#research-workbench)
 
-> 38 conference papers · 74 recent arXiv papers
+> 41 conference papers · 76 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,14 +20,17 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (38)
+## Conference papers (41)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | House Of Dextra : Cross-Embodied Co-Design for Dexterous Hands | ICLR · Dexterous | [Paper](https://arxiv.org/abs/2512.03743) · [Index](https://dblp.org/rec/conf/iclr/FayDZCLSTYW26) | rule-assigned |
-| 2026 | Flow Before Imitation: Learning Dexterous In-hand Manipulation with Dynamic Visuotactile Shortcut Policy | ICRA · Dexterous | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696089) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696089) | rule-assigned |
+| 2026 | Flow Before Imitation: Learning Dexterous In-hand Manipulation with Dynamic Visuotactile Shortcut Policy | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2508.14441) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696089) | rule-assigned |
 | 2026 | Soft Vortex Gripper for Dexterous Manipulation using Hand-Like Robots | ICRA · Dexterous | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696920) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696920) | rule-assigned |
 | 2026 | Suction Leap-Hand: Suction Cups on a Multi-fingered Hand Enable Embodied Dexterity and In-Hand Teleoperation | ICRA · In Hand | [Paper](https://arxiv.org/pdf/2509.20646) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695882) | rule-assigned |
+| 2026 | A-SLIP: Acoustic Sensing for Continuous In-hand Slip Estimation | IROS · In Hand | [Paper](https://arxiv.org/pdf/2604.08528) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776659) | rule-assigned |
+| 2026 | Learning Robust Dexterous In-Hand Manipulation from Joint Sensors with Proprioceptive Transformer | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2605.21330) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777096) | rule-assigned |
+| 2026 | NoContactNoWorries: Estimating Contact through Vision and Proprioception for In-Hand Dexterous Manipulation | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2606.24450) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776949) | rule-assigned |
 | 2025 | Composing Dextrous Grasping and In-Hand Manipulation via Scoring with a Reinforcement Learning Critic | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2505.13253) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127792) | rule-assigned |
 | 2025 | DROP: Dexterous Reorientation via Online Planning | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2409.14562) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128433) | rule-assigned |
 | 2025 | Proprioceptive Object Shape and Size Extraction via In-Hand-Manipulation with a Variable Friction Robot Gripper | ICRA · In Hand | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128387) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128387) | rule-assigned |
@@ -60,13 +63,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Cutaneous Feedback Interface for Teleoperated In-Hand Manipulation | IROS · In Hand | [Paper](https://arxiv.org/pdf/2303.03250) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982247) | rule-assigned |
 | 2022 | Designing Underactuated Graspers with Dynamically Variable Geometry Using Potential Energy Map Based Analysis | IROS · Grasp | [Paper](https://arxiv.org/pdf/2203.07456) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982148) | rule-assigned |
 | 2022 | Hierarchical Learning and Control for In-Hand Micromanipulation Using Multiple Laser-Driven Micro-Tools | IROS · In Hand | [Paper](https://doi.org/10.1109/IROS47612.2022.9982033) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982033) | rule-assigned |
-| 2022 | Learning a State Estimator for Tactile In-Hand Manipulation | IROS · In Hand | [Paper](https://doi.org/10.1109/IROS47612.2022.9981730) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981730) | rule-assigned |
+| 2022 | Learning a State Estimator for Tactile In-Hand Manipulation | IROS · In Hand | [Paper](https://elib.dlr.de/190608/1/IROS22_LearningTactileEstimator.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981730) | rule-assigned |
 | 2022 | Optical Proximity Sensing for Pose Estimation During In-Hand Manipulation | IROS · In Hand | [Paper](https://arxiv.org/pdf/2204.02371) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981692) | rule-assigned |
 
-## Recent arXiv papers (74)
+## Recent arXiv papers (76)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation | Wolin Liang, Yirui Yuan, Chenxu Zhang, Zhoutou Liu et al. | [Abstract](https://arxiv.org/abs/2612.16579) · [PDF](https://arxiv.org/pdf/2612.16579) | rule-assigned |
+| 2026-12-08 | ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation | Max Yang, Wenhao He, Chenghua Lu, Yijiong Lin et al. | [Abstract](https://arxiv.org/abs/2612.12760) · [PDF](https://arxiv.org/pdf/2612.12760) | rule-assigned |
+| 2026-12-07 | Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove | Alvin Zhu, Mengda Xu, Yifan Hou, Shenli Yuan et al. | [Abstract](https://arxiv.org/abs/2612.10550) · [PDF](https://arxiv.org/pdf/2612.10550) | rule-assigned |
 | 2026-11-30 | RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement | Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang et al. | [Abstract](https://arxiv.org/abs/2611.41908) · [PDF](https://arxiv.org/pdf/2611.41908) | rule-assigned |
 | 2026-11-29 | DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations | Han Yang, Jielin Wu, Liang Heng, Xiangrui Jiang et al. | [Abstract](https://arxiv.org/abs/2611.39288) · [PDF](https://arxiv.org/pdf/2611.39288) | reviewed |
 | 2026-11-27 | Contact-Agnostic Action Strategy for Two-Fingered Reorientation with External Forces | Qiyin Huang, Yijia Lei, Yue Wang, Lunwei Zhang et al. | [Abstract](https://arxiv.org/abs/2611.37300) · [PDF](https://arxiv.org/pdf/2611.37300) | rule-assigned |
@@ -140,7 +146,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-29 | Contact-Implicit Model Predictive Control for Dexterous In-hand Manipulation: A Long-Horizon and Robust Approach | Yongpeng Jiang, Mingrui Yu, Xinghao Zhu, Masayoshi Tomizuka et al. | [Abstract](https://arxiv.org/abs/2402.18897) · [PDF](https://arxiv.org/pdf/2402.18897) | rule-assigned |
 | 2024-01-15 | Survey of Learning-based Approaches for Robotic In-Hand Manipulation | Abraham Itzhak Weinberg, Alon Shirizly, Osher Azulay, Avishai Sintov | [Abstract](https://arxiv.org/abs/2401.07915) · [PDF](https://arxiv.org/pdf/2401.07915) | rule-assigned |
 | 2023-12-20 | Neural feels with neural fields: Visuo-tactile perception for in-hand manipulation | Sudharshan Suresh, Haozhi Qi, Tingfan Wu, Taosha Fan et al. | [Abstract](https://arxiv.org/abs/2312.13469) · [PDF](https://arxiv.org/pdf/2312.13469) | rule-assigned |
-| 2023-12-04 | Robot Synesthesia: In-Hand Manipulation with Visuotactile Sensing | Ying Yuan, Haichuan Che, Yuzhe Qin, Binghao Huang et al. | [Abstract](https://arxiv.org/abs/2312.01853) · [PDF](https://arxiv.org/pdf/2312.01853) | rule-assigned |
 
 ---
 

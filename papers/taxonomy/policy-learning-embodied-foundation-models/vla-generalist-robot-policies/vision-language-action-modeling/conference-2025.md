@@ -1,12 +1,12 @@
 # Vision-Language-Action Modeling · 视觉语言动作建模 · Conference 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 24 papers · complete list for this taxonomy leaf
+> 25 papers · complete list for this taxonomy leaf
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -15,6 +15,7 @@
 | 2025 | Object-Centric Prompt-Driven Vision-Language-Action Model for Robotic Manipulation | CVPR · Vision Language Action | [Paper](https://doi.org/10.1109/CVPR52734.2025.02574) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.02574) | rule-assigned |
 | 2025 | When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models | CVPR · Vision Language Action | [Paper](https://arxiv.org/abs/2511.21192) · [Index](https://dblp.org/rec/journals/corr/abs-2511-21192) | rule-assigned |
 | 2025 | π0.5: a Vision-Language-Action Model with Open-World Generalization | CoRL · Open-world VLA | [Paper](https://proceedings.mlr.press/v305/black25a.html) · [Official](https://proceedings.mlr.press/v305/black25a.html) · [Code](https://github.com/Physical-Intelligence/openpi) | rule-assigned |
+| 2025 | EchoVLA: Robotic Vision-Language-Action Model with Synergistic Declarative Memory for Mobile Manipulation | ECCV · Vision Language Action | [Paper](https://arxiv.org/pdf/2511.18112) · [Publisher](https://doi.org/10.1007/978-3-032-37225-3_28) | rule-assigned |
 | 2025 | CoA-VLA: Improving Vision-Language-Action Models via Visual-Textual Chain-of-Affordance | ICCV · Vision Language Action | [Paper](https://arxiv.org/pdf/2412.20451) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00910) | rule-assigned |
 | 2025 | Exploring the Adversarial Vulnerabilities of Vision-Language-Action Models in Robotics | ICCV · Vision Language Action | [Paper](https://arxiv.org/pdf/2411.13587) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00653) | rule-assigned |
 | 2025 | FedVLA: Federated Vision-Language-Action Learning with Dual Gating Mixture-of-Experts for Robotic Manipulation | ICCV · Vision Language Action | [Paper](https://arxiv.org/pdf/2508.02190) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00649) | rule-assigned |
@@ -31,6 +32,6 @@
 | 2025 | Exploring the Limits of Vision-Language-Action Manipulations in Cross-task Generalization | NeurIPS · Vision Language Action | [Paper](https://arxiv.org/abs/2505.15660) · [Index](https://dblp.org/rec/journals/corr/abs-2505-15660) | rule-assigned |
 | 2025 | Fast-in-Slow: A Dual-System VLA Model Unifying Fast Manipulation within Slow Reasoning | NeurIPS · Vla | [Paper](https://doi.org/10.52202/085713-3276) · [Publisher](https://doi.org/10.52202/085713-3276) | rule-assigned |
 | 2025 | ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation | NeurIPS · Manipulation | [Paper](https://arxiv.org/abs/2505.22159) · [Index](https://dblp.org/rec/journals/corr/abs-2505-22159) | rule-assigned |
-| 2025 | FreqPolicy: Efficient Flow-based Visuomotor Policy via Frequency Consistency | NeurIPS · Visuomotor | [Paper](https://arxiv.org/abs/2506.08822) · [Index](https://dblp.org/rec/conf/nips/SuLCZWLXCT25) | rule-assigned |
+| 2025 | FreqPolicy: Efficient Flow-based Visuomotor Policy via Frequency Consistency | NeurIPS · Visuomotor | [Paper](https://arxiv.org/abs/2506.08822) · [Index](https://dblp.org/rec/journals/corr/abs-2506-08822) | rule-assigned |
 | 2025 | VideoVLA: Video Generators Can Be Generalizable Robot Manipulators | NeurIPS · Vla | [Paper](https://arxiv.org/abs/2512.06963) · [Index](https://dblp.org/rec/conf/nips/ShenWDLLYZG25) | rule-assigned |
-| 2025 | VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching | NeurIPS · Vision Language Action | [Paper](https://arxiv.org/pdf/2502.02175) · [Publisher](https://doi.org/10.52202/085713-5484) | rule-assigned |
+| 2025 | VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching | NeurIPS · Vision Language Action | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/file/f062da1973ac9ac61fc6d44dd7fa309f-Paper-Conference.pdf) · [Publisher](https://doi.org/10.52202/085713-5484) | rule-assigned |

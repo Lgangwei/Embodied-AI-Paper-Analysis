@@ -1,12 +1,12 @@
 # Global Path Planning · 全局路径规划 · Conference 2026
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 16 papers · complete list for this taxonomy leaf
+> 27 papers · complete list for this taxonomy leaf
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -26,3 +26,14 @@
 | 2026 | ST-DiffPlanner: A Safety-Enhanced Topology-Aware Diffusion Planner for Global Path Planning | ICRA · Path Planning | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696013) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696013) | rule-assigned |
 | 2026 | VEGA: A Geometry-Aware Enveloping Layer-based Path Planning Strategy for Accurate Robotic 3D Printing | ICRA · Path Planning | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696469) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696469) | rule-assigned |
 | 2026 | Vision-Based Reasoning with Topology-Encoded Graphs for Anatomical Path Disambiguation in Robot-Assisted Endovascular Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2602.20215) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697225) | rule-assigned |
+| 2026 | 3D-CovDiffusion: 3D-Aware Diffusion Policy for Coverage Path Planning | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2510.03011) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776079) | rule-assigned |
+| 2026 | A Unified Framework for Multi-Contact Path Planning in the Rolling Robot Systems | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2606.29065) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776815) | rule-assigned |
+| 2026 | AH-RRT: A Hierarchical RRT-Based Path Planning Framework for Cooperative Transport of Large Rigid Objects | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS61738.2026.11777056) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777056) | rule-assigned |
+| 2026 | Diffusion for Long-Horizon Multi-Robot Path Planning in Human-Shared Environments | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2607.09911) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776311) | rule-assigned |
+| 2026 | Energy-Aware Path Planning for Mobile Robots in Mechanically and Computationally Complex Environments | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS61738.2026.11775922) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11775922) | rule-assigned |
+| 2026 | Event-Adaptive Motion Planning with Distilled Vision-Language Model in Safety-Critical Situations | IROS · Language Model | [Paper](https://arxiv.org/pdf/2606.25629) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776523) | rule-assigned |
+| 2026 | Forecast-MAPF: Action Sequence Prediction for Cooperative Multi-Agent Communication and Path Planning | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS61738.2026.11777561) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777561) | rule-assigned |
+| 2026 | H-IPP: Altitude-Adaptive Informative Path Planning with Multiple UAVs | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS61738.2026.11776465) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776465) | rule-assigned |
+| 2026 | LIPP: Load-Aware Informative Path Planning with Physical Sampling | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2603.06924) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776450) | rule-assigned |
+| 2026 | Topological Motion Planning Diffusion: Generative Tangle-Free Path Planning for Tethered Robots in Obstacle-Rich Environments | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2603.26696) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777510) | rule-assigned |
+| 2026 | XR-DT: Extended Reality-Enhanced Digital Twin for Safe Motion Planning via Human-Aware Model Predictive Path Integral Control | IROS · Digital Twin | [Paper](https://arxiv.org/pdf/2512.05270) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776245) | rule-assigned |

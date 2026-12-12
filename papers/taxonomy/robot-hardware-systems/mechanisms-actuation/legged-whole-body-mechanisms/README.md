@@ -1,12 +1,12 @@
 # Legged & Whole-body Mechanisms · 腿式与全身机构
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation&specialty=Legged%20%26%20Whole-body%20Mechanisms#research-workbench)
 
-> 6 conference papers · 41 recent arXiv papers
+> 6 conference papers · 42 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -25,16 +25,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2025 | LASeR: Towards Diversified and Generalizable Robot Design with Large Language Models | ICLR · Large Language Model | [Paper](https://www.semanticscholar.org/paper/17621b2a91a7dd47ea217dc7d8b04e2568f4e177) · [Index](https://dblp.org/rec/conf/iclr/SongYXPYW25) | rule-assigned |
-| 2025 | Robotic Colonoscopy: Can High Fidelity Simulation Optimize Robot Design and Validation? | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128805) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128805) | rule-assigned |
+| 2025 | Robotic Colonoscopy: Can High Fidelity Simulation Optimize Robot Design and Validation? | ICRA · Simulation | [Paper](https://eprints.whiterose.ac.uk/id/eprint/232479/1/ICRA25%20Final%20Document.pdf) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128805) | rule-assigned |
 | 2025 | ChatBuilder: LLM-assisted Modular Robot Creation | IROS · Llm | [Paper](https://doi.org/10.1109/IROS60139.2025.11247761) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247761) | rule-assigned |
 | 2025 | DecARt Leg: Design and Evaluation of a Novel Humanoid Robot Leg with Decoupled Actuation for Agile Locomotion | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2511.10021) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247361) | rule-assigned |
 | 2022 | Development of a Collaborative Wheeled Mobile Robot: Design Considerations, Drive Unit Torque Control, and Preliminary Result | ICRA · Mobile Robot | [Paper](https://doi.org/10.1109/icra46639.2022.9812006) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812006) | rule-assigned |
 | 2022 | Soft Robots Learn to Crawl: Jointly Optimizing Design and Control with Sim-to-Real Transfer | RSS · Sim To Real | [Paper](https://arxiv.org/abs/2202.04575) · [Index](https://dblp.org/rec/conf/rss/SchaffSW22) | rule-assigned |
 
-## Recent arXiv papers (41)
+## Recent arXiv papers (42)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-06 | Battle Robots: Evaluating Agents through Robot Design and Simulated Combat | Xinnan Dai, Haozheng Luo, Ziwei Dong, Juanhui Li et al. | [Abstract](https://arxiv.org/abs/2612.09300) · [PDF](https://arxiv.org/pdf/2612.09300) | rule-assigned |
 | 2026-12-03 | Language to Co-Design (L2D): Towards Self Evolving Robots | Kehlani Fay, Michael Tolley, Sha Yi, Xiaolong Wang | [Abstract](https://arxiv.org/abs/2612.06259) · [PDF](https://arxiv.org/pdf/2612.06259) | rule-assigned |
 | 2026-11-28 | MobileCopilot: A Domain-Specific Language Framework for Agentic Mobile Robot Design | Akihisa Watanabe, Jiawei Fang, Zhiyang Dou, Yuxin Ray Song et al. | [Abstract](https://arxiv.org/abs/2611.38523) · [PDF](https://arxiv.org/pdf/2611.38523) | rule-assigned |
 | 2026-11-20 | Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design | Haoyang Wang, Weibo Gao, Zhengxiong Li, Lingfeng Tao | [Abstract](https://arxiv.org/abs/2611.27967) · [PDF](https://arxiv.org/pdf/2611.27967) | rule-assigned |

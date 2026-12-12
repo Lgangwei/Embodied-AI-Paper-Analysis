@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation&specialty=Pending%20specialty%20review#research-workbench)
 
-> 81 conference papers · 232 recent arXiv papers
+> 84 conference papers · 235 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (81)
+## Conference papers (84)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -33,6 +33,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | MultiHand: Design and Verification of a Dexterous Hand with Multi-modal Grasping Capabilities | ICRA · Dexterous | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697015) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697015) | needs-review |
 | 2026 | Proactive Grasp Assistance in a Robotic Hand Exoskeleton Improves Performance and Preference in Challenging Tasks | ICRA · Robotic Hand | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696073) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696073) | needs-review |
 | 2026 | Underactuated multimodal jumping robot for extraterrestrial exploration | ICRA · Exploration | [Paper](https://arxiv.org/pdf/2603.06525) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697336) | needs-review |
+| 2026 | A Simple Three-Link Passive Suspension Mechanism for Enhancing Ground Contact and Stability in Omnidirectional Mobile Robots | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS61738.2026.11776413) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776413) | needs-review |
+| 2026 | Requirement-Driven Design of Whole-Body Social Tactile Sensing via Virtual Human–Robot Interaction | IROS · Whole Body | [Paper](https://arxiv.org/pdf/2607.11690) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776176) | needs-review |
+| 2026 | SurGE: Surrogate Gradient-guided Evolution for Co-design of Legged Robots with Parallel Elasticity | IROS · Legged | [Paper](https://arxiv.org/pdf/2606.21866) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776776) | needs-review |
 | 2025 | AnyTouch: Learning Unified Static-Dynamic Representation across Multiple Visuo-tactile Sensors | ICLR · Tactile | [Paper](https://arxiv.org/abs/2502.12191) · [Index](https://dblp.org/rec/journals/corr/abs-2502-12191) | needs-review |
 | 2025 | ReGen: Generative Robot Simulation via Inverse Design | ICLR · Simulation | [Paper](https://arxiv.org/abs/2511.04769) · [Index](https://dblp.org/rec/conf/iclr/NguyenWHASRKR25) | needs-review |
 | 2025 | Robot-Gated Interactive Imitation Learning with Adaptive Intervention Mechanism | ICML · Imitation Learning | [Paper](https://arxiv.org/abs/2506.09176) · [Index](https://dblp.org/rec/journals/corr/abs-2506-09176) | needs-review |
@@ -49,7 +52,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Design of a Module for a Modular Snake Robot with 3D Locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS60139.2025.11246453) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246453) | needs-review |
 | 2025 | High-Stiffness Path Planning for 7-DOF Cable-Driven Manipulators in Single and Dual-Arm Configurations | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS60139.2025.11246216) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246216) | needs-review |
 | 2025 | Learning Object Compliance via Young’s Modulus from Single Grasps using Camera-Based Tactile Sensors | IROS · Grasp | [Paper](https://arxiv.org/pdf/2406.15304) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247434) | needs-review |
-| 2025 | Robot Teleoperation Design Requirements from End Users in Nuclear Facilities | IROS · Teleoperation | [Paper](https://uwe-repository.worktribe.com/preview/15619617/IROS_25_Design_Requirement.pdf) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246717) | needs-review |
+| 2025 | Robot Teleoperation Design Requirements from End Users in Nuclear Facilities | IROS · Teleoperation | [Paper](https://uwe-repository.worktribe.com/file/15619563/1/Robot%20teleoperation%20design%20requirements%20from%20end%20users%20in%20nuclear%20facilities) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246717) | needs-review |
 | 2025 | Self-Assembly Planning for Modular Robots via Multi-Agent Path Finding on Time-Expanded Networks | IROS · Assembly | [Paper](https://doi.org/10.1109/IROS60139.2025.11246674) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246674) | needs-review |
 | 2025 | SPARK Hand: Scooping-Pinching Adaptive Robotic Hand with Kempe Mechanism for Vertical Passive Grasp in Environmental Constraints | IROS · Robotic Hand | [Paper](https://arxiv.org/pdf/2504.20506) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246150) | needs-review |
 | 2025 | TransSoft: The Low-Cost, Adaptable, and Radial Reconfigurable Soft Hand for Diverse Object Grasping | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS60139.2025.11247145) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247145) | needs-review |
@@ -106,10 +109,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Development and Control of Robot Hand with Finger Camera for Garment Handling Tasks | IROS · Robot Hand | [Paper](https://doi.org/10.1109/IROS47612.2022.9982134) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982134) | needs-review |
 | 2022 | Large-Scale ADMM-based Co-Design of Legged Robots | IROS · Legged | [Paper](https://doi.org/10.1109/IROS47612.2022.9981641) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981641) | needs-review |
 
-## Recent arXiv papers (232)
+## Recent arXiv papers (235)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-07 | RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design | Dongzhan Zhou, Xinchi Zhou, Ming Yang, Gang Wu et al. | [Abstract](https://arxiv.org/abs/2612.11103) · [PDF](https://arxiv.org/pdf/2612.11103) | needs-review |
+| 2026-12-05 | Co-Retargeting Body and Motion for Modular Robots from Cross-Morphology Demonstrations | Chongxi Meng, Da Zhao, Liang Shan, Yifei Zhao et al. | [Abstract](https://arxiv.org/abs/2612.08684) · [PDF](https://arxiv.org/pdf/2612.08684) | needs-review |
+| 2026-12-04 | BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies | Zheng Sun, Ge Wang, Mingkai Jia, Ziyue Zhu et al. | [Abstract](https://arxiv.org/abs/2612.07080) · [PDF](https://arxiv.org/pdf/2612.07080) | needs-review |
+| 2026-12-03 | Low-Cost Laser-Line Sensing for small-Obstacle Detection and metric Localization on mobile Robots | Jan Andre Rudolph, Kaya Erbil, Markus Ulrich | [Abstract](https://arxiv.org/abs/2612.06585) · [PDF](https://arxiv.org/pdf/2612.06585) | needs-review |
 | 2026-12-01 | Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators | Enes Ulas Dincer, Gokay Toga, Atilla Alp Yavuz, Alexandra Nick et al. | [Abstract](https://arxiv.org/abs/2612.02316) · [PDF](https://arxiv.org/pdf/2612.02316) | needs-review |
 | 2026-11-30 | Which Configuration Can Do the Job? Certified Capability Prediction for Modular Robots That Split and Merge | Liam Bray, Nicholas Cheng | [Abstract](https://arxiv.org/abs/2611.41702) · [PDF](https://arxiv.org/pdf/2611.41702) | needs-review |
 | 2026-11-27 | CMC-WAM: Causal Mechanism Coupling for World Action Models | Yao Zhou, Fengge Wu, Changwen Zheng, Wenwen Qiang | [Abstract](https://arxiv.org/abs/2611.37450) · [PDF](https://arxiv.org/pdf/2611.37450) | needs-review |
@@ -341,7 +348,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-03 | Fuzzy Logic Controller Design for Mobile Robot Outdoor Navigation | Assefinew Wondosen, Dereje Shiferaw | [Abstract](https://arxiv.org/abs/2401.01756) · [PDF](https://arxiv.org/pdf/2401.01756) | needs-review |
 | 2023-12-21 | Modular Neural Network Policies for Learning In-Flight Object Catching with a Robot Hand-Arm System | Wenbin Hu, Fernando Acero, Eleftherios Triantafyllidis, Zhaocheng Liu et al. | [Abstract](https://arxiv.org/abs/2312.13987) · [PDF](https://arxiv.org/pdf/2312.13987) | needs-review |
 | 2023-12-12 | Daily Assistive View Control Learning of Low-Cost Low-Rigidity Robot via Large-Scale Vision-Language Model | Kento Kawaharazuka, Naoaki Kanazawa, Yoshiki Obinata, Kei Okada et al. | [Abstract](https://arxiv.org/abs/2312.07451) · [PDF](https://arxiv.org/pdf/2312.07451) | needs-review |
-| 2023-12-11 | One Size Does not Fit All: Personalised Affordance Design for Social Robots | Guanyu Huang, Roger K. Moore | [Abstract](https://arxiv.org/abs/2312.06566) · [PDF](https://arxiv.org/pdf/2312.06566) | needs-review |
 
 ---
 

@@ -1,12 +1,12 @@
 # OOD & Uncertainty Evaluation · 分布外与不确定性评估
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Safety%20%26%20Reliability%20Evaluation&specialty=OOD%20%26%20Uncertainty%20Evaluation#research-workbench)
 
-> 8 conference papers · 154 recent arXiv papers
+> 8 conference papers · 155 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -33,10 +33,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | HRP: Human Affordances for Robotic Pre-Training | RSS · Affordance | [Paper](https://arxiv.org/abs/2407.18911) · [Index](https://dblp.org/rec/conf/rss/SriramaDB024) | rule-assigned |
 | 2023 | HYDRA: Hybrid Robot Actions for Imitation Learning | CoRL · Imitation Learning | [Paper](https://arxiv.org/abs/2306.17237) · [Index](https://dblp.org/rec/journals/corr/abs-2306-17237) | rule-assigned |
 
-## Recent arXiv papers (154)
+## Recent arXiv papers (155)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-06 | RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning | Paul Pacaud, Moritz Bohle, Juliette Marrie, Javier Alejandro Lopetegui Gonzalez et al. | [Abstract](https://arxiv.org/abs/2612.10013) · [PDF](https://arxiv.org/pdf/2612.10013) | rule-assigned |
+| 2026-12-04 | CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving | Jianxun Cui, Ping Wu, Tianhao Yang | [Abstract](https://arxiv.org/abs/2612.07204) · [PDF](https://arxiv.org/pdf/2612.07204) | rule-assigned |
 | 2026-12-02 | AfterMath: Predicting 3D World Motion from Human and Robot Actions | Suyu Ye, Yash Jangir, Tianmin Shu, Homanga Bharadhwaj | [Abstract](https://arxiv.org/abs/2612.04328) · [PDF](https://arxiv.org/pdf/2612.04328) | rule-assigned |
 | 2026-12-01 | Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence | Xinghang Li, Jiahang Cao, Jun Guo, Jingen Qu et al. | [Abstract](https://arxiv.org/abs/2612.01730) · [PDF](https://arxiv.org/pdf/2612.01730) | rule-assigned |
 | 2026-12-01 | Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents | Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang et al. | [Abstract](https://arxiv.org/abs/2612.00978) · [PDF](https://arxiv.org/pdf/2612.00978) | rule-assigned |
@@ -190,7 +192,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-22 | BeTAIL: Behavior Transformer Adversarial Imitation Learning from Human Racing Gameplay | Catherine Weaver, Chen Tang, Ce Hao, Kenta Kawamoto et al. | [Abstract](https://arxiv.org/abs/2402.14194) · [PDF](https://arxiv.org/pdf/2402.14194) | rule-assigned |
 | 2024-01-07 | Disentangled Neural Relational Inference for Interpretable Motion Prediction | Victoria M. Dax, Jiachen Li, Enna Sachdeva, Nakul Agarwal et al. | [Abstract](https://arxiv.org/abs/2401.03599) · [PDF](https://arxiv.org/pdf/2401.03599) | rule-assigned |
 | 2023-12-19 | MotionScript: Natural Language Descriptions for Expressive 3D Human Motions | Payam Jome Yazdian, Rachel Lagasse, Hamid Mohammadi, Eric Liu et al. | [Abstract](https://arxiv.org/abs/2312.12634) · [PDF](https://arxiv.org/pdf/2312.12634) | rule-assigned |
-| 2023-12-10 | Modifying RL Policies with Imagined Actions: How Predictable Policies Can Enable Users to Perform Novel Tasks | Isaac Sheidlower, Reuben Aronson, Elaine Short | [Abstract](https://arxiv.org/abs/2312.05991) · [PDF](https://arxiv.org/pdf/2312.05991) | rule-assigned |
 
 ---
 

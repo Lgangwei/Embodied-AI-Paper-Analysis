@@ -1,12 +1,12 @@
 # Domain Adaptation & Transfer · 域适配与迁移
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Sim-to-real%20Transfer&specialty=Domain%20Adaptation%20%26%20Transfer#research-workbench)
 
-> 42 conference papers · 273 recent arXiv papers
+> 45 conference papers · 276 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (42)
+## Conference papers (45)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -29,6 +29,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Real-is-Sim: Bridging the Sim-to-Real Gap with a Dynamic Digital Twin | ICRA · Sim To Real | [Paper](https://arxiv.org/pdf/2504.03597) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697400) | rule-assigned |
 | 2026 | SCOOP’D: Learning Mixed-Liquid-Solid Scooping via Sim2Real Generative Policy | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2510.11566) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697332) | rule-assigned |
 | 2026 | Unsupervised Domain Adaptation for Robust Imitation Learning under Visual Perturbations | ICRA · Imitation Learning | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696866) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696866) | rule-assigned |
+| 2026 | Maritime Capture the Flag Challenge: A Benchmark Sim-to-Real Competition for Multi-Robot Tactical Games | IROS · Sim To Real | [Paper](https://doi.org/10.1109/IROS61738.2026.11776060) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776060) | rule-assigned |
+| 2026 | RAFL: Generalizable Sim-to-Real of Soft Robots with Residual Acceleration Field Learning | IROS · Sim To Real | [Paper](https://arxiv.org/pdf/2603.22039) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777071) | rule-assigned |
+| 2026 | TacMagPie: A Fast, High-Fidelity Soft Magnetic Tactile Sensor Simulator for Sim-to-Real Robotic Manipulation | IROS · Simulator | [Paper](https://doi.org/10.1109/IROS61738.2026.11776447) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776447) | rule-assigned |
 | 2025 | Data-Efficient Learning from Human Interventions for Mobile Robots | ICRA · Mobile Robot | [Paper](https://arxiv.org/abs/2503.04969) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128012) | rule-assigned |
 | 2025 | DemoStart: Demonstration-Led Auto-Curriculum Applied to Sim-to-Real with Multi-Fingered Robots | ICRA · Multi Finger | [Paper](https://arxiv.org/pdf/2409.06613) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127813) | rule-assigned |
 | 2025 | Visual-Based Forklift Learning System Enabling Zero-Shot Sim2Real Without Real-World Data | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2412.11503) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127682) | rule-assigned |
@@ -54,7 +57,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | AdaptSim: Task-Driven Simulation Adaptation for Sim-to-Real Transfer | CoRL · Simulation | [Paper](https://arxiv.org/pdf/2302.04903) · [Index](https://dblp.org/rec/journals/corr/abs-2302-04903) | rule-assigned |
 | 2023 | What Went Wrong? Closing the Sim-to-Real Gap via Differentiable Causal Discovery | CoRL · Sim To Real | [Paper](https://arxiv.org/abs/2306.15864) · [Index](https://dblp.org/rec/journals/corr/abs-2306-15864) | rule-assigned |
 | 2023 | GenSim: Generating Robotic Simulation Tasks via Large Language Models | ICLR · Large Language Model | [Paper](https://arxiv.org/pdf/2310.01361) · [Index](https://dblp.org/rec/journals/corr/abs-2310-01361) | rule-assigned |
-| 2023 | Practical Visual Deep Imitation Learning via Task-Level Domain Consistency | ICRA · Imitation Learning | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161202) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161202) | rule-assigned |
+| 2023 | Practical Visual Deep Imitation Learning via Task-Level Domain Consistency | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2202.01862) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161202) | rule-assigned |
 | 2023 | Sim-to-Real Policy and Reward Transfer with Adaptive Forward Dynamics Model | ICRA · Sim To Real | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161298) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161298) | rule-assigned |
 | 2023 | Toward Zero-Shot Sim-to-Real Transfer Learning for Pneumatic Soft Robot 3D Proprioceptive Sensing | ICRA · Sim To Real | [Paper](https://arxiv.org/pdf/2303.04307) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160384) | rule-assigned |
 | 2023 | Learning Robotic Powder Weighing from Simulation for Laboratory Automation | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS55552.2023.10342463) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342463) | rule-assigned |
@@ -67,10 +70,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Towards Inclusive HRI: Using Sim2Real to Address Underrepresentation in Emotion Expression Recognition | IROS · Sim2Real | [Paper](https://arxiv.org/pdf/2208.07472) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982252) | rule-assigned |
 | 2022 | Transferring Multi-Agent Reinforcement Learning Policies for Autonomous Driving using Sim-to-Real | IROS · Sim To Real | [Paper](https://arxiv.org/pdf/2203.11653) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981319) | rule-assigned |
 
-## Recent arXiv papers (273)
+## Recent arXiv papers (276)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | Hierarchical Central Pattern Generators for Zero-Shot Multi-Task Transfer of Evolved Morphologies and Controllers | Kevin Godin-Dubois, Anna V. Kononova, Anil Yaman | [Abstract](https://arxiv.org/abs/2612.14470) · [PDF](https://arxiv.org/pdf/2612.14470) | rule-assigned |
+| 2026-12-08 | State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning | Barry Menglong Yao, Zaishuo Xia, Dechen Gao, Gang Cheng et al. | [Abstract](https://arxiv.org/abs/2612.12715) · [PDF](https://arxiv.org/pdf/2612.12715) | rule-assigned |
+| 2026-12-08 | RobotDLSS: Sim-to-Real Rendering from Reference Images | Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus et al. | [Abstract](https://arxiv.org/abs/2612.14021) · [PDF](https://arxiv.org/pdf/2612.14021) | rule-assigned |
+| 2026-12-08 | RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real | Zengxiang Huang, Zhexiong Wang, Zhengyi Fang, Yuchen Bian et al. | [Abstract](https://arxiv.org/abs/2612.12589) · [PDF](https://arxiv.org/pdf/2612.12589) | rule-assigned |
+| 2026-12-08 | Kinex: One Self-Improving Agent for Every Robot | Chenxiao Gao, Rushi Qiang, Haitong Ma, Yizhou Zhao et al. | [Abstract](https://arxiv.org/abs/2612.12448) · [PDF](https://arxiv.org/pdf/2612.12448) | rule-assigned |
 | 2026-12-02 | Real-to-Sim-to-Real Apple Picking: Targeted Domain Randomization via System Identification | Abhinav Jain, Stefan Lee, Cindy Grimm | [Abstract](https://arxiv.org/abs/2612.03552) · [PDF](https://arxiv.org/pdf/2612.03552) | rule-assigned |
 | 2026-12-01 | Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning | Shanshan Wang, Anlan Yu, Zaishu Chen, Wenjun Lyu et al. | [Abstract](https://arxiv.org/abs/2612.01738) · [PDF](https://arxiv.org/pdf/2612.01738) | rule-assigned |
 | 2026-12-01 | From Sim to Real and Back: A Physics Simulator for FIRST Tech Challenge | Lening Li, Na Li | [Abstract](https://arxiv.org/abs/2612.00691) · [PDF](https://arxiv.org/pdf/2612.00691) | rule-assigned |
@@ -217,7 +225,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-11-10 | Dynamics-Decoupled Trajectory Alignment for Sim-to-Real Transfer in Reinforcement Learning for Autonomous Driving | Thomas Steinecker, Alexander Bienemann, Denis Trescher, Thorsten Luettel et al. | [Abstract](https://arxiv.org/abs/2511.07155) · [PDF](https://arxiv.org/pdf/2511.07155) | rule-assigned |
 | 2025-11-06 | Can Context Bridge the Reality Gap? Sim-to-Real Transfer of Context-Aware Policies | Marco Iannotta, Yuxuan Yang, Johannes A. Stork, Erik Schaffernicht et al. | [Abstract](https://arxiv.org/abs/2511.04249) · [PDF](https://arxiv.org/pdf/2511.04249) | rule-assigned |
 | 2025-11-05 | Investigating Robot Control Policy Learning for Autonomous X-ray-guided Spine Procedures | Florence Klitzner, Blanca Inigo, Benjamin D. Killeen, Lalithkumar Seenivasan et al. | [Abstract](https://arxiv.org/abs/2511.03882) · [PDF](https://arxiv.org/pdf/2511.03882) | rule-assigned |
-| 2025-11-04 | CropCraft: A Procedural World Generator for Robotic Simulation of Agricultural Tasks | Riccardo Bertoglio, Cyrille Pierre, Johann Laconte, Roland Lenain | [Abstract](https://arxiv.org/abs/2511.02417) · [PDF](https://arxiv.org/pdf/2511.02417) | rule-assigned |
 | 2025-11-03 | Saliency-Guided Domain Adaptation for Left-Hand Driving in Autonomous Steering | Zahra Mehraban, Sebastien Glaser, Michael Milford, Ronald Schroeter | [Abstract](https://arxiv.org/abs/2511.01223) · [PDF](https://arxiv.org/pdf/2511.01223) | rule-assigned |
 | 2025-11-02 | URDF-Anything: Constructing Articulated Objects with 3D Multimodal Language Model | Zhe Li, Xiang Bai, Jieyu Zhang, Zhuangzhe Wu et al. | [Abstract](https://arxiv.org/abs/2511.00940) · [PDF](https://arxiv.org/pdf/2511.00940) | rule-assigned |
 | 2025-10-25 | EasyUUV: An LLM-Enhanced Universal and Lightweight Sim-to-Real Reinforcement Learning Framework for UUV Attitude Control | Guanwen Xie, Jingzehua Xu, Jiwei Tang, Yubo Huang et al. | [Abstract](https://arxiv.org/abs/2510.22126) · [PDF](https://arxiv.org/pdf/2510.22126) | rule-assigned |
@@ -247,6 +254,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-07-19 | Sensor-Space Based Robust Kinematic Control of Redundant Soft Manipulator by Learning | Yinan Meng, Kun Qian, Jiong Yang, Renbo Su et al. | [Abstract](https://arxiv.org/abs/2507.16842) · [PDF](https://arxiv.org/pdf/2507.16842) | rule-assigned |
 | 2025-07-14 | Foundation Model Driven Robotics: A Comprehensive Review | Muhammad Tayyab Khan, Ammar Waheed, Seung Ki Moon | [Abstract](https://arxiv.org/abs/2507.10087) · [PDF](https://arxiv.org/pdf/2507.10087) | rule-assigned |
 | 2025-07-11 | Robotic Calibration Based on Haptic Feedback Improves Sim-to-Real Transfer | Juraj Gavura, Michal Vavrecka, Igor Farkas, Connor Gade | [Abstract](https://arxiv.org/abs/2507.08572) · [PDF](https://arxiv.org/pdf/2507.08572) | rule-assigned |
+| 2025-07-08 | Safety-Gated Sim-to-Real: Pre-Deployment Verification of Policies | Mohamad H. Danesh, Maxime Wabartha, Stanley Wu, Joelle Pineau et al. | [Abstract](https://arxiv.org/abs/2507.06111) · [PDF](https://arxiv.org/pdf/2507.06111) | rule-assigned |
 | 2025-07-03 | The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio | Renhao Wang, Haoran Geng, Tingle Li, Feishi Wang et al. | [Abstract](https://arxiv.org/abs/2507.02864) · [PDF](https://arxiv.org/pdf/2507.02864) | rule-assigned |
 | 2025-07-01 | Box Pose and Shape Estimation and Domain Adaptation for Large-Scale Warehouse Automation | Xihang Yu, Rajat Talak, Jingnan Shi, Ulrich Viereck et al. | [Abstract](https://arxiv.org/abs/2507.00984) · [PDF](https://arxiv.org/pdf/2507.00984) | rule-assigned |
 | 2025-06-30 | Sim2Real Diffusion: Leveraging Foundation Vision Language Models for Adaptive Automated Driving | Chinmay Vilas Samak, Tanmay Vilas Samak, Bing Li, Venkat Krovi | [Abstract](https://arxiv.org/abs/2507.00236) · [PDF](https://arxiv.org/pdf/2507.00236) | rule-assigned |
@@ -342,8 +350,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-02 | Sim-to-Real of Soft Robots with Learned Residual Physics | Junpeng Gao, Mike Yan Michelis, Andrew Spielberg, Robert K. Katzschmann | [Abstract](https://arxiv.org/abs/2402.01086) · [PDF](https://arxiv.org/pdf/2402.01086) | rule-assigned |
 | 2024-01-21 | Nigel -- Mechatronic Design and Robust Sim2Real Control of an Over-Actuated Autonomous Vehicle | Chinmay Vilas Samak, Tanmay Vilas Samak, Javad Mohammadpour Velni, Venkat Narayan Krovi | [Abstract](https://arxiv.org/abs/2401.11542) · [PDF](https://arxiv.org/pdf/2401.11542) | rule-assigned |
 | 2023-12-14 | A Sim-to-Real Deep Learning-based Framework for Autonomous Nano-drone Racing | Lorenzo Lamberti, Elia Cereda, Gabriele Abbate, Lorenzo Bellone et al. | [Abstract](https://arxiv.org/abs/2312.08991) · [PDF](https://arxiv.org/pdf/2312.08991) | rule-assigned |
-| 2023-12-07 | Sim-to-Real Causal Transfer: A Metric Learning Approach to Causally-Aware Interaction Representations | Ahmad Rahimi, Po-Chien Luan, Yuejiang Liu, Frano Rajič et al. | [Abstract](https://arxiv.org/abs/2312.04540) · [PDF](https://arxiv.org/pdf/2312.04540) | rule-assigned |
-| 2023-12-06 | Irrotational Contact Fields | Alejandro Castro, Xuchen Han, Joseph Masterjohn | [Abstract](https://arxiv.org/abs/2312.03908) · [PDF](https://arxiv.org/pdf/2312.03908) | rule-assigned |
 
 ---
 

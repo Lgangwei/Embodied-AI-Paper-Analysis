@@ -1,12 +1,12 @@
 # Odometry & Relocalization · 里程计与重定位
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Localization%20%26%20Mapping&specialty=Odometry%20%26%20Relocalization#research-workbench)
 
-> 57 conference papers · 1,094 recent arXiv papers
+> 66 conference papers · 1,099 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (57)
+## Conference papers (66)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -29,6 +29,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Calibration-Free Gas Source Localization with Mobile Robots: Source Term Estimation Based on Concentration Measurement Ranking | ICRA · Mobile Robot | [Paper](https://arxiv.org/pdf/2605.13208) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696773) | rule-assigned |
 | 2026 | LoGoPlanner: Localization Grounded Navigation Policy with Metric-aware Visual Geometry | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2512.19629) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696935) | rule-assigned |
 | 2026 | NaviTrace: Evaluating Embodied Navigation of Vision-Language Models | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2510.26909) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697251) | rule-assigned |
+| 2026 | Beyond Imitation: Reinforcement Learning Fine-Tuning for Adaptive Diffusion Navigation Policies | IROS · Navigation | [Paper](https://arxiv.org/pdf/2603.12868) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776574) | rule-assigned |
+| 2026 | BronchoTop: Bronchoscopy Navigation via RGB-Only Topological Localization | IROS · Navigation | [Paper](https://arxiv.org/pdf/2609.28328) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776637) | rule-assigned |
+| 2026 | LagMemo: Language 3D Gaussian Splatting Memory for Multi-modal Open-vocabulary Multi-goal Visual Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2510.24118) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776172) | rule-assigned |
+| 2026 | PixelLoop: Shortcut Topological Navigation with Pixel-Level Loops | IROS · Navigation | [Paper](https://arxiv.org/pdf/2607.12811) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777447) | rule-assigned |
+| 2026 | STEMbot: A Compliant Robot for Under-Canopy Plant Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2607.07873) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777067) | rule-assigned |
+| 2026 | TacLoc: Global Tactile Localization on Objects from a Registration Perspective | IROS · Tactile | [Paper](https://arxiv.org/pdf/2603.10565) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776144) | rule-assigned |
+| 2026 | TACTFUL: Tactile-Driven Exploration For Object Localization and Identification in Confined Environments | IROS · Exploration | [Paper](https://arxiv.org/pdf/2606.24712) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776187) | rule-assigned |
+| 2026 | Toward Low-Latency Vision-Language Models with Doubly-Correct Predictions in Egocentric Visual Understanding | IROS · Language Model | [Paper](https://arxiv.org/pdf/2606.25160) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776106) | rule-assigned |
+| 2026 | Vision-Aided Dynamic In-Hand Localization Under Rolling Contact via Constrained Kalman Filtering | IROS · In Hand | [Paper](https://doi.org/10.1109/IROS61738.2026.11776889) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776889) | rule-assigned |
 | 2025 | Deep Learning Based Topography Aware Gas Source Localization with Mobile Robot | ICRA · Mobile Robot | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128134) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128134) | rule-assigned |
 | 2025 | Kinematic-ICP: Enhancing LiDAR Odometry with Kinematic Constraints for Wheeled Mobile Robots Moving on Planar Surfaces | ICRA · Mobile Robot | [Paper](https://arxiv.org/pdf/2410.10277) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128503) | rule-assigned |
 | 2025 | Towards Over-Canopy Autonomous Navigation: Crop-Agnostic LiDAR-Based Crop-Row Detection in Arable Fields | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2403.17774) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127550) | rule-assigned |
@@ -38,7 +47,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Real-Time Initialization of Unknown Anchors for UWB-aided Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2506.15518) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247190) | rule-assigned |
 | 2025 | Robust Online Calibration for UWB-Aided Visual-Inertial Navigation with Bias Correction | IROS · Navigation | [Paper](https://arxiv.org/pdf/2508.10999) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247371) | rule-assigned |
 | 2025 | Single-Microphone-Based Sound Source Localization for Mobile Robots in Reverberant Environments | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2506.16173) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246992) | rule-assigned |
-| 2025 | TACS-Graphs: Traversability-Aware Consistent Scene Graphs for Ground Robot Localization and Mapping | IROS · Scene Graph | [Paper](https://arxiv.org/abs/2506.14178) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247779) | rule-assigned |
+| 2025 | TACS-Graphs: Traversability-Aware Consistent Scene Graphs for Ground Robot Localization and Mapping | IROS · Scene Graph | [Paper](https://arxiv.org/pdf/2510.15319) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247779) | rule-assigned |
 | 2025 | VecNav: Vector Goal Robot Navigation from In-the-wild Videos | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS60139.2025.11247702) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247702) | rule-assigned |
 | 2024 | Direct learning of home vector direction for insect-inspired robot navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2405.03827) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611609) | rule-assigned |
 | 2024 | GSL-Bench: High Fidelity Gas Source Localization Benchmarking Tool | ICRA · Benchmark | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610755) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610755) | rule-assigned |
@@ -82,10 +91,21 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Visibility-Inspired Models of Touch Sensors for Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2203.04751) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981084) | rule-assigned |
 | 2022 | Whisker-Inspired Tactile Sensing for Contact Localization on Robot Manipulators | IROS · Tactile | [Paper](https://arxiv.org/pdf/2210.12387) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982122) | rule-assigned |
 
-## Recent arXiv papers (1,094)
+## Recent arXiv papers (1,099)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation | Hyunho Song, Hanjun Kim, Minwoo Jung, Ayoung Kim | [Abstract](https://arxiv.org/abs/2612.14306) · [PDF](https://arxiv.org/pdf/2612.14306) | rule-assigned |
+| 2026-12-09 | SEAL: A Single-Event Architecture for In-Sensor Visual Localization | Ryan Hou, Thomas Twomey, Vasileios Milionis, Evangelos Dikopoulos et al. | [Abstract](https://arxiv.org/abs/2612.14425) · [PDF](https://arxiv.org/pdf/2612.14425) | rule-assigned |
+| 2026-12-09 | SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM | Chungjae Choe, Jungho Lee, Seokjun Lee, NakMyoung Sung et al. | [Abstract](https://arxiv.org/abs/2612.14392) · [PDF](https://arxiv.org/pdf/2612.14392) | rule-assigned |
+| 2026-12-08 | VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment | Ziming Liu, Quanjie Xiang, Yun Wang, Yiting Wang et al. | [Abstract](https://arxiv.org/abs/2612.12930) · [PDF](https://arxiv.org/pdf/2612.12930) | rule-assigned |
+| 2026-12-08 | Inferring GNSS Spoofing Parameters from Estimator Residual Sequences | Frederick Owusu-Ambrose, Parham Kebria, Abdul-Rauf Nuhu, Ahmad Mohammadi et al. | [Abstract](https://arxiv.org/abs/2612.12256) · [PDF](https://arxiv.org/pdf/2612.12256) | rule-assigned |
+| 2026-12-07 | One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens | Luca Di Giammarino, Emanuele Giacomini | [Abstract](https://arxiv.org/abs/2612.12068) · [PDF](https://arxiv.org/pdf/2612.12068) | rule-assigned |
+| 2026-12-06 | Rack-to-Bin Hierarchical Localization and Visual Refinement for Autonomous UAV Warehouse Inspection | Van Tong Nguyen, Thang Tran Viet, Van Bang Nguyen, Xiem HoangVan et al. | [Abstract](https://arxiv.org/abs/2612.09481) · [PDF](https://arxiv.org/pdf/2612.09481) | rule-assigned |
+| 2026-12-06 | Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation | Azwad Raza Chowdhury | [Abstract](https://arxiv.org/abs/2612.09360) · [PDF](https://arxiv.org/pdf/2612.09360) | rule-assigned |
+| 2026-12-06 | CityLoop: Sandbox for Tool-Grounded Urban Navigation | Gang Yang, Zhiqi Ge, Ziyang Pan, Juncheng Li et al. | [Abstract](https://arxiv.org/abs/2612.09755) · [PDF](https://arxiv.org/pdf/2612.09755) | rule-assigned |
+| 2026-12-05 | LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization | Bo Dong, Xu Chang | [Abstract](https://arxiv.org/abs/2612.08793) · [PDF](https://arxiv.org/pdf/2612.08793) | rule-assigned |
+| 2026-12-04 | AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization | Si Wang, Yanjun Cao, Haojian Lu, Rong Xiong et al. | [Abstract](https://arxiv.org/abs/2612.06974) · [PDF](https://arxiv.org/pdf/2612.06974) | rule-assigned |
 | 2026-12-03 | STAR: Sensing Transport Across Regions for Robotic Gas Source Localization | Mengsheng Wang, Quanqi Zheng, Lei Chen | [Abstract](https://arxiv.org/abs/2612.05331) · [PDF](https://arxiv.org/pdf/2612.05331) | rule-assigned |
 | 2026-12-02 | GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry | Yuqing Wang, Xiaoji Niu, Yan Wang, Hailiang Tang et al. | [Abstract](https://arxiv.org/abs/2612.03749) · [PDF](https://arxiv.org/pdf/2612.03749) | rule-assigned |
 | 2026-12-01 | USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting | Thanh Nguyen Canh, Xiem HoangVan, Nak Young Chong | [Abstract](https://arxiv.org/abs/2612.01170) · [PDF](https://arxiv.org/pdf/2612.01170) | rule-assigned |
@@ -108,7 +128,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-25 | Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules | Max Burns, Maisha Khanum, Ethan T. Le, Lilian A. Olukutukei et al. | [Abstract](https://arxiv.org/abs/2611.35124) · [PDF](https://arxiv.org/pdf/2611.35124) | rule-assigned |
 | 2026-11-24 | Semidefinite Programming for Cold-Start GNSS Doppler-Based Alignment: A Comparison with Nonlinear Least Squares | Baoshan Song | [Abstract](https://arxiv.org/abs/2611.32715) · [PDF](https://arxiv.org/pdf/2611.32715) | rule-assigned |
 | 2026-11-24 | ROVO: Robust Rotation-Only Visual Odometry for UAVs at Low and Moderate Altitudes | Xiaokai Song, Li Zhang, Xichao Teng, Erting Pan et al. | [Abstract](https://arxiv.org/abs/2611.32475) · [PDF](https://arxiv.org/pdf/2611.32475) | rule-assigned |
-| 2026-11-23 | SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems | Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai et al. | [Abstract](https://arxiv.org/abs/2611.29912) · [PDF](https://arxiv.org/pdf/2611.29912) | rule-assigned |
+| 2026-11-23 | SuperNav-1.5: Structured Spatial Memory for Agentic Navigation Systems | Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai et al. | [Abstract](https://arxiv.org/abs/2611.29912) · [PDF](https://arxiv.org/pdf/2611.29912) | rule-assigned |
 | 2026-11-23 | STAR: Structure-Aware Temporal Action Recovery for Point Supervised Temporal Action Localization | Yawar Rehman, Min Young Kim | [Abstract](https://arxiv.org/abs/2611.30354) · [PDF](https://arxiv.org/pdf/2611.30354) | rule-assigned |
 | 2026-11-20 | Joint Optimization of Fleet Size, Localization Infrastructure, and Trajectories for Multi-AUV Persistent Monitoring | Jan Mikołajczyk, Jakub Bałenkowski, Maciej Borowiecki, Jan Ciecierski et al. | [Abstract](https://arxiv.org/abs/2611.27539) · [PDF](https://arxiv.org/pdf/2611.27539) | rule-assigned |
 | 2026-11-20 | Instant-LIVO: Efficient LiDAR-Inertial-Visual Odometry with Compact Geometry and a Bounded Single-Reference-Frame Map | Xinrui Wang, Ziwei Lan, Wenbin He, Mingjing Yang et al. | [Abstract](https://arxiv.org/abs/2611.27633) · [PDF](https://arxiv.org/pdf/2611.27633) | rule-assigned |
@@ -143,7 +163,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-29 | Smartphone Indoor Localization Enhanced by Hierarchical Multi-Sensor Context Recognition | Wenhui Feng, Muhan Weng, Jianyu Liu, Xiansheng Yang et al. | [Abstract](https://arxiv.org/abs/2610.39691) · [PDF](https://arxiv.org/pdf/2610.39691) | rule-assigned |
 | 2026-10-29 | RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning | Xueyuan Wei, Xuanxu Wang, Xudong Li, Yuping He et al. | [Abstract](https://arxiv.org/abs/2610.40207) · [PDF](https://arxiv.org/pdf/2610.40207) | rule-assigned |
 | 2026-10-29 | Information-Driven Collaborative Autonomy for Heterogeneous UAV/UGV Teams | Joshua Yuriv Pilipovsky | [Abstract](https://arxiv.org/abs/2610.39379) · [PDF](https://arxiv.org/pdf/2610.39379) | rule-assigned |
-| 2026-10-29 | AFast Robot Localization Method Based on Monte Carlo Sampling | He Zhaoqing, Hang Li, Xian Pu, Li Wang | [Abstract](https://arxiv.org/abs/2610.39708) · [PDF](https://arxiv.org/pdf/2610.39708) | rule-assigned |
+| 2026-10-29 | A Fast Robot Localization Method Based on Monte Carlo Sampling | He Zhaoqing, Hang Li, Xian Pu, Li Wang | [Abstract](https://arxiv.org/abs/2610.39708) · [PDF](https://arxiv.org/pdf/2610.39708) | rule-assigned |
 | 2026-10-27 | RESPLE2: Inertial-Informed Recursive Non-Uniform Spline Estimation for Multi-Sensor Odometry with Global Refinement | Ziyu Cao, William Talbot, Song Li, Pakpong Chirarattananon et al. | [Abstract](https://arxiv.org/abs/2610.37602) · [PDF](https://arxiv.org/pdf/2610.37602) | rule-assigned |
 | 2026-10-27 | Perceiving and Predicting Dynamic Sports: Spatiotemporal Intelligence in Vision Models for Egocentric Tennis Video | Tudor Braicu, Joseph DelPreto, Jared Boyer, Mónika Farsang et al. | [Abstract](https://arxiv.org/abs/2610.37619) · [PDF](https://arxiv.org/pdf/2610.37619) | rule-assigned |
 | 2026-10-27 | OpenJaws: An Open Hardware UMI Framework with Stereo Localization for Generalist Manipulation | Adithyavairavan Murali, Yash Oza, Karanbir Chahal, Neel Jawale et al. | [Abstract](https://arxiv.org/abs/2610.36598) · [PDF](https://arxiv.org/pdf/2610.36598) | rule-assigned |
@@ -602,6 +622,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-08-14 | BEASST: Behavioral Entropic Gradient based Adaptive Source Seeking for Mobile Robots | Donipolo Ghimire, Aamodh Suresh, Carlos Nieto-Granda, Solmaz S. Kia | [Abstract](https://arxiv.org/abs/2508.10363) · [PDF](https://arxiv.org/pdf/2508.10363) | rule-assigned |
 | 2025-08-13 | WiFi-based Global Localization in Large-Scale Environments Leveraging Structural Priors from osmAG | Xu Ma, Jiajie Zhang, Fujing Xie, Sören Schwertfeger | [Abstract](https://arxiv.org/abs/2508.10144) · [PDF](https://arxiv.org/pdf/2508.10144) | rule-assigned |
 | 2025-08-13 | WeatherPrompt: Multi-modality Representation Learning for All-Weather Drone Visual Geo-Localization | Jiahao Wen, Hang Yu, Zhedong Zheng | [Abstract](https://arxiv.org/abs/2508.09560) · [PDF](https://arxiv.org/pdf/2508.09560) | rule-assigned |
+| 2025-08-12 | Diffuse-OW3D: Towards Overcoming Geometric Bottlenecks in Open-World 3D Detection via Diffusion Denoising | Qi Liu, Yabei Li, Hongsong Wang, Lei He | [Abstract](https://arxiv.org/abs/2508.10935) · [PDF](https://arxiv.org/pdf/2508.10935) | rule-assigned |
 | 2025-08-08 | ReNiL: Event-Driven Pedestrian Bayesian Localization Using IMU for Real-World Applications | Kaixuan Wu, Yuanzhuo Xu, Zejun Zhang, Weiping Zhu et al. | [Abstract](https://arxiv.org/abs/2508.06053) · [PDF](https://arxiv.org/pdf/2508.06053) | rule-assigned |
 | 2025-08-08 | Graph-based Robot Localization Using a Graph Neural Network with a Floor Camera and a Feature Rich Industrial Floor | Dominik Brämer, Diana Kleingarn, Oliver Urbann | [Abstract](https://arxiv.org/abs/2508.06177) · [PDF](https://arxiv.org/pdf/2508.06177) | rule-assigned |
 | 2025-08-07 | A Multi-view Landmark Representation Approach with Application to GNSS-Visual-Inertial Odometry | Tong Hua, Jiale Han, Wei Ouyang | [Abstract](https://arxiv.org/abs/2508.05368) · [PDF](https://arxiv.org/pdf/2508.05368) | rule-assigned |
@@ -1173,13 +1194,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-15 | AEGIS-Net: Attention-guided Multi-Level Feature Aggregation for Indoor Place Recognition | Yuhang Ming, Jian Ma, Xingrui Yang, Weichen Dai et al. | [Abstract](https://arxiv.org/abs/2312.09538) · [PDF](https://arxiv.org/pdf/2312.09538) | rule-assigned |
 | 2023-12-12 | Restorebot: Towards an Autonomous Robotics Platform for Degraded Rangeland Restoration | Kristen Such, Harel Biggie, Christoffer Heckman | [Abstract](https://arxiv.org/abs/2312.07724) · [PDF](https://arxiv.org/pdf/2312.07724) | rule-assigned |
 | 2023-12-12 | Attacking the Loop: Adversarial Attacks on Graph-based Loop Closure Detection | Jonathan J. Y. Kim, Martin Urschler, Patricia J. Riddle, Jorg S. Wicker | [Abstract](https://arxiv.org/abs/2312.06991) · [PDF](https://arxiv.org/pdf/2312.06991) | rule-assigned |
-| 2023-12-06 | Radio Source Localization using Sparse Signal Measurements from Uncrewed Ground Vehicles | Asanka Perera, Vu Phi Tran, Sreenatha Anavatti, Kathryn Kasmarik et al. | [Abstract](https://arxiv.org/abs/2312.03493) · [PDF](https://arxiv.org/pdf/2312.03493) | rule-assigned |
-| 2023-12-05 | Time-Relative RTK-GNSS: GNSS Loop Closure in Pose Graph Optimization | Taro Suzuki | [Abstract](https://arxiv.org/abs/2312.02448) · [PDF](https://arxiv.org/pdf/2312.02448) | rule-assigned |
-| 2023-12-05 | Optimizing Fault-Tolerant Quality-Guaranteed Sensor Deployments for UAV Localization in Critical Areas via Computational Geometry | Marco Esposito, Toni Mancini, Enrico Tronci | [Abstract](https://arxiv.org/abs/2312.06667) · [PDF](https://arxiv.org/pdf/2312.06667) | rule-assigned |
-| 2023-12-05 | GNSS Odometry: Precise Trajectory Estimation Based on Carrier Phase Cycle Slip Estimation | Taro Suzuki | [Abstract](https://arxiv.org/abs/2312.02424) · [PDF](https://arxiv.org/pdf/2312.02424) | rule-assigned |
-| 2023-12-04 | SE-LIO: Semantics-enhanced Solid-State-LiDAR-Inertial Odometry for Tree-rich Environments | Tisheng Zhang, Linfu Wei, Hailiang Tang, Liqiang Wang et al. | [Abstract](https://arxiv.org/abs/2312.01809) · [PDF](https://arxiv.org/pdf/2312.01809) | rule-assigned |
-| 2023-12-04 | SchurVINS: Schur Complement-Based Lightweight Visual Inertial Navigation System | Yunfei Fan, Tianyu Zhao, Guidong Wang | [Abstract](https://arxiv.org/abs/2312.01616) · [PDF](https://arxiv.org/pdf/2312.01616) | rule-assigned |
-| 2023-12-04 | Implicit Learning of Scene Geometry from Poses for Global Localization | Mohammad Altillawi, Shile Li, Sai Manoj Prakhya, Ziyuan Liu et al. | [Abstract](https://arxiv.org/abs/2312.02029) · [PDF](https://arxiv.org/pdf/2312.02029) | rule-assigned |
 
 ---
 

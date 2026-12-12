@@ -1,12 +1,12 @@
 # Active Exploration & Information Gain · 主动探索与信息增益
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Motion%20Planning%20%26%20Exploration&specialty=Active%20Exploration%20%26%20Information%20Gain#research-workbench)
 
-> 155 conference papers · 632 recent arXiv papers
+> 174 conference papers · 638 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (155)
+## Conference papers (174)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -46,7 +46,26 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | SOE: Sample-Efficient Robot Policy Self-Improvement via On-Manifold Exploration | ICRA · Exploration | [Paper](https://arxiv.org/pdf/2509.19292) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696357) | rule-assigned |
 | 2026 | Spectral Decomposition of Inverse Dynamics for Fast Exploration in Model-Based Manipulation | ICRA · Exploration | [Paper](https://arxiv.org/pdf/2603.27796) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696637) | rule-assigned |
 | 2026 | U2E: Uncertainty-Aware Modeling and Uncertainty-Guided Exploration with Deep Ensemble for Quadrupedal Robot | ICRA · Quadruped | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696355) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696355) | rule-assigned |
-| 2025 | Reasoning in visual navigation of end-to-end trained agents: a dynamical systems approach | CVPR · Navigation | [Paper](https://arxiv.org/abs/2503.08306) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01131) | rule-assigned |
+| 2026 | 2-Explorer: Contiguity-Driven Task Allocation with Connectivity-Aware Task Representation for Decentralized Multi-UAV Exploration | IROS · Exploration | [Paper](https://arxiv.org/pdf/2603.07699) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776128) | rule-assigned |
+| 2026 | Beyond Frontiers: Scene-Anomaly Guided Autonomous Exploration | IROS · Exploration | [Paper](https://arxiv.org/pdf/2607.15828) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776393) | rule-assigned |
+| 2026 | Decentralized Scalable Exploration via Emergent Adaptive Lévy Walks on Minimal-Sensing Platforms | IROS · Exploration | [Paper](https://arxiv.org/pdf/2607.25195) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776789) | rule-assigned |
+| 2026 | Directional Constraints for Efficient Exploration in Safe Reinforcement Learning | IROS · Exploration | [Paper](https://arxiv.org/pdf/2607.12784) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777037) | rule-assigned |
+| 2026 | Evolutionary Exploration of Forest Soundscapes Using Text-to-Audio LLM and Ecoacoustic Indices | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS61738.2026.11776085) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776085) | rule-assigned |
+| 2026 | Factor Graph Guided Deep Reinforcement Learning for Uncertainty Aware SLAM Exploration | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS61738.2026.11776409) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776409) | rule-assigned |
+| 2026 | Keypose Exploration: Efficient Automatic Trajectory Labelling and Cross-Embodiment Policy Transfer | IROS · Exploration | [Paper](https://arxiv.org/pdf/2606.29028) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776958) | rule-assigned |
+| 2026 | Learning Contextual Motion Constraints for Object Rearrangement Exploration | IROS · Exploration | [Paper](https://arxiv.org/pdf/2611.12072) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776946) | rule-assigned |
+| 2026 | LOGICWorld: Automated Deep Logic Generation for Interactive Reasoning in Embodied Agents | IROS · Embodied Agent | [Paper](https://doi.org/10.1109/IROS61738.2026.11776488) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776488) | rule-assigned |
+| 2026 | Multi-Agent Off-World Exploration for Sparse Evidence Discovery via Gaussian Belief Mapping and Dual-Domain Coverage | IROS · Exploration | [Paper](https://arxiv.org/pdf/2603.07650) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777251) | rule-assigned |
+| 2026 | Physical Process-Informed Mapping for Interpretable Robotic Exploration of Natural Phenomena | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS61738.2026.11777091) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777091) | rule-assigned |
+| 2026 | Proprioceptive Safe Active Navigation and Exploration for Planetary Environments | IROS · Navigation | [Paper](https://arxiv.org/pdf/2603.08905) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776997) | rule-assigned |
+| 2026 | QDTraj: Exploration of Diverse Trajectory Primitives for Articulated Objects Robotic Manipulation | IROS · Exploration | [Paper](https://arxiv.org/pdf/2604.22551) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776622) | rule-assigned |
+| 2026 | RaFM-Nav: A Risk-Aware Flow Matching Framework for Collision-Free Visual Navigation | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777500) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777500) | rule-assigned |
+| 2026 | SenseExpo: Spatial Exploration and Navigation via Scene Estimation from Expeditious Predictive Operators | IROS · Navigation | [Paper](https://arxiv.org/pdf/2503.16000) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777390) | rule-assigned |
+| 2026 | Skeleton-Guided Spectral Graph Reinforcement Learning for Autonomous Robot Exploration in Multi-Scale Environments | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS61738.2026.11777233) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777233) | rule-assigned |
+| 2026 | SoftNav: Injecting 3D Scene Tokens into VLMs for Embodied Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2607.14586) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777291) | rule-assigned |
+| 2026 | Toward Source Navigation: A Time-Series Enhanced Monte Carlo Tree Search Method with Coordination Graphs | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776483) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776483) | rule-assigned |
+| 2026 | Why Cognitive Robotics Matters: Lessons from OntoAgent and LLM Deployment in HARMONIC for Safety-Critical Robot Teaming | IROS · Llm | [Paper](https://arxiv.org/pdf/2603.26730) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776095) | rule-assigned |
+| 2025 | Reasoning in visual navigation of end-to-end trained agents: a dynamical systems approach | CVPR · Navigation | [Paper](https://arxiv.org/pdf/2503.08306) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01131) | rule-assigned |
 | 2025 | SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation | CVPR · Navigation | [Paper](https://arxiv.org/abs/2511.21135) · [Index](https://dblp.org/rec/journals/corr/abs-2511-21135) | rule-assigned |
 | 2025 | Move to Understand a 3D Scene: Bridging Visual Grounding and Exploration for Efficient and Versatile Embodied Navigation | ICCV · Navigation | [Paper](https://arxiv.org/pdf/2507.04047) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00761) | rule-assigned |
 | 2025 | A Hierarchical Graph-Based Terrain-Aware Autonomous Navigation Approach for Complementary Multimodal Ground-Aerial Exploration | ICRA · Navigation | [Paper](https://arxiv.org/abs/2505.14859) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128079) | rule-assigned |
@@ -77,7 +96,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | PIPE Planner: Pathwise Information Gain with Map Predictions for Indoor Robot Exploration | IROS · Exploration | [Paper](https://arxiv.org/abs/2503.07504) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246190) | rule-assigned |
 | 2025 | RayFronts: Open-Set Semantic Ray Frontiers for Online Scene Understanding and Exploration | IROS · Exploration | [Paper](https://arxiv.org/pdf/2504.06994) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245813) | rule-assigned |
 | 2025 | REALMS2 - Resilient Exploration And Lunar Mapping System 2 – A Comprehensive Approach | IROS · Exploration | [Paper](https://orbilu.uni.lu/bitstream/10993/66190/1/main.pdf) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246516) | rule-assigned |
-| 2025 | Runtime Energy-Efficient Control Policy for Mobile Robots with Computing Workload and Battery Awareness | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS60139.2025.11246814) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246814) | rule-assigned |
+| 2025 | Runtime Energy-Efficient Control Policy for Mobile Robots with Computing Workload and Battery Awareness | IROS · Mobile Robot | [Paper](https://hdl.handle.net/11311/1334864) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246814) | rule-assigned |
 | 2025 | Scalable MARL for Cooperative Exploration with Dynamic Robot Populations via Graph-Based Information Aggregation | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS60139.2025.11246080) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246080) | rule-assigned |
 | 2025 | SENIOR: Efficient Query Selection and Preference-Guided Exploration in Preference-based Reinforcement Learning | IROS · Exploration | [Paper](https://arxiv.org/pdf/2506.14648) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247094) | rule-assigned |
 | 2025 | SIME: Enhancing Policy Self-Improvement with Modal-level Exploration | IROS · Exploration | [Paper](https://arxiv.org/pdf/2505.01396) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245841) | rule-assigned |
@@ -148,7 +167,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Efficient Exploration Using Extra Safety Budget in Constrained Policy Optimization | IROS · Exploration | [Paper](https://arxiv.org/pdf/2302.14339) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342149) | rule-assigned |
 | 2023 | Efficient Q-Learning over Visit Frequency Maps for Multi-Agent Exploration of Unknown Environments | IROS · Exploration | [Paper](https://arxiv.org/pdf/2307.16318) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341899) | rule-assigned |
 | 2023 | Grasp Region Exploration for 7-DoF Robotic Grasping in Cluttered Scenes | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS55552.2023.10341757) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341757) | rule-assigned |
-| 2023 | Human-Robot Collaboration for Unknown Flexible Surface Exploration and Treatment Based on Mesh Iterative Learning Control | IROS · Exploration | [Paper](https://figshare.com/articles/conference_contribution/Human-robot_collaboration_for_unknown_flexible_surface_exploration_and_treatment_based_on_mesh_iterative_learning_control/24470761) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341612) | rule-assigned |
+| 2023 | Human-Robot Collaboration for Unknown Flexible Surface Exploration and Treatment Based on Mesh Iterative Learning Control | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS55552.2023.10341612) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341612) | rule-assigned |
 | 2023 | L3MVN: Leveraging Large Language Models for Visual Target Navigation | IROS · Large Language Model | [Paper](https://research.rug.nl/en/publications/f18be2e4-7aa4-4d6e-8cfd-516654f76104) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342512) | rule-assigned |
 | 2023 | Learning-Augmented Model-Based Planning for Visual Exploration | IROS · Exploration | [Paper](https://arxiv.org/pdf/2211.07898) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341773) | rule-assigned |
 | 2023 | Nonprehensile Planar Manipulation through Reinforcement Learning with Multimodal Categorical Exploration | IROS · Exploration | [Paper](https://arxiv.org/pdf/2308.02459) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341629) | rule-assigned |
@@ -180,10 +199,21 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | UAV-miniUGV Hybrid System for Hidden Area Exploration and Manipulation | IROS · Exploration | [Paper](https://arxiv.org/pdf/2209.11704) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981957) | rule-assigned |
 | 2022 | Resilient Multi-Sensor Exploration of Multifarious Environments with a Team of Aerial Robots | RSS · Exploration | [Paper](https://doi.org/10.15607/rss.2022.xviii.004) · [Publisher](https://doi.org/10.15607/rss.2022.xviii.004) | rule-assigned |
 
-## Recent arXiv papers (632)
+## Recent arXiv papers (638)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | REVEAL: Agentic In-Hand Manipulation for Visual Exploration | Jiaju Yin, Ke Zhang, Zhenhui Zhang, Lixin Xu et al. | [Abstract](https://arxiv.org/abs/2612.16866) · [PDF](https://arxiv.org/pdf/2612.16866) | rule-assigned |
+| 2026-12-09 | PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation | Mingjie Han, Tongyun Li, Mingyang Yin, Hanzhe Yao et al. | [Abstract](https://arxiv.org/abs/2612.14496) · [PDF](https://arxiv.org/pdf/2612.14496) | rule-assigned |
+| 2026-12-08 | EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators | Jiamei Ren, Zihao Mao, Peng Qiu, Chao Wang et al. | [Abstract](https://arxiv.org/abs/2612.13083) · [PDF](https://arxiv.org/pdf/2612.13083) | rule-assigned |
+| 2026-12-08 | C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots | Sumin Hu, Yukang Cao, Rahul Moorthy Mahesh, Volkan Isler | [Abstract](https://arxiv.org/abs/2612.13812) · [PDF](https://arxiv.org/pdf/2612.13812) | rule-assigned |
+| 2026-12-07 | HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration | Rohit Menon, Saksham Gautam, Maren Bennewitz | [Abstract](https://arxiv.org/abs/2612.12086) · [PDF](https://arxiv.org/pdf/2612.12086) | rule-assigned |
+| 2026-12-06 | Self-Refining Scene Memory toward Open-World Robot Autonomy | Mingjie Zhang, Tengkai Zhuang, Xinlu Yan, Chengkai Wu et al. | [Abstract](https://arxiv.org/abs/2612.09451) · [PDF](https://arxiv.org/pdf/2612.09451) | rule-assigned |
+| 2026-12-05 | SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation | Jingzhi Huang, Junkai Huang, Yuhang Peng, Keyu Mu et al. | [Abstract](https://arxiv.org/abs/2612.08660) · [PDF](https://arxiv.org/pdf/2612.08660) | rule-assigned |
+| 2026-12-05 | Room-Mapping Robot: Comparing Frontier, RL and LLM Exploration | Yan-Ru Ju | [Abstract](https://arxiv.org/abs/2612.08579) · [PDF](https://arxiv.org/pdf/2612.08579) | rule-assigned |
+| 2026-12-05 | Progressive Feature and Knowledge Evolution for Continuous Understanding of Complex Open Worlds by Autonomous Robots | Hong Su | [Abstract](https://arxiv.org/abs/2612.08528) · [PDF](https://arxiv.org/pdf/2612.08528) | rule-assigned |
+| 2026-12-04 | Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics | Sam Padilla | [Abstract](https://arxiv.org/abs/2612.06920) · [PDF](https://arxiv.org/pdf/2612.06920) | rule-assigned |
+| 2026-12-04 | Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks | Sunggun Lee, Zachary Ravichandran, Hamed Hassani, George J. Pappas | [Abstract](https://arxiv.org/abs/2612.08233) · [PDF](https://arxiv.org/pdf/2612.08233) | rule-assigned |
 | 2026-12-03 | World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds | Haifei Liu, Peiyao Zhao, Shuhan Guo, Yaqing Wang | [Abstract](https://arxiv.org/abs/2612.05553) · [PDF](https://arxiv.org/pdf/2612.05553) | rule-assigned |
 | 2026-12-03 | Exploration through Splicing | Itay Hazan, Lior Wolf | [Abstract](https://arxiv.org/abs/2612.06076) · [PDF](https://arxiv.org/pdf/2612.06076) | rule-assigned |
 | 2026-12-03 | An Efficient Autonomous Exploration Method based on Frontier and Space Division for Quadrotors | Zhaoqi Wang, Haoxiang Chen, Jinting Liu, Kang Hu | [Abstract](https://arxiv.org/abs/2612.06079) · [PDF](https://arxiv.org/pdf/2612.06079) | rule-assigned |
@@ -811,11 +841,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-19 | Observation-Augmented Contextual Multi-Armed Bandits for Robotic Search and Exploration | Shohei Wakayama, Nisar Ahmed | [Abstract](https://arxiv.org/abs/2312.12583) · [PDF](https://arxiv.org/pdf/2312.12583) | rule-assigned |
 | 2023-12-18 | 3D exploration-based search for multiple targets using a UAV | Bilal Yousuf, Zsofia Lendek, Lucian Busoniu | [Abstract](https://arxiv.org/abs/2312.11424) · [PDF](https://arxiv.org/pdf/2312.11424) | rule-assigned |
 | 2023-12-17 | Practical Non-Intrusive GUI Exploration Testing with Visual-based Robotic Arms | Shengcheng Yu, Chunrong Fang, Mingzhe Du, Yuchen Ling et al. | [Abstract](https://arxiv.org/abs/2312.10655) · [PDF](https://arxiv.org/pdf/2312.10655) | rule-assigned |
-| 2023-12-08 | Spatial and Temporal Hierarchy for Autonomous Navigation using Active Inference in Minigrid Environment | Daria de Tinguy, Toon van de Maele, Tim Verbelen, Bart Dhoedt | [Abstract](https://arxiv.org/abs/2312.05058) · [PDF](https://arxiv.org/pdf/2312.05058) | rule-assigned |
-| 2023-12-06 | Understanding Representations Pretrained with Auxiliary Losses for Embodied Agent Planning | Yuxuan Li, Luca Weihs | [Abstract](https://arxiv.org/abs/2312.10069) · [PDF](https://arxiv.org/pdf/2312.10069) | rule-assigned |
-| 2023-12-06 | Search Strategies for Self-driving Laboratories with Pending Experiments | Hao Wen, Jakob Zeitler, Connor Rupnow | [Abstract](https://arxiv.org/abs/2312.03466) · [PDF](https://arxiv.org/pdf/2312.03466) | rule-assigned |
-| 2023-12-05 | MASP: Scalable GNN-based Planning for Multi-Agent Navigation | Xinyi Yang, Xinting Yang, Chao Yu, Jiayu Chen et al. | [Abstract](https://arxiv.org/abs/2312.02522) · [PDF](https://arxiv.org/pdf/2312.02522) | rule-assigned |
-| 2023-12-04 | I-PHYRE: Interactive Physical Reasoning | Shiqian Li, Kewen Wu, Chi Zhang, Yixin Zhu | [Abstract](https://arxiv.org/abs/2312.03009) · [PDF](https://arxiv.org/pdf/2312.03009) | rule-assigned |
 
 ---
 

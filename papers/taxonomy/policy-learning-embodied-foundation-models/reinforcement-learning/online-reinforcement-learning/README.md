@@ -1,12 +1,12 @@
 # Online Reinforcement Learning · 在线强化学习
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Reinforcement%20Learning&specialty=Online%20Reinforcement%20Learning#research-workbench)
 
-> 55 conference papers · 1,190 recent arXiv papers
+> 63 conference papers · 1,193 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (55)
+## Conference papers (63)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -31,6 +31,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Masked IRL: LLM-Guided Reward Disambiguation from Demonstrations and Language | ICRA · Llm | [Paper](https://arxiv.org/pdf/2511.14565) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696140) | rule-assigned |
 | 2026 | RoboMorph: Evolving Robot Morphology using Large Language Models | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2407.08626) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696020) | rule-assigned |
 | 2026 | Using Non-Expert Data to Robustify Imitation Learning via Offline Reinforcement Learning | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2510.19495) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696132) | rule-assigned |
+| 2026 | A Neuromorphic Reinforcement Learning Framework for Efficient Pathfinding in Robotic Mobile Fulfillment Systems | IROS · Llm | [Paper](https://arxiv.org/pdf/2606.20031) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776775) | rule-assigned |
+| 2026 | Embodied Human Simulation for Quantitative Design and Analysis of Interactive Robotics | IROS · Simulation | [Paper](https://arxiv.org/pdf/2603.09218) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776883) | rule-assigned |
+| 2026 | Graph-Constrained Task Scheduling for Mobile Robots via Reinforcement Learning | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS61738.2026.11777199) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777199) | rule-assigned |
+| 2026 | IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner | IROS · Dynamics Model | [Paper](https://doi.org/10.1109/IROS61738.2026.11776696) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776696) | rule-assigned |
+| 2026 | Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials | IROS · Contact Rich | [Paper](https://arxiv.org/pdf/2603.10979) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776664) | rule-assigned |
+| 2026 | Novelty Adaptation Through Hybrid Large Language Model (LLM)-Symbolic Planning and LLM-guided Reinforcement Learning | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2603.11351) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777163) | rule-assigned |
+| 2026 | VLA-RL: Towards Masterful and General Robotic Manipulation with Scalable Reinforcement Learning | IROS · Vla | [Paper](https://arxiv.org/pdf/2505.18719) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776895) | rule-assigned |
+| 2026 | Warming-up and Shaping Robot Policy Learning with Large Language Model-Based Critic Feedback | IROS · Large Language Model | [Paper](https://doi.org/10.1109/IROS61738.2026.11776942) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776942) | rule-assigned |
 | 2025 | Automated Hybrid Reward Scheduling Via Large Language Models for Robotic Skill Learning | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2505.02483) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127726) | rule-assigned |
 | 2025 | Deep Reinforcement Learning for Coordinated Payload Transport in Biped-Wheeled Robots | ICRA · Biped | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127939) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127939) | rule-assigned |
 | 2025 | Dynamic Object Goal Pushing with Mobile Manipulators Through Model-Free Constrained Reinforcement Learning | ICRA · Object Goal | [Paper](https://arxiv.org/pdf/2502.01546) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128166) | rule-assigned |
@@ -80,10 +88,23 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | How to Spend Your Robot Time: Bridging Kickstarting and Offline Reinforcement Learning for Vision-based Robotic Manipulation | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2205.03353) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981126) | rule-assigned |
 | 2022 | Impact Makes a Sound and Sound Makes an Impact: Sound Guides Representations and Explorations | IROS · Exploration | [Paper](https://arxiv.org/pdf/2208.02680) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981510) | rule-assigned |
 
-## Recent arXiv papers (1,190)
+## Recent arXiv papers (1,193)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events | Zijian Wu, Mazeyu Ji, Yuelei Li, Xinglei Yu et al. | [Abstract](https://arxiv.org/abs/2612.17163) · [PDF](https://arxiv.org/pdf/2612.17163) | rule-assigned |
+| 2026-12-10 | Live Imitation: Robot Learning in Minutes | Aneesh Muppidi, Lars Ankile, John Hua Yao, Ajay Sridhar et al. | [Abstract](https://arxiv.org/abs/2612.16126) · [PDF](https://arxiv.org/pdf/2612.16126) | rule-assigned |
+| 2026-12-10 | L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning | Musabbir Al Momit, Sajan Bhujel, Alex Lowenstein, Jielun Zhang et al. | [Abstract](https://arxiv.org/abs/2612.17077) · [PDF](https://arxiv.org/pdf/2612.17077) | rule-assigned |
+| 2026-12-09 | Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use | Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang et al. | [Abstract](https://arxiv.org/abs/2612.15470) · [PDF](https://arxiv.org/pdf/2612.15470) | rule-assigned |
+| 2026-12-09 | Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer | Jiayi Zhao, Haitong He, Kangyu Huang, Pucheng Shao et al. | [Abstract](https://arxiv.org/abs/2612.14348) · [PDF](https://arxiv.org/pdf/2612.14348) | rule-assigned |
+| 2026-12-09 | Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning | Sehyeok Kang, Se-Young Yun | [Abstract](https://arxiv.org/abs/2612.14359) · [PDF](https://arxiv.org/pdf/2612.14359) | rule-assigned |
+| 2026-12-08 | PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience | Shenghan Lin, Qicheng Xu, Zhecheng Yuan, Xiangchen Tian et al. | [Abstract](https://arxiv.org/abs/2612.13002) · [PDF](https://arxiv.org/pdf/2612.13002) | rule-assigned |
+| 2026-12-08 | FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL | Lin Yao | [Abstract](https://arxiv.org/abs/2612.13580) · [PDF](https://arxiv.org/pdf/2612.13580) | rule-assigned |
+| 2026-12-07 | PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion | Dohun Lim, Sungchan Kim | [Abstract](https://arxiv.org/abs/2612.10992) · [PDF](https://arxiv.org/pdf/2612.10992) | rule-assigned |
+| 2026-12-07 | DARL-Pack: Dual-Attention Reinforcement Learning for Online 3D Bin Packing in Robotic Palletizing | Beomjoon Lee, Wook Ko, Changjoo Nam | [Abstract](https://arxiv.org/abs/2612.10919) · [PDF](https://arxiv.org/pdf/2612.10919) | rule-assigned |
+| 2026-12-06 | Closing the Replay-Policy Loop: Adaptive Replay Curriculum and Future-Guided Policy Optimization for Online Goal-Conditioned Reinforcement Learning | Xuerui Wang, Haodong Lu, Jintao Rong, Bolin Ren et al. | [Abstract](https://arxiv.org/abs/2612.09383) · [PDF](https://arxiv.org/pdf/2612.09383) | rule-assigned |
+| 2026-12-05 | Vision-based reinforcement learning framework for real-time control of extrusion-based bioprinting | Usman Haider, Lukasz Szemet, Daniel Kelly, Vasileios Sergis et al. | [Abstract](https://arxiv.org/abs/2612.09139) · [PDF](https://arxiv.org/pdf/2612.09139) | rule-assigned |
+| 2026-12-03 | Learning to Catch a Rocket Booster with Residual Reinforcement Learning | Tanay Kumar, Priyank Dubey | [Abstract](https://arxiv.org/abs/2612.06528) · [PDF](https://arxiv.org/pdf/2612.06528) | rule-assigned |
 | 2026-12-03 | From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training | Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu et al. | [Abstract](https://arxiv.org/abs/2612.05163) · [PDF](https://arxiv.org/pdf/2612.05163) | rule-assigned |
 | 2026-12-03 | Fast-RUA: Post-Training a Real-Time Robot-Use Agent | Yanjiang Guo, Haodong Yan, Zhide Zhong, Tun Ban et al. | [Abstract](https://arxiv.org/abs/2612.06021) · [PDF](https://arxiv.org/pdf/2612.06021) | rule-assigned |
 | 2026-12-03 | Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment | Wenkai Guo, Peizhi Tang, Yukun Bai, Ziming Yan et al. | [Abstract](https://arxiv.org/abs/2612.05844) · [PDF](https://arxiv.org/pdf/2612.05844) | rule-assigned |
@@ -138,6 +159,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-02 | D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models | Marius Memmel, Shawn Yin, Urvi Rutia, Angad Wadhwa et al. | [Abstract](https://arxiv.org/abs/2611.03622) · [PDF](https://arxiv.org/pdf/2611.03622) | rule-assigned |
 | 2026-10-31 | Hi-CoLA: High Confidence Lower Bound Approximation Based Reinforcement Learning for Flex-Route Transit Operation Control | Qi Kang, Haris N. Koutsopoulos, Hongliang Guo, Jinhua Zhao | [Abstract](https://arxiv.org/abs/2611.01071) · [PDF](https://arxiv.org/pdf/2611.01071) | rule-assigned |
 | 2026-10-30 | ResMerge: Residual Policy Learning and Merging for Continual Adaptation of Pre-trained Robot Policies | Kefei Zhu, Lingyun Xu, Yue Xin, Xiaoqi Li et al. | [Abstract](https://arxiv.org/abs/2610.41663) · [PDF](https://arxiv.org/pdf/2610.41663) | rule-assigned |
+| 2026-10-30 | OpenCDA-MARL: A Unified Benchmarking Framework for Cooperative Autonomous Intersection Management with Multi-Agent Reinforcement Learning | Lihao Guo, Louis Liu, Jiahao Tang, Bo Liu et al. | [Abstract](https://arxiv.org/abs/2612.11749) · [PDF](https://arxiv.org/pdf/2612.11749) | rule-assigned |
 | 2026-10-30 | FOCUS: First-Order Control Using Optimal Transport Supervision for Imitation from Observations | João A. Cândido Ramos, Lionel Blondé, Hugues Vinzant, Jacopo Castellini et al. | [Abstract](https://arxiv.org/abs/2610.41540) · [PDF](https://arxiv.org/pdf/2610.41540) | rule-assigned |
 | 2026-10-29 | Event2Reward: Learning Robotic Rewards from Progress Relations | Junnan Nie, Zitian Fan, Jiachen Zhang, Junyi Lao et al. | [Abstract](https://arxiv.org/abs/2610.39212) · [PDF](https://arxiv.org/pdf/2610.39212) | rule-assigned |
 | 2026-10-28 | Force-Driven Hook Disassembly via Constraint-Aware Object-Centric Reinforcement Learning | Nadeen Elhadad, Takuya Kiyokawa, Kensuke Harada | [Abstract](https://arxiv.org/abs/2610.38513) · [PDF](https://arxiv.org/pdf/2610.38513) | rule-assigned |
@@ -341,7 +363,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-15 | Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning | Tung M. Luu, Hwanhee Kim, Younghwan Lee, Chang D. Yoo | [Abstract](https://arxiv.org/abs/2606.16856) · [PDF](https://arxiv.org/pdf/2606.16856) | rule-assigned |
 | 2026-06-15 | Steering Generative Reinforcement Learning into Stable Robotic Controller | Yixuan Wang, Shutong Ding, Ke Hu, Tianxiang Gui et al. | [Abstract](https://arxiv.org/abs/2606.16572) · [PDF](https://arxiv.org/pdf/2606.16572) | rule-assigned |
 | 2026-06-15 | Pride and Prejudice: Toward an Information-Theoretic Framework for Mutually Communicative Driver Behavior Modeling | Tingjun Li, Nan Xu, Shuo Feng, Hassan Askari et al. | [Abstract](https://arxiv.org/abs/2606.16735) · [PDF](https://arxiv.org/pdf/2606.16735) | rule-assigned |
-| 2026-06-15 | MotionPyramid: Hierarchical Motion Representation and Residual Interfaces | Gao Zhu, Zaishuo Xia, Yubei Chen | [Abstract](https://arxiv.org/abs/2606.20705) · [PDF](https://arxiv.org/pdf/2606.20705) | rule-assigned |
 | 2026-06-15 | Direction-Conditioned Policies via Compositional Subgoal Scoring for Online Goal-Conditioned Reinforcement Learning | S K Swaminathan, Damiya Gondha, Theyanesh Eswaramoorthy Rajahkrishnan, Aritra Hazra | [Abstract](https://arxiv.org/abs/2606.16515) · [PDF](https://arxiv.org/pdf/2606.16515) | rule-assigned |
 | 2026-06-15 | Agile Fall Recovery for Quadrotors with Bidirectional Thrust via Reinforcement Learning | Anke Zhao, Yuhang Zhong, Kenghou Hoi, Junyu Mou et al. | [Abstract](https://arxiv.org/abs/2606.16513) · [PDF](https://arxiv.org/pdf/2606.16513) | rule-assigned |
 | 2026-06-13 | Reinforcement Learning-Guided Retrieval with Soft Fusion for Robust Multimodal Imitation Learning under Missing Modalities | Hassan Ismkhan, Hamid Bouchahcia | [Abstract](https://arxiv.org/abs/2606.15514) · [PDF](https://arxiv.org/pdf/2606.15514) | rule-assigned |
@@ -635,7 +656,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-10-11 | Taxonomy and Trends in Reinforcement Learning for Robotics and Control Systems: A Structured Review | Kumater Ter, Abolanle Adetifa, Daniel Udekwe | [Abstract](https://arxiv.org/abs/2510.21758) · [PDF](https://arxiv.org/pdf/2510.21758) | rule-assigned |
 | 2025-10-10 | Obstacle Avoidance using Dynamic Movement Primitives and Reinforcement Learning | Dominik Urbaniak, Alejandro Agostini, Pol Ramon, Jan Rosell et al. | [Abstract](https://arxiv.org/abs/2510.09254) · [PDF](https://arxiv.org/pdf/2510.09254) | rule-assigned |
 | 2025-10-09 | Zero-Shot Policy Transfer in Reinforcement Learning using Buckingham's Pi Theorem | Francisco Pascoa, Ian Lalonde, Alexandre Girard | [Abstract](https://arxiv.org/abs/2510.08768) · [PDF](https://arxiv.org/pdf/2510.08768) | rule-assigned |
-| 2025-10-09 | Gaze on the Prize: Shaping Visual Attention with Return-Guided Contrastive Learning | Andrew Lee, Ian Chuang, Dechen Gao, Kai Fukazawa et al. | [Abstract](https://arxiv.org/abs/2510.08442) · [PDF](https://arxiv.org/pdf/2510.08442) | rule-assigned |
+| 2025-10-09 | Gaze on the Prize: Shaping Visual Attention with Return-Guided Contrastive Learning | Andrew Lee, Ian Chuang, Shuo Han, Kai Fukazawa et al. | [Abstract](https://arxiv.org/abs/2510.08442) · [PDF](https://arxiv.org/pdf/2510.08442) | rule-assigned |
 | 2025-10-08 | HyPlan: Hybrid Learning-Assisted Planning Under Uncertainty for Safe Autonomous Driving | Donald Pfaffmann, Matthias Klusch, Marcel Steinmetz | [Abstract](https://arxiv.org/abs/2510.07210) · [PDF](https://arxiv.org/pdf/2510.07210) | rule-assigned |
 | 2025-10-07 | Oracle-Guided Masked Contrastive Reinforcement Learning for Visuomotor Policies | Yuhang Zhang, Jiaping Xiao, Chao Yan, Mir Feroskhan | [Abstract](https://arxiv.org/abs/2510.05692) · [PDF](https://arxiv.org/pdf/2510.05692) | rule-assigned |
 | 2025-10-07 | Information-Theoretic Policy Pre-Training with Empowerment | Moritz Schneider, Robert Krug, Narunas Vaskevicius, Luigi Palmieri et al. | [Abstract](https://arxiv.org/abs/2510.05996) · [PDF](https://arxiv.org/pdf/2510.05996) | rule-assigned |
@@ -1264,16 +1285,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-14 | LiFT: Unsupervised Reinforcement Learning with Foundation Models as Teachers | Taewook Nam, Juyong Lee, Jesse Zhang, Sung Ju Hwang et al. | [Abstract](https://arxiv.org/abs/2312.08958) · [PDF](https://arxiv.org/pdf/2312.08958) | rule-assigned |
 | 2023-12-14 | HiER: Highlight Experience Replay for Boosting Off-Policy Reinforcement Learning Agents | Dániel Horváth, Jesús Bujalance Martín, Ferenc Gábor Erdős, Zoltán Istenes et al. | [Abstract](https://arxiv.org/abs/2312.09394) · [PDF](https://arxiv.org/pdf/2312.09394) | rule-assigned |
 | 2023-12-12 | Sequential Planning in Large Partially Observable Environments guided by LLMs | Swarna Kamal Paul | [Abstract](https://arxiv.org/abs/2312.07368) · [PDF](https://arxiv.org/pdf/2312.07368) | rule-assigned |
-| 2023-12-11 | Scalable Decentralized Cooperative Platoon using Multi-Agent Deep Reinforcement Learning | Ahmed Abdelrahman, Omar M. Shehata, Yarah Basyoni, Elsayed I. Morgan | [Abstract](https://arxiv.org/abs/2312.06858) · [PDF](https://arxiv.org/pdf/2312.06858) | rule-assigned |
-| 2023-12-11 | Partial End-to-end Reinforcement Learning for Robustness Against Modelling Error in Autonomous Racing | Andrew Murdoch, Johannes Cornelius Schoeman, Hendrik Willem Jordaan | [Abstract](https://arxiv.org/abs/2312.06406) · [PDF](https://arxiv.org/pdf/2312.06406) | rule-assigned |
-| 2023-12-10 | Synergizing Quality-Diversity with Descriptor-Conditioned Reinforcement Learning | Maxence Faldor, Félix Chalumeau, Manon Flageat, Antoine Cully | [Abstract](https://arxiv.org/abs/2401.08632) · [PDF](https://arxiv.org/pdf/2401.08632) | rule-assigned |
-| 2023-12-10 | Graph-based Prediction and Planning Policy Network (GP3Net) for scalable self-driving in dynamic environments using Deep Reinforcement Learning | Jayabrata Chowdhury, Venkataramanan Shivaraman, Suresh Sundaram, P B Sujit | [Abstract](https://arxiv.org/abs/2312.05784) · [PDF](https://arxiv.org/pdf/2312.05784) | rule-assigned |
-| 2023-12-08 | Robotic Control of the Deformation of Soft Linear Objects Using Deep Reinforcement Learning | Mélodie Hani Daniel Zakaria, Miguel Aranda, Laurent Lequièvre, Sébastien Lengagne et al. | [Abstract](https://arxiv.org/abs/2312.05056) · [PDF](https://arxiv.org/pdf/2312.05056) | rule-assigned |
-| 2023-12-08 | Learning to Fly Omnidirectional Micro Aerial Vehicles with an End-To-End Control Network | Eugenio Cuniato, Olov Andersson, Helen Oleynikova, Roland Siegwart et al. | [Abstract](https://arxiv.org/abs/2312.05125) · [PDF](https://arxiv.org/pdf/2312.05125) | rule-assigned |
-| 2023-12-07 | Multi Actor-Critic DDPG for Robot Action Space Decomposition: A Framework to Control Large 3D Deformation of Soft Linear Objects | Mélodie Daniel, Aly Magassouba, Miguel Aranda, Laurent Lequièvre et al. | [Abstract](https://arxiv.org/abs/2312.04308) · [PDF](https://arxiv.org/pdf/2312.04308) | rule-assigned |
-| 2023-12-05 | RL-Based Cargo-UAV Trajectory Planning and Cell Association for Minimum Handoffs, Disconnectivity, and Energy Consumption | Nesrine Cherif, Wael Jaafar, Halim Yanikomeroglu, Abbas Yongacoglu | [Abstract](https://arxiv.org/abs/2312.02478) · [PDF](https://arxiv.org/pdf/2312.02478) | rule-assigned |
-| 2023-12-04 | Integrated Drill Boom Hole-Seeking Control via Reinforcement Learning | Haoqi Yan, Haoyuan Xu, Hongbo Gao, Fei Ma et al. | [Abstract](https://arxiv.org/abs/2312.01836) · [PDF](https://arxiv.org/pdf/2312.01836) | rule-assigned |
-| 2023-12-04 | Autonomous and Adaptive Role Selection for Multi-robot Collaborative Area Search Based on Deep Reinforcement Learning | Lina Zhu, Jiyu Cheng, Hao Zhang, Zhichao Cui et al. | [Abstract](https://arxiv.org/abs/2312.01747) · [PDF](https://arxiv.org/pdf/2312.01747) | rule-assigned |
 
 ---
 

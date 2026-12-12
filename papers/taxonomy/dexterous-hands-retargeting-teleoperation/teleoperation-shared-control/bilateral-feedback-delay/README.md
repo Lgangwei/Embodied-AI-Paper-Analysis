@@ -1,12 +1,12 @@
 # Bilateral Feedback & Delay · 双向力反馈与延迟处理
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Teleoperation%20%26%20Shared%20Control&specialty=Bilateral%20Feedback%20%26%20Delay#research-workbench)
 
-> 10 conference papers · 52 recent arXiv papers
+> 11 conference papers · 52 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,11 +20,12 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (10)
+## Conference papers (11)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | A Dual-Channel Framework for Blind Perceptual Quality Assessment in Bilateral Teleoperation | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/icra57385.2026.11697224) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697224) | rule-assigned |
+| 2026 | Bi-AQUA: Bilateral Control-Based Imitation Learning for Underwater Robot Arms via Lighting-Aware Action Chunking with Transformers | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2511.16050) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776730) | rule-assigned |
 | 2025 | DABI: Evaluation of Data Augmentation Methods Using Downsampling in Bilateral Control-Based Imitation Learning with Images | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2410.04370) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128686) | rule-assigned |
 | 2025 | Passivity Filters for Bilateral Teleoperation with Variable Impedance Control | ICRA · Teleoperation | [Paper](https://hal.science/hal-05156618v1/document) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128576) | rule-assigned |
 | 2025 | Perfectly Undetectable False Data Injection Attacks on Encrypted Bilateral Teleoperation System based on Dynamic Symmetry and Malleability | ICRA · Teleoperation | [Paper](https://arxiv.org/pdf/2409.13061) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128026) | rule-assigned |
@@ -33,7 +34,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Learning Variable Compliance Control From a Few Demonstrations for Bimanual Robot with Haptic Feedback Teleoperation System | IROS · Bimanual | [Paper](https://arxiv.org/pdf/2406.14990) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801731) | rule-assigned |
 | 2024 | SNU-Avatar Haptic Glove: Novel Modularized Haptic Glove via Trigonometric Series Elastic Actuators | IROS · Haptic Glove | [Paper](https://doi.org/10.1109/IROS58592.2024.10802590) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802590) | rule-assigned |
 | 2023 | HaPPArray: Haptic Pneumatic Pouch Array for Feedback in handheld Robots | ICRA · In Hand | [Paper](https://doi.org/10.1109/ICRA48891.2023.10160648) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160648) | rule-assigned |
-| 2022 | Towards 6DoF Bilateral Teleoperation of an Omnidirectional Aerial Vehicle for Aerial Physical Interaction | ICRA · Teleoperation | [Paper](https://arxiv.org/abs/2203.03177) · [Index](https://dblp.org/rec/conf/icra/AllenspachLTS22) | rule-assigned |
+| 2022 | Towards 6DoF Bilateral Teleoperation of an Omnidirectional Aerial Vehicle for Aerial Physical Interaction | ICRA · Teleoperation | [Paper](https://arxiv.org/abs/2203.03177) · [Index](https://dblp.org/rec/journals/corr/abs-2203-03177) | rule-assigned |
 
 ## Recent arXiv papers (52)
 

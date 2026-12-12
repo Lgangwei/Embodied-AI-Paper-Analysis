@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题 · arXiv 2023
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
 
-> 22 papers · complete list for this taxonomy leaf
+> 14 papers · complete list for this taxonomy leaf
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -24,11 +24,3 @@
 | 2023-12-17 | Bridging Language and Action: A Survey of Language-Conditioned Robot Manipulation | Xiangtong Yao, Hongkuan Zhou, Oier Mees, Yuan Meng et al. | [Abstract](https://arxiv.org/abs/2312.10807) · [PDF](https://arxiv.org/pdf/2312.10807) | needs-review |
 | 2023-12-15 | Multi-Layered Reasoning from a Single Viewpoint for Learning See-Through Grasping | Fang Wan, Chaoyang Song | [Abstract](https://arxiv.org/abs/2312.09822) · [PDF](https://arxiv.org/pdf/2312.09822) | needs-review |
 | 2023-12-14 | Detecting Grasping Sites in a Martian Lava Tube: Multi-Stage Perception Trade Study for ReachBot | Julia Di | [Abstract](https://arxiv.org/abs/2312.09302) · [PDF](https://arxiv.org/pdf/2312.09302) | needs-review |
-| 2023-12-11 | DiffVL: Scaling Up Soft Body Manipulation using Vision-Language Driven Differentiable Physics | Zhiao Huang, Feng Chen, Yewen Pu, Chunru Lin et al. | [Abstract](https://arxiv.org/abs/2312.06408) · [PDF](https://arxiv.org/pdf/2312.06408) | needs-review |
-| 2023-12-11 | Adaptive Shape-Servoing for Vision-based Robotic Manipulation with Model Estimation and Performance Regulation | Fangqing Chen | [Abstract](https://arxiv.org/abs/2312.06340) · [PDF](https://arxiv.org/pdf/2312.06340) | needs-review |
-| 2023-12-10 | Language-Conditioned Semantic Search-Based Policy for Robotic Manipulation Tasks | Jannik Sheikh, Andrew Melnik, Gora Chand Nandi, Robert Haschke | [Abstract](https://arxiv.org/abs/2312.05925) · [PDF](https://arxiv.org/pdf/2312.05925) | needs-review |
-| 2023-12-08 | Minimizing Robot Digging Times to Retrieve Bins in Robotic-Based Compact Storage and Retrieval Systems | Anni Yue, Stephen L. Smith | [Abstract](https://arxiv.org/abs/2312.05338) · [PDF](https://arxiv.org/pdf/2312.05338) | needs-review |
-| 2023-12-07 | PlayFusion: Skill Acquisition via Diffusion from Language-Annotated Play | Lili Chen, Shikhar Bahl, Deepak Pathak | [Abstract](https://arxiv.org/abs/2312.04549) · [PDF](https://arxiv.org/pdf/2312.04549) | needs-review |
-| 2023-12-06 | Geometry Matching for Multi-Embodiment Grasping | Maria Attarian, Muhammad Adil Asif, Jingzhou Liu, Ruthrash Hari et al. | [Abstract](https://arxiv.org/abs/2312.03864) · [PDF](https://arxiv.org/pdf/2312.03864) | needs-review |
-| 2023-12-06 | Deep Learning for Koopman-based Dynamic Movement Primitives | Tyler Han, Carl Glen Henshaw | [Abstract](https://arxiv.org/abs/2312.03328) · [PDF](https://arxiv.org/pdf/2312.03328) | needs-review |
-| 2023-12-04 | Multi-Agent Behavior Retrieval: Retrieval-Augmented Policy Training for Cooperative Push Manipulation by Mobile Robots | So Kuroki, Mai Nishimura, Tadashi Kozuno | [Abstract](https://arxiv.org/abs/2312.02008) · [PDF](https://arxiv.org/pdf/2312.02008) | needs-review |

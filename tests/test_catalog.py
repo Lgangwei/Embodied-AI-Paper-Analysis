@@ -36,9 +36,8 @@ class CatalogContractTests(unittest.TestCase):
         errors, _ = AUDIT.validate_catalog(self.catalog)
         self.assertEqual(errors, [])
 
-    def test_catalog_is_a_large_bounded_census(self) -> None:
+    def test_catalog_is_a_large_census(self) -> None:
         self.assertGreaterEqual(len(self.papers), 3000)
-        self.assertLessEqual(len(self.papers), 5000)
 
     def test_recent_arxiv_full_audit(self) -> None:
         errors, _ = AUDIT.validate_arxiv(self.catalog, self.arxiv)
@@ -226,6 +225,8 @@ class CatalogContractTests(unittest.TestCase):
     def test_research_workbench_contract(self) -> None:
         index = (ROOT / "index.html").read_text(encoding="utf-8")
         app = (ROOT / "assets" / "app.js").read_text(encoding="utf-8")
+        status = json.loads((ROOT / "data" / "catalog_status.json").read_text(encoding="utf-8"))
+        self.assertIn(f"index synced {status['documents_updated_on']}</span>", index)
         for marker in (
             'id="research-workbench"',
             'id="corpus-filters"',

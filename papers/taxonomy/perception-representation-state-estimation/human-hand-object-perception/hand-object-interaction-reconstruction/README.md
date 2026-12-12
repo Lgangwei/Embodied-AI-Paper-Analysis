@@ -1,12 +1,12 @@
 # Hand-object Interaction Reconstruction · 手—物交互重建
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Human%20%26%20Hand-object%20Perception&specialty=Hand-object%20Interaction%20Reconstruction#research-workbench)
 
-> 8 conference papers · 17 recent arXiv papers
+> 8 conference papers · 18 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -33,7 +33,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | HandNeRF: Learning to Reconstruct Hand-Object Interaction Scene from a Single RGB Image | ICRA · Hand Object | [Paper](https://arxiv.org/pdf/2309.07891) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611230) | rule-assigned |
 | 2024 | HandyPriors: Physically Consistent Perception of Hand-Object Interactions with Differentiable Priors | ICRA · Hand Object | [Paper](https://arxiv.org/pdf/2311.16552) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610748) | rule-assigned |
 
-## Recent arXiv papers (17)
+## Recent arXiv papers (18)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-30 | SHOW3D: Capturing Scenes of 3D Hands and Objects in the Wild | Patrick Rim, Kevin Harris, Braden Copple, Shangchen Han et al. | [Abstract](https://arxiv.org/abs/2603.28760) · [PDF](https://arxiv.org/pdf/2603.28760) | rule-assigned |
 | 2026-03-21 | Glove2Hand: Synthesizing Natural Hand-Object Interaction from Multi-Modal Sensing Gloves | Xinyu Zhang, Ziyi Kou, Chuan Qin, Mia Huang et al. | [Abstract](https://arxiv.org/abs/2603.20850) · [PDF](https://arxiv.org/pdf/2603.20850) | rule-assigned |
 | 2026-02-04 | AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation | Jin-Chuan Shi, Binhong Ye, Tao Liu, Junzhe He et al. | [Abstract](https://arxiv.org/abs/2602.04672) · [PDF](https://arxiv.org/pdf/2602.04672) | rule-assigned |
+| 2026-01-26 | PhDHOI: Physics-Driven Executable Hand-Object Interaction via Physics-in-the-Loop Optimization | Byeonggyeol Choi, Woojin Oh, Youngbo Song, Jongwoo Lim | [Abstract](https://arxiv.org/abs/2601.18121) · [PDF](https://arxiv.org/pdf/2601.18121) | rule-assigned |
 | 2025-11-17 | Uni-Hand: Universal Hand Motion Forecasting in Egocentric Views | Junyi Ma, Wentao Bao, Jingyi Xu, Guanzhong Sun et al. | [Abstract](https://arxiv.org/abs/2511.12878) · [PDF](https://arxiv.org/pdf/2511.12878) | rule-assigned |
 | 2025-02-28 | FunHOI: Annotation-Free 3D Hand-Object Interaction Generation via Functional Text Guidance | Yongqi Tian, Xueyu Sun, Haoyuan He, jianlei Wang et al. | [Abstract](https://arxiv.org/abs/2502.20805) · [PDF](https://arxiv.org/pdf/2502.20805) | rule-assigned |
 | 2024-09-12 | Hand-Object Interaction Pretraining from Videos | Himanshu Gaurav Singh, Antonio Loquercio, Carmelo Sferrazza, Jane Wu et al. | [Abstract](https://arxiv.org/abs/2409.08273) · [PDF](https://arxiv.org/pdf/2409.08273) | rule-assigned |

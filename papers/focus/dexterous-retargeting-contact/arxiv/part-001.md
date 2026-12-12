@@ -1,7 +1,7 @@
 # arXiv 来源 · 1
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← 来源目录](README.md) · [专题总览](../README.md)
@@ -53,6 +53,7 @@
 | [ReForce: Learning Force-aware Retargeting for Dexterous Manipulation](https://arxiv.org/abs/2608.15560) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations](https://arxiv.org/abs/2611.20465) | 2026 · arXiv | 已核查 | 残差方法与执行修正、相关对照与范围待定 |
 | [RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation](https://arxiv.org/abs/2611.38170) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务 |
+| [SPIDER: Scalable Physics-Informed DExterous Retargeting](https://arxiv.org/abs/2511.09484) | 2025 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、灵巧操作与手内任务 |
 | [TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action](https://arxiv.org/abs/2611.26405) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [TacPilot: Does Touch Need to Be Everywhere?](https://arxiv.org/abs/2611.23804) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、机械臂接触操作与装配 |
 | [TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors](https://arxiv.org/abs/2611.24207) | 2026 · arXiv | 已核查 | 触觉、接触感知与交互重建 |
@@ -77,7 +78,6 @@
 | [Push Anything: Single- and Multi-Object Pushing From First Sight with Contact-Implicit MPC](https://arxiv.org/abs/2510.19974) | 2025 · arXiv | 已核查 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
 | [Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation](https://arxiv.org/abs/2503.02881) | 2025 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly](https://arxiv.org/abs/2502.05086) | 2025 · arXiv | 已核查 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配 |
-| [SPIDER: Scalable Physics-Informed Dexterous Retargeting](https://arxiv.org/abs/2511.09484) | 2025 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、灵巧操作与手内任务 |
 | [Trajectory Optimization for In-Hand Manipulation with Tactile Force Control](https://arxiv.org/abs/2503.08222) | 2025 · arXiv | 已核查 | 接触、力与阻抗控制、接触力学与物理可行性、灵巧操作与手内任务 |
 | [A Learning-based Controller for Multi-Contact Grasps on Unknown Objects with a Dexterous Hand](https://arxiv.org/abs/2409.12339) | 2024 · arXiv | 已核查 | 接触、力与阻抗控制、接触力学与物理可行性、灵巧操作与手内任务 |
 | [APriCoT: Action Primitives based on Contact-state Transition for In-Hand Tool Manipulation](https://arxiv.org/abs/2407.11436) | 2024 · arXiv | 已核查 | 接触、力与阻抗控制、灵巧操作与手内任务 |
@@ -620,6 +620,17 @@
 - 核查来源：[来源 1](https://arxiv.org/abs/2611.38170) · [来源 2](https://arxiv.org/html/2611.38170v1#S3.SS2) · [来源 3](https://arxiv.org/html/2611.38170v1#S3.SS3) · [来源 4](https://arxiv.org/html/2611.38170v1#S4.SS1)。
 - 元数据命中：title: dexterous, tactile；abstract: dexterous, contact, tactile, contact forces, forces。
 
+### SPIDER: Scalable Physics-Informed DExterous Retargeting
+
+- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、灵巧操作与手内任务。
+- 来源记录：[IROS / conference](https://doi.org/10.1109/IROS61738.2026.11776456) · [arXiv / arxiv](https://arxiv.org/abs/2511.09484)。
+- 纳入理由：采样式物理求解将运动学示范变成动态可行机器人轨迹，可作逐轨迹优化对照。
+- 证据边界：任务结构、接触引导和模拟成功与独立实物全程执行是不同证据。
+- 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
+- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
+- 核查来源：[来源 1](https://arxiv.org/abs/2511.09484)。
+- 元数据命中：title: dexterous, retargeting；abstract: dexterous, retargeting, retargeted, human demonstrations, contact, dynamically feasible, datasets, whole body, dataset；taxonomy: Hand Retargeting。
+
 ### TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action
 
 - 阅读层级：**已核查**；分组：接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配。
@@ -888,17 +899,6 @@
 - 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
 - 核查来源：[来源 1](https://arxiv.org/abs/2502.05086)。
 - 元数据命中：title: contact, dataset, assembly；abstract: contact, force torque, dataset, datasets, benchmark, force, torque, assembly。
-
-### SPIDER: Scalable Physics-Informed Dexterous Retargeting
-
-- 阅读层级：**已核查**；分组：重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、灵巧操作与手内任务。
-- 来源记录：[arXiv / arxiv](https://arxiv.org/abs/2511.09484)。
-- 纳入理由：采样式物理求解将运动学示范变成动态可行机器人轨迹，可作逐轨迹优化对照。
-- 证据边界：任务结构、接触引导和模拟成功与独立实物全程执行是不同证据。
-- 审核基础：title_and_abstract; selected official GeoRT/FlashDexRetarget/ManipTrans materials where noted; not reproduction。
-- 本条来源核查日期：2026-11-16。文档同步日期不替代本条核查日期。
-- 核查来源：[来源 1](https://arxiv.org/abs/2511.09484)。
-- 元数据命中：title: dexterous, retargeting；abstract: dexterous, retargeting, retargeted, human demonstrations, contact, dynamically feasible, dataset, datasets, whole body；taxonomy: Hand Retargeting。
 
 ### Trajectory Optimization for In-Hand Manipulation with Tactile Force Control
 

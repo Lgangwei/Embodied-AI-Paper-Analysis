@@ -1,12 +1,12 @@
 # Differentiable Simulation · 可微仿真
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Differentiable%20Simulation#research-workbench)
 
-> 7 conference papers · 46 recent arXiv papers
+> 8 conference papers · 45 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,10 +20,11 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (7)
+## Conference papers (8)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | RigPI: Dynamic Parameter Identification of Rigid Body via VLM-Seeded Differentiable Simulation | IROS · Vlm | [Paper](https://arxiv.org/pdf/2606.25212) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776678) | rule-assigned |
 | 2025 | Learning Quadrotor Control from Visual Features Using Differentiable Simulation | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2410.15979) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128641) | rule-assigned |
 | 2025 | DiffGen: Robot Demonstration Generation via Differentiable Physics Simulation, Differentiable Rendering, and Vision-Language Model | IROS · Language Model | [Paper](https://arxiv.org/pdf/2405.07309) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247245) | rule-assigned |
 | 2024 | DIFFTACTILE: A Physics-based Differentiable Tactile Simulator for Contact-rich Robotic Manipulation | ICLR · Manipulation | [Paper](https://arxiv.org/abs/2403.08716) · [Index](https://dblp.org/rec/conf/iclr/SiZBRXLG24) | rule-assigned |
@@ -32,7 +33,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | FRIDA: A Collaborative Robot Painter with a Differentiable, Real2Sim2Real Planning Environment | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2210.00664) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160702) | rule-assigned |
 | 2022 | Rethinking Optimization with Differentiable Simulation from a Global Perspective | CoRL · Simulation | [Paper](https://arxiv.org/abs/2207.00167) · [Index](https://dblp.org/rec/conf/corl/AntonovaYJB22) | rule-assigned |
 
-## Recent arXiv papers (46)
+## Recent arXiv papers (45)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -81,7 +82,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-04-28 | Learning to Move Objects with Fluid Streams in a Differentiable Simulation | Karlis Freivalds, Laura Leja, Oskars Teikmanis | [Abstract](https://arxiv.org/abs/2404.18181) · [PDF](https://arxiv.org/pdf/2404.18181) | rule-assigned |
 | 2024-03-30 | Thin-Shell Object Manipulations With Differentiable Physics Simulations | Yian Wang, Juntian Zheng, Zhehuan Chen, Zhou Xian et al. | [Abstract](https://arxiv.org/abs/2404.00451) · [PDF](https://arxiv.org/pdf/2404.00451) | rule-assigned |
 | 2024-03-13 | DIFFTACTILE: A Physics-based Differentiable Tactile Simulator for Contact-rich Robotic Manipulation | Zilin Si, Gu Zhang, Qingwei Ben, Branden Romero et al. | [Abstract](https://arxiv.org/abs/2403.08716) · [PDF](https://arxiv.org/pdf/2403.08716) | rule-assigned |
-| 2023-12-06 | SoftMAC: Differentiable Soft Body Simulation with Forecast-based Contact Model and Two-way Coupling with Articulated Rigid Bodies and Clothes | Min Liu, Gang Yang, Siyuan Luo, Lin Shao | [Abstract](https://arxiv.org/abs/2312.03297) · [PDF](https://arxiv.org/pdf/2312.03297) | rule-assigned |
 
 ---
 

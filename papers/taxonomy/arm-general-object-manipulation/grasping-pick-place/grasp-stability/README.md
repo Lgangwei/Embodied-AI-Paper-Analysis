@@ -1,12 +1,12 @@
 # Grasp Stability · 抓取稳定性
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Grasping%20%26%20Pick-place&specialty=Grasp%20Stability#research-workbench)
 
-> 15 conference papers · 42 recent arXiv papers
+> 16 conference papers · 40 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,11 +20,12 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (15)
+## Conference papers (16)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | SureGrip: Perceptual Grasping of Natural Handholds for Free-Climbing Robots | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695918) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695918) | rule-assigned |
+| 2026 | A Kinematic Metric for Fine Manipulation Ability in Robotic Hands | IROS · Robotic Hand | [Paper](https://arxiv.org/pdf/2605.15548) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776350) | rule-assigned |
 | 2025 | Patch Tree: Exploiting the Gauss Map and Principal Component Analysis for Robotic Grasping | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127440) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127440) | rule-assigned |
 | 2025 | PseudoTouch: Efficiently Imaging the Surface Feel of Objects for Robotic Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2403.15107) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128208) | rule-assigned |
 | 2025 | Beyond Anthropomorphism: Enhancing Grasping and Eliminating a Degree of Freedom by Fusing the Abduction of Digits Four and Five | IROS · Grasp | [Paper](https://arxiv.org/pdf/2509.13074) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245941) | rule-assigned |
@@ -34,13 +35,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | VFAS-Grasp: Closed Loop Grasping with Visual Feedback and Adaptive Sampling | ICRA · Grasp | [Paper](https://arxiv.org/pdf/2310.18459) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611183) | rule-assigned |
 | 2023 | Affordance-Driven Next-Best-View Planning for Robotic Grasping | CoRL · Grasp | [Paper](https://arxiv.org/pdf/2309.09556) · [Index](https://dblp.org/rec/journals/corr/abs-2309-09556) | rule-assigned |
 | 2023 | Grasp Stability Assessment Through Attention-Guided Cross-Modality Fusion and Transfer Learning | IROS · Grasp | [Paper](https://arxiv.org/pdf/2308.00980) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342411) | rule-assigned |
-| 2023 | Learning-Based Real-Time Torque Prediction for Grasping Unknown Objects with a Multi-Fingered Hand | IROS · Multi Finger | [Paper](https://doi.org/10.1109/IROS55552.2023.10341970) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341970) | rule-assigned |
+| 2023 | Learning-Based Real-Time Torque Prediction for Grasping Unknown Objects with a Multi-Fingered Hand | IROS · Multi Finger | [Paper](https://elib.dlr.de/197492/1/winkelbauer23_copyright.pdf) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341970) | rule-assigned |
 | 2023 | Learning-Free Grasping of Unknown Objects Using Hidden Superquadrics | RSS · Grasp | [Paper](https://arxiv.org/abs/2305.06591) · [Index](https://dblp.org/rec/journals/corr/abs-2305-06591) | rule-assigned |
 | 2022 | Volumetric-based Contact Point Detection for 7-DoF Grasping | CoRL · Grasp | [Paper](https://arxiv.org/abs/2209.06675) · [Index](https://dblp.org/rec/journals/corr/abs-2209-06675) | rule-assigned |
 | 2022 | Grasp Stability Prediction with Sim-to-Real Transfer from Tactile Sensing | IROS · Sim To Real | [Paper](https://arxiv.org/pdf/2208.02885) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981863) | rule-assigned |
 | 2022 | The Good Grasp, the Bad Grasp, and the Plateau in Tactile-Based Grasp Stability Prediction | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS47612.2022.9981360) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981360) | rule-assigned |
 
-## Recent arXiv papers (42)
+## Recent arXiv papers (40)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -58,7 +59,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-05-15 | KaRMA: A Kinematic Metric for Fine Manipulation Ability in Robotic Hands | Martin Peticco, Pulkit Agrawal | [Abstract](https://arxiv.org/abs/2605.15548) · [PDF](https://arxiv.org/pdf/2605.15548) | rule-assigned |
 | 2026-04-10 | Kinematics of continuum planar grasping | Udit Halder, Nicolas Echeverria Zambrano, Xincheng Li | [Abstract](https://arxiv.org/abs/2604.09800) · [PDF](https://arxiv.org/pdf/2604.09800) | rule-assigned |
 | 2026-03-22 | Affordance-Guided Enveloping Grasp Demonstration Toward Non-destructive Disassembly of Pinch-Infeasible Mating Parts | Masaki Tsutsumi, Takuya Kiyokawa, Gen Sako, Kensuke Harada | [Abstract](https://arxiv.org/abs/2603.21143) · [PDF](https://arxiv.org/pdf/2603.21143) | rule-assigned |
-| 2026-01-26 | Grasp-and-Lift: Executable 3D Hand-Object Interaction Reconstruction via Physics-in-the-Loop Optimization | Byeonggyeol Choi, Woojin Oh, Jongwoo Lim | [Abstract](https://arxiv.org/abs/2601.18121) · [PDF](https://arxiv.org/pdf/2601.18121) | rule-assigned |
 | 2026-01-20 | UNCLE-Grasp: A Task-Adapted Framework for Uncertainty-Aware Grasping of Leaf-Occluded Strawberries | Malak Mansour, Ali Abouzeid, Zezhou Sun, Qinbo Sun et al. | [Abstract](https://arxiv.org/abs/2601.14492) · [PDF](https://arxiv.org/pdf/2601.14492) | rule-assigned |
 | 2025-11-12 | IFG: Internet-Scale Guidance for Functional Grasping Generation | Ray Muxin Liu, Mingxuan Li, Kenneth Shaw, Deepak Pathak | [Abstract](https://arxiv.org/abs/2511.09558) · [PDF](https://arxiv.org/pdf/2511.09558) | rule-assigned |
 | 2025-11-03 | Phy-Tac: Toward Human-Like Grasping via Physics-Conditioned Tactile Goals | Shipeng Lyu, Lijie Sheng, Fangyuan Wang, Wenyao Zhang et al. | [Abstract](https://arxiv.org/abs/2511.01520) · [PDF](https://arxiv.org/pdf/2511.01520) | rule-assigned |
@@ -85,7 +85,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-04-01 | ContactHandover: Contact-Guided Robot-to-Human Object Handover | Zixi Wang, Zeyi Liu, Nicolas Ouporov, Shuran Song | [Abstract](https://arxiv.org/abs/2404.01402) · [PDF](https://arxiv.org/pdf/2404.01402) | rule-assigned |
 | 2024-03-28 | Automatic Fingerpad Customization for Precise and Stable Grasping of 3D-Print Parts | Joyce Xin-Yan Lim, Quang-Cuong Pham | [Abstract](https://arxiv.org/abs/2403.19102) · [PDF](https://arxiv.org/pdf/2403.19102) | rule-assigned |
 | 2024-03-22 | PseudoTouch: Efficiently Imaging the Surface Feel of Objects for Robotic Manipulation | Adrian Röfer, Nick Heppert, Abdallah Ayad, Eugenio Chisari et al. | [Abstract](https://arxiv.org/abs/2403.15107) · [PDF](https://arxiv.org/pdf/2403.15107) | rule-assigned |
-| 2023-12-08 | Grasp Force Optimization as a Bilinear Matrix Inequality Problem: A Deep Learning Approach | Hirakjyoti Basumatary, Daksh Adhar, Riddhiman Shaw, Shyamanta M. Hazarika | [Abstract](https://arxiv.org/abs/2312.05034) · [PDF](https://arxiv.org/pdf/2312.05034) | rule-assigned |
 
 ---
 

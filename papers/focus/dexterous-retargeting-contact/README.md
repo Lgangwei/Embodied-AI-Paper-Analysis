@@ -1,16 +1,16 @@
 # 接触方法、灵巧操作与重定向
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 按可交叉的研究方向整理所有本体的接触方法，以及灵巧操作、重定向与示教迁移；覆盖机械臂、夹爪、多指手、足式／全身、物理人机交互、感知、仿真与规划，并单设相关对照／范围待定附录。
 
-范围：会议快照 **2026-11-22**，arXiv 快照 **2026-12-04**；最近一批人工来源核查日期 **2026-12-04**，各条核查日期分别保留。
+范围：会议快照 **2026-12-12**，arXiv 快照 **2026-12-12**；最近一批人工来源核查日期 **2026-12-04**，各条核查日期分别保留。
 
-当前共 **6,852 条规范标题去重阅读记录**，保留 **7,436 条会议／预印本来源记录**。这不是全网论文总数；不同标题仍可能属于同一工作。
+当前共 **7,082 条规范标题去重阅读记录**，保留 **7,810 条会议／预印本来源记录**。这不是全网论文总数；不同标题仍可能属于同一工作。
 
-其中会议层 **1,360 条来源记录**，arXiv 层 **6,076 条来源记录**；**580 条规范标题**同时出现在两层。两层来源数量可相加，标题阅读数量不可直接相加。
+其中会议层 **1,596 条来源记录**，arXiv 层 **6,214 条来源记录**；**724 条规范标题**同时出现在两层。两层来源数量可相加，标题阅读数量不可直接相加。
 
 [完整会议目录](conference/README.md) · [完整 arXiv 目录](arxiv/README.md) · [在线筛选](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html)
 
@@ -21,29 +21,29 @@
 | 层级 | 阅读记录 | 含义 |
 |---|---:|---|
 | 已核查 | 98 | 有明确的一手来源核查记录；仍须查看其审核基础与实验边界。 |
-| 明确元数据候选 | 2,451 | 标题或已有分类明确命中相应领域，尚不等于人工确认主要贡献。 |
-| 宽范围待审候选 | 4,303 | 摘要、一般力／力矩或关联语境命中，可能只是背景／比较，需进一步复核。 |
+| 明确元数据候选 | 2,536 | 标题或已有分类明确命中相应领域，尚不等于人工确认主要贡献。 |
+| 宽范围待审候选 | 4,448 | 摘要、一般力／力矩或关联语境命中，可能只是背景／比较，需进一步复核。 |
 
 分组允许交叉，下面数量不可相加。一般抓取不自动等于接触力学；触觉不自动等于多指手；人手交互数据不自动等于机器人重定向。
 
 ## 按问题进入
 
-**口径区别：**原有手部重定向索引（既有 Hand Retargeting 标签或手部重定向主类）为 **47 条来源记录／44 条规范标题去重记录**。本专题“重定向与示教迁移”分组的 **847 条**还包含全身／跨本体示教迁移和待审候选，**不等于 847 篇已核实手部重定向论文**；原有索引数量也不是语义完整性或全文审阅证明。
+**口径区别：**原有手部重定向索引（既有 Hand Retargeting 标签或手部重定向主类）为 **53 条来源记录／48 条规范标题去重记录**。本专题“重定向与示教迁移”分组的 **888 条**还包含全身／跨本体示教迁移和待审候选，**不等于 888 篇已核实手部重定向论文**；原有索引数量也不是语义完整性或全文审阅证明。
 
 | 专题 | 阅读记录 | 范围 |
 |---|---:|---|
-| [重定向与示教迁移](retargeting/README.md) | 847 | 手部、全身与跨本体运动／接触／功能迁移；参考跟踪与示教迁移候选按实际贡献区分。 |
-| [接触、力与阻抗控制](contact-control/README.md) | 4,772 | 接触维持、力／阻抗／导纳、柔顺与滑移控制候选；一般力／力矩线索也保留为待审，不能自动认定接触机制。 |
-| [触觉、接触感知与交互重建](contact-perception/README.md) | 1,588 | 触觉、接触／力估计、传感器、手物及机器人环境交互重建；感知支撑与策略证据分开。 |
-| [数据集、仿真与数据生成](datasets-simulation/README.md) | 651 | 接触与交互数据、接触仿真、仿真重放及示教生成；与实机迁移证据分开。 |
-| [接触力学与物理可行性](contact-mechanics/README.md) | 834 | 接触动力学、摩擦、力闭合、接触扳手与稳定性；一般抓取关键词不自动等于接触力学。 |
-| [残差方法与执行修正](residual/README.md) | 133 | 标明残差实际作用位置；动作／控制残差与特征适配器、模型误差或规划代价分开。 |
-| [机械臂接触操作与装配](arm-contact/README.md) | 1,837 | 机械臂／夹爪接触操作、插入装配、打磨擦拭、工具使用和柔顺操作；不自动等于多指手实验。 |
-| [接触规划、优化与 MPC](contact-planning/README.md) | 1,052 | 接触隐式规划、模式／序列选择、轨迹优化与接触感知预测控制。 |
-| [足式与全身多接触](legged-contact/README.md) | 1,028 | 步行、足地接触、落足规划、全身及多接触协调；保留本体与任务边界。 |
-| [物理人机交互与触觉交互](physical-hri/README.md) | 375 | 物理协作、交接、可穿戴／康复、触觉反馈与人机接触安全。 |
-| [灵巧操作与手内任务](dexterous-manipulation/README.md) | 1,490 | 多指手、手内旋转／重定向、指步、灵巧抓取及其他明确灵巧操作；非手本体的灵巧任务不能冒充多指手成果。 |
-| [相关对照与范围待定](related-comparisons/README.md) | 589 | 否定式对照、仅一般力／力矩或旧索引关联；未确认具体接触机制、重定向贡献或多指手任务。 |
+| [重定向与示教迁移](retargeting/README.md) | 888 | 手部、全身与跨本体运动／接触／功能迁移；参考跟踪与示教迁移候选按实际贡献区分。 |
+| [接触、力与阻抗控制](contact-control/README.md) | 4,935 | 接触维持、力／阻抗／导纳、柔顺与滑移控制候选；一般力／力矩线索也保留为待审，不能自动认定接触机制。 |
+| [触觉、接触感知与交互重建](contact-perception/README.md) | 1,641 | 触觉、接触／力估计、传感器、手物及机器人环境交互重建；感知支撑与策略证据分开。 |
+| [数据集、仿真与数据生成](datasets-simulation/README.md) | 676 | 接触与交互数据、接触仿真、仿真重放及示教生成；与实机迁移证据分开。 |
+| [接触力学与物理可行性](contact-mechanics/README.md) | 868 | 接触动力学、摩擦、力闭合、接触扳手与稳定性；一般抓取关键词不自动等于接触力学。 |
+| [残差方法与执行修正](residual/README.md) | 144 | 标明残差实际作用位置；动作／控制残差与特征适配器、模型误差或规划代价分开。 |
+| [机械臂接触操作与装配](arm-contact/README.md) | 1,886 | 机械臂／夹爪接触操作、插入装配、打磨擦拭、工具使用和柔顺操作；不自动等于多指手实验。 |
+| [接触规划、优化与 MPC](contact-planning/README.md) | 1,079 | 接触隐式规划、模式／序列选择、轨迹优化与接触感知预测控制。 |
+| [足式与全身多接触](legged-contact/README.md) | 1,066 | 步行、足地接触、落足规划、全身及多接触协调；保留本体与任务边界。 |
+| [物理人机交互与触觉交互](physical-hri/README.md) | 382 | 物理协作、交接、可穿戴／康复、触觉反馈与人机接触安全。 |
+| [灵巧操作与手内任务](dexterous-manipulation/README.md) | 1,547 | 多指手、手内旋转／重定向、指步、灵巧抓取及其他明确灵巧操作；非手本体的灵巧任务不能冒充多指手成果。 |
+| [相关对照与范围待定](related-comparisons/README.md) | 600 | 否定式对照、仅一般力／力矩或旧索引关联；未确认具体接触机制、重定向贡献或多指手任务。 |
 
 ## 优先阅读：已核查条目
 
@@ -94,6 +94,7 @@
 | [ReForce: Learning Force-aware Retargeting for Dexterous Manipulation](https://arxiv.org/abs/2608.15560) | 2026 · arXiv | 已核查 | 重定向与示教迁移、接触、力与阻抗控制、残差方法与执行修正、灵巧操作与手内任务 |
 | [ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations](https://arxiv.org/abs/2611.20465) | 2026 · arXiv | 已核查 | 残差方法与执行修正、相关对照与范围待定 |
 | [RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation](https://arxiv.org/abs/2611.38170) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、灵巧操作与手内任务 |
+| [SPIDER: Scalable Physics-Informed DExterous Retargeting](https://arxiv.org/pdf/2511.09484) | 2026 · IROS | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、灵巧操作与手内任务 |
 | [TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action](https://arxiv.org/abs/2611.26405) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [TacPilot: Does Touch Need to Be Everywhere?](https://arxiv.org/abs/2611.23804) | 2026 · arXiv | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、残差方法与执行修正、机械臂接触操作与装配 |
 | [TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors](https://arxiv.org/abs/2611.24207) | 2026 · arXiv | 已核查 | 触觉、接触感知与交互重建 |
@@ -118,7 +119,6 @@
 | [Push Anything: Single- and Multi-Object Pushing From First Sight with Contact-Implicit MPC](https://arxiv.org/abs/2510.19974) | 2025 · arXiv | 已核查 | 接触、力与阻抗控制、机械臂接触操作与装配、接触规划、优化与 MPC |
 | [Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation](https://www.roboticsproceedings.org/rss21/p052.html) | 2025 · RSS | 已核查 | 接触、力与阻抗控制、触觉、接触感知与交互重建、机械臂接触操作与装配 |
 | [REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly](https://arxiv.org/abs/2502.05086) | 2025 · arXiv | 已核查 | 触觉、接触感知与交互重建、数据集、仿真与数据生成、机械臂接触操作与装配 |
-| [SPIDER: Scalable Physics-Informed Dexterous Retargeting](https://arxiv.org/abs/2511.09484) | 2025 · arXiv | 已核查 | 重定向与示教迁移、数据集、仿真与数据生成、接触力学与物理可行性、灵巧操作与手内任务 |
 | [Trajectory Optimization for In-Hand Manipulation with Tactile Force Control](https://arxiv.org/pdf/2503.08222) | 2025 · IROS | 已核查 | 接触、力与阻抗控制、接触力学与物理可行性、灵巧操作与手内任务 |
 | [A Learning-based Controller for Multi-Contact Grasps on Unknown Objects with a Dexterous Hand](https://arxiv.org/abs/2409.12339) | 2024 · arXiv | 已核查 | 接触、力与阻抗控制、接触力学与物理可行性、灵巧操作与手内任务 |
 | [APriCoT: Action Primitives based on Contact-state Transition for In-Hand Tool Manipulation](https://arxiv.org/abs/2407.11436) | 2024 · arXiv | 已核查 | 接触、力与阻抗控制、灵巧操作与手内任务 |
@@ -220,7 +220,9 @@
 - [完整清单 66：6501–6600](all-066.md)
 - [完整清单 67：6601–6700](all-067.md)
 - [完整清单 68：6701–6800](all-068.md)
-- [完整清单 69：6801–6852](all-069.md)
+- [完整清单 69：6801–6900](all-069.md)
+- [完整清单 70：6901–7000](all-070.md)
+- [完整清单 71：7001–7082](all-071.md)
 
 ## 库外经典与补充来源
 

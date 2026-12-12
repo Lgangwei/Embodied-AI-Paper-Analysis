@@ -1,12 +1,12 @@
 # Mobile Manipulation · 移动操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Coordinated%20%26%20Complex%20Manipulation&specialty=Mobile%20Manipulation#research-workbench)
 
-> 55 conference papers · 204 recent arXiv papers
+> 59 conference papers · 203 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (55)
+## Conference papers (59)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -35,6 +35,10 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Seeing the Bigger Picture: 3D Latent Mapping for Mobile Manipulation Policy Learning | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2510.03885) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697430) | rule-assigned |
 | 2026 | SHOPPER: Practical Insights on Grasp Strategies for Mobile Manipulation in the Wild | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2504.12512) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697060) | rule-assigned |
 | 2026 | SM2ITH: Safe Mobile Manipulation with Interactive Human Prediction via Task-Hierarchical Bilevel Model Predictive Control | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2511.17798) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696584) | rule-assigned |
+| 2026 | A Micro-Macro Manipulation Framework for Human-Mobile Robot Co-Manipulation Tasks | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS61738.2026.11776666) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776666) | rule-assigned |
+| 2026 | MobiDock: Design and Control of A Modular Self Reconfigurable Bimanual Mobile Manipulator via Robotic Docking | IROS · Bimanual | [Paper](https://arxiv.org/pdf/2510.27178) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776923) | rule-assigned |
+| 2026 | Stereo Multistage Spatial Attention for Real-Time Mobile Manipulation Under Visual Scale Variation and Disturbances | IROS · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2605.00471) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777359) | rule-assigned |
+| 2026 | Synergistic Perception–Action Decision Making via Composite Utility for Long-Horizon Mobile Manipulation | IROS · Mobile Manipulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777177) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777177) | rule-assigned |
 | 2025 | Active Semantic Mapping with Mobile Manipulator in Horticultural Environments | ICRA · Semantic Mapping | [Paper](https://arxiv.org/pdf/2412.10515) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127547) | rule-assigned |
 | 2025 | BUMBLE: Unifying Reasoning and Acting with Vision-Language Models for Building-wide Mobile Manipulation | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2410.06237) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128444) | rule-assigned |
 | 2025 | Closed-Loop Open-Vocabulary Mobile Manipulation with GPT-4V | ICRA · Mobile Manipulation | [Paper](https://arxiv.org/pdf/2404.10220) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127975) | rule-assigned |
@@ -80,10 +84,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Symbolic Failure Detection for Grasping and Mobile Manipulation Tasks | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982223) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982223) | rule-assigned |
 | 2022 | Ω2: Optimal Hierarchical Planner for Object Search in Large Environments via Mobile Manipulation | IROS · Mobile Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981194) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981194) | rule-assigned |
 
-## Recent arXiv papers (204)
+## Recent arXiv papers (203)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | MobileRUA: An Agent Framework for Household Mobile Manipulation | Zetian Song, Yijin Wang, Qize Yu, Yue Chen et al. | [Abstract](https://arxiv.org/abs/2612.14377) · [PDF](https://arxiv.org/pdf/2612.14377) | rule-assigned |
+| 2026-12-07 | CARIO: Coding Agents for Long-Horizon Mobile Manipulation | Honglei Jin, Haoyang Yu, Wenshuo Chen, Haozhe Jia et al. | [Abstract](https://arxiv.org/abs/2612.10357) · [PDF](https://arxiv.org/pdf/2612.10357) | rule-assigned |
 | 2026-12-02 | Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision | Scout Shan, Ding Li, Zhaoyang Lu, Lirui Liu et al. | [Abstract](https://arxiv.org/abs/2612.04008) · [PDF](https://arxiv.org/pdf/2612.04008) | rule-assigned |
 | 2026-12-02 | ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation | Lin Qian, Yuehao Huang, Xinhai Li, Xiaotao Zhang et al. | [Abstract](https://arxiv.org/abs/2612.03729) · [PDF](https://arxiv.org/pdf/2612.03729) | rule-assigned |
 | 2026-12-01 | How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation | Xinshuai Song, Erqi Fang, Qianran Sun, Han Huang et al. | [Abstract](https://arxiv.org/abs/2612.02116) · [PDF](https://arxiv.org/pdf/2612.02116) | rule-assigned |
@@ -159,7 +165,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-04-02 | MobiGuide: Vocabulary-Guided Online Recovery for Mobile Manipulation | Jia Syuen Lim, Zhizhen Zhang, Peter Bohm, Brendan Tidd et al. | [Abstract](https://arxiv.org/abs/2604.01567) · [PDF](https://arxiv.org/pdf/2604.01567) | rule-assigned |
 | 2026-03-26 | A Minimum-Energy Control Approach for Redundant Mobile Manipulators in Physical Human-Robot Interaction Applications | Davide Tebaldi, Niccolò Paradisi, Fabio Pini, Luigi Biagiotti | [Abstract](https://arxiv.org/abs/2603.25259) · [PDF](https://arxiv.org/pdf/2603.25259) | rule-assigned |
 | 2026-03-18 | Rapid Adaptation of Particle Dynamics for Generalized Deformable Object Mobile Manipulation | Bohan Wu, Roberto Martín-Martín, Li Fei-Fei | [Abstract](https://arxiv.org/abs/2603.18246) · [PDF](https://arxiv.org/pdf/2603.18246) | rule-assigned |
-| 2026-03-10 | Perceptive Hierarchical-Task MPC for Sequential Mobile Manipulation in Unstructured Semi-Static Environments | Xintong Du, Jingxing Qian, Siqi Zhou, Angela P. Schoellig | [Abstract](https://arxiv.org/abs/2603.10227) · [PDF](https://arxiv.org/pdf/2603.10227) | rule-assigned |
 | 2026-03-10 | Hierarchical Task Model Predictive Control for Sequential Mobile Manipulation Tasks | Xintong Du, Siqi Zhou, Angela P. Schoellig | [Abstract](https://arxiv.org/abs/2603.10232) · [PDF](https://arxiv.org/pdf/2603.10232) | rule-assigned |
 | 2026-03-10 | Cutting the Cord: System Architecture for Low-Cost, GPU-Accelerated Bimanual Mobile Manipulation | Artemis Shaw, Chen Liu, Justin Costa, Rane Gray et al. | [Abstract](https://arxiv.org/abs/2603.09051) · [PDF](https://arxiv.org/pdf/2603.09051) | rule-assigned |
 | 2026-03-09 | MoMaStage: Skill-State Graph Guided Planning and Closed-Loop Execution for Long-Horizon Indoor Mobile Manipulation | Chenxu Li, Zixuan Chen, Yetao Li, Jiapeng Xu et al. | [Abstract](https://arxiv.org/abs/2603.08383) · [PDF](https://arxiv.org/pdf/2603.08383) | rule-assigned |
@@ -286,8 +291,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-22 | Independence in the Home: A Wearable Interface for a Person with Quadriplegia to Teleoperate a Mobile Manipulator | Akhil Padmanabha, Janavi Gupta, Chen Chen, Jehan Yang et al. | [Abstract](https://arxiv.org/abs/2312.15071) · [PDF](https://arxiv.org/pdf/2312.15071) | rule-assigned |
 | 2023-12-14 | UniTeam: Open Vocabulary Mobile Manipulation Challenge | Andrew Melnik, Michael Büttner, Leon Harz, Lyon Brown et al. | [Abstract](https://arxiv.org/abs/2312.08611) · [PDF](https://arxiv.org/pdf/2312.08611) | rule-assigned |
 | 2023-12-12 | High-density Electromyography for Effective Gesture-based Control of Physically Assistive Mobile Manipulators | Jehan Yang, Kent Shibata, Douglas Weber, Zackory Erickson | [Abstract](https://arxiv.org/abs/2312.07745) · [PDF](https://arxiv.org/pdf/2312.07745) | rule-assigned |
-| 2023-12-11 | Harmonic Mobile Manipulation | Ruihan Yang, Yejin Kim, Rose Hendrix, Aniruddha Kembhavi et al. | [Abstract](https://arxiv.org/abs/2312.06639) · [PDF](https://arxiv.org/pdf/2312.06639) | rule-assigned |
-| 2023-12-11 | A Novel Planning Framework for Complex Flipping Manipulation of Multiple Mobile Manipulators | Wenhang Liu, Meng Ren, Kun Song, Michael Yu Wang et al. | [Abstract](https://arxiv.org/abs/2312.06168) · [PDF](https://arxiv.org/pdf/2312.06168) | rule-assigned |
 
 ---
 

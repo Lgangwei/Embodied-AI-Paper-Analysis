@@ -1,12 +1,12 @@
 # Whole-body Optimization & Control · 全身优化控制
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Coordination%20%26%20Balance&specialty=Whole-body%20Optimization%20%26%20Control#research-workbench)
 
-> 42 conference papers · 251 recent arXiv papers
+> 48 conference papers · 262 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (42)
+## Conference papers (48)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -41,6 +41,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | SoftMimic: Learning Compliant Whole-body Control from Examples | ICRA · Whole Body | [Paper](https://arxiv.org/pdf/2510.17792) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696338) | rule-assigned |
 | 2026 | Switch: Learning Agile Skills Switching for Humanoid Robots | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2604.14834) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696552) | rule-assigned |
 | 2026 | Towards Adaptable Humanoid Control via Adaptive Motion Tracking | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2510.14454) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696229) | rule-assigned |
+| 2026 | GMT: General Motion Tracking for Humanoid Whole-Body Control | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2506.14770) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777026) | rule-assigned |
+| 2026 | Interaction-Aware Whole-Body Control for Compliant Object Transport | IROS · Whole Body | [Paper](https://arxiv.org/pdf/2603.03751) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777192) | rule-assigned |
+| 2026 | Learn Weightlessness: Imitate Non-Self-Stabilizing Motions on Humanoid Robot | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2604.21351) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777445) | rule-assigned |
+| 2026 | SPARK: Skeleton-Parameter Aligned Retargeting on Humanoid Robots with Kinodynamic Trajectory Optimization | IROS · Retargeting | [Paper](https://arxiv.org/pdf/2603.11480) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776054) | rule-assigned |
+| 2026 | TD-GRPC: Temporal Difference Learning with Group Relative Policy Constraint for Humanoid Locomotion | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2505.13549) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777607) | rule-assigned |
+| 2026 | Vectorizing Projection in Manifold-Constrained Motion Planning for Real-Time Whole-Body Control | IROS · Whole Body | [Paper](https://arxiv.org/pdf/2604.13323) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776878) | rule-assigned |
 | 2025 | HWC-Loco: A Hierarchical Whole-Body Control Approach to Robust Humanoid Locomotion | ICLR · Humanoid | [Paper](https://arxiv.org/abs/2503.00923) · [Index](https://dblp.org/rec/journals/corr/abs-2503-00923) | rule-assigned |
 | 2025 | A Synergistic Framework for Learning Shape Estimation and Shape-Aware Whole-Body Control Policy for Continuum Robots | ICRA · Whole Body | [Paper](https://arxiv.org/pdf/2501.03859) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128198) | rule-assigned |
 | 2025 | HOVER: Versatile Neural Whole-Body Controller for Humanoid Robots | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2410.21229) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128549) | rule-assigned |
@@ -67,11 +73,21 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Nonprehensile Object Transportation with a Legged Manipulator | ICRA · Legged | [Paper](https://doi.org/10.1109/icra46639.2022.9811810) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811810) | rule-assigned |
 | 2022 | Whole-Body Control of Series-Parallel Hybrid Robots | ICRA · Whole Body | [Paper](https://doi.org/10.1109/icra46639.2022.9811616) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811616) | rule-assigned |
 
-## Recent arXiv papers (251)
+## Recent arXiv papers (262)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
-| 2026-12-03 | Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers | Yifei Huang, Yazhao Yang, Zhihui Cai, Xiaolong Wu et al. | [Abstract](https://arxiv.org/abs/2612.05294) · [PDF](https://arxiv.org/pdf/2612.05294) | rule-assigned |
+| 2026-12-10 | Reflexshield: force-estimated action blending for compliant humanoid control | Cunwang Liu, Zhixiang Liu | [Abstract](https://arxiv.org/abs/2612.16264) · [PDF](https://arxiv.org/pdf/2612.16264) | rule-assigned |
+| 2026-12-09 | SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking | Yuhao Chen, Yifeng Xu | [Abstract](https://arxiv.org/abs/2612.14127) · [PDF](https://arxiv.org/pdf/2612.14127) | rule-assigned |
+| 2026-12-09 | Principal Policy Refinement | Inkyu Jang, Ian Chuang, Gechen Qu, Chams Eddine Mballo et al. | [Abstract](https://arxiv.org/abs/2612.14365) · [PDF](https://arxiv.org/pdf/2612.14365) | rule-assigned |
+| 2026-12-08 | Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control | Dixuan Jiang, Weitao Zhang, Gangyang Li, Xueyang Feng et al. | [Abstract](https://arxiv.org/abs/2612.12764) · [PDF](https://arxiv.org/pdf/2612.12764) | rule-assigned |
+| 2026-12-08 | Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search | Gao Zhu, Weyl Lu, Weijie Lai, Yifan Xu et al. | [Abstract](https://arxiv.org/abs/2612.12968) · [PDF](https://arxiv.org/pdf/2612.12968) | rule-assigned |
+| 2026-12-08 | Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning | Nico Bohlinger, Jan Peters, Carmelo Sferrazza | [Abstract](https://arxiv.org/abs/2612.12774) · [PDF](https://arxiv.org/pdf/2612.12774) | rule-assigned |
+| 2026-12-08 | AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing | Jason Chen, Toan Nguyen, Yue Wang, Daniel Seita | [Abstract](https://arxiv.org/abs/2612.12289) · [PDF](https://arxiv.org/pdf/2612.12289) | rule-assigned |
+| 2026-12-07 | WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention | Liang Heng, Boqian Li, Weiduo Yuan, Hongyi Jing et al. | [Abstract](https://arxiv.org/abs/2612.10741) · [PDF](https://arxiv.org/pdf/2612.10741) | rule-assigned |
+| 2026-12-06 | SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control | Chongyang Xu, Zipeng Ye, Yuchen Xie, Ziliang Feng | [Abstract](https://arxiv.org/abs/2612.09664) · [PDF](https://arxiv.org/pdf/2612.09664) | rule-assigned |
+| 2026-12-04 | BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects | Yusu Fang, Zhenyu Wei, Jingze Zhang, Jingya Wang et al. | [Abstract](https://arxiv.org/abs/2612.08389) · [PDF](https://arxiv.org/pdf/2612.08389) | rule-assigned |
+| 2026-12-03 | Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Humanoid Whole-Body Tracking via Dual-Space Jacobian Transformers | Yifei Huang, Yazhao Yang, Zhihui Cai, Xiaolong Wu et al. | [Abstract](https://arxiv.org/abs/2612.05294) · [PDF](https://arxiv.org/pdf/2612.05294) | rule-assigned |
 | 2026-12-03 | Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors | Gangyang Li, Weitao Zhang, Hongwu Wang, Hongzhe Shi et al. | [Abstract](https://arxiv.org/abs/2612.05666) · [PDF](https://arxiv.org/pdf/2612.05666) | rule-assigned |
 | 2026-12-03 | QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains | Quancheng Qian, Peng Zhai, Zonghao Zhang, Long Yang et al. | [Abstract](https://arxiv.org/abs/2612.04860) · [PDF](https://arxiv.org/pdf/2612.04860) | rule-assigned |
 | 2026-12-03 | MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions | Yuwei Gui, Shuai Yuan, Siyuan Meng, Wenhao Cui et al. | [Abstract](https://arxiv.org/abs/2612.05191) · [PDF](https://arxiv.org/pdf/2612.05191) | rule-assigned |
@@ -87,7 +103,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-22 | CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments | Wenjie Lin, Jin Wei-Kocsis | [Abstract](https://arxiv.org/abs/2611.29749) · [PDF](https://arxiv.org/pdf/2611.29749) | rule-assigned |
 | 2026-11-22 | $ζ_0$: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control | Yizhi Chen, Zhanxiang Cao, Yitong Wang, Junyu Liu et al. | [Abstract](https://arxiv.org/abs/2611.29277) · [PDF](https://arxiv.org/pdf/2611.29277) | rule-assigned |
 | 2026-11-20 | S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals | Kun Yang, Xuanyu Chen, Jing Tan, Yanjing Liu et al. | [Abstract](https://arxiv.org/abs/2611.27552) · [PDF](https://arxiv.org/pdf/2611.27552) | rule-assigned |
-| 2026-11-20 | AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control | Qianxing Li | [Abstract](https://arxiv.org/abs/2611.27397) · [PDF](https://arxiv.org/pdf/2611.27397) | rule-assigned |
+| 2026-11-20 | AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control | Qianxing Li, Rongpeng Su | [Abstract](https://arxiv.org/abs/2611.27397) · [PDF](https://arxiv.org/pdf/2611.27397) | rule-assigned |
 | 2026-11-19 | ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control | Xingyi Wang, Bin Li, Jiyuan Shi, Chenyun Zhang et al. | [Abstract](https://arxiv.org/abs/2611.25778) · [PDF](https://arxiv.org/pdf/2611.25778) | rule-assigned |
 | 2026-11-16 | Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations | Murad Dawood, Oezge Drama Berkenkamp, Antonio Gonzales Marin, Nutan Chen | [Abstract](https://arxiv.org/abs/2611.20888) · [PDF](https://arxiv.org/pdf/2611.20888) | rule-assigned |
 | 2026-11-15 | MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams | Yimin Han, Jiahui Zhang, Wanyue Li, Zeren Luo et al. | [Abstract](https://arxiv.org/abs/2611.19998) · [PDF](https://arxiv.org/pdf/2611.19998) | rule-assigned |
@@ -175,6 +191,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-06-25 | PressMimic: Pressure-Guided Motion Capture and Control for Humanoid Robot Imitation | Yi Lu, Shenghao Ren, Tianyu Xiong, Zhaoxiang Li et al. | [Abstract](https://arxiv.org/abs/2606.26741) · [PDF](https://arxiv.org/pdf/2606.26741) | rule-assigned |
 | 2026-06-23 | RGB: RL Guided Whole-Body MPPI for Humanoid Control | Yunsoo Seo, Sol Choi, Euncheol Im, Myo Taeg Lim et al. | [Abstract](https://arxiv.org/abs/2606.25123) · [PDF](https://arxiv.org/pdf/2606.25123) | rule-assigned |
 | 2026-06-23 | FT-WBC: Learning Fault-Tolerant Whole-Body Control for Legged Loco-Manipulation | Yudong Zhong, Pengfei Mai, Sikai Guo, Jiahang Cao et al. | [Abstract](https://arxiv.org/abs/2606.24466) · [PDF](https://arxiv.org/pdf/2606.24466) | rule-assigned |
+| 2026-06-15 | MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens | Gao Zhu, Weijie Lai, Zaishuo Xia, Yubei Chen | [Abstract](https://arxiv.org/abs/2606.20705) · [PDF](https://arxiv.org/pdf/2606.20705) | rule-assigned |
 | 2026-06-06 | X-OP: Cross-Morphology Whole-Body Teleoperation via MPC Retargeting | Jen-Wei Wang, Sarthak Kaingade, Andrea Tagliabue, Nicholas Morozovsky | [Abstract](https://arxiv.org/abs/2606.07934) · [PDF](https://arxiv.org/pdf/2606.07934) | rule-assigned |
 | 2026-06-04 | HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers | Lizhi Yang, Junheng Li, Nehar Poddar, Yiling Hou et al. | [Abstract](https://arxiv.org/abs/2606.06493) · [PDF](https://arxiv.org/pdf/2606.06493) | rule-assigned |
 | 2026-06-03 | M3imic: Learning a Versatile Whole-Body Controller for Multimodal Motion Mimicking | Zuxing Lu, Ziang Zheng, Yao Lyu, Jingyu Liu et al. | [Abstract](https://arxiv.org/abs/2606.04829) · [PDF](https://arxiv.org/pdf/2606.04829) | rule-assigned |
@@ -206,6 +223,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-03-17 | Learning Whole-Body Control for a Salamander Robot | Mengze Tian, Qiyuan Fu, Chuanfang Ning, Javier Jia Jie Pey et al. | [Abstract](https://arxiv.org/abs/2603.16683) · [PDF](https://arxiv.org/pdf/2603.16683) | rule-assigned |
 | 2026-03-15 | CyboRacket: A Perception-to-Action Framework for Humanoid Racket Sports | Peng Ren, Chuan Qi, Haoyang Ge, Qiyuan Su et al. | [Abstract](https://arxiv.org/abs/2603.14605) · [PDF](https://arxiv.org/pdf/2603.14605) | rule-assigned |
 | 2026-03-12 | SPARK: Skeleton-Parameter Aligned Retargeting on Humanoid Robots with Kinodynamic Trajectory Optimization | Hanwen Wang, Qiayuan Liao, Bike Zhang, Kunzhao Ren et al. | [Abstract](https://arxiv.org/abs/2603.11480) · [PDF](https://arxiv.org/pdf/2603.11480) | rule-assigned |
+| 2026-03-10 | Consistency-Aware Whole-body Control for Safe and Efficient Sequential Mobile Manipulation in Semi-Static Environments | Xintong Du, Jingxing Qian, Siqi Zhou, Angela P. Schoellig | [Abstract](https://arxiv.org/abs/2603.10227) · [PDF](https://arxiv.org/pdf/2603.10227) | rule-assigned |
 | 2026-03-09 | TeamHOI: Learning a Unified Policy for Cooperative Human-Object Interactions with Any Team Size | Stefan Lionar, Gim Hee Lee | [Abstract](https://arxiv.org/abs/2603.07988) · [PDF](https://arxiv.org/pdf/2603.07988) | rule-assigned |
 | 2026-03-08 | InterReal: A Unified Physics-Based Imitation Framework for Learning Human-Object Interaction Skills | Dayang Liang, Yuhang Lin, Xinzhe Liu, Jiyuan Shi et al. | [Abstract](https://arxiv.org/abs/2603.07516) · [PDF](https://arxiv.org/pdf/2603.07516) | rule-assigned |
 | 2026-03-04 | Interaction-Aware Whole-Body Control for Compliant Object Transport | Hao Zhang, Yves Tseng, Ding Zhao, H. Eric Tseng | [Abstract](https://arxiv.org/abs/2603.03751) · [PDF](https://arxiv.org/pdf/2603.03751) | rule-assigned |
@@ -321,7 +339,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-29 | Humanoid Locomotion as Next Token Prediction | Ilija Radosavovic, Bike Zhang, Baifeng Shi, Jathushan Rajasegaran et al. | [Abstract](https://arxiv.org/abs/2402.19469) · [PDF](https://arxiv.org/pdf/2402.19469) | rule-assigned |
 | 2024-02-26 | Expressive Whole-Body Control for Humanoid Robots | Xuxin Cheng, Yandong Ji, Junming Chen, Ruihan Yang et al. | [Abstract](https://arxiv.org/abs/2402.16796) · [PDF](https://arxiv.org/pdf/2402.16796) | rule-assigned |
 | 2024-01-04 | Mobile ALOHA: Learning Bimanual Mobile Manipulation with Low-Cost Whole-Body Teleoperation | Zipeng Fu, Tony Z. Zhao, Chelsea Finn | [Abstract](https://arxiv.org/abs/2401.02117) · [PDF](https://arxiv.org/pdf/2401.02117) | rule-assigned |
-| 2023-12-05 | H-GAP: Humanoid Control with a Generalist Planner | Zhengyao Jiang, Yingchen Xu, Nolan Wagener, Yicheng Luo et al. | [Abstract](https://arxiv.org/abs/2312.02682) · [PDF](https://arxiv.org/pdf/2312.02682) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Physics & Dynamics Retargeting · 物理与动力学重定向
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Dexterous%20Hand%20Retargeting&specialty=Physics%20%26%20Dynamics%20Retargeting#research-workbench)
 
-> 0 conference papers · 13 recent arXiv papers
+> 1 conference papers · 13 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,9 +20,11 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (0)
+## Conference papers (1)
 
-No conference papers currently map to this specialty.
+| Year | Paper | Venue / topic | Online links | Review status |
+|---:|---|---|---|---|
+| 2026 | SPIDER: Scalable Physics-Informed DExterous Retargeting | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2511.09484) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776456) | reviewed |
 
 ## Recent arXiv papers (13)
 

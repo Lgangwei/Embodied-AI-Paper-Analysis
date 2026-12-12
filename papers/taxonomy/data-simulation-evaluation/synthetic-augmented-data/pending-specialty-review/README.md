@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Synthetic%20%26%20Augmented%20Data&specialty=Pending%20specialty%20review#research-workbench)
 
-> 5 conference papers · 44 recent arXiv papers
+> 6 conference papers · 44 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,10 +20,11 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (5)
+## Conference papers (6)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | CRAFT: Video Diffusion for Bimanual Robot Data Generation | IROS · Bimanual | [Paper](https://arxiv.org/pdf/2604.03552) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777335) | needs-review |
 | 2025 | DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation via Imitation Learning | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2410.24185) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127809) | needs-review |
 | 2025 | HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning | NeurIPS · Dexterous | [Paper](https://arxiv.org/abs/2507.00833) · [Index](https://dblp.org/rec/journals/corr/abs-2507-00833) | needs-review |
 | 2024 | GenSim2: Scaling Robot Data Generation with Multi-modal and Reasoning LLMs | CoRL · Llm | [Paper](https://arxiv.org/abs/2410.03645) · [Index](https://dblp.org/rec/journals/corr/abs-2410-03645) | needs-review |

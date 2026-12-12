@@ -1,12 +1,12 @@
 # Domain Randomization · 域随机化
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Sim-to-real%20Transfer&specialty=Domain%20Randomization#research-workbench)
 
-> 6 conference papers · 9 recent arXiv papers
+> 6 conference papers · 8 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -31,13 +31,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Domain Randomization for Robust, Affordable and Effective Closed-Loop Control of Soft Robots | IROS · Domain Randomization | [Paper](https://arxiv.org/pdf/2303.04136) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342537) | rule-assigned |
 | 2022 | Conditional Patch-Based Domain Randomization: Improving Texture Domain Randomization Using Natural Image Patches | IROS · Domain Randomization | [Paper](https://pure-oai.bham.ac.uk/ws/files/177697714/IROS_2022_CPDR_Camera_Ready_Submitted_Version.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981381) | rule-assigned |
 
-## Recent arXiv papers (9)
+## Recent arXiv papers (8)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
 | 2026-09-22 | AgriGen: Large-Scale Scene Generation Framework for Photorealistic Agricultural Robotics Simulation | Utkarsh Bajpai, Serge Tleiji, Cédric Pradalier, Stéphanie Aravecchia | [Abstract](https://arxiv.org/abs/2609.25725) · [PDF](https://arxiv.org/pdf/2609.25725) | rule-assigned |
 | 2026-09-17 | ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning | Chiyoung Kim, Min Sung Choi, Jinho Ju, Chanhoe Gu et al. | [Abstract](https://arxiv.org/abs/2609.19661) · [PDF](https://arxiv.org/pdf/2609.19661) | rule-assigned |
-| 2025-07-08 | Safe Domain Randomization via Uncertainty-Aware Out-of-Distribution Detection and Policy Adaptation | Mohamad H. Danesh, Maxime Wabartha, Stanley Wu, Joelle Pineau et al. | [Abstract](https://arxiv.org/abs/2507.06111) · [PDF](https://arxiv.org/pdf/2507.06111) | rule-assigned |
 | 2025-06-22 | RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation | Tianxing Chen, Zanxin Chen, Baijun Chen, Zijian Cai et al. | [Abstract](https://arxiv.org/abs/2506.18088) · [PDF](https://arxiv.org/pdf/2506.18088) | rule-assigned |
 | 2025-06-11 | Statistical Guarantees for Offline Domain Randomization | Arnaud Fickinger, Abderrahim Bendahi, Stuart Russell | [Abstract](https://arxiv.org/abs/2506.10133) · [PDF](https://arxiv.org/pdf/2506.10133) | rule-assigned |
 | 2025-05-02 | FalconWing: An Ultra-Light Indoor Fixed-Wing UAV Platform for Vision-Based Autonomy | Yan Miao, Will Shen, Hang Cui, Sayan Mitra | [Abstract](https://arxiv.org/abs/2505.01383) · [PDF](https://arxiv.org/pdf/2505.01383) | rule-assigned |

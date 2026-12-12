@@ -1,7 +1,7 @@
 # Global Path Planning · 全局路径规划 · Conference 2023
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -11,7 +11,7 @@
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2023 | Language-Conditioned Path Planning | CoRL · Path Planning | [Paper](https://arxiv.org/pdf/2308.16893) · [Index](https://dblp.org/rec/conf/corl/XieLAJ23) | rule-assigned |
-| 2023 | A congestion-aware path planning method considering crowd spatial-temporal anomalies for long-term autonomy of mobile robots | ICRA · Mobile Robot | [Paper](https://figshare.com/articles/conference_contribution/A_congestion-aware_path_planning_method_considering_crowd_spatial-temporal_anomalies_for_long-term_autonomy_of_mobile_robots/22185856) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160252) | rule-assigned |
+| 2023 | A congestion-aware path planning method considering crowd spatial-temporal anomalies for long-term autonomy of mobile robots | ICRA · Mobile Robot | [Paper](https://doi.org/10.1109/ICRA48891.2023.10160252) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160252) | rule-assigned |
 | 2023 | A fast two-stage approach for multi-goal path planning in a fruit tree | ICRA · Path Planning | [Paper](https://edepot.wur.nl/639587) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160281) | rule-assigned |
 | 2023 | Collision-free Coverage Path Planning for the Variable-speed Curvature-constrained Robot | ICRA · Path Planning | [Paper](https://doi.org/10.1109/ICRA48891.2023.10160621) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160621) | rule-assigned |
 | 2023 | Computational Tradeoff in Minimum Obstacle Displacement Planning for Robot Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2302.07114) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161372) | rule-assigned |
@@ -22,7 +22,7 @@
 | 2023 | Informable Multi-Objective and Multi-Directional RRT* System for Robot Path Planning | ICRA · Path Planning | [Paper](https://arxiv.org/pdf/2205.14853) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160838) | rule-assigned |
 | 2023 | Motion Planning for a Climbing Robot with Stochastic Grasps | ICRA · Grasp | [Paper](https://arxiv.org/pdf/2209.10687) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160218) | rule-assigned |
 | 2023 | Online Coverage Path Planning Scheme for a Size-Variable Robot | ICRA · Path Planning | [Paper](https://doi.org/10.1109/ICRA48891.2023.10160733) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160733) | rule-assigned |
-| 2023 | Online Social Robot Navigation in Indoor, Large and Crowded Environments | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA48891.2023.10160603) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160603) | rule-assigned |
+| 2023 | Online Social Robot Navigation in Indoor, Large and Crowded Environments | ICRA · Navigation | [Paper](https://orca.cardiff.ac.uk/id/eprint/156489/7/2023_ICRA_Steven_IEEEHeader.pdf) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160603) | rule-assigned |
 | 2023 | Optimal Multi-Robot Coverage Path Planning for Agricultural Fields using Motion Dynamics | ICRA · Path Planning | [Paper](https://doi.org/10.1109/ICRA48891.2023.10160265) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160265) | rule-assigned |
 | 2023 | Path Planning Under Uncertainty to Localize mmWave Sources | ICRA · Path Planning | [Paper](https://arxiv.org/pdf/2303.03739) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160524) | rule-assigned |
 | 2023 | Real-Time Fast Marching Tree for Mobile Robot Motion Planning in Dynamic Environments | ICRA · Mobile Robot | [Paper](https://arxiv.org/pdf/2502.09556) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160595) | rule-assigned |
@@ -45,7 +45,7 @@
 | 2023 | Hybrid Map-Based Path Planning for Robot Navigation in Unstructured Environments | IROS · Navigation | [Paper](https://arxiv.org/pdf/2303.05304) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341666) | rule-assigned |
 | 2023 | ITIRRT: A Decoupled Framework for the Integration of Machine Learning Into Path Planning | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS55552.2023.10341747) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341747) | rule-assigned |
 | 2023 | Lightweight Neural Path Planning | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2307.10555) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342133) | rule-assigned |
-| 2023 | Mapless Urban Robot Navigation by Following Pedestrians | IROS · Navigation | [Paper](https://figshare.com/articles/conference_contribution/Mapless_Urban_Robot_Navigation_by_Following_Pedestrians/25149497) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341843) | rule-assigned |
+| 2023 | Mapless Urban Robot Navigation by Following Pedestrians | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS55552.2023.10341843) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341843) | rule-assigned |
 | 2023 | Predicting Energy Consumption and Traversal Time of Ground Robots for Outdoor Navigation on Multiple Types of Terrain | IROS · Navigation | [Paper](https://arxiv.org/pdf/2308.15978) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341716) | rule-assigned |
 | 2023 | Terrain-Aware Kinodynamic Planning with Efficiently Adaptive State Lattices for Mobile Robot Navigation in Off-Road Environments | IROS · Navigation | [Paper](https://arxiv.org/pdf/2504.17889) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10341537) | rule-assigned |
 | 2023 | VDBblox: Accurate and Efficient Distance Fields for Path Planning and Mesh Reconstruction | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS55552.2023.10342123) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342123) | rule-assigned |

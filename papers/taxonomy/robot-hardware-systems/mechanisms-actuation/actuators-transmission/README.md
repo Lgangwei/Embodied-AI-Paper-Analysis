@@ -1,12 +1,12 @@
 # Actuators & Transmission · 执行器与传动
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Mechanisms%20%26%20Actuation&specialty=Actuators%20%26%20Transmission#research-workbench)
 
-> 47 conference papers · 354 recent arXiv papers
+> 53 conference papers · 356 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (47)
+## Conference papers (53)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -29,6 +29,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Robotic Grasping and Placement Controlled by EEG-Based Hybrid Visual and Motor Imagery | ICRA · Grasp | [Paper](https://arxiv.org/pdf/2603.03181) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697488) | rule-assigned |
 | 2026 | Simple Models, Real Swimming: Digital Twins for Tendon-Driven Underwater Robots | ICRA · Digital Twin | [Paper](https://arxiv.org/pdf/2602.23283) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697241) | rule-assigned |
 | 2026 | SoftHand Model-W: A 3D-Printed, Anthropomorphic, Underactuated Robot Hand with Integrated Wrist and Carpal Tunnel | ICRA · Robot Hand | [Paper](https://arxiv.org/pdf/2604.00738) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697200) | rule-assigned |
+| 2026 | DASH Robot: Minimalistic Design and Optimal Aerial-Terrestrial Locomotion via Contact-Implicit Control | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2607.18527) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776745) | rule-assigned |
+| 2026 | Design and Teleoperation of a Five-Fingered Underactuated Hand with a Differential Gear-Based Carpometacarpal Joint | IROS · Teleoperation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776426) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776426) | rule-assigned |
+| 2026 | Design of an Integrated 3D-Printed Hand with Variable Cross-Section Tendon Transmission for Dexterous Manipulation | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS61738.2026.11777457) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777457) | rule-assigned |
+| 2026 | Dynamic Humanoid Arm-Swing Motion via Trajectory Optimization Leveraging Speed–Torque Mode Switching of a Variable Chain Motor | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS61738.2026.11776528) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776528) | rule-assigned |
+| 2026 | Learning to Balance Motor Thermal Safety and Quadrupedal Locomotion Performance with Residual Policy | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2605.27046) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776433) | rule-assigned |
+| 2026 | Learning-Based Dynamics Modeling and Robust Control for Tendon-Driven Continuum Robots | IROS · Dynamics Model | [Paper](https://arxiv.org/pdf/2604.25691) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777255) | rule-assigned |
 | 2025 | Adaptive Perching and Grasping by Aerial Robot with Light-Weight and High Grip-Force Tendon-Driven Three-Fingered Hand Using Single Actuator | ICRA · Grasp | [Paper](https://arxiv.org/abs/2503.17711) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128377) | rule-assigned |
 | 2025 | AquaMILR+: Design of an Untethered Limbless Robot for Complex Aquatic Terrain Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2409.18383) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128548) | rule-assigned |
 | 2025 | Automating Tension Calibration for Tendon-Driven Continuum Robots: A Low-Cost Approach Towards Consistent Teleoperation | ICRA · Teleoperation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128689) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128689) | rule-assigned |
@@ -72,10 +78,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Agile Hybrid Whole-body Motor Skills for Thruster-Aided Humanoid Robots | IROS · Humanoid | [Paper](https://doi.org/10.1109/IROS47612.2022.9981974) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981974) | rule-assigned |
 | 2022 | Omnidirectional walking of a quadruped robot enabled by compressible tendon-driven soft actuators | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS47612.2022.9981314) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981314) | rule-assigned |
 
-## Recent arXiv papers (354)
+## Recent arXiv papers (356)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-06 | ActuatorTwin: Physics-Guided Actuator Modeling for Sim-to-Real Transfer and Diagnosis | Chun Yuan, Zhiyong He, Zixuan Lu, Yanjia Huang et al. | [Abstract](https://arxiv.org/abs/2612.10060) · [PDF](https://arxiv.org/pdf/2612.10060) | rule-assigned |
+| 2026-12-05 | Beyond Decodability: Understanding LLM-Generated Affective Touch for Human-Robot Interaction | Qiaoqiao Ren, Yuanbo Hou, Chuang Yu, Nadia Bianchi-Berthouze et al. | [Abstract](https://arxiv.org/abs/2612.09193) · [PDF](https://arxiv.org/pdf/2612.09193) | rule-assigned |
+| 2026-12-04 | Expanded Capabilities of Isoperimetric Robots through Eulerian Routing | Jacob Ledesma, Mihai Stanciu, Spencer Stowell, Kaden Paxton et al. | [Abstract](https://arxiv.org/abs/2612.08352) · [PDF](https://arxiv.org/pdf/2612.08352) | rule-assigned |
 | 2026-12-02 | PACR: Physics-Aware Constraint Regularization for Bridging the Planning-to-Execution Gap in End-to-End Autonomous Driving | Zhuding Liang, Tianyi Yan, Xingtai Gui, Jikai Wang et al. | [Abstract](https://arxiv.org/abs/2612.03194) · [PDF](https://arxiv.org/pdf/2612.03194) | rule-assigned |
 | 2026-12-02 | Flywheel Energy Storage for Marine Propulsion: A Simulation-Based Comparison of Electromechanical and Electrical Integration | Zonghao Yan, Ningwei Bai, Hanbo Ma, Bo Liu et al. | [Abstract](https://arxiv.org/abs/2612.04604) · [PDF](https://arxiv.org/pdf/2612.04604) | rule-assigned |
 | 2026-12-01 | Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion | Chaitanya Parate, Akash Kumar, Jagadeesh Kadiyam | [Abstract](https://arxiv.org/abs/2612.01882) · [PDF](https://arxiv.org/pdf/2612.01882) | rule-assigned |
@@ -429,7 +438,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-12 | Design and Nonlinear Modeling of a Modular Cable Driven Soft Robotic Arm | Xinda Qi, Yu Mei, Dong Chen, Zhaojian Li et al. | [Abstract](https://arxiv.org/abs/2401.06377) · [PDF](https://arxiv.org/pdf/2401.06377) | rule-assigned |
 | 2023-12-29 | Adaptive Control Strategy for Quadruped Robots in Actuator Degradation Scenarios | Xinyuan Wu, Wentao Dong, Hang Lai, Yong Yu et al. | [Abstract](https://arxiv.org/abs/2312.17606) · [PDF](https://arxiv.org/pdf/2312.17606) | rule-assigned |
 | 2023-12-29 | Actuator-Constrained Reinforcement Learning for High-Speed Quadrupedal Locomotion | Young-Ha Shin, Tae-Gyu Song, Gwanghyeon Ji, Hae-Won Park | [Abstract](https://arxiv.org/abs/2312.17507) · [PDF](https://arxiv.org/pdf/2312.17507) | rule-assigned |
-| 2023-12-07 | Rapid Motor Adaptation for Robotic Manipulator Arms | Yichao Liang, Kevin Ellis, João Henriques | [Abstract](https://arxiv.org/abs/2312.04670) · [PDF](https://arxiv.org/pdf/2312.04670) | rule-assigned |
 
 ---
 

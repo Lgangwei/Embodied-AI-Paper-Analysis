@@ -1,12 +1,12 @@
 # Special-environment Robots · 特殊环境机器人
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Soft%20%26%20Specialized%20Robots&specialty=Special-environment%20Robots#research-workbench)
 
-> 3 conference papers · 27 recent arXiv papers
+> 5 conference papers · 27 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,10 +20,12 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (3)
+## Conference papers (5)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | Design and Control of a Multimodal Legged-Aerial Robot Through Separate Control Contraction Metrics | IROS · Legged | [Paper](https://arxiv.org/pdf/2610.27315) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777531) | rule-assigned |
+| 2026 | Hybrid Impedance–Admittance Control with Multi-Link Aerial Robot for Contact-Rich Surface Sliding Task | IROS · Contact Rich | [Paper](https://arxiv.org/pdf/2608.01800) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777070) | rule-assigned |
 | 2025 | Tendon-driven Grasper Design for Aerial Robot Perching on Tree Branches | IROS · Grasp | [Paper](https://arxiv.org/pdf/2503.00214) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247040) | rule-assigned |
 | 2024 | Passive Underwater Robot Hand Utilizing Water Resistance | IROS · Robot Hand | [Paper](https://doi.org/10.1109/IROS58592.2024.10802745) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802745) | rule-assigned |
 | 2023 | A Non-planar Assembly of Modular Tetrahedral-shaped Aerial Robots | ICRA · Assembly | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161301) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161301) | rule-assigned |
@@ -32,6 +34,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | Stable Deformation Flight of Multilinked Aerial Robots Near Ceilings Considering Ceiling Effect and Rotor-to-Rotor Interference | Kazuki Tokunaga, Kazuki Sugihara, Eri Sawada, Ayano Miyamichi et al. | [Abstract](https://arxiv.org/abs/2612.13374) · [PDF](https://arxiv.org/pdf/2612.13374) | rule-assigned |
 | 2026-12-03 | Behavior-aware Hybrid Planning and Control Method for Space Robot-Structure Systems with Vibration Suppression | Le Zhang, Junhui Liu, Hanlin Dong, Zhiqiang Ma et al. | [Abstract](https://arxiv.org/abs/2612.05098) · [PDF](https://arxiv.org/pdf/2612.05098) | rule-assigned |
 | 2026-11-06 | Mobility Information Capacity of Multi-Robot Systems: Safety-Aware Maneuver Design | Weijie Yuan | [Abstract](https://arxiv.org/abs/2611.10298) · [PDF](https://arxiv.org/pdf/2611.10298) | rule-assigned |
 | 2026-10-19 | Design and Control of a Multimodal Legged-Aerial Robot Through Separate Control Contraction Metrics | Kaushik Venkatesh Krishnamurthy, Eric Sihite, Alireza Ramezani, Morteza Gharib | [Abstract](https://arxiv.org/abs/2610.27315) · [PDF](https://arxiv.org/pdf/2610.27315) | rule-assigned |
@@ -58,7 +61,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-01-25 | Safe and Agile Transportation of Cable-Suspended Payload via Multiple Aerial Robots | Yongchao Wang, Junjie Wang, Xiaobin Zhou, Tiankai Yang et al. | [Abstract](https://arxiv.org/abs/2501.15272) · [PDF](https://arxiv.org/pdf/2501.15272) | rule-assigned |
 | 2024-10-11 | Design and Control of an Omnidirectional Aerial Robot with a Miniaturized Haptic Joystick for Physical Interaction | Julien Mellet, Andrea Berra, Salvatore Marcellini, Miguel Ángel Trujillo Soto et al. | [Abstract](https://arxiv.org/abs/2410.09003) · [PDF](https://arxiv.org/pdf/2410.09003) | rule-assigned |
 | 2024-03-04 | Aerial Tensile Perching and Disentangling Mechanism for Long-Term Environmental Monitoring | Tian Lan, Luca Romanello, Mirko Kovac, Sophie F. Armanini et al. | [Abstract](https://arxiv.org/abs/2403.01890) · [PDF](https://arxiv.org/pdf/2403.01890) | rule-assigned |
-| 2023-12-04 | Geranos: a Novel Tilted-Rotors Aerial Robot for the Transportation of Poles | Nicolas Gorlo, Samuel Bamert, Rafael Cathomen, Gabriel Käppeli et al. | [Abstract](https://arxiv.org/abs/2312.01988) · [PDF](https://arxiv.org/pdf/2312.01988) | rule-assigned |
 
 ---
 

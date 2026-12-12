@@ -1,12 +1,12 @@
 # Point-goal & Image-goal Navigation · 点目标与图像目标导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation&specialty=Point-goal%20%26%20Image-goal%20Navigation#research-workbench)
 
-> 27 conference papers · 129 recent arXiv papers
+> 36 conference papers · 130 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,17 +20,26 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (27)
+## Conference papers (36)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | A scalar per patch from pre-trained ViTs enables fast moving navigation in the real world | ECCV · Navigation | [Paper](https://arxiv.org/abs/2606.21216) · [Index](https://dblp.org/rec/conf/eccv/JannyAW26) | rule-assigned |
+| 2026 | Unordered Landmark Visual Navigation | ECCV · Navigation | [Paper](https://arxiv.org/abs/2608.06833) · [Index](https://dblp.org/rec/conf/eccv/RenZLBZLYWZQC26) | rule-assigned |
 | 2026 | CompassNav: Steering From Path Imitation To Decision Understanding In Navigation | ICLR · Navigation | [Paper](https://arxiv.org/abs/2510.10154) · [Index](https://dblp.org/rec/conf/iclr/LiZXTL26) | rule-assigned |
 | 2026 | CLUE: Adaptively Prioritized Contextual Cues by Leveraging a Unified Semantic Map for Effective Zero-Shot Object-Goal Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2605.19206) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697331) | rule-assigned |
 | 2026 | DSSM-SG: Dynamic 3D Scene Graphs with Spatio-Semantic Memory for Long-Term Indoor Navigation Tasks | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695756) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695756) | rule-assigned |
 | 2026 | Narrate2Nav: Real-Time Visual Navigation with Implicit Language Reasoning in Human-Centric Environments | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2506.14233) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696112) | rule-assigned |
 | 2026 | SurveilNav: Collaborative Object Goal Navigation with Robot and Surveillance System | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2606.25119) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697410) | rule-assigned |
 | 2026 | The One Ring: a Robotic Indoor Navigation Generalist | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2412.14401) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696447) | rule-assigned |
+| 2026 | AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning | IROS · Navigation | [Paper](https://arxiv.org/pdf/2601.15614) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776698) | rule-assigned |
+| 2026 | CoFiNav: Efficient Coarse-to-Fine Visual Navigation via Uncertainty-Adaptive Diffusion | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776459) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776459) | rule-assigned |
+| 2026 | DINO-Nav: Unified Explicit Localization and Diffusion Planning for Robust Image-Goal Navigation | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777415) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777415) | rule-assigned |
+| 2026 | Flying to Image-Specified Objects: 3D Quadrotor Navigation via Cross-Graph Memory and Viewpoint Planning | IROS · Navigation | [Paper](https://arxiv.org/pdf/2606.29917) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776180) | rule-assigned |
+| 2026 | LoRANav: Structurally-Constrained Low-Rank Adaptation for Open-Vocabulary Object Goal Navigation | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777506) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777506) | rule-assigned |
+| 2026 | RoamFlow: Reinforcement-Aligned One-Step Action MeanFlow Policy for Image-Goal Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2606.29934) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776962) | rule-assigned |
+| 2026 | SAGE-Nav: Leveraging LLM Planning and Alignment Fusion for Hierarchical Scene Graph-Guided Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2606.25497) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776529) | rule-assigned |
+| 2026 | SparseNav: Efficient Zero-Shot Object-Goal Navigation with Multi-Layer Sparse Semantic Mapping | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11775915) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11775915) | rule-assigned |
 | 2025 | What Matters in RL-Based Methods for Object-Goal Navigation? An Empirical Study and A Unified Framework | ECCV · Navigation | [Paper](https://arxiv.org/abs/2510.01830) · [Index](https://dblp.org/rec/journals/corr/abs-2510-01830) | rule-assigned |
 | 2025 | IGL-Nav: Incremental 3D Gaussian Localization for Image-Goal Navigation | ICCV · Navigation | [Paper](https://arxiv.org/pdf/2508.00823) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00640) | rule-assigned |
 | 2025 | BEINGS: Bayesian Embodied Image-Goal Navigation With Gaussian Splatting | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2409.10216) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127919) | rule-assigned |
@@ -52,10 +61,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Topological Semantic Graph Memory for Image-Goal Navigation | CoRL · Navigation | [Paper](https://arxiv.org/abs/2209.08274) · [Index](https://dblp.org/rec/journals/corr/abs-2209-08274) | rule-assigned |
 | 2022 | ZSON: Zero-Shot Object-Goal Navigation using Multimodal Goal Embeddings | NeurIPS · Navigation | [Paper](https://arxiv.org/pdf/2206.12403) · [Index](https://dblp.org/rec/journals/corr/abs-2206-12403) | rule-assigned |
 
-## Recent arXiv papers (129)
+## Recent arXiv papers (130)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | Goal2View: Planning Reachable Views for Object-Goal Navigation | Zejian Kang, Jingxuan Li, Zekai Chen, Boyang Shen et al. | [Abstract](https://arxiv.org/abs/2612.12694) · [PDF](https://arxiv.org/pdf/2612.12694) | rule-assigned |
 | 2026-12-01 | UAV-ON 2.0: Towards Realistic Aerial Object-Goal Navigation | Jianqiang Xiao, Haoxiang Shi, Guangyang Li, Xu Chen et al. | [Abstract](https://arxiv.org/abs/2612.01021) · [PDF](https://arxiv.org/pdf/2612.01021) | rule-assigned |
 | 2026-11-29 | UAV-CinePilot: Can Embodied Foundation Models Master Autonomous Aerial Cinematography? | Xiangdong Li, Jianli Sun, Sibing Wei, Siyao Liu et al. | [Abstract](https://arxiv.org/abs/2611.39384) · [PDF](https://arxiv.org/pdf/2611.39384) | rule-assigned |
 | 2026-11-27 | What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience | Jintao Kong, Yingnan Guo, Zedong Chu, Mu Xu et al. | [Abstract](https://arxiv.org/abs/2611.37301) · [PDF](https://arxiv.org/pdf/2611.37301) | rule-assigned |
@@ -110,7 +120,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-04-21 | Multimodal embodiment-aware navigation transformer | Louis Dezons, Quentin Picard, Rémi Marsal, François Goulette et al. | [Abstract](https://arxiv.org/abs/2604.19267) · [PDF](https://arxiv.org/pdf/2604.19267) | rule-assigned |
 | 2026-04-19 | Think before Go: Hierarchical Reasoning for Image-goal Navigation | Pengna Li, Kangyi Wu, Shaoqing Xu, Fang Li et al. | [Abstract](https://arxiv.org/abs/2604.17407) · [PDF](https://arxiv.org/pdf/2604.17407) | rule-assigned |
 | 2026-04-14 | OVAL: Open-Vocabulary Augmented Memory Model for Lifelong Object Goal Navigation | Jiahua Pei, Yi Liu, Guoping Pan, Yuanhao Jiang et al. | [Abstract](https://arxiv.org/abs/2604.12872) · [PDF](https://arxiv.org/pdf/2604.12872) | rule-assigned |
-| 2026-04-07 | AnyImageNav: Any-View Geometry for Precise Last-Meter Image-Goal Navigation | Yijie Deng, Shuaihang Yuan, Yi Fang | [Abstract](https://arxiv.org/abs/2604.05351) · [PDF](https://arxiv.org/pdf/2604.05351) | rule-assigned |
+| 2026-04-07 | ANYIMAGENAV: Any-View 3D Geometry for Pose-Accurate Image-Goal Navigation | Yijie Deng, Xinran Wu, Zihan Dai, Yik-Cheung Tam | [Abstract](https://arxiv.org/abs/2604.05351) · [PDF](https://arxiv.org/pdf/2604.05351) | rule-assigned |
 | 2026-03-27 | 120 Minutes and a Laptop: Minimalist Image-goal Navigation via Unsupervised Exploration and Offline RL | Xiaoming Liu, Borong Zhang, Qingbiao Li, Steven Morad | [Abstract](https://arxiv.org/abs/2603.26441) · [PDF](https://arxiv.org/pdf/2603.26441) | rule-assigned |
 | 2026-03-19 | REST: Receding Horizon Explorative Steiner Tree for Zero-Shot Object-Goal Navigation | Shuqi Xiao, Maani Ghaffari, Chengzhong Xu, Hui Kong | [Abstract](https://arxiv.org/abs/2603.18624) · [PDF](https://arxiv.org/pdf/2603.18624) | rule-assigned |
 | 2026-03-18 | GoalVLM: VLM-driven Object Goal Navigation for Multi-Agent System | MoniJesu James, Amir Atef Habel, Aleksey Fedoseev, Dzmitry Tsetserokou | [Abstract](https://arxiv.org/abs/2603.18210) · [PDF](https://arxiv.org/pdf/2603.18210) | rule-assigned |

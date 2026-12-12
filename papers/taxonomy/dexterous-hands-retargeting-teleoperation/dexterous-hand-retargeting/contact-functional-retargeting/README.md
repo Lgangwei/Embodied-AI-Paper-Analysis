@@ -1,12 +1,12 @@
 # Contact & Functional Retargeting · 接触与功能重定向
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Dexterous%20Hand%20Retargeting&specialty=Contact%20%26%20Functional%20Retargeting#research-workbench)
 
-> 1 conference papers · 13 recent arXiv papers
+> 2 conference papers · 15 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,16 +20,19 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (1)
+## Conference papers (2)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation | ICML · Dexterous | [Paper](https://proceedings.mlr.press/v306/mandi26a.html) · [Official](https://proceedings.mlr.press/v306/mandi26a.html) | reviewed |
+| 2026 | ObjRetarget: An Object-Aware Motion Retargeting Framework with Anthropomorphic Arm Constraints and Polyhedral Hand Modeling | IROS · Retargeting | [Paper](https://arxiv.org/pdf/2607.03828) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776928) | reviewed |
 
-## Recent arXiv papers (13)
+## Recent arXiv papers (15)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions | Kai Miao, Jiayun Li, Bihui Yin, Yilin Mo | [Abstract](https://arxiv.org/abs/2612.14623) · [PDF](https://arxiv.org/pdf/2612.14623) | reviewed |
+| 2026-12-06 | Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model | Ruochen Hou, Dennis W. Hong | [Abstract](https://arxiv.org/abs/2612.09437) · [PDF](https://arxiv.org/pdf/2612.09437) | rule-assigned |
 | 2026-11-23 | DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations | Haoran Zhang, Haokai Ding, Han Zhou, Zuxing Lu et al. | [Abstract](https://arxiv.org/abs/2611.30495) · [PDF](https://arxiv.org/pdf/2611.30495) | reviewed |
 | 2026-10-27 | CARD: Contact-Anchored Retargeting for Dexterous Manipulation | Cunxi Dai, Botao He, Francois R Hogan, Wei Pan et al. | [Abstract](https://arxiv.org/abs/2610.36539) · [PDF](https://arxiv.org/pdf/2610.36539) | rule-assigned |
 | 2026-10-19 | DexOAK: Object-Aware Kinematic Retargeting | Federica Spinola, Robert Katzschmann, Cordelia Schmid | [Abstract](https://arxiv.org/abs/2610.26762) · [PDF](https://arxiv.org/pdf/2610.26762) | reviewed |

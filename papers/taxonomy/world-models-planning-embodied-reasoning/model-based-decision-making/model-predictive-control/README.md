@@ -1,12 +1,12 @@
 # Model Predictive Control · 模型预测控制
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Model-based%20Decision%20Making&specialty=Model%20Predictive%20Control#research-workbench)
 
-> 11 conference papers · 310 recent arXiv papers
+> 12 conference papers · 314 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,11 +20,12 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (11)
+## Conference papers (12)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | Reimagination with Test-time Observation Interventions: Distractor-Robust World Model Predictions for Visual Model Predictive Control | ICRA · World Model | [Paper](https://arxiv.org/pdf/2506.16565) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696601) | rule-assigned |
+| 2026 | Model Predictive Control of Tensegrity Robots via Contact-Aware Graph Neural Dynamics Model | IROS · Dynamics Model | [Paper](https://arxiv.org/pdf/2609.08958) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776235) | rule-assigned |
 | 2025 | Bounding Distributional Shifts in World Modeling through Novelty Detection | IROS · World Model | [Paper](https://arxiv.org/pdf/2508.06096) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247183) | rule-assigned |
 | 2025 | Dynamic Risk-Aware MPPI for Mobile Robots in Crowds via Efficient Monte Carlo Approximations | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2506.21205) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246822) | rule-assigned |
 | 2024 | Construction of Musculoskeletal Simulation for Shoulder Complex with Ligaments and Its Validation via Model Predictive Control | IROS · Simulation | [Paper](https://arxiv.org/pdf/2410.05931) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802465) | rule-assigned |
@@ -36,10 +37,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Nonlinear Model Predictive Control with Cost Function Scheduling for a Wheeled Mobile Robot | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS47612.2022.9981066) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981066) | rule-assigned |
 | 2022 | SMS-MPC: Adversarial Learning-based Simultaneous Prediction Control with Single Model for Mobile Robots | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS47612.2022.9981289) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981289) | rule-assigned |
 
-## Recent arXiv papers (310)
+## Recent arXiv papers (314)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | PRESAGE: Predictive RErouting for Safe Action GEneration | Gabriel Peixoto de Carvalho, Fernanda Miyuki Yamada, Hiroki Takahashi, Tetsuya Sawanobori et al. | [Abstract](https://arxiv.org/abs/2612.14886) · [PDF](https://arxiv.org/pdf/2612.14886) | rule-assigned |
+| 2026-12-07 | R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects | Uksang Yoo, Shamak Gowda, Nikhil Jain, Daehwa Kim et al. | [Abstract](https://arxiv.org/abs/2612.11634) · [PDF](https://arxiv.org/pdf/2612.11634) | rule-assigned |
+| 2026-12-05 | Efficient Task-Space Control of Bellows-Actuated Soft Robotic Arms via Configuration-Aware Prediction | Yu Mei, Shangyuan Yuan, Xiaobo Tan | [Abstract](https://arxiv.org/abs/2612.09247) · [PDF](https://arxiv.org/pdf/2612.09247) | rule-assigned |
+| 2026-12-04 | MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control | Chenchang Li, Wanxin Jin, Haoyong Yu | [Abstract](https://arxiv.org/abs/2612.07741) · [PDF](https://arxiv.org/pdf/2612.07741) | rule-assigned |
 | 2026-12-02 | T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics | Zeyu Shen, Shiji Peng, Enrique Mallada, Zhuoyuan Wang et al. | [Abstract](https://arxiv.org/abs/2612.03242) · [PDF](https://arxiv.org/pdf/2612.03242) | rule-assigned |
 | 2026-11-30 | Efficient Transport-Driven Dynamic Safety Fields for Predictive Control | Shanshan Zhao, Sheila Sutjipto, Lan Wu, Teresa Vidal-Calleja | [Abstract](https://arxiv.org/abs/2611.40638) · [PDF](https://arxiv.org/pdf/2611.40638) | rule-assigned |
 | 2026-11-29 | Learning to Probe LLM-Generated Controllers Online with Conformally Regularized Data Sampling | Sihang Wei, Melkior Ornik, Hiroyasu Tsukamoto | [Abstract](https://arxiv.org/abs/2611.40112) · [PDF](https://arxiv.org/pdf/2611.40112) | rule-assigned |
@@ -124,6 +129,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-04-21 | Autonomous UAV Pipeline Near-proximity Inspection via Disturbance-Aware Predictive Visual Servoing | Wen Li, Hui Wang, Jinya Su, Cunjia Liu et al. | [Abstract](https://arxiv.org/abs/2604.19618) · [PDF](https://arxiv.org/pdf/2604.19618) | rule-assigned |
 | 2026-04-17 | Model-Predictive Spill-Free Emergency Stopping for Liquid-Manipulating Robots | Samuli Hynninen, Ville Kyrki | [Abstract](https://arxiv.org/abs/2604.16667) · [PDF](https://arxiv.org/pdf/2604.16667) | rule-assigned |
 | 2026-04-15 | Beyond Conservative Automated Driving in Multi-Agent Scenarios via Coupled Model Predictive Control and Deep Reinforcement Learning | Saeed Rahmani, Gözde Körpe, Zhenlin, Xu et al. | [Abstract](https://arxiv.org/abs/2604.13891) · [PDF](https://arxiv.org/pdf/2604.13891) | rule-assigned |
+| 2026-04-11 | COSMIK-MPPI: Scaling Constrained Model Predictive Control to Collision Avoidance in Close-Proximity Dynamic Human Environments | Ege Gursoy, Maxime Sabbah, Arthur Haffemayer, Joao Cavalcanti Santos et al. | [Abstract](https://arxiv.org/abs/2604.10358) · [PDF](https://arxiv.org/pdf/2604.10358) | rule-assigned |
 | 2026-04-09 | Open-Ended Instruction Realization with LLM-Enabled Multi-Planner Scheduling in Autonomous Vehicles | Jiawei Liu, Xun Gong, Fen Fang, Muli Yang et al. | [Abstract](https://arxiv.org/abs/2604.08031) · [PDF](https://arxiv.org/pdf/2604.08031) | rule-assigned |
 | 2026-04-08 | Safe Large-Scale Robust Nonlinear MPC in Milliseconds via Reachability-Constrained System Level Synthesis on the GPU | Jeffrey Fang, Glen Chou | [Abstract](https://arxiv.org/abs/2604.07644) · [PDF](https://arxiv.org/pdf/2604.07644) | rule-assigned |
 | 2026-04-07 | Physics-Informed Neural Optimal Control for Precision Immobilization Technique in Emergency Scenarios | Yangye Jiang, Jiachen Wang, Daofei Li | [Abstract](https://arxiv.org/abs/2604.05758) · [PDF](https://arxiv.org/pdf/2604.05758) | rule-assigned |
@@ -349,7 +355,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-26 | Neuromorphic quadratic programming for efficient and scalable model predictive control | Ashish Rao Mangalore, Gabriel Andres Fonseca Guerra, Sumedh R. Risbud, Philipp Stratmann et al. | [Abstract](https://arxiv.org/abs/2401.14885) · [PDF](https://arxiv.org/pdf/2401.14885) | rule-assigned |
 | 2024-01-17 | Biased-MPPI: Informing Sampling-Based Model Predictive Control by Fusing Ancillary Controllers | Elia Trevisan, Javier Alonso-Mora | [Abstract](https://arxiv.org/abs/2401.09241) · [PDF](https://arxiv.org/pdf/2401.09241) | rule-assigned |
 | 2024-01-10 | BoundMPC: Cartesian path following with error bounds based on model predictive control in the joint space | Thies Oelerich, Florian Beck, Christian Hartl-Nesic, Andreas Kugi | [Abstract](https://arxiv.org/abs/2401.05057) · [PDF](https://arxiv.org/pdf/2401.05057) | rule-assigned |
-| 2023-12-09 | Signatures Meet Dynamic Programming: Generalizing Bellman Equations for Trajectory Following | Motoya Ohnishi, Iretiayo Akinola, Jie Xu, Ajay Mandlekar et al. | [Abstract](https://arxiv.org/abs/2312.05547) · [PDF](https://arxiv.org/pdf/2312.05547) | rule-assigned |
 
 ---
 

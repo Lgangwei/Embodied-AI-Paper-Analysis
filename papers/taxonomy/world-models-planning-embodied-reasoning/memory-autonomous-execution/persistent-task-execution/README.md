@@ -1,12 +1,12 @@
 # Persistent Task Execution · 持续任务执行
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Memory%20%26%20Autonomous%20Execution&specialty=Persistent%20Task%20Execution#research-workbench)
 
-> 1 conference papers · 25 recent arXiv papers
+> 1 conference papers · 26 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -26,10 +26,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 |---:|---|---|---|---|
 | 2022 | Instruction-driven history-aware policies for robotic manipulations | CoRL · Manipulation | [Paper](https://arxiv.org/abs/2209.04899) · [Index](https://dblp.org/rec/conf/corl/GuhurCPTLS22) | rule-assigned |
 
-## Recent arXiv papers (25)
+## Recent arXiv papers (26)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-03 | Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution | Gyuree Kang, David Hyunchul Shim | [Abstract](https://arxiv.org/abs/2612.06597) · [PDF](https://arxiv.org/pdf/2612.06597) | rule-assigned |
 | 2026-12-02 | ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems | Jan Stiefel, Arthur Alleaume, Jonathan Allen, Qi Wu et al. | [Abstract](https://arxiv.org/abs/2612.02952) · [PDF](https://arxiv.org/pdf/2612.02952) | rule-assigned |
 | 2026-11-05 | RoboARCade: Benchmarking Agentic Robot Control | Satvik Sharma, Hengyuan Hu, Mihika Kamat, Samrat Sahoo et al. | [Abstract](https://arxiv.org/abs/2611.08209) · [PDF](https://arxiv.org/pdf/2611.08209) | rule-assigned |
 | 2026-11-03 | LLM-Assisted Planning with Distributed Onboard Behaviour Tree Execution for Multi-AUV Missions | Ehsan Khorrambakht, Cristiano Caissutti, Andrea Munafo, Andrea Caiti | [Abstract](https://arxiv.org/abs/2611.04518) · [PDF](https://arxiv.org/pdf/2611.04518) | rule-assigned |

@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Imitation%20Learning&specialty=Pending%20specialty%20review#research-workbench)
 
-> 66 conference papers · 539 recent arXiv papers
+> 69 conference papers · 549 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (66)
+## Conference papers (69)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -32,6 +32,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | LLM-HBT: Dynamic Behavior Tree Construction for Adaptive Coordination in Heterogeneous Robots | ICRA · Llm | [Paper](https://arxiv.org/pdf/2510.09963) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697176) | needs-review |
 | 2026 | MERGE: Guided Vision-Language Models for Multi-Actor Event Reasoning and Grounding in Human–Robot Interaction | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2603.18988) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695754) | needs-review |
 | 2026 | Unlocking the Potential of Soft Actor–Critic for Imitation Learning | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2509.24539) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696489) | needs-review |
+| 2026 | Geometric Entropy: When Trajectory Diversity Helps and Hurts in Imitation Learning | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2606.20871) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776616) | needs-review |
+| 2026 | Programming Manufacturing Robots with Imperfect AI: LLMs as Tuning Experts for FDM Print Configuration Selection | IROS · Llm | [Paper](https://arxiv.org/pdf/2603.22118) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776640) | needs-review |
+| 2026 | RoboSSM: Scalable In-context Imitation Learning via State-Space Models | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2509.19658) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776787) | needs-review |
 | 2025 | Saliency-Aware Quantized Imitation Learning for Efficient Robotic Control | ICCV · Imitation Learning | [Paper](https://arxiv.org/pdf/2505.15304) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01221) | needs-review |
 | 2025 | Latent Action Pretraining from Videos | ICLR · Learning from video | [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/45d74e190008c7bff2845ffc8e3facd3-Abstract-Conference.html) · [Official](https://proceedings.iclr.cc/paper_files/paper/2025/hash/45d74e190008c7bff2845ffc8e3facd3-Abstract-Conference.html) | needs-review |
 | 2025 | ASCENT: Autonomous Skill Learning Toward Complex Embodied Tasks With Foundation Models | ICRA · Foundation Model | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127927) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127927) | needs-review |
@@ -91,10 +94,24 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning and Retrieval from Prior Data for Skill-based Imitation Learning | CoRL · Imitation Learning | [Paper](https://arxiv.org/pdf/2210.11435) · [Index](https://dblp.org/rec/journals/corr/abs-2210-11435) | needs-review |
 | 2022 | Divide & Conquer Imitation Learning | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2204.07404) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982020) | needs-review |
 
-## Recent arXiv papers (539)
+## Recent arXiv papers (549)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires | Zhicong Sun, Jacqueline T. Y. Lo, Jinxing Hu | [Abstract](https://arxiv.org/abs/2612.16773) · [PDF](https://arxiv.org/pdf/2612.16773) | needs-review |
+| 2026-12-09 | SpecRUA: Speculative Robot-Use Agents | Yu-Yang Qian, Xinghao Xie, Yuanbo Yang, Lanxiang Hu et al. | [Abstract](https://arxiv.org/abs/2612.14929) · [PDF](https://arxiv.org/pdf/2612.14929) | needs-review |
+| 2026-12-09 | Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction | Kexin Liu, Makayla Chang, Yundi Zhang, Lesong Jia et al. | [Abstract](https://arxiv.org/abs/2612.14553) · [PDF](https://arxiv.org/pdf/2612.14553) | needs-review |
+| 2026-12-09 | FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models | Omar Alama, Rajesh Padgilwar, Anthony Tan, Omid Alizadeh et al. | [Abstract](https://arxiv.org/abs/2612.14271) · [PDF](https://arxiv.org/pdf/2612.14271) | needs-review |
+| 2026-12-09 | DAGR-WAM: Delayed Action-Gradient Release for World Action Models | Enrique Sanchez, Brais Martinez, Isma Hadji, Georgios Tzimiropoulos | [Abstract](https://arxiv.org/abs/2612.14879) · [PDF](https://arxiv.org/pdf/2612.14879) | needs-review |
+| 2026-12-09 | ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models | Ryan Lu, Yuchen Zhang, Jianing Yang, Wenshan Wang et al. | [Abstract](https://arxiv.org/abs/2612.14391) · [PDF](https://arxiv.org/pdf/2612.14391) | needs-review |
+| 2026-12-08 | Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration | Yifan Yin, Binze Li, Shiye Cao, Katherine Guerrerio et al. | [Abstract](https://arxiv.org/abs/2612.12466) · [PDF](https://arxiv.org/pdf/2612.12466) | needs-review |
+| 2026-12-08 | SimNet++: From Real Captures to Physically Interactive Worlds | Quan Meng, Snehal Jauhri, Angela Dai | [Abstract](https://arxiv.org/abs/2612.13621) · [PDF](https://arxiv.org/pdf/2612.13621) | needs-review |
+| 2026-12-08 | BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving | Haojie Gui, Kai Yang, Yuansheng Lian, Anyou Wang et al. | [Abstract](https://arxiv.org/abs/2612.13257) · [PDF](https://arxiv.org/pdf/2612.13257) | needs-review |
+| 2026-12-07 | GUAVA: GUiding Adaptation to Virtually Any Modality | Michelle Li, Milan Ganai, Marco Pavone | [Abstract](https://arxiv.org/abs/2612.10961) · [PDF](https://arxiv.org/pdf/2612.10961) | needs-review |
+| 2026-12-06 | On Approximating Universal Representations with Local Orthogonal Atlases | Alex Junho Lee | [Abstract](https://arxiv.org/abs/2612.09518) · [PDF](https://arxiv.org/pdf/2612.09518) | needs-review |
+| 2026-12-06 | CoDriveD2T: A Decision-to-Trajectory Grounding Framework for LLM-Based Cooperative Autonomous Driving | Zhe Huang, Zhaoxin Fan, Yongcai Wang, Shuo Wang et al. | [Abstract](https://arxiv.org/abs/2612.09397) · [PDF](https://arxiv.org/pdf/2612.09397) | needs-review |
+| 2026-12-05 | Social Harness: Continual Self-Improvement for Robot Social Intelligence | Dong Won Lee, Hae Won Park, Chaitanya Ahuja, Yoon Kim et al. | [Abstract](https://arxiv.org/abs/2612.08766) · [PDF](https://arxiv.org/pdf/2612.08766) | needs-review |
+| 2026-12-05 | "The Robot Was Listening to Me": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration | Seungwan Jin, Rachel Lowy, Yeonsoo Chang, Dongyeop Kang et al. | [Abstract](https://arxiv.org/abs/2612.09151) · [PDF](https://arxiv.org/pdf/2612.09151) | needs-review |
 | 2026-12-03 | Robots Should Not Start Over | Zeyu Lou, Yanhong Zeng, Shaohan Yu, Yong Wang et al. | [Abstract](https://arxiv.org/abs/2612.05284) · [PDF](https://arxiv.org/pdf/2612.05284) | needs-review |
 | 2026-12-03 | QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams | Arsh Verma, Tejus Gupta, Jeff Schneider | [Abstract](https://arxiv.org/abs/2612.04948) · [PDF](https://arxiv.org/pdf/2612.04948) | needs-review |
 | 2026-12-02 | Flexible Language-Guided Event Detection for Multirobot Supervision | Richard Attfield, Elizabeth Croft, Kavindie Katuwandeniya, Hashini Senaratne et al. | [Abstract](https://arxiv.org/abs/2612.03151) · [PDF](https://arxiv.org/pdf/2612.03151) | needs-review |
@@ -123,12 +140,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-17 | VLM-guided Grounding Expert for Generalised Referring Expression Comprehension | Mingcheng Zhu, Wentian Xu, Tao Lin, Shiying Duan et al. | [Abstract](https://arxiv.org/abs/2611.22625) · [PDF](https://arxiv.org/pdf/2611.22625) | needs-review |
 | 2026-11-16 | Robotic Reward Models in the Foundation-Model Era | Guoqiang Liang, Yiqi Lin, Shangchen Zhou, Wenzheng Zeng et al. | [Abstract](https://arxiv.org/abs/2611.20741) · [PDF](https://arxiv.org/pdf/2611.20741) | needs-review |
 | 2026-11-16 | Linglong Agent Service: A Runtime for Centralized Agent Reasoning and Distributed Execution | Hua Zhang, Min Jiang | [Abstract](https://arxiv.org/abs/2611.21129) · [PDF](https://arxiv.org/pdf/2611.21129) | needs-review |
-| 2026-11-10 | Taxonomy-Agnostic Neurosymbolic Grounding of Robot Kinematics | Bastien Dussard, Aur{é}lie Clodic, Guillaume Sarthou | [Abstract](https://arxiv.org/abs/2611.13850) · [PDF](https://arxiv.org/pdf/2611.13850) | needs-review |
+| 2026-11-10 | Taxonomy-Agnostic Neurosymbolic Grounding of Robot Kinematics | Bastien Dussard, Aurélie Clodic, Guillaume Sarthou | [Abstract](https://arxiv.org/abs/2611.13850) · [PDF](https://arxiv.org/pdf/2611.13850) | needs-review |
 | 2026-11-09 | RAIL: Representation-Aligned Imitation Learning for Student-Compatible Teacher Policies | Meraj Mammadov, Pedro Zuidberg Dos Martires, Johannes Andreas Stork | [Abstract](https://arxiv.org/abs/2611.12251) · [PDF](https://arxiv.org/pdf/2611.12251) | needs-review |
 | 2026-11-08 | CAFE: Closed-Loop Autonomous Task Formulation and Execution without Instance-Specific Instructions | Mingjia Chen, Xuewen Zhao, Philip Dames, Qi Mao et al. | [Abstract](https://arxiv.org/abs/2611.12983) · [PDF](https://arxiv.org/pdf/2611.12983) | needs-review |
 | 2026-11-08 | A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task | Tony Qin, Ziheng Wu, Maximilian Schommer, Roya Amini-Naieni et al. | [Abstract](https://arxiv.org/abs/2611.11690) · [PDF](https://arxiv.org/pdf/2611.11690) | needs-review |
 | 2026-11-07 | Beating the Pool, Not the Game: A White-Box Equilibrium Agent for Language-Based Economic Games | Sudhanshu Srivastava, Faisal Aqlan | [Abstract](https://arxiv.org/abs/2611.10932) · [PDF](https://arxiv.org/pdf/2611.10932) | needs-review |
-| 2026-11-04 | Robots in the City: Persona-Based Perceptions of Urban Robots | Keonhee Jang, Kanghoon Lee, Seokwoo Yun, Namwoo Kim et al. | [Abstract](https://arxiv.org/abs/2611.05954) · [PDF](https://arxiv.org/pdf/2611.05954) | needs-review |
+| 2026-11-04 | Robots in the City: Persona-Based Perceptions of Street Safety with Robots across Place, Time, and Function | Keonhee Jang, Kanghoon Lee, Seokwoo Yun, Namwoo Kim et al. | [Abstract](https://arxiv.org/abs/2611.05954) · [PDF](https://arxiv.org/pdf/2611.05954) | needs-review |
 | 2026-11-03 | DreamX: Video Diffusion Model is a Universal Latent Action Learner | Jisoo Kim, Chaehyun Kim, Junsu Kim, Jiho Park et al. | [Abstract](https://arxiv.org/abs/2611.05377) · [PDF](https://arxiv.org/pdf/2611.05377) | needs-review |
 | 2026-11-03 | Cycle WAM: Coupling Action and Video through Cycle Consistency | Qinglin Yang, Jiepeng Wang, Yuxing Huang, Haibin Huang et al. | [Abstract](https://arxiv.org/abs/2611.04711) · [PDF](https://arxiv.org/pdf/2611.04711) | needs-review |
 | 2026-11-03 | CLARA: A Cognitively-Driven Clarification Framework for Grounding Ambiguous Requests | Dimitrios Bekris, Marios Glytsos, Panagiotis P. Filntisis, Niki Efthymiou et al. | [Abstract](https://arxiv.org/abs/2611.04708) · [PDF](https://arxiv.org/pdf/2611.04708) | needs-review |
@@ -140,6 +157,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-26 | Context-Aware Generation and Modulation of Expressive Motion Behavior using Multimodal Foundation Models | Till Hielscher, Fabio Scaparro, Kai O. Arras | [Abstract](https://arxiv.org/abs/2610.35615) · [PDF](https://arxiv.org/pdf/2610.35615) | needs-review |
 | 2026-10-25 | Execution Logs Sway VLM Judges of Robot Progress | Weiyan Zhao, Sunny Yang | [Abstract](https://arxiv.org/abs/2610.34151) · [PDF](https://arxiv.org/pdf/2610.34151) | needs-review |
 | 2026-10-24 | Open-World Law-to-Action: Vision-Language Priors and Touch for Parts with Hidden Physics | Mohamed A. Mabrok | [Abstract](https://arxiv.org/abs/2610.33705) · [PDF](https://arxiv.org/pdf/2610.33705) | needs-review |
+| 2026-10-24 | A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI | Soumil Datta, Atharv Belsare, Ali Larian, Guanhong Tao et al. | [Abstract](https://arxiv.org/abs/2612.08045) · [PDF](https://arxiv.org/pdf/2612.08045) | needs-review |
 | 2026-10-22 | SAGE: A hybrid vision-language and geometry framework for work-zone pathway prediction under temporary traffic control | Jiaxi Liu, Keshu Wu, Weizhe Tang, Bofeng Cao et al. | [Abstract](https://arxiv.org/abs/2610.31835) · [PDF](https://arxiv.org/pdf/2610.31835) | needs-review |
 | 2026-10-21 | Relational Geometry Forcing for World Action Models | Yuan Xu, Yixiang Chen, Qisen Ma, Jiabing Yang et al. | [Abstract](https://arxiv.org/abs/2610.29282) · [PDF](https://arxiv.org/pdf/2610.29282) | needs-review |
 | 2026-10-20 | When Does Experience Memory Help Closed-Loop LLM Driving Agents? A Controlled Evaluation with Resampled Warmup Pools, Token-Matched Fillers, and Audited Baselines | Yingxin Jia, Xuanyi Li | [Abstract](https://arxiv.org/abs/2610.27714) · [PDF](https://arxiv.org/pdf/2610.27714) | needs-review |
@@ -629,11 +647,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-14 | Toward General-Purpose Robots via Foundation Models: A Survey and Meta-Analysis | Yafei Hu, Quanting Xie, Vidhi Jain, Jonathan Francis et al. | [Abstract](https://arxiv.org/abs/2312.08782) · [PDF](https://arxiv.org/pdf/2312.08782) | needs-review |
 | 2023-12-14 | Holodeck: Language Guided Generation of 3D Embodied AI Environments | Yue Yang, Fan-Yun Sun, Luca Weihs, Eli VanderBilt et al. | [Abstract](https://arxiv.org/abs/2312.09067) · [PDF](https://arxiv.org/pdf/2312.09067) | needs-review |
 | 2023-12-13 | Foundation Models in Robotics: Applications, Challenges, and the Future | Roya Firoozi, Johnathan Tucker, Stephen Tian, Anirudha Majumdar et al. | [Abstract](https://arxiv.org/abs/2312.07843) · [PDF](https://arxiv.org/pdf/2312.07843) | needs-review |
-| 2023-12-11 | Interactive Planning Using Large Language Models for Partially Observable Robotics Tasks | Lingfeng Sun, Devesh K. Jha, Chiori Hori, Siddarth Jain et al. | [Abstract](https://arxiv.org/abs/2312.06876) · [PDF](https://arxiv.org/pdf/2312.06876) | needs-review |
-| 2023-12-11 | Evaluation of Large Language Models for Decision Making in Autonomous Driving | Kotaro Tanahashi, Yuichi Inoue, Yu Yamaguchi, Hidetatsu Yaginuma et al. | [Abstract](https://arxiv.org/abs/2312.06351) · [PDF](https://arxiv.org/pdf/2312.06351) | needs-review |
-| 2023-12-08 | Vision-based Learning for Drones: A Survey | Jiaping Xiao, Rangya Zhang, Yuhang Zhang, Mir Feroskhan | [Abstract](https://arxiv.org/abs/2312.05019) · [PDF](https://arxiv.org/pdf/2312.05019) | needs-review |
-| 2023-12-08 | TypeFly: Flying Drones with Large Language Model | Guojun Chen, Xiaojing Yu, Neiwen Ling, Lin Zhong | [Abstract](https://arxiv.org/abs/2312.14950) · [PDF](https://arxiv.org/pdf/2312.14950) | needs-review |
-| 2023-12-07 | Chain of Code: Reasoning with a Language Model-Augmented Code Emulator | Chengshu Li, Jacky Liang, Andy Zeng, Xinyun Chen et al. | [Abstract](https://arxiv.org/abs/2312.04474) · [PDF](https://arxiv.org/pdf/2312.04474) | needs-review |
 
 ---
 

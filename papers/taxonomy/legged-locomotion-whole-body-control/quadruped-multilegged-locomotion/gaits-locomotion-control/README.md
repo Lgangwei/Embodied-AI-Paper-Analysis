@@ -1,12 +1,12 @@
 # Gaits & Locomotion Control · 步态与运动控制
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Quadruped%20%26%20Multilegged%20Locomotion&specialty=Gaits%20%26%20Locomotion%20Control#research-workbench)
 
-> 234 conference papers · 507 recent arXiv papers
+> 258 conference papers · 510 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (234)
+## Conference papers (258)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -46,6 +46,30 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Teaching to Individual Needs: Bidirectional Teacher-Student Learning for Wheeled-Legged Locomotion | ICRA · Locomotion | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696471) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696471) | rule-assigned |
 | 2026 | VB-Com: Learning Vision-Blind Composite Humanoid Locomotion Against Deficient Perception | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2502.14814) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695836) | rule-assigned |
 | 2026 | Whole-Body Safe Control of Robotic Systems with Koopman Neural Dynamics | ICRA · Whole Body | [Paper](https://arxiv.org/pdf/2603.03740) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696898) | rule-assigned |
+| 2026 | A Robust Antenna Provides Tactile Feedback in a Multi-legged Robot | IROS · Legged | [Paper](https://arxiv.org/pdf/2603.07795) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776797) | rule-assigned |
+| 2026 | Advancements in Control of a Biomimetic Quadruped Robot using Spiking Neurons | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS61738.2026.11776576) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776576) | rule-assigned |
+| 2026 | Categorical Equivariant Deep Learning for Legged-Robot Proprioception | IROS · Legged | [Paper](https://doi.org/10.1109/IROS61738.2026.11776630) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776630) | rule-assigned |
+| 2026 | Dual-Horizon Hybrid Internal Model for Low-Gravity Quadrupedal Jumping with Hardware-in-the-Loop Validation | IROS · Quadruped | [Paper](https://arxiv.org/pdf/2603.07999) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777527) | rule-assigned |
+| 2026 | Expert-Guided Policy Optimization for Hexapod Locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11777168) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777168) | rule-assigned |
+| 2026 | FDC-MPPI: Fast Disturbance-Compensated MPPI for Onboard Quadruped Navigation in Cluttered and Disturbed Environments | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS61738.2026.11776153) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776153) | rule-assigned |
+| 2026 | How Long Should a Robot’s Legs Be? Speed, Efficiency, and Transient Performance Trade-offs Under Leg-Length Scaling in Quadrupedal Robots | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS61738.2026.11776857) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776857) | rule-assigned |
+| 2026 | KiVi: Kinesthetic-Visuospatial Integration for Dynamic and Safe Egocentric Legged Locomotion | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2509.23650) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777187) | rule-assigned |
+| 2026 | LAG-IO: Multi-IMU State Estimation for Legged Robots Using Factor Graphs | IROS · Legged | [Paper](https://arxiv.org/pdf/2610.17870) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777553) | rule-assigned |
+| 2026 | Learning Adaptive and Energy-Efficient Locomotion for a Novel Active-Steering Passive-Wheeled Quadruped | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776225) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776225) | rule-assigned |
+| 2026 | Learning Locomotion on Discrete Terrain via Minimal Proximity Sensing | IROS · Locomotion | [Paper](https://arxiv.org/abs/2606.31912) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777476) | rule-assigned |
+| 2026 | LibraryNav: Vision-Language Navigation for Quadruped Robots in Library Environments | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS61738.2026.11777042) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777042) | rule-assigned |
+| 2026 | MulDP: Multimodal Diffusion Policy for Autonomous Quadruped Parkour Navigation across Complex Terrains | IROS · Quadruped | [Paper](https://arxiv.org/pdf/2609.03984) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776915) | rule-assigned |
+| 2026 | Multi-legged Robot Gait based on Lie Theory and Gait Correlations | IROS · Legged | [Paper](https://doi.org/10.5281/zenodo.19472313) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777617) | rule-assigned |
+| 2026 | Multi-Rate Nonlinear Model Predictive Control for Wall-Supported Bipedal Locomotion of Quadrupedal Robots | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2607.01574) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777593) | rule-assigned |
+| 2026 | PGTT: Phase-Guided Terrain Traversal for Perceptive Legged Locomotion | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2510.18348) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776509) | rule-assigned |
+| 2026 | Proprioceptive-only State Estimation for Legged Robots with Set-Coverage Measurements of Learned Dynamics | IROS · Legged | [Paper](https://arxiv.org/pdf/2603.18308) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777522) | rule-assigned |
+| 2026 | Robot Squid Game: Quadrupedal Locomotion for Traversing Narrow Tunnels | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2605.13665) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776423) | rule-assigned |
+| 2026 | SAC-Loco: Safe and Adjustable Compliant Quadrupedal Locomotion | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2509.23223) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776849) | rule-assigned |
+| 2026 | TransCurriculum: Multi-Dimensional Curriculum Learning for Fast & Stable Locomotion | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2603.14156) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776371) | rule-assigned |
+| 2026 | Unifying Sidewinding and Rolling: A Wave-Based Framework for Self-Righting in Elongated Limbless and Multi-Legged Robots | IROS · Legged | [Paper](https://arxiv.org/pdf/2603.07417) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777248) | rule-assigned |
+| 2026 | WARL: Wrench-Augmented Reinforcement Learning for Task-Agnostic Learning in Legged Robots | IROS · Legged | [Paper](https://arxiv.org/pdf/2607.24036) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776502) | rule-assigned |
+| 2026 | What good is a good robot model? Differentiable regression, parameter ablation, and policy performance of quadrupedal models | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS61738.2026.11776863) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776863) | rule-assigned |
+| 2026 | Whole-Body Model Predictive Control for Spin-Aware Quadrupedal Table Tennis | IROS · Quadruped | [Paper](https://arxiv.org/pdf/2510.08754) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777437) | rule-assigned |
 | 2025 | A Control Scheme for Collaborative Object Transportation between a Human and a Quadruped Robot Using the MIGHTY Suction Cup | ICRA · Quadruped | [Paper](https://arxiv.org/abs/2508.00584) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127351) | rule-assigned |
 | 2025 | Adaptive Energy Regularization for Autonomous Gait Transition and Energy-Efficient Quadruped Locomotion | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2403.20001) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128812) | rule-assigned |
 | 2025 | Addition of a Peristaltic Wave Improves Multi-Legged Locomotion Performance on Complex Terrains | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2410.01046) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127656) | rule-assigned |
@@ -244,14 +268,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Collision detection and identification for a legged manipulator | IROS · Legged | [Paper](https://arxiv.org/pdf/2207.14745) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981767) | rule-assigned |
 | 2022 | Design and Characterization of 3D Printed, Open-Source Actuators for Legged Locomotion | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2202.12395) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981940) | rule-assigned |
 | 2022 | Diaphragm Ankle Actuation for Efficient Series Elastic Legged Robot Hopping | IROS · Legged | [Paper](https://lirias.kuleuven.be/handle/20.500.12942/717211) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981060) | rule-assigned |
-| 2022 | Enhanced Quadruped Locomotion of a Rat Robot Based on the Lateral Flexion of a Soft Actuated Spine | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS47612.2022.9981674) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981674) | rule-assigned |
+| 2022 | Enhanced Quadruped Locomotion of a Rat Robot Based on the Lateral Flexion of a Soft Actuated Spine | IROS · Locomotion | [Paper](https://mediatum.ub.tum.de/1717544) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981674) | rule-assigned |
 | 2022 | Improved Task Space Locomotion Controller for a Quadruped Robot with Parallel Mechanisms | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS47612.2022.9981385) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981385) | rule-assigned |
-| 2022 | Influence of Variable Leg Elasticity on the Stability of Quadrupedal Gaits | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS47612.2022.9982204) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982204) | rule-assigned |
+| 2022 | Influence of Variable Leg Elasticity on the Stability of Quadrupedal Gaits | IROS · Quadruped | [Paper](https://elib.dlr.de/192705/2/IROS_2022_FVupload3_copyright.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982204) | rule-assigned |
 | 2022 | Motion Planning for Agile Legged Locomotion using Failure Margin Constraints | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2203.15107) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981903) | rule-assigned |
 | 2022 | PI-ARS: Accelerating Evolution-Learned Visual-Locomotion with Predictive Information Representations | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2207.13224) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981952) | rule-assigned |
 | 2022 | Polytopic Planar Region Characterization of Rough Terrains for Legged Locomotion | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2207.03098) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981553) | rule-assigned |
 | 2022 | Real-time Digital Double Framework to Predict Collapsible Terrains for Legged Robots | IROS · Legged | [Paper](https://arxiv.org/pdf/2209.09508) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981613) | rule-assigned |
-| 2022 | Real-time Footstep Planning and Control of the Solo Quadruped Robot in 3D Environments | IROS · Quadruped | [Paper](https://www.research.ed.ac.uk/files/641319880/RisbourgEtalIROS2022Real-timeFootstepPlanning.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981539) | rule-assigned |
+| 2022 | Real-time Footstep Planning and Control of the Solo Quadruped Robot in 3D Environments | IROS · Quadruped | [Paper](https://hal.laas.fr/hal-03594629) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981539) | rule-assigned |
 | 2022 | Safe Reinforcement Learning for Legged Locomotion | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2203.02638) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982038) | rule-assigned |
 | 2022 | SCALER: A Tough Versatile Quadruped Free-Climber Robot | IROS · Quadruped | [Paper](https://arxiv.org/pdf/2207.01180) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981555) | rule-assigned |
 | 2022 | Vision-Assisted Localization and Terrain Reconstruction with Quadruped Robots | IROS · Quadruped | [Paper](https://doi.org/10.1109/IROS47612.2022.9981897) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981897) | rule-assigned |
@@ -259,10 +283,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Zero-Shot Retargeting of Learned Quadruped Locomotion Policies Using Hybrid Kinodynamic Model Predictive Control | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2209.14123) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981967) | rule-assigned |
 | 2022 | Learning Forward Dynamics Model and Informed Trajectory Sampler for Safe Quadruped Navigation | RSS · Quadruped | [Paper](https://arxiv.org/abs/2204.08647) · [Index](https://dblp.org/rec/journals/corr/abs-2204-08647) | rule-assigned |
 
-## Recent arXiv papers (507)
+## Recent arXiv papers (510)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding | Yue Wang, Yanran Xu, Wenbo Wu, Zhaoxing Li et al. | [Abstract](https://arxiv.org/abs/2612.16946) · [PDF](https://arxiv.org/pdf/2612.16946) | rule-assigned |
+| 2026-12-08 | Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation | Yumu Wang | [Abstract](https://arxiv.org/abs/2612.13137) · [PDF](https://arxiv.org/pdf/2612.13137) | rule-assigned |
+| 2026-12-07 | Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer Functions and Lifting | M. Mert Ankarali | [Abstract](https://arxiv.org/abs/2612.11291) · [PDF](https://arxiv.org/pdf/2612.11291) | rule-assigned |
+| 2026-12-05 | LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion | Leihong Xu, Kun Zhang, Zhaoyang Cai, Lei Zhang | [Abstract](https://arxiv.org/abs/2612.08572) · [PDF](https://arxiv.org/pdf/2612.08572) | rule-assigned |
+| 2026-12-05 | Empowerment in Hybrid Dynamical Systems | Noam Smilovich, Daniel Polani, Stas Tiomkin | [Abstract](https://arxiv.org/abs/2612.09137) · [PDF](https://arxiv.org/pdf/2612.09137) | rule-assigned |
 | 2026-12-03 | CoKIO: Command-Conditioned Kinematic-Inertial Odometry with Visual Fusion for Quadruped Robots | Yang Ren, Nianjin Ye, Haipeng Li, Bo Yang et al. | [Abstract](https://arxiv.org/abs/2612.04854) · [PDF](https://arxiv.org/pdf/2612.04854) | rule-assigned |
 | 2026-12-03 | A Scoping Review of State-of-the-Art Industrial Use Cases, Hardware Platforms, and Reproducibility of Quadruped Robots | Panna Zsoldos, Zsombor Zrubka, Péter Galambos | [Abstract](https://arxiv.org/abs/2612.05736) · [PDF](https://arxiv.org/pdf/2612.05736) | rule-assigned |
 | 2026-11-30 | Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity | Akash Kumar, Jagadeesh Kadiyam | [Abstract](https://arxiv.org/abs/2611.41707) · [PDF](https://arxiv.org/pdf/2611.41707) | rule-assigned |
@@ -768,8 +797,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-14 | Contact-Implicit Model Predictive Control: Controlling Diverse Quadruped Motions Without Pre-Planned Contact Modes or Trajectories | Gijeong Kim, Dongyun Kang, Joon-Ha Kim, Seungwoo Hong et al. | [Abstract](https://arxiv.org/abs/2312.08961) · [PDF](https://arxiv.org/pdf/2312.08961) | rule-assigned |
 | 2023-12-12 | Safety-critical Control of Quadrupedal Robots with Rolling Arms for Autonomous Inspection of Complex Environments | Jaemin Lee, Jeeseop Kim, Wyatt Ubellacker, Tamas G. Molnar et al. | [Abstract](https://arxiv.org/abs/2312.07778) · [PDF](https://arxiv.org/pdf/2312.07778) | rule-assigned |
 | 2023-12-12 | Dynamics Harmonic Analysis of Robotic Systems: Application in Data-Driven Koopman Modelling | Daniel Ordoñez-Apraez, Vladimir Kostic, Giulio Turrisi, Pietro Novelli et al. | [Abstract](https://arxiv.org/abs/2312.07457) · [PDF](https://arxiv.org/pdf/2312.07457) | rule-assigned |
-| 2023-12-11 | A Balanced Positional Control Architecture for a 12-DoF Quadruped Robot through Simulation-validation and Hardware Testing | Abid Shahriar | [Abstract](https://arxiv.org/abs/2312.06365) · [PDF](https://arxiv.org/pdf/2312.06365) | rule-assigned |
-| 2023-12-08 | SCALER: Versatile Multi-Limbed Robot for Free-Climbing in Extreme Terrains | Yusuke Tanaka, Yuki Shirai, Alexander Schperberg, Xuan Lin et al. | [Abstract](https://arxiv.org/abs/2312.04856) · [PDF](https://arxiv.org/pdf/2312.04856) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Occupancy & Scene Representation · 占据与场景表达
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=Occupancy%20%26%20Scene%20Representation#research-workbench)
 
-> 35 conference papers · 353 recent arXiv papers
+> 43 conference papers · 354 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (35)
+## Conference papers (43)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -33,6 +33,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | SA-VLM v2: Useful, Comprehensive, and Concise Guidance for Guide-Dog Robots Assisting the Visually Impaired | ICRA · Vlm | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695842) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695842) | rule-assigned |
 | 2026 | Structured Interfaces for Automated Reasoning with 3D Scene Graphs | ICRA · 3D Scene | [Paper](https://arxiv.org/pdf/2510.16643) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695762) | rule-assigned |
 | 2026 | Y-MAP-Net: Learning from Foundation Models for Real-Time, Multi-Task Scene Perception | ICRA · Foundation Model | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696039) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696039) | rule-assigned |
+| 2026 | 3D Scene Graph Prediction: Generating Hierarchical Models from Partially Observed Environments | IROS · 3D Scene | [Paper](https://arxiv.org/pdf/2607.10879) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776979) | rule-assigned |
+| 2026 | Agentic Scene Policies:Unifying Space, Semantics, and Affordances for Robot Action | IROS · Affordance | [Paper](https://arxiv.org/pdf/2509.19571) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777408) | rule-assigned |
+| 2026 | From Pixels to Concepts: Growing Rich 3D Semantic Scene Graph Forests utilizing Foundation Models | IROS · Foundation Model | [Paper](https://arxiv.org/pdf/2606.23312) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776639) | rule-assigned |
+| 2026 | HyProSG: A Hyperbolic Prototype Network for Hierarchical 3D Scene Graph Generation | IROS · 3D Scene | [Paper](https://doi.org/10.1109/IROS61738.2026.11776473) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776473) | rule-assigned |
+| 2026 | Preference-Driven Active 3D Scene Representation for Robotic Inspection in Nuclear Decommissioning | IROS · 3D Scene | [Paper](https://eprints.gla.ac.uk/389468/1/389468.pdf) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776841) | rule-assigned |
+| 2026 | Scene-Q: Confidence-Aware Coarse-to-Fine Querying of 3D Scenes with Selective VLM Reasoning | IROS · Vlm | [Paper](https://arxiv.org/pdf/2609.20235) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776642) | rule-assigned |
+| 2026 | Social 3D Scene Graphs: Modeling Human Actions and Relations for Interactive Service Robots | IROS · 3D Scene | [Paper](https://arxiv.org/pdf/2509.24966) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777407) | rule-assigned |
+| 2026 | Spherical-GOF: Geometry-Aware Panoramic Gaussian Opacity Fields for 3D Scene Reconstruction | IROS · 3D Scene | [Paper](https://arxiv.org/pdf/2603.08503) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776491) | rule-assigned |
 | 2025 | Beyond Bare Queries: Open-Vocabulary Object Grounding with 3D Scene Graph | ICRA · 3D Scene | [Paper](https://arxiv.org/pdf/2406.07113) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128059) | rule-assigned |
 | 2025 | Enhancing 3D Scene Graphs with Real-Time Room Classification | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128432) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128432) | rule-assigned |
 | 2025 | Interaction-Driven Updates: 3D Scene Graph Maintenance During Robot Task Execution | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128194) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128194) | rule-assigned |
@@ -60,10 +68,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Semantic Abstraction: Open-World 3D Scene Understanding from 2D Vision-Language Models | CoRL · Language Model | [Paper](https://arxiv.org/pdf/2207.11514) · [Index](https://dblp.org/rec/conf/corl/HaS22) | rule-assigned |
 | 2022 | Hydra: A Real-time Spatial Perception System for 3D Scene Graph Construction and Optimization | RSS · 3D Scene | [Paper](https://arxiv.org/pdf/2201.13360) · [Publisher](https://doi.org/10.15607/rss.2022.xviii.050) | rule-assigned |
 
-## Recent arXiv papers (353)
+## Recent arXiv papers (354)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs | Jason Hughes, Fernando Cladera, Shenbagaraj Kannapiran, Zachary Ravichandran et al. | [Abstract](https://arxiv.org/abs/2612.16950) · [PDF](https://arxiv.org/pdf/2612.16950) | rule-assigned |
+| 2026-12-09 | Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics | Aurora Rossi, Rohit Menon, Petra Mutzel, Maren Bennewitz | [Abstract](https://arxiv.org/abs/2612.15420) · [PDF](https://arxiv.org/pdf/2612.15420) | rule-assigned |
+| 2026-12-08 | Seen2Map: Generative 3D Scene Priors for Active Mapping | Jiahui Zhang, Feng Qiao, M. Usman Rafique, Yu Zhang | [Abstract](https://arxiv.org/abs/2612.12324) · [PDF](https://arxiv.org/pdf/2612.12324) | rule-assigned |
 | 2026-12-02 | Complete3D: Unified 3D Scene Reconstruction and Completion | Zirui Wang, Weikai Huang, Jieyu Zhang, Xiang Li et al. | [Abstract](https://arxiv.org/abs/2612.03578) · [PDF](https://arxiv.org/pdf/2612.03578) | rule-assigned |
 | 2026-12-01 | WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image | Lifu Wei, Songhe Wang, Shixun Huang, Siyuan Chen et al. | [Abstract](https://arxiv.org/abs/2612.00969) · [PDF](https://arxiv.org/pdf/2612.00969) | rule-assigned |
 | 2026-12-01 | AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling | Jianqiang Xiao, Zhengyang Han, Xiang Deng, Zhekai Zhang et al. | [Abstract](https://arxiv.org/abs/2612.01672) · [PDF](https://arxiv.org/pdf/2612.01672) | rule-assigned |
@@ -126,6 +137,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-24 | MIVIFI: Bridging Perspective and Fisheye Domains for Training Multi-View Fisheye Image Generation Models | Matthias Neuwirth-Trapp, Begüm Altunbas, Jiayi Wang, Yan Xia et al. | [Abstract](https://arxiv.org/abs/2608.23140) · [PDF](https://arxiv.org/pdf/2608.23140) | rule-assigned |
 | 2026-08-19 | LT-Mem: Volatility-Aware Spatio-Temporal Memory for Lifelong Scene Understanding | Yumin Lee, Hyoseok Ju, Giseop Kim | [Abstract](https://arxiv.org/abs/2608.19059) · [PDF](https://arxiv.org/pdf/2608.19059) | rule-assigned |
 | 2026-08-10 | FactorDrive: Adaptive Multi-Step Reasoning Driven by Planning-Critical Factors for End-to-End Autonomous Driving | Guolei Huang, Tengfei She, Yuxuan Lu, Yao Huang et al. | [Abstract](https://arxiv.org/abs/2608.09591) · [PDF](https://arxiv.org/pdf/2608.09591) | rule-assigned |
+| 2026-08-05 | DIME: A Dynamically Grounded Interactive-Environment Memory System for Embodied Agents | Haoming Xu, Zhenlin He, Hengyi Wang, Jiafeng Xu et al. | [Abstract](https://arxiv.org/abs/2608.04933) · [PDF](https://arxiv.org/pdf/2608.04933) | rule-assigned |
 | 2026-07-28 | Scene-Q: Confidence-Aware Coarse-to-Fine Querying of 3D Scenes with Selective VLM Reasoning | Juno Kim, Yesol Park, Hye-Jung Yoon, Byoung-Tak Zhang | [Abstract](https://arxiv.org/abs/2609.20235) · [PDF](https://arxiv.org/pdf/2609.20235) | rule-assigned |
 | 2026-07-21 | Cognitive Dual-Process Planning for Autonomous Driving with Structured Scene Knowledge and Verifiable Reasoning-Action Consistency | Zhongyao Yang, Haoyu Li, Yu Yan, Zhuangxuan Yu et al. | [Abstract](https://arxiv.org/abs/2607.19194) · [PDF](https://arxiv.org/pdf/2607.19194) | rule-assigned |
 | 2026-07-18 | Autonomous VR-Based Risk Detection for Situational Awareness in Dangerous Settings | Mohammad Eskandari, Murali Krishna Varma Indukuri, Stephanie M. Lukin, Cynthia Matuszek | [Abstract](https://arxiv.org/abs/2607.16582) · [PDF](https://arxiv.org/pdf/2607.16582) | rule-assigned |
@@ -414,9 +426,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-18 | Indoor and Outdoor 3D Scene Graph Generation via Language-Enabled Spatial Ontologies | Jared Strader, Nathan Hughes, William Chen, Alberto Speranzon et al. | [Abstract](https://arxiv.org/abs/2312.11713) · [PDF](https://arxiv.org/pdf/2312.11713) | rule-assigned |
 | 2023-12-14 | Zoom in on the Plant: Fine-grained Analysis of Leaf, Stem and Vein Instances | Ronja Güldenring, Rasmus Eckholdt Andersen, Lazaros Nalpantidis | [Abstract](https://arxiv.org/abs/2312.08805) · [PDF](https://arxiv.org/pdf/2312.08805) | rule-assigned |
 | 2023-12-14 | Bayes3D: fast learning and inference in structured generative models of 3D objects and scenes | Nishad Gothoskar, Matin Ghavami, Eric Li, Aidan Curtis et al. | [Abstract](https://arxiv.org/abs/2312.08715) · [PDF](https://arxiv.org/pdf/2312.08715) | rule-assigned |
-| 2023-12-11 | NVFi: Neural Velocity Fields for 3D Physics Learning from Dynamic Videos | Jinxi Li, Ziyang Song, Bo Yang | [Abstract](https://arxiv.org/abs/2312.06398) · [PDF](https://arxiv.org/pdf/2312.06398) | rule-assigned |
-| 2023-12-08 | Prospective Role of Foundation Models in Advancing Autonomous Vehicles | Jianhua Wu, Bingzhao Gao, Jincheng Gao, Jianhao Yu et al. | [Abstract](https://arxiv.org/abs/2405.02288) · [PDF](https://arxiv.org/pdf/2405.02288) | rule-assigned |
-| 2023-12-08 | An Autonomous Driving Model Integrated with BEV-V2X Perception, Fusion Prediction of Motion and Occupancy, and Driving Planning, in Complex Traffic Intersections | Fukang Li, Wenlin Ou, Kunpeng Gao, Yuwen Pang et al. | [Abstract](https://arxiv.org/abs/2312.05104) · [PDF](https://arxiv.org/pdf/2312.05104) | rule-assigned |
 
 ---
 

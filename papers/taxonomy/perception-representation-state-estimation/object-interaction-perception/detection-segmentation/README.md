@@ -1,12 +1,12 @@
 # Detection & Segmentation · 物体检测与分割
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Object%20%26%20Interaction%20Perception&specialty=Detection%20%26%20Segmentation#research-workbench)
 
-> 23 conference papers · 527 recent arXiv papers
+> 23 conference papers · 528 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -48,10 +48,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Demonstrate Once, Imitate Immediately (DOME): Learning Visual Servoing for One-Shot Imitation Learning | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2204.02863) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981982) | rule-assigned |
 | 2022 | SESR: Self-Ensembling Sim-to-Real Instance Segmentation for Auto-Store Bin Picking | IROS · Sim To Real | [Paper](https://doi.org/10.1109/IROS47612.2022.9981845) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981845) | rule-assigned |
 
-## Recent arXiv papers (527)
+## Recent arXiv papers (528)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs | Ahmed Abdelnaby, Mohamed Elmahallawy | [Abstract](https://arxiv.org/abs/2612.14241) · [PDF](https://arxiv.org/pdf/2612.14241) | rule-assigned |
+| 2026-12-08 | Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors | Shenbagaraj Kannapiran, Junmin Liu, Ian Miller, Vibhor Sood et al. | [Abstract](https://arxiv.org/abs/2612.14063) · [PDF](https://arxiv.org/pdf/2612.14063) | rule-assigned |
+| 2026-12-08 | Fused LiDAR-Altimeter Hazard Segmentation for Europa Landing Under Radiation-Degraded Sensing Conditions | Lachlan Downs, Mehala Balamurali | [Abstract](https://arxiv.org/abs/2612.14082) · [PDF](https://arxiv.org/pdf/2612.14082) | rule-assigned |
+| 2026-12-08 | Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror | Chathushka Ranasinghe, Charith Premachandra, U-Xuan Tan | [Abstract](https://arxiv.org/abs/2612.13074) · [PDF](https://arxiv.org/pdf/2612.13074) | rule-assigned |
+| 2026-12-04 | Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition | Yiqing Fan, John Wen | [Abstract](https://arxiv.org/abs/2612.07820) · [PDF](https://arxiv.org/pdf/2612.07820) | rule-assigned |
 | 2026-12-02 | Robot Only Looks Once: Advancing ERP-Native Open-Vocabulary Panoramic Referring Segmentation for Embodied Target Acquisition and Inspection | Yunxiao Yang, Kai Luo, Haoran Lin, Di Wen et al. | [Abstract](https://arxiv.org/abs/2612.04024) · [PDF](https://arxiv.org/pdf/2612.04024) | rule-assigned |
 | 2026-12-01 | Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection | Nicholas A. Welsh, Lennon J. Shikhman, Ryan T. White | [Abstract](https://arxiv.org/abs/2612.02787) · [PDF](https://arxiv.org/pdf/2612.02787) | rule-assigned |
 | 2026-11-29 | KitchenVLM: Vision-Language Corrections for Robotic Execution of Human Tasks | Kai Lu, Chenyang Ma, Ioannis Havoutis, Chiori Hori et al. | [Abstract](https://arxiv.org/abs/2611.39507) · [PDF](https://arxiv.org/pdf/2611.39507) | rule-assigned |
@@ -234,6 +239,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-11-24 | Maritime Small Object Detection from UAVs using Deep Learning with Altitude-Aware Dynamic Tiling | Sakib Ahmed, Oscar Pizarro | [Abstract](https://arxiv.org/abs/2511.19728) · [PDF](https://arxiv.org/pdf/2511.19728) | rule-assigned |
 | 2025-11-17 | DiffPixelFormer: Differential Pixel-Aware Transformer for RGB-D Indoor Scene Segmentation | Yan Gong, Jianli Lu, Yongsheng Gao, Jie Zhao et al. | [Abstract](https://arxiv.org/abs/2511.13047) · [PDF](https://arxiv.org/pdf/2511.13047) | rule-assigned |
 | 2025-11-12 | Enhancing Reinforcement Learning in 3D Environments through Semantic Segmentation: A Case Study in ViZDoom | Jin Huang | [Abstract](https://arxiv.org/abs/2511.11703) · [PDF](https://arxiv.org/pdf/2511.11703) | rule-assigned |
+| 2025-11-04 | CropCraft: Procedural Agricultural World Generation and Synthetic Data for Crop-Weed Semantic Segmentation | Riccardo Bertoglio, Cyrille Pierre, Johann Laconte, Roland Lenain | [Abstract](https://arxiv.org/abs/2511.02417) · [PDF](https://arxiv.org/pdf/2511.02417) | rule-assigned |
 | 2025-11-04 | Comprehensive Assessment of LiDAR Evaluation Metrics: A Comparative Study Using Simulated and Real Data | Syed Mostaquim Ali, Taufiq Rahman, Ghazal Farhani, Mohamed H. Zaki et al. | [Abstract](https://arxiv.org/abs/2511.02994) · [PDF](https://arxiv.org/pdf/2511.02994) | rule-assigned |
 | 2025-10-30 | Spiking Patches: Asynchronous, Sparse, and Efficient Tokens for Event Cameras | Christoffer Koo Øhrstrøm, Ronja Güldenring, Lazaros Nalpantidis | [Abstract](https://arxiv.org/abs/2510.26614) · [PDF](https://arxiv.org/pdf/2510.26614) | rule-assigned |
 | 2025-10-29 | Enhancing Underwater Object Detection through Spatio-Temporal Analysis and Spatial Attention Networks | Sai Likhith Karri, Ansh Saxena | [Abstract](https://arxiv.org/abs/2510.25797) · [PDF](https://arxiv.org/pdf/2510.25797) | rule-assigned |
@@ -278,7 +284,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-08-14 | Utilizing Vision-Language Models as Action Models for Intent Recognition and Assistance | Cesar Alan Contreras, Manolis Chiou, Alireza Rastegarpanah, Michal Szulik et al. | [Abstract](https://arxiv.org/abs/2508.11093) · [PDF](https://arxiv.org/pdf/2508.11093) | rule-assigned |
 | 2025-08-14 | The SET Perceptual Factors Framework: Towards Assured Perception for Autonomous Systems | Troi Williams | [Abstract](https://arxiv.org/abs/2508.10798) · [PDF](https://arxiv.org/pdf/2508.10798) | rule-assigned |
 | 2025-08-14 | Super LiDAR Intensity for Robotic Perception | Wei Gao, Jie Zhang, Mingle Zhao, Zhiyuan Zhang et al. | [Abstract](https://arxiv.org/abs/2508.10398) · [PDF](https://arxiv.org/pdf/2508.10398) | rule-assigned |
-| 2025-08-12 | HQ-OV3D: A High Box Quality Open-World 3D Detection Framework based on Diffision Model | Qi Liu, Yabei Li, Hongsong Wang, Lei He | [Abstract](https://arxiv.org/abs/2508.10935) · [PDF](https://arxiv.org/pdf/2508.10935) | rule-assigned |
 | 2025-08-09 | ForeSight: Multi-View Streaming Joint Object Detection and Trajectory Forecasting | Sandro Papais, Letian Wang, Brian Cheong, Steven L. Waslander | [Abstract](https://arxiv.org/abs/2508.07089) · [PDF](https://arxiv.org/pdf/2508.07089) | rule-assigned |
 | 2025-08-08 | ME$^3$-BEV: Mamba-Enhanced Deep Reinforcement Learning for End-to-End Autonomous Driving with BEV-Perception | Siyi Lu, Run Liu, Dongsheng Yang, Lei He | [Abstract](https://arxiv.org/abs/2508.06074) · [PDF](https://arxiv.org/pdf/2508.06074) | rule-assigned |
 | 2025-08-04 | Multi-Class Human/Object Detection on Robot Manipulators using Proprioceptive Sensing | Justin Hehli, Marco Heiniger, Maryam Rezayati, Hans Wernher van de Venn | [Abstract](https://arxiv.org/abs/2508.02425) · [PDF](https://arxiv.org/pdf/2508.02425) | rule-assigned |
@@ -575,10 +580,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-22 | MonoLSS: Learnable Sample Selection For Monocular 3D Detection | Zhenjia Li, Jinrang Jia, Yifeng Shi | [Abstract](https://arxiv.org/abs/2312.14474) · [PDF](https://arxiv.org/pdf/2312.14474) | rule-assigned |
 | 2023-12-14 | Achelous++: Power-Oriented Water-Surface Panoptic Perception Framework on Edge Devices based on Vision-Radar Fusion and Pruning of Heterogeneous Modalities | Runwei Guan, Haocheng Zhao, Shanliang Yao, Ka Lok Man et al. | [Abstract](https://arxiv.org/abs/2312.08851) · [PDF](https://arxiv.org/pdf/2312.08851) | rule-assigned |
 | 2023-12-12 | Teaching Unknown Objects by Leveraging Human Gaze and Augmented Reality in Human-Robot Interaction | Daniel Weber | [Abstract](https://arxiv.org/abs/2312.07638) · [PDF](https://arxiv.org/pdf/2312.07638) | rule-assigned |
-| 2023-12-11 | ADOD: Adaptive Domain-Aware Object Detection with Residual Attention for Underwater Environments | Lyes Saad Saoud, Zhenwei Niu, Atif Sultan, Lakmal Seneviratne et al. | [Abstract](https://arxiv.org/abs/2312.06801) · [PDF](https://arxiv.org/pdf/2312.06801) | rule-assigned |
-| 2023-12-10 | Dynamic Adversarial Attacks on Autonomous Driving Systems | Amirhosein Chahe, Chenan Wang, Abhishek Jeyapratap, Kaidi Xu et al. | [Abstract](https://arxiv.org/abs/2312.06701) · [PDF](https://arxiv.org/pdf/2312.06701) | rule-assigned |
-| 2023-12-08 | Design and Implementation of Automatic Assisted Aiming System For Robomaster EP Based on YOLOv5 | Junjia Qin, Kangli Xu | [Abstract](https://arxiv.org/abs/2312.05055) · [PDF](https://arxiv.org/pdf/2312.05055) | rule-assigned |
-| 2023-12-08 | Benchmarking and Analysis of Unsupervised Object Segmentation from Real-world Single Images | Yafei Yang, Bo Yang | [Abstract](https://arxiv.org/abs/2312.04947) · [PDF](https://arxiv.org/pdf/2312.04947) | rule-assigned |
 
 ---
 

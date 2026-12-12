@@ -1,12 +1,12 @@
 # Real-time & On-device Inference · 实时与端侧推理
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Computing%20%26%20Deployment%20Systems&specialty=Real-time%20%26%20On-device%20Inference#research-workbench)
 
-> 3 conference papers · 62 recent arXiv papers
+> 3 conference papers · 65 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -28,10 +28,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | On-Device Diffusion Transformer Policy for Efficient Robot Manipulation | ICCV · Manipulation | [Paper](https://arxiv.org/pdf/2508.00697) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01306) | rule-assigned |
 | 2025 | Falcon: Fast Visuomotor Policies via Partial Denoising | ICML · Visuomotor | [Paper](https://arxiv.org/abs/2503.00339) · [Index](https://dblp.org/rec/journals/corr/abs-2503-00339) | rule-assigned |
 
-## Recent arXiv papers (62)
+## Recent arXiv papers (65)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams | Jianxin Zhao, Mohammad Khoshkdahan, Jiawen Meng, Lei Wan et al. | [Abstract](https://arxiv.org/abs/2612.13518) · [PDF](https://arxiv.org/pdf/2612.13518) | rule-assigned |
+| 2026-12-08 | LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models | Daojie Peng, Pei Liu, Nan Zheng, Zheng Li et al. | [Abstract](https://arxiv.org/abs/2612.13438) · [PDF](https://arxiv.org/pdf/2612.13438) | rule-assigned |
+| 2026-12-07 | UniWAVE: Unifying World as Video for Embodied Intelligence | Yikun Miao, Hongrui Yin, Zhiming Liu, Teng Xi et al. | [Abstract](https://arxiv.org/abs/2612.11656) · [PDF](https://arxiv.org/pdf/2612.11656) | rule-assigned |
 | 2026-12-02 | LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning | Ji Woong Kim, Ke Wang, Ajay Sridhar, Aneesh Muppidi et al. | [Abstract](https://arxiv.org/abs/2612.03534) · [PDF](https://arxiv.org/pdf/2612.03534) | rule-assigned |
 | 2026-11-30 | Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation | Sabber Ahamed | [Abstract](https://arxiv.org/abs/2612.00324) · [PDF](https://arxiv.org/pdf/2612.00324) | rule-assigned |
 | 2026-11-20 | Trailblazer-F: Speculative Action-Flow Inference for Autonomous Driving | Haibo Hu, Lianming Huang, Qiao Li, Nan Guan et al. | [Abstract](https://arxiv.org/abs/2611.27226) · [PDF](https://arxiv.org/pdf/2611.27226) | rule-assigned |

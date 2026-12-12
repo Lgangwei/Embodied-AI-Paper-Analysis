@@ -1,12 +1,12 @@
 # Failure Detection & Replanning · 失败检测、纠错与重规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Memory%20%26%20Autonomous%20Execution&specialty=Failure%20Detection%20%26%20Replanning#research-workbench)
 
-> 11 conference papers · 175 recent arXiv papers
+> 12 conference papers · 178 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (11)
+## Conference papers (12)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -30,16 +30,20 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | I-FailSense: Towards General Robotic Failure Detection with Vision-Language Models | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2509.16072) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695934) | rule-assigned |
 | 2026 | Seeing Farther and Smarter: Value-Guided Multi-Path Reflection for VLM Policy Optimization | ICRA · Vlm | [Paper](https://arxiv.org/pdf/2602.19372) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695749) | rule-assigned |
 | 2026 | The Robot’s Inner Critic: Self-Refinement of Social Behaviors through VLM-based Replanning | ICRA · Vlm | [Paper](https://arxiv.org/pdf/2603.20164) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696712) | rule-assigned |
+| 2026 | Automated Synthesis of Control-Aware Lyapunov Functions for Nonlinear Systems via LLM-Guided Iterative Verification | IROS · Llm | [Paper](https://doi.org/10.1109/IROS61738.2026.11777514) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777514) | rule-assigned |
 | 2025 | RACER: Rich Language-Guided Failure Recovery Policies for Imitation Learning | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2409.14674) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127799) | rule-assigned |
 | 2025 | Towards Autonomous Verification: Integrating Cognitive AI and Semantic Digital Twins in Medical Robotics | ICRA · Digital Twin | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127803) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127803) | rule-assigned |
 | 2025 | L3M+P: Lifelong Planning with Large Language Models | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2508.01917) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247529) | rule-assigned |
 | 2025 | VerifyLLM: LLM-Based Pre-Execution Task Plan Verification for Robots | IROS · Llm | [Paper](https://arxiv.org/pdf/2507.05118) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246320) | rule-assigned |
 | 2023 | BITS: Bi-level Imitation for Traffic Simulation | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2208.12403) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161167) | rule-assigned |
 
-## Recent arXiv papers (175)
+## Recent arXiv papers (178)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | YoJo: Low-Cost Verification and Correction of Road Map Attributes from Driving Video | Tiago Caldeira, Majid Khonji, Jorge Dias, Pedro U. Lima | [Abstract](https://arxiv.org/abs/2612.13112) · [PDF](https://arxiv.org/pdf/2612.13112) | rule-assigned |
+| 2026-12-08 | HARP: Hindsight Reflection Autonomously Improves Robot Policies | Catherine Glossop, Celine Tan, Surya Krishnapillai, Kyle Stachowicz et al. | [Abstract](https://arxiv.org/abs/2612.13865) · [PDF](https://arxiv.org/pdf/2612.13865) | rule-assigned |
+| 2026-12-07 | An Open-Source Framework for Early-Stage Warehouse Planning of Mobile Robot Fleets | Sven Franke, Dennis Daniel Kania, Cem Güney Öztekin, Christopher Reining et al. | [Abstract](https://arxiv.org/abs/2612.11098) · [PDF](https://arxiv.org/pdf/2612.11098) | rule-assigned |
 | 2026-12-03 | CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models | Fengcheng Yu, Dhruv Parikh, Thang Vu, Maulik Bhatt et al. | [Abstract](https://arxiv.org/abs/2612.05381) · [PDF](https://arxiv.org/pdf/2612.05381) | rule-assigned |
 | 2026-12-02 | SimSure: Towards Behavior Guarantees for Interactive 3D Assets | Snehal Jauhri, Katharina Schmid, Matthias Nießner, Angela Dai | [Abstract](https://arxiv.org/abs/2612.04156) · [PDF](https://arxiv.org/pdf/2612.04156) | rule-assigned |
 | 2026-12-02 | AnyH: One Action-Chunking Policy for Any Execution Horizon | Guian Fang, Hai Ci, Mike Zheng Shou | [Abstract](https://arxiv.org/abs/2612.04360) · [PDF](https://arxiv.org/pdf/2612.04360) | rule-assigned |

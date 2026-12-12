@@ -1,12 +1,12 @@
 # Simulated Trajectory Generation · 仿真轨迹生成
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Synthetic%20%26%20Augmented%20Data&specialty=Simulated%20Trajectory%20Generation#research-workbench)
 
-> 2 conference papers · 70 recent arXiv papers
+> 3 conference papers · 71 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,17 +20,20 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (2)
+## Conference papers (3)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | SAIL: Test-Time Scaling for In-Context Imitation Learning with VLM | IROS · Vlm | [Paper](https://arxiv.org/pdf/2603.08269) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776104) | rule-assigned |
 | 2025 | MetaFold: Language-Guided Multi-Category Garment Folding Framework via Trajectory Generation and Foundation Model | IROS · Foundation Model | [Paper](https://arxiv.org/pdf/2503.08372) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246072) | rule-assigned |
 | 2024 | A Fast Online Omnidirectional Quadrupedal Jumping Framework Via Virtual-Model Control and Minimum Jerk Trajectory Generation | IROS · Quadruped | [Paper](https://arxiv.org/pdf/2407.00658) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802277) | rule-assigned |
 
-## Recent arXiv papers (70)
+## Recent arXiv papers (71)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent | Dijia Zhan, Zhuo Li, Songhua Yang, Xuemiao Xu et al. | [Abstract](https://arxiv.org/abs/2612.16356) · [PDF](https://arxiv.org/pdf/2612.16356) | rule-assigned |
+| 2026-12-10 | CDO: Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Generation | Yubo Dong, Ziqin Xiong, Jianan Li, Penghui Yang et al. | [Abstract](https://arxiv.org/abs/2612.16581) · [PDF](https://arxiv.org/pdf/2612.16581) | rule-assigned |
 | 2026-11-25 | Greedy Decoding Hides Good Plans: Sample-and-Verify Planning for Vision-Language Driving Models | Zhipeng Bao, Wenjie Zhao, Yiping Li, Haohua Que et al. | [Abstract](https://arxiv.org/abs/2611.33621) · [PDF](https://arxiv.org/pdf/2611.33621) | rule-assigned |
 | 2026-11-25 | DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data | Wongyun Yu, Honggeun Kim, Donguk Lee, Minchan Kim et al. | [Abstract](https://arxiv.org/abs/2611.33579) · [PDF](https://arxiv.org/pdf/2611.33579) | reviewed |
 | 2026-11-20 | Inject, Encode, Navigate: Feature-Wise Time Injection for Rectified Flow with Bidirectional Feature Encoding | Xiaogang Wang, Debasish Mishra, Jia Hao Toh, Wangsheng Liu et al. | [Abstract](https://arxiv.org/abs/2611.27179) · [PDF](https://arxiv.org/pdf/2611.27179) | rule-assigned |
@@ -100,7 +103,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-18 | Imitation Learning-Based Online Time-Optimal Control with Multiple-Waypoint Constraints for Quadrotors | Jin Zhou, Jiahao Mei, Fangguo Zhao, Jiming Chen et al. | [Abstract](https://arxiv.org/abs/2402.11570) · [PDF](https://arxiv.org/pdf/2402.11570) | rule-assigned |
 | 2023-12-22 | A Tricycle Model to Accurately Control an Autonomous Racecar with Locked Differential | Ayoub Raji, Nicola Musiu, Alessandro Toschi, Francesco Prignoli et al. | [Abstract](https://arxiv.org/abs/2312.14808) · [PDF](https://arxiv.org/pdf/2312.14808) | rule-assigned |
 | 2023-12-21 | TSDiT: Traffic Scene Diffusion Models With Transformers | Chen Yang, Tianyu Shi | [Abstract](https://arxiv.org/abs/2405.02289) · [PDF](https://arxiv.org/pdf/2405.02289) | rule-assigned |
-| 2023-12-05 | An alternating peak-optimization method for optimal trajectory generation of quadrotor drones | Wytze A. B. de Vries, Ming Li, Qirui Song, Zhiyong Sun | [Abstract](https://arxiv.org/abs/2312.02944) · [PDF](https://arxiv.org/pdf/2312.02944) | rule-assigned |
 
 ---
 

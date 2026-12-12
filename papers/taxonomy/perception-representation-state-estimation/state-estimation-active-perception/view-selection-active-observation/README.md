@@ -1,12 +1,12 @@
 # View Selection & Active Observation · 视角选择与主动观测
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=State%20Estimation%20%26%20Active%20Perception&specialty=View%20Selection%20%26%20Active%20Observation#research-workbench)
 
-> 10 conference papers · 71 recent arXiv papers
+> 11 conference papers · 72 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,11 +20,12 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (10)
+## Conference papers (11)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | APREBot: Active Perception System for Reflexive Evasion Robot | ICRA · Active Perception | [Paper](https://arxiv.org/pdf/2509.24733) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696438) | rule-assigned |
+| 2026 | Robot Planning and Situation Handling with Active Perception | IROS · Active Perception | [Paper](https://arxiv.org/pdf/2604.26988) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777172) | rule-assigned |
 | 2025 | An Active Perception Game for Robust Information Gathering | ICRA · Active Perception | [Paper](https://arxiv.org/pdf/2404.00769) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128798) | rule-assigned |
 | 2025 | Discovering Object Attributes by Prompting Large Language Models With Perception-Action Apis | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2409.15505) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127632) | rule-assigned |
 | 2025 | Enhanced View Planning for Robotic Harvesting: Tackling Occlusions with Imitation Learning | ICRA · Imitation Learning | [Paper](https://hdl.handle.net/11370/60b6d600-ec48-4bd3-b8b1-80bf93c88a17) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127892) | rule-assigned |
@@ -35,10 +36,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Decentralised Active Perception in Continuous Action Spaces for the Coordinated Escort Problem | ICRA · Active Perception | [Paper](https://arxiv.org/pdf/2305.01869) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161026) | rule-assigned |
 | 2023 | Learning Continuous Control Policies for Information-Theoretic Active Perception | ICRA · Active Perception | [Paper](https://arxiv.org/pdf/2209.12427) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160455) | rule-assigned |
 
-## Recent arXiv papers (71)
+## Recent arXiv papers (72)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | PhysGuide: Steering Robotic Actions through Active Physical Perception | Xiyu Zhu, Yunfan Lou, Boxian Yao, Weile Li et al. | [Abstract](https://arxiv.org/abs/2612.13239) · [PDF](https://arxiv.org/pdf/2612.13239) | rule-assigned |
 | 2026-12-02 | Rethinking Active Perception with Passive VLMs | Sangoh Lee, Sangwoo Mo, Wook-Shin Han | [Abstract](https://arxiv.org/abs/2612.03306) · [PDF](https://arxiv.org/pdf/2612.03306) | rule-assigned |
 | 2026-11-24 | ActiveBridge: Scaling Active Prior for Robots through Egocentric Perception-Interaction Modeling | Zixiao Gu, Qiren Qin, Yu He, Zhengyang Liu et al. | [Abstract](https://arxiv.org/abs/2611.32098) · [PDF](https://arxiv.org/pdf/2611.32098) | rule-assigned |
 | 2026-11-22 | InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning | Huan Lyu, Yawei Luo | [Abstract](https://arxiv.org/abs/2611.29230) · [PDF](https://arxiv.org/pdf/2611.29230) | rule-assigned |

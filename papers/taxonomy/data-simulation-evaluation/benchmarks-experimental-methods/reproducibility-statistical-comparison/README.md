@@ -1,12 +1,12 @@
 # Reproducibility & Statistical Comparison · 复现协议与统计比较
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Benchmarks%20%26%20Experimental%20Methods&specialty=Reproducibility%20%26%20Statistical%20Comparison#research-workbench)
 
-> 1 conference papers · 75 recent arXiv papers
+> 2 conference papers · 78 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,16 +20,20 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (1)
+## Conference papers (2)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | SPAR: Scalable LLM-based PDDL Domain Generation for Aerial Robotics | IROS · Llm | [Paper](https://arxiv.org/pdf/2509.13691) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776983) | rule-assigned |
 | 2025 | Hri-Free: Cognitive Robotic Simulation for Evaluating Embodied Social Attention Models | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127539) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127539) | rule-assigned |
 
-## Recent arXiv papers (75)
+## Recent arXiv papers (78)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding | Guoyang Xia, Kun Peng, Zeyu Liao, Chenbo Lü et al. | [Abstract](https://arxiv.org/abs/2612.13404) · [PDF](https://arxiv.org/pdf/2612.13404) | rule-assigned |
+| 2026-12-08 | Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics | Enric Cervera | [Abstract](https://arxiv.org/abs/2612.13548) · [PDF](https://arxiv.org/pdf/2612.13548) | rule-assigned |
+| 2026-12-07 | A Layered Taxonomy for Industrial Mobile Robots: Determine What Robot Suits Your Requirements | Sven Franke, Christopher Reining, Annika Riebeling, Jana Jost et al. | [Abstract](https://arxiv.org/abs/2612.11283) · [PDF](https://arxiv.org/pdf/2612.11283) | rule-assigned |
 | 2026-12-03 | Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots | Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu et al. | [Abstract](https://arxiv.org/abs/2612.05701) · [PDF](https://arxiv.org/pdf/2612.05701) | rule-assigned |
 | 2026-11-25 | Fine-Grained Ego-Vehicle Action Recognition from Driving Video | Zhipeng Bao, Wenjie Zhao, Qianwen Li | [Abstract](https://arxiv.org/abs/2611.33654) · [PDF](https://arxiv.org/pdf/2611.33654) | rule-assigned |
 | 2026-11-23 | Counterfactual Velocity Steering for World Action Models | Xufeng Zhan, Yuanzhi Liang, Ye Lu, Haibin Huang et al. | [Abstract](https://arxiv.org/abs/2611.30204) · [PDF](https://arxiv.org/pdf/2611.30204) | rule-assigned |

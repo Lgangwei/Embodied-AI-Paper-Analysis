@@ -1,12 +1,12 @@
 # Multifinger Coordination & Grasp Generation · 多指协调与抓取生成
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Multifinger%20Grasping%20%26%20Control&specialty=Multifinger%20Coordination%20%26%20Grasp%20Generation#research-workbench)
 
-> 29 conference papers · 81 recent arXiv papers
+> 34 conference papers · 83 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (29)
+## Conference papers (34)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -30,6 +30,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | CEDex: Cross-Embodiment Dexterous Grasp Generation at Scale from Human-like Contact Representations | ICRA · Dexterous | [Paper](https://kclpure.kcl.ac.uk/portal/en/publications/37e7d80f-4588-40b7-8eb3-faaf140f6842) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696994) | rule-assigned |
 | 2026 | CoorGrasp: Coordinated Contact Control for Adaptive Dexterous Grasping Under Uncertainty | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2607.03557) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696385) | rule-assigned |
 | 2026 | OmniDexGrasp: Generalizable Dexterous Grasping via Foundation Model and Force Feedback | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2510.23119) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696965) | rule-assigned |
+| 2026 | A Hardware-Efficient Neuromorphic Interface for sEMG-Based Dexterous Hand Control | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS61738.2026.11777181) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777181) | rule-assigned |
+| 2026 | Affordance-to-Contact Grounding for Intent Understanding in Language-guided Dexterous Grasp Generation | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS61738.2026.11776614) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776614) | rule-assigned |
+| 2026 | GraspADMM: Improving Dexterous Grasp Synthesis via ADMM Optimization | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2603.13832) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776338) | rule-assigned |
+| 2026 | Real-World Cooperative Bimanual Dexterous Grasp of Large Objects from Single-View Observations | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS61738.2026.11777484) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777484) | rule-assigned |
+| 2026 | Web2Grasp: Learning Functional Grasps from Web Images of Hand-Object Interactions | IROS · Hand Object | [Paper](https://arxiv.org/pdf/2505.05517) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777094) | rule-assigned |
 | 2025 | AffordDexGrasp: Open-Set Language-Guided Dexterous Grasp With Generalizable-Instructive Affordance | ICCV · Dexterous | [Paper](https://arxiv.org/pdf/2503.07360) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01099) | rule-assigned |
 | 2025 | DexVLG: Dexterous Vision-Language-Grasp Model at Scale | ICCV · Dexterous | [Paper](https://arxiv.org/pdf/2507.02747) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01322) | rule-assigned |
 | 2025 | BODex: Scalable and Efficient Robotic Dexterous Grasp Synthesis Using Bilevel Optimization | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2412.16490) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127930) | rule-assigned |
@@ -54,10 +59,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Generalizable Dexterous Manipulation from Human Grasp Affordance | CoRL · Manipulation | [Paper](https://arxiv.org/abs/2204.02320) · [Index](https://dblp.org/rec/conf/corl/WuWW22) | rule-assigned |
 | 2022 | Multi-Finger Grasping Like Humans | IROS · Multi Finger | [Paper](https://arxiv.org/pdf/2211.07304) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981805) | rule-assigned |
 
-## Recent arXiv papers (81)
+## Recent arXiv papers (83)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping | Swapnil Mane, Malak Mansour, Ashok Kumar, Aditya Narendra et al. | [Abstract](https://arxiv.org/abs/2612.14616) · [PDF](https://arxiv.org/pdf/2612.14616) | rule-assigned |
+| 2026-12-05 | SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation | Muhe Cai, Yi Wei, Xiaoqi Li, Kefei Zhu et al. | [Abstract](https://arxiv.org/abs/2612.08689) · [PDF](https://arxiv.org/pdf/2612.08689) | rule-assigned |
 | 2026-11-26 | DexGO: Dexterous Grasp Transition with Object Relocation | Jiaxin Li, Hui Zhang, Mark Zander, Mirko Meboldt | [Abstract](https://arxiv.org/abs/2611.36195) · [PDF](https://arxiv.org/pdf/2611.36195) | rule-assigned |
 | 2026-11-22 | FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping | Yanhan Lin, Yuliang Wu, Yihao Guo, Wei-Jin Huang et al. | [Abstract](https://arxiv.org/abs/2611.29195) · [PDF](https://arxiv.org/pdf/2611.29195) | rule-assigned |
 | 2026-11-18 | Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need | Artur Kuramshin, Charlotte Cloutier, Michael Przystupa, Kirsty Ellis et al. | [Abstract](https://arxiv.org/abs/2611.23676) · [PDF](https://arxiv.org/pdf/2611.23676) | rule-assigned |

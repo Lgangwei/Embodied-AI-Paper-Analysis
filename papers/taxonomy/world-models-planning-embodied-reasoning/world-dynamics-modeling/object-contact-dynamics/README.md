@@ -1,12 +1,12 @@
 # Object & Contact Dynamics · 物体与接触动力学
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=World%20%26%20Dynamics%20Modeling&specialty=Object%20%26%20Contact%20Dynamics#research-workbench)
 
-> 3 conference papers · 29 recent arXiv papers
+> 3 conference papers · 31 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -28,10 +28,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Is Linear Feedback on Smoothed Dynamics Sufficient for Stabilizing Contact-Rich Plans? | ICRA · Contact Rich | [Paper](https://arxiv.org/pdf/2411.06542) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127776) | rule-assigned |
 | 2024 | Learning to Walk from Three Minutes of Real-World Data with Semi-structured Dynamics Models | CoRL · Dynamics Model | [Paper](https://arxiv.org/abs/2410.09163) · [Index](https://dblp.org/rec/journals/corr/abs-2410-09163) | rule-assigned |
 
-## Recent arXiv papers (29)
+## Recent arXiv papers (31)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics | Weyl Lu, Shaoxiong Yao, Gao Zhu, Weijie Lai et al. | [Abstract](https://arxiv.org/abs/2612.14423) · [PDF](https://arxiv.org/pdf/2612.14423) | rule-assigned |
+| 2026-12-04 | AOPSI: Assisted On-Policy Self-Improvement for World Action Models | Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick | [Abstract](https://arxiv.org/abs/2612.07980) · [PDF](https://arxiv.org/pdf/2612.07980) | rule-assigned |
 | 2026-12-02 | C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer | Shubham Bhardwaj, Chandrajit Bajaj | [Abstract](https://arxiv.org/abs/2612.03677) · [PDF](https://arxiv.org/pdf/2612.03677) | rule-assigned |
 | 2026-12-01 | Contact-WAM: Unifying Geometry and Touch in World Action Models | Arman Akbari, Fan Zhang, Christopher Hazard, Haoming Li et al. | [Abstract](https://arxiv.org/abs/2612.01086) · [PDF](https://arxiv.org/pdf/2612.01086) | reviewed |
 | 2026-11-27 | FIDO the Robot Dog: Learning Dynamics Models via In-the-Wild Fetch | Michelle Pan, Maximilian Du, Sriram Yenamandra, Ajay Sridhar et al. | [Abstract](https://arxiv.org/abs/2611.37297) · [PDF](https://arxiv.org/pdf/2611.37297) | rule-assigned |

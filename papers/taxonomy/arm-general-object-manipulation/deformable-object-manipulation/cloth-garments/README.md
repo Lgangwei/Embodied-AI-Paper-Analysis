@@ -1,7 +1,7 @@
 # Cloth & Garments · 布料与衣物
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Deformable%20Object%20Manipulation&specialty=Cloth%20%26%20Garments#research-workbench)
@@ -29,7 +29,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Hybrid Gripper with Passive Pneumatic Soft Joints for Grasping Deformable Thin Objects | ICRA · Grasp | [Paper](https://arxiv.org/pdf/2410.05789) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127915) | rule-assigned |
 | 2025 | A Convex Formulation of Material Points and Rigid Bodies with GPU-Accelerated Async-Coupling for Interactive Simulation | IROS · Simulation | [Paper](https://arxiv.org/abs/2503.05046) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245821) | rule-assigned |
 | 2025 | Can Real-to-Sim Approaches Capture Dynamic Fabric Behavior for Robotic Fabric Manipulation? | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2503.16310) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245811) | rule-assigned |
-| 2025 | Evaluating the Pre-Dressing Step: Unfolding Medical Garments via Imitation Learning | IROS · Imitation Learning | [Paper](https://hdl.handle.net/2117/461043) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247713) | rule-assigned |
+| 2025 | Evaluating the Pre-Dressing Step: Unfolding Medical Garments via Imitation Learning | IROS · Imitation Learning | [Paper](https://upcommons.upc.edu/bitstreams/7d4bca9a-6997-4279-b98f-80c3a390cc9b/download) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247713) | rule-assigned |
 | 2025 | Learning Generalizable Language-Conditioned Cloth Manipulation from Long Demonstrations | IROS · Language Conditioned | [Paper](https://arxiv.org/pdf/2503.04557) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246306) | rule-assigned |
 | 2025 | SKT: Integrating State-Aware Keypoint Trajectories with Vision-Language Models for Robotic Garment Manipulation | IROS · Language Model | [Paper](https://arxiv.org/pdf/2409.18082) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246904) | rule-assigned |
 | 2024 | UniGarmentManip: A Unified Framework for Category-Level Garment Manipulation via Dense Visual Correspondence | CVPR · Manipulation | [Paper](https://arxiv.org/pdf/2405.06903) · [Publisher](https://doi.org/10.1109/CVPR52733.2024.01546) | rule-assigned |

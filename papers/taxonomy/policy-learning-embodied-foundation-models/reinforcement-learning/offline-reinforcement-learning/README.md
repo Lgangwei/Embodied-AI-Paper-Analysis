@@ -1,12 +1,12 @@
 # Offline Reinforcement Learning · 离线强化学习
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Reinforcement%20Learning&specialty=Offline%20Reinforcement%20Learning#research-workbench)
 
-> 2 conference papers · 12 recent arXiv papers
+> 2 conference papers · 11 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -27,7 +27,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Policy Learning from Large Vision-Language Model Feedback Without Reward Modeling | IROS · Language Model | [Paper](https://arxiv.org/pdf/2507.23391) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246902) | rule-assigned |
 | 2024 | Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance | CoRL · Foundation Model | [Paper](https://arxiv.org/abs/2410.13816) · [Index](https://dblp.org/rec/journals/corr/abs-2410-13816) | rule-assigned |
 
-## Recent arXiv papers (12)
+## Recent arXiv papers (11)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -42,7 +42,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025-06-10 | How to Provably Improve Return Conditioned Supervised Learning? | Zhishuai Liu, Yu Yang, Ruhan Wang, Pan Xu et al. | [Abstract](https://arxiv.org/abs/2506.08463) · [PDF](https://arxiv.org/pdf/2506.08463) | rule-assigned |
 | 2024-12-19 | AdaCred: Adaptive Causal Decision Transformers with Feature Crediting | Hemant Kumawat, Saibal Mukhopadhyay | [Abstract](https://arxiv.org/abs/2412.15427) · [PDF](https://arxiv.org/pdf/2412.15427) | rule-assigned |
 | 2024-10-17 | Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance | Mitsuhiko Nakamoto, Oier Mees, Aviral Kumar, Sergey Levine | [Abstract](https://arxiv.org/abs/2410.13816) · [PDF](https://arxiv.org/pdf/2410.13816) | rule-assigned |
-| 2023-12-06 | Diffused Task-Agnostic Milestone Planner | Mineui Hong, Minjae Kang, Songhwai Oh | [Abstract](https://arxiv.org/abs/2312.03395) · [PDF](https://arxiv.org/pdf/2312.03395) | rule-assigned |
 
 ---
 

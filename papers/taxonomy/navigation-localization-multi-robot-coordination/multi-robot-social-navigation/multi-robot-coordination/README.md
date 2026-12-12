@@ -1,12 +1,12 @@
 # Multi-robot Coordination · 多机器人协调
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Multi-robot%20%26%20Social%20Navigation&specialty=Multi-robot%20Coordination#research-workbench)
 
-> 67 conference papers · 400 recent arXiv papers
+> 74 conference papers · 401 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (67)
+## Conference papers (74)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -28,9 +28,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Benchmarking and Experimental Validation of a Real-Time Multi-Robot Hybrid Coverage Algorithm for Known Environments | ICRA · Benchmark | [Paper](https://infoscience.epfl.ch/bitstreams/e0144670-0603-4ca4-863a-54f171bce43a/download) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695883) | rule-assigned |
 | 2026 | Higher Order Reasoning for Collaborative Communicationless Mobile Robot Operations | ICRA · Mobile Robot | [Paper](https://arxiv.org/pdf/2605.21901) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695878) | rule-assigned |
 | 2026 | Learning Visuomotor Policy for Multi-Robot Laser Tag Game | ICRA · Visuomotor | [Paper](https://arxiv.org/pdf/2603.11980) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695888) | rule-assigned |
+| 2026 | IndoorR2X: Indoor Robot-to-Everything Coordination with LLM-Driven Planning | IROS · Llm | [Paper](https://arxiv.org/pdf/2603.20182) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776914) | rule-assigned |
+| 2026 | Multi-Robot Temporal-Logic-Aware Exploration | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS61738.2026.11776692) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776692) | rule-assigned |
+| 2026 | PGRL-Nav: Prior-Guided Residual Reinforcement Learning for Decentralized Multi-Robot Navigation | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777375) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777375) | rule-assigned |
+| 2026 | PIP-LLM: Integrating PDDL-Integer Programming with LLMs for Coordinating Multi-Robot Teams Using Natural Language | IROS · Llm | [Paper](https://arxiv.org/pdf/2510.22784) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776658) | rule-assigned |
+| 2026 | ST-GRL: Spatiotemporal Cognitive Graph Reinforcement Learning for Scalable Multi-Robot Collaborative Exploration | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS61738.2026.11776410) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776410) | rule-assigned |
+| 2026 | TeamWeaver: Hybrid LLM and Optimization-based Planning with Transparent Constraints in Heterogeneous Multi-Robot Teams | IROS · Llm | [Paper](https://doi.org/10.1109/IROS61738.2026.11777339) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777339) | rule-assigned |
+| 2026 | VORL-EXPLORE: A Hybrid Learning Planning Approach to Multi-Robot Exploration in Dynamic Environments | IROS · Exploration | [Paper](https://arxiv.org/pdf/2603.07973) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776899) | rule-assigned |
 | 2025 | PhysVLM: Enabling Visual Language Models to Understand Robotic Physical Reachability | CVPR · Language Model | [Paper](https://arxiv.org/pdf/2503.08481) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.00651) | rule-assigned |
 | 2025 | COHERENT: Collaboration of Heterogeneous Multi-Robot System with Large Language Models | ICRA · Large Language Model | [Paper](https://arxiv.org/pdf/2409.15146) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127808) | rule-assigned |
-| 2025 | Coordinated Multi-Robot Navigation with Formation Adaptation | ICRA · Navigation | [Paper](https://arxiv.org/abs/2404.01618) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128457) | rule-assigned |
+| 2025 | Coordinated Multi-Robot Navigation with Formation Adaptation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2404.01618) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128457) | rule-assigned |
 | 2025 | Deploying Ten Thousand Robots: Scalable Imitation Learning for Lifelong Multi-Agent Path Finding | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2410.21415) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127445) | rule-assigned |
 | 2025 | Escaping Local Minima: Hybrid Artificial Potential Field with Wall-Follower for Decentralized Multi-Robot Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2409.10332) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128765) | rule-assigned |
 | 2025 | Generalized Mission Planning for Heterogeneous Multi-Robot Teams via LLM-Constructed Hierarchical Trees | ICRA · Llm | [Paper](https://arxiv.org/pdf/2501.16539) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128711) | rule-assigned |
@@ -86,16 +93,18 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | SEAL: Simultaneous Exploration and Localization for Multi-Robot Systems | IROS · Exploration | [Paper](https://arxiv.org/pdf/2306.12623) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342157) | rule-assigned |
 | 2023 | Social Triangles and Aggressive Lines: Multi-Robot Formations Impact Navigation and Approach | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS55552.2023.10342372) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342372) | rule-assigned |
 | 2022 | A Deep Reinforcement Learning Environment for Particle Robot Navigation and Object Manipulation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2203.06464) · [Publisher](https://doi.org/10.1109/ICRA46639.2022.9811965) | rule-assigned |
-| 2022 | Enhancing Deep Reinforcement Learning Approaches for Multi-Robot Navigation via Single-Robot Evolutionary Policy Search | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra46639.2022.9812341) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812341) | rule-assigned |
+| 2022 | Enhancing Deep Reinforcement Learning Approaches for Multi-Robot Navigation via Single-Robot Evolutionary Policy Search | ICRA · Navigation | [Paper](https://iris.univr.it/bitstream/11562/1079133/2/ICRA2022_eps.pdf) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812341) | rule-assigned |
 | 2022 | On the Convergence of Multi-robot Constrained Navigation: A Parametric Control Lyapunov Function Approach | ICRA · Navigation | [Paper](https://doi.org/10.1109/icra46639.2022.9811807) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811807) | rule-assigned |
 | 2022 | DC-MRTA: Decentralized Multi-Robot Task Allocation and Navigation in Complex Environments | IROS · Navigation | [Paper](https://arxiv.org/pdf/2209.02865) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981353) | rule-assigned |
 | 2022 | Multi-Robot Unknown Area Exploration Using Frontier Trees | IROS · Exploration | [Paper](https://doi.org/10.1109/IROS47612.2022.9981914) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981914) | rule-assigned |
 | 2022 | PropEM-L: Radio Propagation Environment Modeling and Learning for Communication-Aware Multi-Robot Exploration | RSS · Exploration | [Paper](https://arxiv.org/abs/2205.01267) · [Index](https://dblp.org/rec/journals/corr/abs-2205-01267) | rule-assigned |
 
-## Recent arXiv papers (400)
+## Recent arXiv papers (401)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Quantised GBP: Information Theoretic Compression For Multi-Robot Communication | Tom Yates, Yuzhou Cheng, Pedro A. M. Mediano, Andrew J. Davison | [Abstract](https://arxiv.org/abs/2612.17096) · [PDF](https://arxiv.org/pdf/2612.17096) | rule-assigned |
+| 2026-12-04 | Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work | JianHeng Song, Mingjie Pan, Yue Zhou, Sukai Wang et al. | [Abstract](https://arxiv.org/abs/2612.06958) · [PDF](https://arxiv.org/pdf/2612.06958) | rule-assigned |
 | 2026-12-02 | Safe Multi-Robot Planning under Motion Uncertainty with a Team-wide Risk Budget | David Smith Sundarsingh, Venkatraman Renganathan, Yiannis Kantaros | [Abstract](https://arxiv.org/abs/2612.04167) · [PDF](https://arxiv.org/pdf/2612.04167) | rule-assigned |
 | 2026-11-29 | Lateral Reciprocal Collision Avoidance: A Probabilistic Social-Norm-Inspired Strategy for Deadlock-Free Multi-Robot Navigation | Siyi Lu, Sipu Ruan | [Abstract](https://arxiv.org/abs/2611.39744) · [PDF](https://arxiv.org/pdf/2611.39744) | rule-assigned |
 | 2026-11-28 | Grounded Deliberations Help Multi-Robot Teams Collaborate on High-Stakes Tasks | Mohammadreza Teymoorianfard, Saaduddin Mahmud, Jean-Philippe Monteuuis, Jonathan Petit et al. | [Abstract](https://arxiv.org/abs/2611.39127) · [PDF](https://arxiv.org/pdf/2611.39127) | rule-assigned |
@@ -495,7 +504,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-26 | Coordination and Machine Learning in Multi-Robot Systems: Applications in Robotic Soccer | Luis Paulo Reis | [Abstract](https://arxiv.org/abs/2312.16273) · [PDF](https://arxiv.org/pdf/2312.16273) | rule-assigned |
 | 2023-12-20 | Safe Multi-Agent Reinforcement Learning for Behavior-Based Cooperative Navigation | Murad Dawood, Sicong Pan, Nils Dengler, Siqi Zhou et al. | [Abstract](https://arxiv.org/abs/2312.12861) · [PDF](https://arxiv.org/pdf/2312.12861) | rule-assigned |
 | 2023-12-15 | Drones Guiding Drones: Cooperative Navigation of a Less-Equipped Micro Aerial Vehicle in Cluttered Environments | Václav Pritzl, Matouš Vrba, Yurii Stasinchuk, Vít Krátký et al. | [Abstract](https://arxiv.org/abs/2312.09786) · [PDF](https://arxiv.org/pdf/2312.09786) | rule-assigned |
-| 2023-12-07 | Receding Horizon Re-ordering of Multi-Agent Execution Schedules | Alexander Berndt, Niels van Duijkeren, Luigi Palmieri, Alexander Kleiner et al. | [Abstract](https://arxiv.org/abs/2312.04190) · [PDF](https://arxiv.org/pdf/2312.04190) | rule-assigned |
 
 ---
 

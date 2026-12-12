@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Deformable%20Object%20Manipulation&specialty=Pending%20specialty%20review#research-workbench)
 
-> 10 conference papers · 32 recent arXiv papers
+> 10 conference papers · 34 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -35,14 +35,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Manipulation via Membranes: High-Resolution and Highly Deformable Tactile Sensing and Control | CoRL · Manipulation | [Paper](https://arxiv.org/abs/2209.13432) · [Index](https://dblp.org/rec/journals/corr/abs-2209-13432) | needs-review |
 | 2022 | Grasp Transfer for Deformable Objects by Functional Map Correspondence | ICRA · Grasp | [Paper](https://arxiv.org/abs/2203.00776) · [Index](https://dblp.org/rec/conf/icra/FariasTSM22) | needs-review |
 
-## Recent arXiv papers (32)
+## Recent arXiv papers (34)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | Contact Mechanics of Highly Deformable and Dynamic Robots via Strain-Based Modeling | Anup Teejo Mathew, Anees Peringal, Daniele Caradonna, Fathinah Asma Izzati et al. | [Abstract](https://arxiv.org/abs/2612.15202) · [PDF](https://arxiv.org/pdf/2612.15202) | needs-review |
+| 2026-12-08 | Targeted Identification of Spatially Varying Mechanical Parameters in Deformable Linear Objects | Andrea Gotelli, Tongjia Zheng, Jessica Burgner-Kahrs | [Abstract](https://arxiv.org/abs/2612.14008) · [PDF](https://arxiv.org/pdf/2612.14008) | needs-review |
 | 2026-11-17 | Learning the Dynamics of Deformable Linear Objects Through Coupled Oscillators for Bimanual Robotic Manipulation | Iván López-Broceño, Maximilian Stölzle, Daniel Feliu-Talegon, Daniela Rus et al. | [Abstract](https://arxiv.org/abs/2611.23563) · [PDF](https://arxiv.org/pdf/2611.23563) | needs-review |
 | 2026-11-04 | Adaptive Hybrid Force-Vision Control with EMG-Derived References for Deformable Bottle Manipulation | Jeffrey Lee, Geoffrey Hanks, Evangeline Bouganim, Yue Hu | [Abstract](https://arxiv.org/abs/2611.07235) · [PDF](https://arxiv.org/pdf/2611.07235) | needs-review |
-| 2026-09-22 | Manipulation with Stability Guarantees: Linear Deformable Objects with Non-negligible Physical Response Grasped at Multiple Location | Daniel Feliu-Talegon, Cosimo Della Santina | [Abstract](https://arxiv.org/abs/2609.26004) · [PDF](https://arxiv.org/pdf/2609.26004) | needs-review |
 | 2026-09-22 | Manipulation of Deformable Linear Objects Using Model Predictive Path Integral Control with Bidirectional Long Short-Term Memory Learning | Lukas Zeh, Johannes Meiwaldt, Zexu Zhou, Armin Lechler et al. | [Abstract](https://arxiv.org/abs/2609.26238) · [PDF](https://arxiv.org/pdf/2609.26238) | needs-review |
+| 2026-09-22 | Blind Manipulation of Deformable Objects with Non-negligible Physical Response: A Model-Based Approach | Daniel Feliu-Talegon, Cosimo Della Santina | [Abstract](https://arxiv.org/abs/2609.26004) · [PDF](https://arxiv.org/pdf/2609.26004) | needs-review |
 | 2026-09-19 | DiagGen: Agentic Generation of Deformable Assets with Sim-based Diagnostics for Robotic Simulation | Guanxiong Chen, Yiduo Qu, Qianjun Xia, Pengyu Jing et al. | [Abstract](https://arxiv.org/abs/2609.23103) · [PDF](https://arxiv.org/pdf/2609.23103) | needs-review |
 | 2026-09-16 | DeformSmith: Physics Harness-Guided Hierarchical Generation of Deformable Assets for Robot Manipulation | Can Li, Jie Gu, Zishun Deng, Jingmin Chen et al. | [Abstract](https://arxiv.org/abs/2609.18620) · [PDF](https://arxiv.org/pdf/2609.18620) | needs-review |
 | 2026-08-02 | Sparse Meets Dense: Correspondence Guided Robotic Manipulation with Rigid-Deformable Interactions | Ziyu Zhu, Yue Chen, Xirui Liang, Hojin Bae et al. | [Abstract](https://arxiv.org/abs/2608.01083) · [PDF](https://arxiv.org/pdf/2608.01083) | needs-review |

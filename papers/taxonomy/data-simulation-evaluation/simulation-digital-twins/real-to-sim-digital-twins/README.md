@@ -1,12 +1,12 @@
 # Real-to-sim & Digital Twins · 现实场景重建与数字孪生
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Real-to-sim%20%26%20Digital%20Twins#research-workbench)
 
-> 6 conference papers · 134 recent arXiv papers
+> 6 conference papers · 136 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -31,10 +31,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Neuro-Adaptive Dynamic Control with Edge-Computing for Collaborative Digital Twin of an Industrial Robotic Manipulator | ICRA · Digital Twin | [Paper](https://doi.org/10.1109/ICRA48891.2023.10161113) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161113) | rule-assigned |
 | 2022 | Dynamic Modeling and Digital Twin of a Harmonic Drive Based Collaborative Robot Joint | ICRA · Digital Twin | [Paper](https://doi.org/10.1109/icra46639.2022.9812458) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812458) | rule-assigned |
 
-## Recent arXiv papers (134)
+## Recent arXiv papers (136)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring | Pang-Chi Lo, Kashu Yamazaki, Yash Jangir, Brian Yang et al. | [Abstract](https://arxiv.org/abs/2612.15479) · [PDF](https://arxiv.org/pdf/2612.15479) | rule-assigned |
+| 2026-12-08 | Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents | Yunze Liu, Jing Wang, Jin Cao, Haonan Ge et al. | [Abstract](https://arxiv.org/abs/2612.13193) · [PDF](https://arxiv.org/pdf/2612.13193) | rule-assigned |
 | 2026-11-23 | RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments | Jinkun Liu, Yingze Wang, Situ Wang, Deyao Hong et al. | [Abstract](https://arxiv.org/abs/2611.31002) · [PDF](https://arxiv.org/pdf/2611.31002) | rule-assigned |
 | 2026-11-22 | Implementation and Software-in-the-Loop Evaluation of a Trans-Domain Digital Twin Architecture for Autonomous Guidance of the Phoenix VTOL UAV Without Online GNSS | Mansoorali Amiri | [Abstract](https://arxiv.org/abs/2611.29158) · [PDF](https://arxiv.org/pdf/2611.29158) | rule-assigned |
 | 2026-11-20 | Adesktop learning factory for smart and resilient manufacturing based on digital twin and AI | Wenxuan Hu, Zhuoxuan Cao, Achraf El Messaoudi, Peilin Li et al. | [Abstract](https://arxiv.org/abs/2611.27579) · [PDF](https://arxiv.org/pdf/2611.27579) | rule-assigned |

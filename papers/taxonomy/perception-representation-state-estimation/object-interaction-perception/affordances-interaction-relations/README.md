@@ -1,12 +1,12 @@
 # Affordances & Interaction Relations · 可供性与交互关系
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Object%20%26%20Interaction%20Perception&specialty=Affordances%20%26%20Interaction%20Relations#research-workbench)
 
-> 31 conference papers · 71 recent arXiv papers
+> 33 conference papers · 72 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (31)
+## Conference papers (33)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -29,6 +29,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | PerceptTwin: Semantic Scene Reconstruction for Iterative LLM Planning and Verification | ICRA · Llm | [Paper](https://arxiv.org/pdf/2606.04226) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696188) | rule-assigned |
 | 2026 | RoboHitch: Learning Visual Affordance from Disordered Keypoints for Hitch Knots Tying | ICRA · Affordance | [Paper](https://arxiv.org/pdf/2605.24394) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695742) | rule-assigned |
 | 2026 | SAGrid: Scaling Robot Simulation through Automatic Affordance Annotation on In-the-Wild 3D Assets | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697139) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697139) | rule-assigned |
+| 2026 | Distilling Global Traversability Priors for Image-based Affordance Prediction in Off-road Environments | IROS · Affordance | [Paper](https://arxiv.org/pdf/2607.17984) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777460) | rule-assigned |
+| 2026 | VLAff: Vision-Language-Affordance Model for Unified Actionable Affordances | IROS · Vla | [Paper](https://arxiv.org/pdf/2608.05215) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776746) | rule-assigned |
 | 2025 | GEAL: Generalizable 3D Affordance Learning with Cross-Modal Consistency | CVPR · Affordance | [Paper](https://arxiv.org/pdf/2412.09511) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.00164) | rule-assigned |
 | 2025 | GREAT: Geometry-Intention Collaborative Inference for Open-Vocabulary 3D Object Affordance Grounding | CVPR · Affordance | [Paper](https://arxiv.org/pdf/2411.19626) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01615) | rule-assigned |
 | 2025 | Grounding 3D Object Affordance with Language Instructions, Visual Observations and Interactions | CVPR · Affordance | [Paper](https://arxiv.org/pdf/2504.04744) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01616) | rule-assigned |
@@ -56,10 +58,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | AssistQ: Affordance-centric Question-driven Task Completion for Egocentric Assistant | ECCV · Affordance | [Paper](https://arxiv.org/abs/2203.04203) · [Index](https://dblp.org/rec/conf/eccv/WongCWLMGS22) | rule-assigned |
 | 2022 | Affordance Learning from Play for Sample-Efficient Policy Learning | ICRA · Affordance | [Paper](https://arxiv.org/abs/2203.00352) · [Index](https://dblp.org/rec/journals/corr/abs-2203-00352) | rule-assigned |
 
-## Recent arXiv papers (71)
+## Recent arXiv papers (72)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning | Bastien Dussard, Guillaume Sarthou | [Abstract](https://arxiv.org/abs/2612.13060) · [PDF](https://arxiv.org/pdf/2612.13060) | rule-assigned |
 | 2026-11-21 | Div3DAfford: Diverse 3D affordance grounding | Haomeng Zhang, Raymond A. Yeh | [Abstract](https://arxiv.org/abs/2611.28917) · [PDF](https://arxiv.org/pdf/2611.28917) | rule-assigned |
 | 2026-11-05 | Reversible Dynamics, Asymmetric Actions: Parking as a Trajectory-Level Affordance | Adam Y. Shavit | [Abstract](https://arxiv.org/abs/2611.07965) · [PDF](https://arxiv.org/pdf/2611.07965) | rule-assigned |
 | 2026-11-05 | AffordJEV: Affordance Grounding via Hierarchical Verification | Jincheng Li, Yutian Zhang, Jianyu Zhang, Xinshun Wang et al. | [Abstract](https://arxiv.org/abs/2611.07896) · [PDF](https://arxiv.org/pdf/2611.07896) | rule-assigned |

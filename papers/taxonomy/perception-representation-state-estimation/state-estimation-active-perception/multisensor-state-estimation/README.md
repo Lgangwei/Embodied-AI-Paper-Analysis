@@ -1,12 +1,12 @@
 # Multisensor State Estimation · 多传感器状态估计
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=State%20Estimation%20%26%20Active%20Perception&specialty=Multisensor%20State%20Estimation#research-workbench)
 
-> 26 conference papers · 238 recent arXiv papers
+> 26 conference papers · 239 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -30,7 +30,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Reformulating AI-based Multi-Object Relative State Estimation for Aleatoric Uncertainty-based Outlier Rejection of Partial Measurements | ICRA · State Estimation | [Paper](https://arxiv.org/pdf/2602.02006) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696312) | rule-assigned |
 | 2026 | State Estimation for Compliant and Morphologically Adaptive Robots | ICRA · State Estimation | [Paper](https://arxiv.org/pdf/2509.25945) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697279) | rule-assigned |
 | 2025 | Cascade IPG Observer for Underwater Robot State Estimation | ICRA · State Estimation | [Paper](https://arxiv.org/abs/2504.15235) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128435) | rule-assigned |
-| 2025 | Hybrid State Estimation and Mode Identification of an Amphibious Robot | ICRA · State Estimation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127611) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127611) | rule-assigned |
+| 2025 | Hybrid State Estimation and Mode Identification of an Amphibious Robot | ICRA · State Estimation | [Paper](https://hdl.handle.net/11250/4925475) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127611) | rule-assigned |
 | 2025 | Mixing Data-Driven and Geometric Models for Satellite Docking Port State Estimation Using an Rgb or Event Camera | ICRA · State Estimation | [Paper](https://arxiv.org/pdf/2409.15581) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128225) | rule-assigned |
 | 2025 | RaggeDi: Diffusion-Based State Estimation of Disordered Rags, Sheets, Towels and Blankets | ICRA · State Estimation | [Paper](https://arxiv.org/pdf/2409.11831) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128504) | rule-assigned |
 | 2025 | Simultaneous Ground Reaction Force and State Estimation Via Constrained Moving Horizon Estimation | ICRA · State Estimation | [Paper](https://arxiv.org/pdf/2411.12047) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127398) | rule-assigned |
@@ -51,10 +51,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | STEADY: Simultaneous State Estimation and Dynamics Learning from Indirect Observations | IROS · State Estimation | [Paper](https://arxiv.org/pdf/2203.01299) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981279) | rule-assigned |
 | 2022 | The Uncertainty Aware Salted Kalman Filter: State Estimation for Hybrid Systems with Uncertain Guards | IROS · State Estimation | [Paper](https://arxiv.org/pdf/2202.12729) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981218) | rule-assigned |
 
-## Recent arXiv papers (238)
+## Recent arXiv papers (239)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-07 | SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems | Salvador Lopez-Barajas, Ines Perez-Edo, Mario Lopez-Honrubia, Raul Marin Prades et al. | [Abstract](https://arxiv.org/abs/2612.11216) · [PDF](https://arxiv.org/pdf/2612.11216) | rule-assigned |
+| 2026-12-03 | DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments | Juexiao Zhang, Luca Macesanu, Yanheng Zhu, Mohammed K Imam et al. | [Abstract](https://arxiv.org/abs/2612.06469) · [PDF](https://arxiv.org/pdf/2612.06469) | rule-assigned |
 | 2026-12-02 | VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction | Yuantai Zhang, Artem Voronov, Hongjia Zhai, Xingxing Zuo | [Abstract](https://arxiv.org/abs/2612.04142) · [PDF](https://arxiv.org/pdf/2612.04142) | rule-assigned |
 | 2026-11-24 | OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation | Cheng Dai, Renkai Luo, Guanfeng Tang, Siming Li et al. | [Abstract](https://arxiv.org/abs/2611.32185) · [PDF](https://arxiv.org/pdf/2611.32185) | rule-assigned |
 | 2026-11-21 | Environment-Aware Probabilistic State Estimation of Continuum Robots from Planar Imaging | Aedan Mangan, Spencer Teetaert, Chengnan Shentu, Michael G. Brandel et al. | [Abstract](https://arxiv.org/abs/2611.28521) · [PDF](https://arxiv.org/pdf/2611.28521) | rule-assigned |
@@ -67,6 +69,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-05 | Real-Time Event-Based LED Tracking and Pose Estimation with PWM-Encoded Markers | Junkai Niu, Sheng Zhong, Delei Kong, Xin Wang et al. | [Abstract](https://arxiv.org/abs/2611.07630) · [PDF](https://arxiv.org/pdf/2611.07630) | rule-assigned |
 | 2026-10-27 | SVIn+: Multi-Modal Framework for Robust Underwater State Estimation using 3D Sonar, Visual-Inertial, Water-Pressure, and DVL | Chinmay Burgul, Xiaoming Zhao, Yewei Huang, Michalis Chatzispyrou et al. | [Abstract](https://arxiv.org/abs/2610.36454) · [PDF](https://arxiv.org/pdf/2610.36454) | rule-assigned |
 | 2026-10-27 | State estimation for a hybrid rigid-continuum space manipulator system | Lorenzo Ticozzi, Patricio A. Vela, Panagiotis Tsiotras | [Abstract](https://arxiv.org/abs/2610.37043) · [PDF](https://arxiv.org/pdf/2610.37043) | rule-assigned |
+| 2026-10-25 | FormationSense: Cooperative Anomaly Detection and Resilient Monitoring for Multi-UAV Systems | Pengyu Wang, Zhaohua Yang, Max Q. -H. Meng, Ling Shi | [Abstract](https://arxiv.org/abs/2612.08047) · [PDF](https://arxiv.org/pdf/2612.08047) | rule-assigned |
 | 2026-10-22 | Tilt-Rotor Quadcopter with Learned Residual Control and Mode-Dependent State Estimation | Ninad Joshi, Prabhat Kumar | [Abstract](https://arxiv.org/abs/2610.31051) · [PDF](https://arxiv.org/pdf/2610.31051) | rule-assigned |
 | 2026-10-16 | Foundation Models for Autonomous Space Robotics: Architectures, Physical Adaptation, and Validation | Zizhe Wang, Jia Deng, Xin Lu, Zehao Jia et al. | [Abstract](https://arxiv.org/abs/2610.23068) · [PDF](https://arxiv.org/pdf/2610.23068) | rule-assigned |
 | 2026-10-14 | Towards Certifiable State Estimation under Observability Degeneracy | Baoshan Song | [Abstract](https://arxiv.org/abs/2610.20490) · [PDF](https://arxiv.org/pdf/2610.20490) | rule-assigned |
@@ -291,8 +294,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-18 | Two-Channel Extended Kalman Filtering with Intermittent Measurements | Vicu-Mihalis Maer, Zsofia Lendek, Stefan Pirje, Domagoj Tolic et al. | [Abstract](https://arxiv.org/abs/2312.11600) · [PDF](https://arxiv.org/pdf/2312.11600) | rule-assigned |
 | 2023-12-15 | Proprioceptive State Estimation for Amphibious Tactile Sensing | Ning Guo, Xudong Han, Shuqiao Zhong, Zhiyuan Zhou et al. | [Abstract](https://arxiv.org/abs/2312.09863) · [PDF](https://arxiv.org/pdf/2312.09863) | rule-assigned |
 | 2023-12-14 | A Computationally Efficient Maximum A Posteriori Sequence Estimation via Stein Variational Inference | Min-Won Seo, Solmaz S. Kia | [Abstract](https://arxiv.org/abs/2312.08684) · [PDF](https://arxiv.org/pdf/2312.08684) | rule-assigned |
-| 2023-12-11 | Data-Driven Modeling and Verification of Perception-Based Autonomous Systems | Thomas Waite, Alexander Robey, Hassani Hamed, George J. Pappas et al. | [Abstract](https://arxiv.org/abs/2312.06848) · [PDF](https://arxiv.org/pdf/2312.06848) | rule-assigned |
-| 2023-12-06 | Weathering Ongoing Uncertainty: Learning and Planning in a Time-Varying Partially Observable Environment | Gokul Puthumanaillam, Xiangyu Liu, Negar Mehr, Melkior Ornik | [Abstract](https://arxiv.org/abs/2312.03263) · [PDF](https://arxiv.org/pdf/2312.03263) | rule-assigned |
 
 ---
 

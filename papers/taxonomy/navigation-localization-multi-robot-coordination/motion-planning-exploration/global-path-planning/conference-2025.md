@@ -1,7 +1,7 @@
 # Global Path Planning · 全局路径规划 · Conference 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -37,7 +37,7 @@
 | 2025 | A robust MLTD3 path planning algorithm in unknown environments | IROS · Path Planning | [Paper](https://doi.org/10.1109/IROS60139.2025.11246721) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246721) | rule-assigned |
 | 2025 | Benchmarking Shortcutting Techniques for Multi-Robot-Arm Motion Planning | IROS · Benchmark | [Paper](https://arxiv.org/abs/2508.05027) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246427) | rule-assigned |
 | 2025 | CAP: A Connectivity-Aware Hierarchical Coverage Path Planning Algorithm for Unknown Environments using Coverage Guidance Graph | IROS · Path Planning | [Paper](https://arxiv.org/pdf/2503.00647) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247648) | rule-assigned |
-| 2025 | Cumulative Informative Path Planning for Efficient Gas Source Localization with Mobile Robots | IROS · Mobile Robot | [Paper](https://infoscience.epfl.ch/handle/20.500.14299/253921) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246224) | rule-assigned |
+| 2025 | Cumulative Informative Path Planning for Efficient Gas Source Localization with Mobile Robots | IROS · Mobile Robot | [Paper](https://infoscience.epfl.ch/bitstreams/989d9a62-805e-453f-831e-e009881b8e30/download) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246224) | rule-assigned |
 | 2025 | EIC Framework for Hand Exoskeletons Based on a Multimodal Large Language Model | IROS · Large Language Model | [Paper](https://doi.org/10.1109/IROS60139.2025.11246670) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246670) | rule-assigned |
 | 2025 | Embodied Escaping: End-to-End Reinforcement Learning for Robot Navigation in Narrow Environment | IROS · Navigation | [Paper](https://arxiv.org/pdf/2503.03208) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245839) | rule-assigned |
 | 2025 | Fast-Revisit Coverage Path Planning for Autonomous Mobile Patrol Robots Using Long-Range Sensor Information | IROS · Path Planning | [Paper](https://arxiv.org/abs/2501.07343) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246182) | rule-assigned |

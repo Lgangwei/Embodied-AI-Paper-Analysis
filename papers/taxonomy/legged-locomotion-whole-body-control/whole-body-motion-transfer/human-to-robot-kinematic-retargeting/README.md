@@ -1,12 +1,12 @@
 # Human-to-robot Kinematic Retargeting · 人体到机器人运动学重定向
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Whole-body%20Motion%20Transfer&specialty=Human-to-robot%20Kinematic%20Retargeting#research-workbench)
 
-> 6 conference papers · 39 recent arXiv papers
+> 7 conference papers · 39 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,12 +20,13 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (6)
+## Conference papers (7)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | LEGO: Latent-space Exploration for Geometry-aware Optimization of Humanoid Kinematic Design | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2604.08636) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696066) | rule-assigned |
 | 2026 | Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking | ICRA · Retargeting | [Paper](https://arxiv.org/pdf/2510.02252) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697263) | rule-assigned |
+| 2026 | HM2O: Humanoid Motion Retargeting via Monolithic Optimization | IROS · Retargeting | [Paper](https://doi.org/10.1109/IROS61738.2026.11776249) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776249) | rule-assigned |
 | 2025 | Robust and Expressive Humanoid Motion Retargeting via Optimization-Based Rig Unification | IROS · Retargeting | [Paper](https://doi.org/10.1109/IROS60139.2025.11246607) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246607) | rule-assigned |
 | 2024 | Towards Unifying Human Likeness: Evaluating Metrics for Human-Like Motion Retargeting on Bimanual Manipulation Tasks | ICRA · Bimanual | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611024) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611024) | rule-assigned |
 | 2024 | Redefining Data Pairing for Motion Retargeting Leveraging a Human Body Prior | IROS · Retargeting | [Paper](https://arxiv.org/pdf/2409.13208) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801789) | rule-assigned |

@@ -1,12 +1,12 @@
 # Running, Jumping & Agile Motion · 跑跳与敏捷运动
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Bipedal%20%26%20Humanoid%20Locomotion&specialty=Running%2C%20Jumping%20%26%20Agile%20Motion#research-workbench)
 
-> 22 conference papers · 121 recent arXiv papers
+> 25 conference papers · 125 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,11 +20,14 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (22)
+## Conference papers (25)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
-| 2026 | Towards Motion Turing Test: Evaluating Human-Likeness in Humanoid Robots | CVPR · Humanoid | [Paper](https://arxiv.org/abs/2603.06181) · [Index](https://dblp.org/rec/conf/cvpr/LiLWLZYXZWXSW26) | rule-assigned |
+| 2026 | Towards Motion Turing Test: Evaluating Human-Likeness in Humanoid Robots | CVPR · Humanoid | [Paper](https://arxiv.org/abs/2603.06181) · [Index](https://dblp.org/rec/journals/corr/abs-2603-06181) | rule-assigned |
+| 2026 | Chasing Autonomy: Dynamic Retargeting and Control Guided RL for Performant and Controllable Humanoid Running | IROS · Retargeting | [Paper](https://arxiv.org/pdf/2603.25902) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777465) | rule-assigned |
+| 2026 | Reinforcement Learning-Based Control for an Inline Skating Humanoid Robot | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2606.31807) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777104) | rule-assigned |
+| 2026 | Revisiting Whole-Body NMPC for Legged Robots: Benchmarking Dynamics Formulations for Real-Time Locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776241) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776241) | rule-assigned |
 | 2025 | Full-Order Sampling-Based MPC for Torque-Level Locomotion Control via Diffusion-Style Annealing | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2409.15610) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127320) | rule-assigned |
 | 2025 | Realtime Limb Trajectory Optimization for Humanoid Running Through Centroidal Angular Momentum Dynamics | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2501.17351) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127382) | rule-assigned |
 | 2025 | Robust Robot Walker: Learning Agile Locomotion over Tiny Traps | ICRA · Locomotion | [Paper](https://arxiv.org/pdf/2409.07409) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128309) | rule-assigned |
@@ -47,10 +50,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Scalable Simulation and Demonstration of Jumping Piezoelectric 2-D Soft Robots | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2202.13521) · [Publisher](https://doi.org/10.1109/ICRA46639.2022.9811927) | rule-assigned |
 | 2022 | SMORS: A soft multirotor UAV for multimodal locomotion and robust interaction | ICRA · Locomotion | [Paper](https://arxiv.org/abs/2204.02165) · [Index](https://dblp.org/rec/conf/icra/RyllK22) | rule-assigned |
 
-## Recent arXiv papers (121)
+## Recent arXiv papers (125)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation | Jinghao Huang, Haozhe Li, Mary Lin, Jiyao Wang et al. | [Abstract](https://arxiv.org/abs/2612.14487) · [PDF](https://arxiv.org/pdf/2612.14487) | rule-assigned |
+| 2026-12-04 | Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour | Haizhou Wang, Yiting He, Chaoyue Xing, Cailan Ling et al. | [Abstract](https://arxiv.org/abs/2612.07133) · [PDF](https://arxiv.org/pdf/2612.07133) | rule-assigned |
+| 2026-12-04 | A Solution to Room-by-Room Coverage for Autonomous Cleaning Robots | Alexander Kleiner, Rodrigo Baravalle, Andreas Kolling, Pablo Pilotti et al. | [Abstract](https://arxiv.org/abs/2612.07109) · [PDF](https://arxiv.org/pdf/2612.07109) | rule-assigned |
+| 2026-12-03 | Efficient Latent Planning with Pretrained Encoders | Yuchen Fang, Roger Hsiao, James Demmel, Javad Lavaei | [Abstract](https://arxiv.org/abs/2612.06637) · [PDF](https://arxiv.org/pdf/2612.06637) | rule-assigned |
 | 2026-11-28 | ViSiR-Parkour: Visual Sim-to-Real Locomotion for Scalable and Generalizable Legged Robot In-the-Wild Parkour | Haitong Wang, Souren Pashangpour, Matthew Lisondra, Yaseen Rehman et al. | [Abstract](https://arxiv.org/abs/2611.39105) · [PDF](https://arxiv.org/pdf/2611.39105) | rule-assigned |
 | 2026-11-25 | Systematic study of the performance of small robots on controlled laboratory substrates | Chen Li, Aaron M. Hoover, Paul Birkmeyer, Paul B. Umbanhowar et al. | [Abstract](https://arxiv.org/abs/2611.33702) · [PDF](https://arxiv.org/pdf/2611.33702) | rule-assigned |
 | 2026-11-25 | Real2SimLab: A Unified Platform for Real-to-Simulation Transfer | Yongchang Zhang, Jie Huang, Yunhe Ni, Ningyu Zhou et al. | [Abstract](https://arxiv.org/abs/2611.34849) · [PDF](https://arxiv.org/pdf/2611.34849) | rule-assigned |

@@ -1,12 +1,12 @@
 # Terrain & Footstep Planning · 复杂地形与落脚规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Bipedal%20%26%20Humanoid%20Locomotion&specialty=Terrain%20%26%20Footstep%20Planning#research-workbench)
 
-> 12 conference papers · 42 recent arXiv papers
+> 16 conference papers · 44 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,11 +20,15 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (12)
+## Conference papers (16)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
-| 2025 | LEVA: A High-Mobility Logistic Vehicle with Legged Suspension | ICRA · Legged | [Paper](https://hdl.handle.net/11475/34051) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128847) | rule-assigned |
+| 2026 | Automatic Terrain Curriculum Generation via Optimal Transport for Multi-DoF Rover Robot Locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11777232) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777232) | rule-assigned |
+| 2026 | Implementation of a Bio-Inspired Double-Spiral Joint for Terrain-Adaptive Realignment in a Legged Robot | IROS · Legged | [Paper](https://hal.science/hal-05768044v1/file/2026-Sison%20et%20al.%20-%20Pro.%20IEEE%20IROS206%20-%20final%20version.pdf) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776444) | rule-assigned |
+| 2026 | Omnidirectional Humanoid Locomotion on Stairs via Unsafe Stepping Penalty and Sparse LiDAR Elevation Mapping | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2603.07928) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776300) | rule-assigned |
+| 2026 | Tiny Legs or Tiny Wheels? Comparing locomotion morphologies for 100 mg quadrupeds using real-to-sim system identification | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS61738.2026.11776382) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776382) | rule-assigned |
+| 2025 | LEVA: A High-Mobility Logistic Vehicle with Legged Suspension | ICRA · Legged | [Paper](https://digitalcollection.zhaw.ch/handle/11475/34051) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128847) | rule-assigned |
 | 2025 | MPC-QP-Based Control Framework for Compliant Behavior of Humanoid Robots in Physical Collaboration with Humans | ICRA · Humanoid | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128037) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128037) | rule-assigned |
 | 2025 | VMTS: Vision-Assisted Teacher-Student Reinforcement Learning for Multi-Terrain Locomotion in Bipedal Robots | IROS · Locomotion | [Paper](https://arxiv.org/abs/2503.07049) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245927) | rule-assigned |
 | 2024 | Efficient Terrain Map Using Planar Regions for Footstep Planning on Humanoid Robots | ICRA · Humanoid | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610879) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610879) | rule-assigned |
@@ -37,10 +41,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Anisotropic-Stiffness Belt in Mono wheeled Flexible Track for Rough Terrain Locomotion | IROS · Locomotion | [Paper](https://doi.org/10.1109/IROS47612.2022.9981247) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981247) | rule-assigned |
 | 2022 | Elevation Mapping for Locomotion and Navigation using GPU | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2204.12876) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981507) | rule-assigned |
 
-## Recent arXiv papers (42)
+## Recent arXiv papers (44)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion | Yiwen Wang, Sicen Li, Xikun Liu, Ruiqi Yu et al. | [Abstract](https://arxiv.org/abs/2612.16671) · [PDF](https://arxiv.org/pdf/2612.16671) | rule-assigned |
+| 2026-12-09 | LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze | Fan Yang, David Hoeller, Mitja Alge, Dylan Vogel et al. | [Abstract](https://arxiv.org/abs/2612.15247) · [PDF](https://arxiv.org/pdf/2612.15247) | rule-assigned |
 | 2026-11-15 | AlphaTruck: A Platform for High-Speed Off-Road Autonomy on Unstructured Terrain | Rwik Rana, Adam J. Thorpe, Jesse Quattrociocchi, William Ward et al. | [Abstract](https://arxiv.org/abs/2611.19730) · [PDF](https://arxiv.org/pdf/2611.19730) | rule-assigned |
 | 2026-11-08 | HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model | Ziwon Yoon, Seok Hwan Kim, Yiyu Chen, Quan Nguyen et al. | [Abstract](https://arxiv.org/abs/2611.11665) · [PDF](https://arxiv.org/pdf/2611.11665) | rule-assigned |
 | 2026-11-06 | Capturability-Aware Footstep Planning in Cluttered Environments: A Recursively Feasible Sequential MPC on Axis-Aligned Safe Corridors | Athanasios Kyriakopoulos, Shubham S. Kumbhar, Kunal S. Narkhede, Abhijeet M. Kulkarni et al. | [Abstract](https://arxiv.org/abs/2611.10169) · [PDF](https://arxiv.org/pdf/2611.10169) | rule-assigned |

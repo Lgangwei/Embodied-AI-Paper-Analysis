@@ -1,12 +1,12 @@
 # Object-goal & Semantic Navigation · 物体目标与语义导航
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation&specialty=Object-goal%20%26%20Semantic%20Navigation#research-workbench)
 
-> 27 conference papers · 112 recent arXiv papers
+> 30 conference papers · 113 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (27)
+## Conference papers (30)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -31,6 +31,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | SSMG-Nav: Enhancing Lifelong Object Navigation with Semantic Skeleton Memory Graph | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2603.01813) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697433) | rule-assigned |
 | 2026 | Strive: Structured Representation Integrating VLM Reasoning for Efficient Object Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2505.06729) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696623) | rule-assigned |
 | 2026 | VLION: Vision-Language Guided Interactive Object Navigation with Mobile Manipulation | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696398) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696398) | rule-assigned |
+| 2026 | DM3-Nav: Decentralized Multi-Agent Multimodal Multi-Object Semantic Navigation | IROS · Navigation | [Paper](https://arxiv.org/pdf/2604.22014) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777461) | rule-assigned |
+| 2026 | SGC-Nav: Scene Graph Conditioned Multi-LLM Consensus for Mapless Zero-Shot Object Navigation | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777131) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777131) | rule-assigned |
+| 2026 | Uncertainty-Aware Zero-Shot Object Navigation via Semantic Bayesian Belief | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776547) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776547) | rule-assigned |
 | 2025 | Active Perception Meets Rule-Guided RL: A Two-Phase Approach for Precise Object Navigation in Complex Environments | ICCV · Navigation | [Paper](https://doi.org/10.1109/ICCV51701.2025.00713) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00713) | rule-assigned |
 | 2025 | Multi-Floor Zero-Shot Object Navigation Policy | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2409.10906) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128607) | rule-assigned |
 | 2025 | Transferring Visual Knowledge: Semi-Supervised Instance Segmentation for Object Navigation Across Varying Height Viewpoints | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128621) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128621) | rule-assigned |
@@ -52,10 +55,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Zero-Shot Object Goal Visual Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2206.07423) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10161289) | rule-assigned |
 | 2022 | Learning Active Camera for Multi-Object Navigation | NeurIPS · Navigation | [Paper](https://arxiv.org/abs/2210.07505) · [Index](https://dblp.org/rec/conf/nips/ChenJLH0LTG22) | rule-assigned |
 
-## Recent arXiv papers (112)
+## Recent arXiv papers (113)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | SOPAN: Turning Scene Understanding into Aerial Object Navigation | Yanjin Wu, Jianqiang Xiao, Xiang Deng, Guangyang Li et al. | [Abstract](https://arxiv.org/abs/2612.16723) · [PDF](https://arxiv.org/pdf/2612.16723) | rule-assigned |
+| 2026-12-10 | Interactive Navigation for Open-Vocabulary Object Goals in Cluttered Environments | Siyuan Li, Qinqin Xiao, Jia Yu, Taiyan Lang et al. | [Abstract](https://arxiv.org/abs/2612.16268) · [PDF](https://arxiv.org/pdf/2612.16268) | rule-assigned |
 | 2026-12-02 | From Symbols to Scenes: Navigation Policy Transfer Across Extreme Visual Gaps | Lingyu Zhang, Boyuan Chen | [Abstract](https://arxiv.org/abs/2612.04066) · [PDF](https://arxiv.org/pdf/2612.04066) | rule-assigned |
 | 2026-11-30 | Frontier-as-Token: Structured Spatial Reasoning for Zero-shot Object Navigation | Mulang Shi, Mingyu Ding | [Abstract](https://arxiv.org/abs/2611.40343) · [PDF](https://arxiv.org/pdf/2611.40343) | rule-assigned |
 | 2026-11-25 | Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation | Sumukh Shrote, Shenbagaraj Kannapiran, Eric Eaton, Camillo Jose Taylor | [Abstract](https://arxiv.org/abs/2611.34915) · [PDF](https://arxiv.org/pdf/2611.34915) | rule-assigned |
@@ -167,7 +172,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-16 | OpenFMNav: Towards Open-Set Zero-Shot Object Navigation via Vision-Language Foundation Models | Yuxuan Kuang, Hai Lin, Meng Jiang | [Abstract](https://arxiv.org/abs/2402.10670) · [PDF](https://arxiv.org/pdf/2402.10670) | rule-assigned |
 | 2024-01-24 | Multi-Object Navigation in real environments using hybrid policies | Assem Sadek, Guillaume Bono, Boris Chidlovskii, Atilla Baskurt et al. | [Abstract](https://arxiv.org/abs/2401.13800) · [PDF](https://arxiv.org/pdf/2401.13800) | rule-assigned |
 | 2024-01-05 | VoroNav: Voronoi-based Zero-shot Object Navigation with Large Language Model | Pengying Wu, Yao Mu, Bingxian Wu, Yi Hou et al. | [Abstract](https://arxiv.org/abs/2401.02695) · [PDF](https://arxiv.org/pdf/2401.02695) | rule-assigned |
-| 2023-12-06 | VLFM: Vision-Language Frontier Maps for Zero-Shot Semantic Navigation | Naoki Yokoyama, Sehoon Ha, Dhruv Batra, Jiuguang Wang et al. | [Abstract](https://arxiv.org/abs/2312.03275) · [PDF](https://arxiv.org/pdf/2312.03275) | rule-assigned |
 
 ---
 

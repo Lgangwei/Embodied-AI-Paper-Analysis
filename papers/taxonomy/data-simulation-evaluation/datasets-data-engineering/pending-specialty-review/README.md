@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Datasets%20%26%20Data%20Engineering&specialty=Pending%20specialty%20review#research-workbench)
 
-> 126 conference papers · 672 recent arXiv papers
+> 136 conference papers · 669 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (126)
+## Conference papers (136)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -32,7 +32,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Bi3: A Biplatform, Bicultural, Biperson Dataset for Social Robot Navigation* | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2605.06863) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695969) | needs-review |
 | 2026 | CU-Multi: A Dataset for Multi-Robot Collaborative Perception | ICRA · Dataset | [Paper](https://arxiv.org/pdf/2509.19463) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697041) | needs-review |
 | 2026 | FreeTacMan: Robot-free Visuo-Tactile Data Collection System for Contact-rich Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2506.01941) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696142) | needs-review |
-| 2026 | Galaxy Open-World Dataset and G0 Dual-System VLA Model | ICRA · Vla | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696535) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696535) | needs-review |
+| 2026 | Galaxy Open-World Dataset and G0 Dual-System VLA Model | ICRA · Vla | [Paper](https://arxiv.org/pdf/2509.00576) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696535) | needs-review |
 | 2026 | GuideTWSI: A Diverse Tactile Walking Surface Indicator Dataset from Synthetic and Real-World Images for Blind and Low-Vision Navigation | ICRA · Navigation | [Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13663904/pdf/nihms-2202474.pdf) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697415) | needs-review |
 | 2026 | Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2510.08807) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696267) | needs-review |
 | 2026 | Instrumentation for Imitation Learning: Enhancing Training Datasets for Clothes Hanger Insertion | ICRA · Dataset | [Paper](https://biblio.ugent.be/publication/01M4D7XERJFR189WJS2DPHP5JP/file/01M4DR44GDHXN0V5TM4K1BZGWN.pdf) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696878) | needs-review |
@@ -42,12 +42,21 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Sim2real Image Translation Enables Viewpoint-Robust Policies from Fixed-Camera Datasets | ICRA · Sim2Real | [Paper](https://arxiv.org/pdf/2601.09605) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696076) | needs-review |
 | 2026 | Tempo-Vine: A Multi-Temporal Sensor Fusion Dataset for Localization and Mapping in Vineyards | ICRA · Dataset | [Paper](https://arxiv.org/pdf/2512.04772) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696237) | needs-review |
 | 2026 | Twist2 : Scalable, Portable, and Holistic Humanoid Data Collection System | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2511.02832) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696896) | needs-review |
+| 2026 | Beyond Shallow-Water Photorealism: Physically and Sensor-Grounded Simulation for Deep-Sea Robotics | IROS · Simulation | [Paper](https://arxiv.org/pdf/2608.26888) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777342) | needs-review |
+| 2026 | Design and Simulation of a Heavy Payload Ballbot with Mirror Symmetrical Wheel Positioning | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777098) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777098) | needs-review |
+| 2026 | ISIM: A Micro-nano Scale Vision-based Dataset for In-situ SEM Intelligent Manipulation | IROS · Dataset | [Paper](https://doi.org/10.1109/IROS61738.2026.11776087) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776087) | needs-review |
+| 2026 | PianoFingering-1.5K: A Large-scale Expert Piano Fingering Dataset for Dexterous Robot Learning | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS61738.2026.11777103) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777103) | needs-review |
+| 2026 | PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing | IROS · Dataset | [Paper](https://arxiv.org/pdf/2608.17962) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777370) | needs-review |
+| 2026 | RoboLight: A Dataset with Linearly Composable Illumination for Robotic Manipulation | IROS · Dataset | [Paper](https://arxiv.org/pdf/2603.04249) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777039) | needs-review |
+| 2026 | SCOPE: Scene-graph Construction Optimized by Plan Error-correction for Robot Long-term Planning Datasets | IROS · Dataset | [Paper](https://arxiv.org/pdf/2610.31518) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776575) | needs-review |
+| 2026 | Synthetic Enclosed Echoes: A New Dataset to Mitigate the Gap Between Simulated and Real-World Sonar Data | IROS · Dataset | [Paper](https://arxiv.org/pdf/2505.15465) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776135) | needs-review |
+| 2026 | The Moving Eye: Enhancing VLA Spatial Generalization via Hybrid Dynamic Data Collection | IROS · Vla | [Paper](https://arxiv.org/pdf/2607.02322) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776886) | needs-review |
+| 2026 | VR-DAgger: Immersive VR for Dexterous Data Collection and Uncertainty-Guided On-Policy Correction | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2605.27114) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777095) | needs-review |
 | 2025 | Pixel-aligned RGB-NIR Stereo Imaging and Dataset for Robot Vision | CVPR · Dataset | [Paper](https://arxiv.org/pdf/2411.18025) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01072) | needs-review |
 | 2025 | RobotSeg: A Model and Dataset for Segmenting Robots in Image and Video | CVPR · Dataset | [Paper](https://arxiv.org/abs/2511.22950) · [Index](https://dblp.org/rec/journals/corr/abs-2511-22950) | needs-review |
 | 2025 | FastUMI: A Scalable and Hardware-Independent Universal Manipulation Interface with Dataset | CoRL · Scalable data collection | [Paper](https://proceedings.mlr.press/v305/zhaxizhuoma25a.html) · [Official](https://proceedings.mlr.press/v305/zhaxizhuoma25a.html) | needs-review |
 | 2025 | RobAVA: A Large-Scale Dataset and Baseline Towards Video Based Robotic Arm Action Understanding | ICCV · Dataset | [Paper](https://doi.org/10.1109/ICCV51701.2025.01298) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01298) | needs-review |
 | 2025 | LocoVR: Multiuser Indoor Locomotion Dataset in Virtual Reality | ICLR · Locomotion | [Paper](https://arxiv.org/abs/2410.06437) · [Index](https://dblp.org/rec/conf/iclr/TakeyamaLS25) | needs-review |
-| 2025 | Robots Pre-train Robots: Manipulation-Centric Robotic Representation from Large-Scale Robot Datasets | ICLR · Dataset | [Paper](https://arxiv.org/abs/2410.22325) · [Index](https://dblp.org/rec/conf/iclr/JiangSH0LX25) | needs-review |
 | 2025 | A Large-Scale Dataset for Humanoid Robotics Enabling a Novel Data-Driven Fall Prediction | ICRA · Humanoid | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128646) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128646) | needs-review |
 | 2025 | Continuous Control of Diverse Skills in Quadruped Robots Without Complete Expert Datasets | ICRA · Quadruped | [Paper](https://arxiv.org/pdf/2503.03476) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128738) | needs-review |
 | 2025 | Digiforests: a Longitudinal Lidar Dataset for Forestry Robotics | ICRA · Dataset | [Paper](https://www.dora.lib4ri.ch/wsl/dload/wsl:41470/PDF2/view) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128697) | needs-review |
@@ -76,7 +85,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | M2P2: A Multi-Modal Passive Perception Dataset for Off-Road Mobility in Extreme Low-Light Conditions | IROS · Dataset | [Paper](https://arxiv.org/pdf/2410.01105) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11245902) | needs-review |
 | 2025 | NuExo: A Wearable Exoskeleton Covering all Upper Limb ROM for Outdoor Data Collection and Teleoperation of Humanoid Robots | IROS · Teleoperation | [Paper](https://arxiv.org/pdf/2503.10554) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247718) | needs-review |
 | 2025 | Online Iterative Learning with Forward Simulation for Sub-minimum End-effector Displacement Positioning | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS60139.2025.11247711) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247711) | needs-review |
-| 2025 | RH20T-P: A Primitive-Level Robotic Manipulation Dataset towards Composable Generalization Agents in Real-world Scenarios | IROS · Dataset | [Paper](https://doi.org/10.1109/IROS60139.2025.11246228) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246228) | needs-review |
+| 2025 | RH20T-P: A Primitive-Level Robotic Manipulation Dataset towards Composable Generalization Agents in Real-world Scenarios | IROS · Dataset | [Paper](https://arxiv.org/pdf/2403.19622) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246228) | needs-review |
 | 2025 | Shaken, Not Stirred: A Novel Dataset for Visual Understanding of Glasses in Human-Robot Bartending Tasks | IROS · Dataset | [Paper](https://arxiv.org/pdf/2503.04308) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246715) | needs-review |
 | 2025 | TartanGround: A Large-Scale Dataset for Ground Robot Perception and Navigation | IROS · Navigation | [Paper](https://arxiv.org/abs/2505.10696) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246002) | needs-review |
 | 2025 | The Common Objects Underwater (COU) Dataset for Robust Underwater Object Detection | IROS · Dataset | [Paper](https://arxiv.org/abs/2502.20651) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246089) | needs-review |
@@ -88,12 +97,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | A Dual Approach to Imitation Learning from Observations with Offline Datasets | CoRL · Dataset | [Paper](https://arxiv.org/abs/2406.08805) · [Index](https://dblp.org/rec/journals/corr/abs-2406-08805) | needs-review |
 | 2024 | DiffuseLoco: Real-Time Legged Locomotion Control with Diffusion from Offline Datasets | CoRL · Locomotion | [Paper](https://arxiv.org/abs/2404.19264) · [Index](https://dblp.org/rec/journals/corr/abs-2404-19264) | needs-review |
 | 2024 | Eureka: Human-Level Reward Design via Coding Large Language Models | ICLR · Reward generation | [Paper](https://arxiv.org/abs/2310.12931) · [Official](https://openreview.net/forum?id=IEduRUO55F) · [Code](https://github.com/eureka-research/Eureka) | needs-review |
+| 2024 | Robots Pre-train Robots: Manipulation-Centric Robotic Representation from Large-Scale Robot Datasets | ICLR · Dataset | [Paper](https://arxiv.org/abs/2410.22325) · [Index](https://dblp.org/rec/journals/corr/abs-2410-22325) | needs-review |
 | 2024 | A Multimodal Handover Failure Detection Dataset and Baselines | ICRA · Dataset | [Paper](https://arxiv.org/pdf/2402.18319) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610143) | needs-review |
-| 2024 | Campus Map: A Large-Scale Dataset to Support Multi-View VO, SLAM and BEV Estimation | ICRA · Dataset | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610656) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610656) | needs-review |
+| 2024 | Campus Map: A Large-Scale Dataset to Support Multi-View VO, SLAM and BEV Estimation | ICRA · Dataset | [Paper](https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12222785420002346/13222785410002346) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610656) | needs-review |
 | 2024 | CloudGripper: An Open Source Cloud Robotics Testbed for Robotic Manipulation Research, Benchmarking and Data Collection at Scale | ICRA · Benchmark | [Paper](https://arxiv.org/pdf/2309.12786) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611548) | needs-review |
 | 2024 | Grasp-Anything: Large-scale Grasp Dataset from Foundation Models | ICRA · Foundation Model | [Paper](https://arxiv.org/pdf/2309.09818) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611277) | needs-review |
 | 2024 | HabitatDyn 2.0: Dataset for Spatial Anticipation and Dynamic Object Localization | ICRA · Dataset | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610719) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610719) | needs-review |
-| 2024 | Introducing CEA-IMSOLD: an Industrial Multi-Scale Object Localization Dataset | ICRA · Dataset | [Paper](https://cea.hal.science/cea-04683509v1/document) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10609999) | needs-review |
+| 2024 | Introducing CEA-IMSOLD: an Industrial Multi-Scale Object Localization Dataset | ICRA · Dataset | [Paper](https://cea.hal.science/cea-04683509v1/file/IMSOLD_Meden_ICRA24_NoteIEEE.pdf) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10609999) | needs-review |
 | 2024 | Open X-Embodiment: Robotic Learning Datasets and RT-X Models | ICRA · Cross-embodiment data | [Paper](https://arxiv.org/abs/2310.08864) · [Official](https://ieeexplore.ieee.org/abstract/document/10611477) · [Code](https://github.com/google-deepmind/open_x_embodiment) | needs-review |
 | 2024 | Open X-Embodiment: Robotic Learning Datasets and RT-X Models : Open X-Embodiment Collaboration | ICRA · Dataset | [Paper](https://www.semanticscholar.org/paper/5fc3830322f7eae2934c912c391ee5edded86a15) · [Index](https://dblp.org/rec/conf/icra/ONeillRMGPLPGMJ24) | needs-review |
 | 2024 | Open X-Embodiment: Robotic Learning Datasets and RT-X Models : Open X-Embodiment Collaboration0 | ICRA · Dataset | [Paper](https://arxiv.org/abs/2310.08864) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611477) | needs-review |
@@ -151,10 +161,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Realistic Real-Time Simulation of RGB and Depth Sensors for Dynamic Scenarios using Augmented Image Based Rendering | IROS · Simulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9982014) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982014) | needs-review |
 | 2022 | FlyView: a bio-informed optical flow truth dataset for visual navigation using panoramic stereo vision | NeurIPS · Navigation | [Paper](https://doi.org/10.52202/068431-2038) · [Publisher](https://doi.org/10.52202/068431-2038) | needs-review |
 
-## Recent arXiv papers (672)
+## Recent arXiv papers (669)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | A Portable Data Collection System with Human Gaze toward Coarse-to-Fine Imitation Learning | Joonwoo Hur, Linan Deng, Jiung Yang, Nayoung Oh et al. | [Abstract](https://arxiv.org/abs/2612.12717) · [PDF](https://arxiv.org/pdf/2612.12717) | needs-review |
+| 2026-12-07 | Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving | Jaeyoon Kim, Zehui Lu, Yuxuan Fang, Shaoshuai Mou et al. | [Abstract](https://arxiv.org/abs/2612.11451) · [PDF](https://arxiv.org/pdf/2612.11451) | needs-review |
+| 2026-12-06 | A Unified Control and Traceable Evaluation Platform for Multi-UAV Simulation: Implementation and Layered Pilot Evaluation | Zhiyu Chen, Rongpei Tan, Bei Xie, Yi Zhang | [Abstract](https://arxiv.org/abs/2612.09370) · [PDF](https://arxiv.org/pdf/2612.09370) | needs-review |
+| 2026-12-05 | Who Moved the Robot? Humanoid Datasets Remember Their Operators | Sihat Afnan, Unnat Jain, Habiba Farrukh | [Abstract](https://arxiv.org/abs/2612.08583) · [PDF](https://arxiv.org/pdf/2612.08583) | needs-review |
 | 2026-12-03 | What Does My Plan Change? Learning Plan-Conditioned Agent Responses from Matched Interventions | Changjie Liu, Zhuolin Liu, Haobo Zhang, Nan Li et al. | [Abstract](https://arxiv.org/abs/2612.05887) · [PDF](https://arxiv.org/pdf/2612.05887) | needs-review |
 | 2026-12-03 | RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution | Cixiao Zhang, Jingwei Xu, Mufan Liu, Runhao Li et al. | [Abstract](https://arxiv.org/abs/2612.05133) · [PDF](https://arxiv.org/pdf/2612.05133) | needs-review |
 | 2026-12-03 | HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions | Yeongjae Choi, Woo-han Yun, Jaeho Shin, Jaehong Kim et al. | [Abstract](https://arxiv.org/abs/2612.05026) · [PDF](https://arxiv.org/pdf/2612.05026) | needs-review |
@@ -182,11 +196,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-20 | RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning | Kheri Hughes, Qasim Ali, Nikash Bhardwaj, Owen Akhibi et al. | [Abstract](https://arxiv.org/abs/2611.26916) · [PDF](https://arxiv.org/pdf/2611.26916) | needs-review |
 | 2026-11-20 | A Lightweight Method for Validating Simulated LiDAR Configurations Based on Point Density over Distance | Benedikt Degenstein, Michael Spengler, Julian Stähler, Carsten Markgraf | [Abstract](https://arxiv.org/abs/2611.27379) · [PDF](https://arxiv.org/pdf/2611.27379) | needs-review |
 | 2026-11-19 | HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation | Shihan Wu, You Liu, Chunyu He, Minghui Qin et al. | [Abstract](https://arxiv.org/abs/2611.26434) · [PDF](https://arxiv.org/pdf/2611.26434) | needs-review |
-| 2026-11-19 | Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation | Kang Wang, Xiaolei Zhou, Xiaoyu Wu, Zhendong Wang | [Abstract](https://arxiv.org/abs/2611.26046) · [PDF](https://arxiv.org/pdf/2611.26046) | needs-review |
+| 2026-11-19 | Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation | Kang Wang, Xiaolei Zhou, Xiaoyu Wu, Zhendong Wang et al. | [Abstract](https://arxiv.org/abs/2611.26046) · [PDF](https://arxiv.org/pdf/2611.26046) | needs-review |
 | 2026-11-19 | A Practical Proprioceptive Data Collection Utility for the Unitree GO1 | Jack Anders Smitterberg, Tan Chen | [Abstract](https://arxiv.org/abs/2611.26146) · [PDF](https://arxiv.org/pdf/2611.26146) | needs-review |
 | 2026-11-18 | Single-Controller Teleoperation and Multimodal Dataset Generation for a Mobile Manipulator | Fardien Azizi, Sitor Sla, Christiaan Peppelman, Dion van Santen et al. | [Abstract](https://arxiv.org/abs/2611.24499) · [PDF](https://arxiv.org/pdf/2611.24499) | needs-review |
 | 2026-11-17 | Multimodal Masked Diffusion Autoencoder for Modeling Impaired Driving | John Gideon, Anshul Gupta, Megan Applegate-Kenton, Kayli Battel et al. | [Abstract](https://arxiv.org/abs/2611.23211) · [PDF](https://arxiv.org/pdf/2611.23211) | needs-review |
-| 2026-11-17 | CaFe: Causally Faithful Conditional Traffic Scenario Generation | Steven Yu Tung, Shubham Vaijanath Phoolari, Christoph Lauer, Abhinav Valada et al. | [Abstract](https://arxiv.org/abs/2611.22855) · [PDF](https://arxiv.org/pdf/2611.22855) | needs-review |
+| 2026-11-17 | CaFe: Causally Faithful Conditional Traffic Scenario Generation | Steven Yu Tung Wang, Shubham Vaijanath Phoolari, Christoph Lauer, Abhinav Valada et al. | [Abstract](https://arxiv.org/abs/2611.22855) · [PDF](https://arxiv.org/pdf/2611.22855) | needs-review |
 | 2026-11-15 | M-CROSS: A Multisensor Simulation Dataset for SLAM across Water--Land Transitions | Yan Dong, Tianyi Wu, Junyu Yang, Shaoqiang Qiu et al. | [Abstract](https://arxiv.org/abs/2611.19765) · [PDF](https://arxiv.org/pdf/2611.19765) | needs-review |
 | 2026-11-13 | From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration | Ivana Ragusa, Lorenzo Guiducci, Filippo Cavallo | [Abstract](https://arxiv.org/abs/2611.18484) · [PDF](https://arxiv.org/pdf/2611.18484) | needs-review |
 | 2026-11-12 | HALO: Human-Aligned Data Collection for WhoLe-body MObile Manipulation | Shuai Yang, Fangyi Xu, Yishu Shen, Kecheng Zheng et al. | [Abstract](https://arxiv.org/abs/2611.16439) · [PDF](https://arxiv.org/pdf/2611.16439) | needs-review |
@@ -251,7 +265,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-03 | Establishing a Dynamic Multimodal HRI Dataset for Engagement Analysis with a Humanoid Robot | Buwan Kim, Wonse Jo | [Abstract](https://arxiv.org/abs/2609.03255) · [PDF](https://arxiv.org/pdf/2609.03255) | needs-review |
 | 2026-08-31 | Scene Graph-based Driving Scenario Extraction for Automotive Egocentric Datasets | Stefan Ramdhan, Kyanna Dagenais, Vera Pantelic, Victor Bandur et al. | [Abstract](https://arxiv.org/abs/2609.00333) · [PDF](https://arxiv.org/pdf/2609.00333) | needs-review |
 | 2026-08-31 | DARP: A Calibrated Dual-Arm RGB-D-IR Dataset for Multi-View Robotic Perception | Manish Kansana, Mohammed Yusuf Mujawar, Sudip Mittal, Shahram Rahimi et al. | [Abstract](https://arxiv.org/abs/2608.31002) · [PDF](https://arxiv.org/pdf/2608.31002) | needs-review |
-| 2026-08-27 | Marine Autonomous Vehicle Fleet Scheduling to Maximise Scientific Impact | Mehdi El Krari, Jonathan Smith, Maria Fox | [Abstract](https://arxiv.org/abs/2608.27271) · [PDF](https://arxiv.org/pdf/2608.27271) | needs-review |
+| 2026-08-27 | Marine Autonomous Vehicle Fleet Scheduling to Maximise Scientific Impact | Mehdi El Krari, Jonathan Smith | [Abstract](https://arxiv.org/abs/2608.27271) · [PDF](https://arxiv.org/pdf/2608.27271) | needs-review |
 | 2026-08-27 | Beyond Shallow-Water Photorealism: Physically and Sensor-Grounded Simulation for Deep-Sea Robotics | Michele Grimaldi, Enrico Di Maria, Ignacio Carlucho, Yvan R. Petillot | [Abstract](https://arxiv.org/abs/2608.26888) · [PDF](https://arxiv.org/pdf/2608.26888) | needs-review |
 | 2026-08-21 | NeSAM: Neuro-Symbolic Kinodynamics with Soil Adaptation for Off-Road Mobility | Chenhui Pan, Tong Xu, Francesco Cancelliere, Xuesu Xiao | [Abstract](https://arxiv.org/abs/2608.21330) · [PDF](https://arxiv.org/pdf/2608.21330) | needs-review |
 | 2026-08-18 | PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing | Tengbo Yu, Jiahao Wu, Hanning Wang, Rui Chen et al. | [Abstract](https://arxiv.org/abs/2608.17962) · [PDF](https://arxiv.org/pdf/2608.17962) | needs-review |
@@ -345,7 +359,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-04-09 | Semantic-Aware UAV Command and Control for Efficient IoT Data Collection | Assane Sankara, Daniel Bonilla Licea, Hajar El Hammouti | [Abstract](https://arxiv.org/abs/2604.08153) · [PDF](https://arxiv.org/pdf/2604.08153) | needs-review |
 | 2026-04-08 | An RTK-SLAM Dataset for Absolute Accuracy Evaluation in GNSS-Degraded Environments | Wei Zhang, Vincent Ress, David Skuddis, Uwe Soergel et al. | [Abstract](https://arxiv.org/abs/2604.07151) · [PDF](https://arxiv.org/pdf/2604.07151) | needs-review |
 | 2026-04-04 | Towards Edge Intelligence via Autonomous Navigation: A Robot-Assisted Data Collection Approach | Tingting Huang, Yingyang Chen, Sixian Qin, Zhijian Lin et al. | [Abstract](https://arxiv.org/abs/2604.03623) · [PDF](https://arxiv.org/pdf/2604.03623) | needs-review |
-| 2026-04-01 | VRUD: A Drone Dataset for Complex Vehicle-VRU Interactions within Mixed Traffic | Ziyu Wang, Hongrui Kou, Cheng Wang, Ruochen Li et al. | [Abstract](https://arxiv.org/abs/2604.01134) · [PDF](https://arxiv.org/pdf/2604.01134) | needs-review |
 | 2026-04-01 | PanoAir: A Panoramic Visual-Inertial SLAM with Cross-Time Real-World UAV Dataset | Yiyang Wu, Xiaohu Zhang, Yanjin Du, Tongsu Zhang et al. | [Abstract](https://arxiv.org/abs/2604.00852) · [PDF](https://arxiv.org/pdf/2604.00852) | needs-review |
 | 2026-03-31 | PRISM: A Multi-View Multi-Capability Retail Video Dataset for Embodied Vision-Language Models | Amirreza Rouhi, Parikshit Sakurikar, Satya Sai Reddy, Narsimha Menga et al. | [Abstract](https://arxiv.org/abs/2603.29281) · [PDF](https://arxiv.org/pdf/2603.29281) | needs-review |
 | 2026-03-24 | Reasoning models do not yet follow their reasoning in autonomous driving: The KITScenes LongTail Dataset | Royden Wagner, Omer Sahin Tas, Jaime Villa, Felix Hauser et al. | [Abstract](https://arxiv.org/abs/2603.23607) · [PDF](https://arxiv.org/pdf/2603.23607) | needs-review |
@@ -821,12 +834,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023-12-22 | BonnBeetClouds3D: A Dataset Towards Point Cloud-based Organ-level Phenotyping of Sugar Beet Plants under Field Conditions | Elias Marks, Jonas Bömer, Federico Magistri, Anurag Sah et al. | [Abstract](https://arxiv.org/abs/2312.14706) · [PDF](https://arxiv.org/pdf/2312.14706) | needs-review |
 | 2023-12-19 | LHManip: A Dataset for Long-Horizon Language-Grounded Manipulation Tasks in Cluttered Tabletop Environments | Federico Ceola, Lorenzo Natale, Niko Sünderhauf, Krishan Rana | [Abstract](https://arxiv.org/abs/2312.12036) · [PDF](https://arxiv.org/pdf/2312.12036) | needs-review |
 | 2023-12-14 | Acceptance and Trust: Drivers' First Contact with Released Automated Vehicles in Naturalistic Traffic | Sarah Schwindt-Drews, Kai Storms, Steven Peters, Bettina Abendroth | [Abstract](https://arxiv.org/abs/2312.08957) · [PDF](https://arxiv.org/pdf/2312.08957) | needs-review |
-| 2023-12-11 | BAT: Behavior-Aware Human-Like Trajectory Prediction for Autonomous Driving | Haicheng Liao, Zhenning Li, Huanming Shen, Wenxuan Zeng et al. | [Abstract](https://arxiv.org/abs/2312.06371) · [PDF](https://arxiv.org/pdf/2312.06371) | needs-review |
-| 2023-12-09 | Robotics as a Simulation Educational Tool | Athanasios Karagounis | [Abstract](https://arxiv.org/abs/2312.05582) · [PDF](https://arxiv.org/pdf/2312.05582) | needs-review |
-| 2023-12-09 | Robo360: A 3D Omnispective Multi-Material Robotic Manipulation Dataset | Litian Liang, Liuyu Bian, Caiwei Xiao, Jialin Zhang et al. | [Abstract](https://arxiv.org/abs/2312.06686) · [PDF](https://arxiv.org/pdf/2312.06686) | needs-review |
-| 2023-12-08 | Datasets, Models, and Algorithms for Multi-Sensor, Multi-agent Autonomy Using AVstack | R. Spencer Hallyburton, Miroslav Pajic | [Abstract](https://arxiv.org/abs/2312.04970) · [PDF](https://arxiv.org/pdf/2312.04970) | needs-review |
-| 2023-12-08 | Control of a pendulum system: From simulation to reality | Iyer Venkataraman Natarajan | [Abstract](https://arxiv.org/abs/2312.04967) · [PDF](https://arxiv.org/pdf/2312.04967) | needs-review |
-| 2023-12-04 | Energy-based Potential Games for Joint Motion Forecasting and Control | Christopher Diehl, Tobias Klosek, Martin Krüger, Nils Murzyn et al. | [Abstract](https://arxiv.org/abs/2312.01811) · [PDF](https://arxiv.org/pdf/2312.01811) | needs-review |
 
 ---
 

@@ -1,12 +1,12 @@
 # Humanoid Loco-manipulation · 人形移动操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Legged%20Locomotion%20%26%20Whole-body%20Control&subcategory=Locomotion-Manipulation%20Coordination&specialty=Humanoid%20Loco-manipulation#research-workbench)
 
-> 13 conference papers · 183 recent arXiv papers
+> 21 conference papers · 189 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,13 +20,21 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (13)
+## Conference papers (21)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | Humanoid Whole-Body Manipulation via Active Spatial Brain and Generalizable Action Cerebellum | ECCV · Humanoid | [Paper](https://arxiv.org/abs/2605.21133) · [Index](https://dblp.org/rec/conf/eccv/LiangWCLHLLLZ26) | rule-assigned |
 | 2026 | Safe Whole-Body Loco-Manipulation via Combined Model and Learning-based Control | ICRA · Loco Manipulation | [Paper](https://arxiv.org/pdf/2603.02443) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697564) | rule-assigned |
 | 2026 | SEEC: Stable End-Effector Control with Model-Enhanced Residual Learning for Humanoid Loco-Manipulation | ICRA · Humanoid | [Paper](https://arxiv.org/pdf/2509.21231) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697024) | rule-assigned |
+| 2026 | AGILE: A Comprehensive Workflow for Humanoid Loco-Manipulation Learning | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2603.20147) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776163) | rule-assigned |
+| 2026 | Autonomous Whole-body Loco-manipulation Using a Snake Robot | IROS · Loco Manipulation | [Paper](https://arxiv.org/pdf/2611.09777) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777606) | rule-assigned |
+| 2026 | CEER: Compliant End-Effector and Root Control as a Unified Interface for Hierarchical Humanoid Loco-Manipulation | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2605.19981) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776624) | rule-assigned |
+| 2026 | DeLM: A Decoupled Training Framework for Wheel-Legged Bipedal Robots to Perform Loco-Manipulation Tasks Stably | IROS · Legged | [Paper](https://doi.org/10.1109/IROS61738.2026.11776842) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776842) | rule-assigned |
+| 2026 | GeCCo - a Generalist Contact-Conditioned Policy for Loco-Manipulation Skills on Legged Robots | IROS · Legged | [Paper](https://ora.ox.ac.uk/objects/uuid:da29a74b-40b9-416a-a22a-9c674328d3aa/files/s79408080m) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776205) | rule-assigned |
+| 2026 | Learning Versatile Humanoid Manipulation with Touch Dreaming | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2604.13015) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777398) | rule-assigned |
+| 2026 | OmniDP: Beyond-FOV Large-Workspace Humanoid Manipulation with Omnidirectional 3D Perception | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2603.05355) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777519) | rule-assigned |
+| 2026 | VOFA: Visual Object Goal Pushing with Force-Adaptive Control for Humanoids | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2605.01518) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777353) | rule-assigned |
 | 2025 | VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation | CVPR · Humanoid | [Paper](https://arxiv.org/abs/2511.15200) · [Index](https://dblp.org/rec/journals/corr/abs-2511-15200) | rule-assigned |
 | 2025 | Efficient Learning of A Unified Policy For Whole-body Manipulation and Locomotion Skills | IROS · Locomotion | [Paper](https://arxiv.org/pdf/2507.04229) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246644) | rule-assigned |
 | 2025 | Generalizable Humanoid Manipulation with 3D Diffusion Policies | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2410.10803) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246340) | rule-assigned |
@@ -38,10 +46,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Physically Consistent Online Inertial Adaptation for Humanoid Loco-manipulation | IROS · Humanoid | [Paper](https://arxiv.org/pdf/2405.07901) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802012) | rule-assigned |
 | 2023 | Hierarchical Adaptive Loco-manipulation Control for Quadruped Robots | ICRA · Quadruped | [Paper](https://arxiv.org/pdf/2209.13145) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160523) | rule-assigned |
 
-## Recent arXiv papers (183)
+## Recent arXiv papers (189)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-08 | Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies | William Thibault, William Melek, Katja Mombaur | [Abstract](https://arxiv.org/abs/2612.13867) · [PDF](https://arxiv.org/pdf/2612.13867) | rule-assigned |
+| 2026-12-07 | OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination | Xuhang Chen, Yinghao Li, Zhizhao Liang, Yuanxiao Liu et al. | [Abstract](https://arxiv.org/abs/2612.10940) · [PDF](https://arxiv.org/pdf/2612.10940) | rule-assigned |
+| 2026-12-07 | MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects | Haoyang He, Jay Karhade, Karan Khanna, Jinyao Zhou et al. | [Abstract](https://arxiv.org/abs/2612.10181) · [PDF](https://arxiv.org/pdf/2612.10181) | rule-assigned |
+| 2026-12-07 | EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation | Ilyass Taouil, Jim Yun-Jin Li, Tuba Girgin, Angela Schoellig et al. | [Abstract](https://arxiv.org/abs/2612.10702) · [PDF](https://arxiv.org/pdf/2612.10702) | rule-assigned |
+| 2026-12-04 | CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation | Zhixing Zhang, Yinhuai Wang, Zixuan Zhuang, Yansong Zhang et al. | [Abstract](https://arxiv.org/abs/2612.06923) · [PDF](https://arxiv.org/pdf/2612.06923) | rule-assigned |
+| 2026-12-04 | AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction | Yufei Liu, Xieyuanli Chen, Zilong Zhang, Ang Li et al. | [Abstract](https://arxiv.org/abs/2612.07435) · [PDF](https://arxiv.org/pdf/2612.07435) | rule-assigned |
 | 2026-12-03 | ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors | Wontaek Kim, Daesol Cho, Jeongeun Park, Minjung Kim et al. | [Abstract](https://arxiv.org/abs/2612.05833) · [PDF](https://arxiv.org/pdf/2612.05833) | rule-assigned |
 | 2026-12-02 | SomaWAM: Learning How the Body Meets the World | Yinxi Wang, Yiming Zhang, Jiaming Liu, Hao Chen et al. | [Abstract](https://arxiv.org/abs/2612.04358) · [PDF](https://arxiv.org/pdf/2612.04358) | rule-assigned |
 | 2026-12-02 | Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation | Mengfan Liu, Dianyu Yin, Bi-Ke Zhu, Sichen Wu et al. | [Abstract](https://arxiv.org/abs/2612.03218) · [PDF](https://arxiv.org/pdf/2612.03218) | rule-assigned |

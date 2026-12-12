@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Teleoperation%20%26%20Shared%20Control&specialty=Pending%20specialty%20review#research-workbench)
 
-> 4 conference papers · 6 recent arXiv papers
+> 5 conference papers · 6 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,10 +20,11 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (4)
+## Conference papers (5)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | Operator Anonymity via Bounded Metric Privacy for Learning-Based Dexterous Telemanipulation | IROS · Dexterous | [Paper](https://doi.org/10.1109/IROS61738.2026.11776373) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776373) | needs-review |
 | 2025 | Adaptive Anomaly Recovery for Telemanipulation: A Diffusion Model Approach to Vision-Based Tracking | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2503.09632) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247365) | needs-review |
 | 2024 | Real-time Dexterous Telemanipulation with an End-Effect-Oriented Learning-based Approach | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2408.00853) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10801694) | needs-review |
 | 2022 | A-RIFT: Visual Substitution of Force Feedback for a Zero-Cost Interface in Telemanipulation | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981365) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981365) | needs-review |

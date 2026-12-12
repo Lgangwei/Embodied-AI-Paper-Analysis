@@ -1,12 +1,12 @@
 # 3D Reconstruction · 三维重建
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=3D%20Environment%20Perception&specialty=3D%20Reconstruction#research-workbench)
 
-> 8 conference papers · 253 recent arXiv papers
+> 10 conference papers · 254 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,23 +20,27 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (8)
+## Conference papers (10)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | GaussTwin: Unified Simulation and Correction with Gaussian Splatting for Robotic Digital Twins | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2603.05108) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696587) | rule-assigned |
 | 2026 | GS-UVCE: Gaussian Splatting-Driven Unsupervised Visual Consistency Enhancement for Underwater 3D Scene Reconstruction | ICRA · 3D Scene | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696993) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696993) | rule-assigned |
 | 2026 | Observer–Actor: Active Vision Imitation Learning with Sparse-View Gaussian Splatting | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2511.18140) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697290) | rule-assigned |
+| 2026 | FGGS-LiDAR: Ultra-Fast, GPU-Accelerated Simulation from General 3DGS Models to LiDAR | IROS · Simulation | [Paper](https://arxiv.org/pdf/2509.17390) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777317) | rule-assigned |
+| 2026 | LiDAR-Integrated Coarse-to-Fine Optimization for Geometrically Consistent Triangle Splatting from Mobile Robots | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS61738.2026.11776733) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776733) | rule-assigned |
 | 2025 | Real-Time 3D Reconstruction via Camera-Lidar (2D) Fusion for Mobile Robots: A Gaussian Splatting Approach | ICRA · Mobile Robot | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128228) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128228) | rule-assigned |
 | 2025 | The Radiance of Neural Fields: Democratizing Photorealistic and Dynamic Robotic Simulation | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2411.16940) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128250) | rule-assigned |
 | 2025 | DynamicGSG: Dynamic 3D Gaussian Scene Graphs for Environment Adaptation | IROS · Scene Graph | [Paper](https://arxiv.org/pdf/2502.15309) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246569) | rule-assigned |
 | 2024 | Dynamic 3D Gaussian Tracking for Graph-Based Neural Dynamics Modeling | CoRL · Dynamics Model | [Paper](https://arxiv.org/abs/2410.18912) · [Index](https://dblp.org/rec/journals/corr/abs-2410-18912) | rule-assigned |
 | 2024 | Touch-GS: Visual-Tactile Supervised 3D Gaussian Splatting | IROS · Tactile | [Paper](https://arxiv.org/pdf/2403.09875) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802412) | rule-assigned |
 
-## Recent arXiv papers (253)
+## Recent arXiv papers (254)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting | Valerio Spagnoli, Lorenzo De Rebotti, Emanuele Giacomini, Giorgio Grisetti et al. | [Abstract](https://arxiv.org/abs/2612.14840) · [PDF](https://arxiv.org/pdf/2612.14840) | rule-assigned |
+| 2026-12-07 | Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy | Van Bang Nguyen, Duc Manh Do, Xiem HoangVan, Thanh Nguyen Canh | [Abstract](https://arxiv.org/abs/2612.11546) · [PDF](https://arxiv.org/pdf/2612.11546) | rule-assigned |
 | 2026-12-02 | ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait | Liming Kuang, Yordanka Velikova, Luca Collorone, Arthur Moreau et al. | [Abstract](https://arxiv.org/abs/2612.04350) · [PDF](https://arxiv.org/pdf/2612.04350) | rule-assigned |
 | 2026-12-01 | PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes | Sibaek Lee, Seongbo Ha, Minchul Kang, Kyeongsu Kang et al. | [Abstract](https://arxiv.org/abs/2612.01495) · [PDF](https://arxiv.org/pdf/2612.01495) | rule-assigned |
 | 2026-11-30 | VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction | Rui Xu, Kai Deng, Siyuan Gao, Yigong Zhang et al. | [Abstract](https://arxiv.org/abs/2611.41137) · [PDF](https://arxiv.org/pdf/2611.41137) | rule-assigned |
@@ -289,7 +293,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-09 | Neural Rendering based Urban Scene Reconstruction for Autonomous Driving | Shihao Shen, Louis Kerofsky, Varun Ravi Kumar, Senthil Yogamani | [Abstract](https://arxiv.org/abs/2402.06826) · [PDF](https://arxiv.org/pdf/2402.06826) | rule-assigned |
 | 2024-02-02 | Di-NeRF: Distributed NeRF for Collaborative Learning with Relative Pose Refinement | Mahboubeh Asadi, Kourosh Zareinia, Sajad Saeedi | [Abstract](https://arxiv.org/abs/2402.01485) · [PDF](https://arxiv.org/pdf/2402.01485) | rule-assigned |
 | 2024-01-30 | Physical Priors Augmented Event-Based 3D Reconstruction | Jiaxu Wang, Junhao He, Ziyi Zhang, Renjing Xu | [Abstract](https://arxiv.org/abs/2401.17121) · [PDF](https://arxiv.org/pdf/2401.17121) | rule-assigned |
-| 2023-12-07 | Towards Knowledge-driven Autonomous Driving | Xin Li, Yeqi Bai, Pinlong Cai, Licheng Wen et al. | [Abstract](https://arxiv.org/abs/2312.04316) · [PDF](https://arxiv.org/pdf/2312.04316) | rule-assigned |
 
 ---
 

@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Simulation%20%26%20Digital%20Twins&specialty=Pending%20specialty%20review#research-workbench)
 
-> 26 conference papers · 142 recent arXiv papers
+> 29 conference papers · 144 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,18 +20,21 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (26)
+## Conference papers (29)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | EgoSim: Egocentric World Simulator for Embodied Interaction Generation | ECCV · Simulator | [Paper](https://arxiv.org/abs/2604.01001) · [Index](https://dblp.org/rec/conf/eccv/HaoJWLYMPX26) | needs-review |
 | 2026 | RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots | ICLR · Simulation | [Paper](https://arxiv.org/abs/2603.04356) · [Index](https://dblp.org/rec/journals/corr/abs-2603-04356) | needs-review |
 | 2026 | ETac: A Lightweight and Efficient Tactile Simulation Framework for Learning Dexterous Manipulation | ICRA · Dexterous | [Paper](https://arxiv.org/pdf/2604.20295) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696765) | needs-review |
 | 2026 | GRACE: A Unified 2D Multi-Robot Path Planning Simulator & Benchmark for Grid, Roadmap, And Continuous Environments | ICRA · Simulator | [Paper](https://arxiv.org/pdf/2603.10858) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695963) | needs-review |
 | 2026 | NavGSim: High-Fidelity Gaussian Splatting Simulator for Large-Scale Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2603.15186) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697434) | needs-review |
 | 2026 | Reliable and Scalable Robot Policy Evaluation with Imperfect Simulators | ICRA · Simulator | [Paper](https://arxiv.org/pdf/2510.04354) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697329) | needs-review |
+| 2026 | Fire as a Service: Augmenting Robot Simulators with Thermally and Visually Accurate Fire Dynamics | IROS · Simulator | [Paper](https://arxiv.org/pdf/2603.19063) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776578) | needs-review |
+| 2026 | R2HandoverSim: A Simulation Framework and Benchmark for Robot-to-Human Object Handovers | IROS · Simulation | [Paper](https://arxiv.org/pdf/2606.21011) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776071) | needs-review |
 | 2025 | Reinforcement Learning Control of a Physical Robot Device for Assisted Human Walking without a Simulator | ICML · Simulator | [Paper](https://www.semanticscholar.org/paper/209d0357403302fcf74e926a278c5cbb219d38f2) · [Index](https://dblp.org/rec/conf/icml/ZhongYSWZS25) | needs-review |
 | 2025 | Incremental Few-Shot Adaptation for Non-Prehensile Object Manipulation Using Parallelizable Physics Simulators | ICRA · Simulator | [Paper](https://arxiv.org/pdf/2409.13228) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128222) | needs-review |
-| 2025 | Optimizing Complex Control Systems with Differentiable Simulators: A Hybrid Approach to Reinforcement Learning and Trajectory Planning | ICRA · Simulator | [Paper](https://hal.science/hal-05294931v1/document) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127746) | needs-review |
+| 2025 | Optimizing Complex Control Systems with Differentiable Simulators: A Hybrid Approach to Reinforcement Learning and Trajectory Planning | ICRA · Simulator | [Paper](https://hal.science/hal-05294931v1/file/icra_warmstart_value_function.pdf) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127746) | needs-review |
 | 2025 | Robotic Space Simulator: Controls Implementation for Auxiliary Axes and Zero-G Dynamics | ICRA · Simulator | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128455) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128455) | needs-review |
 | 2025 | OceanSim: A GPU-Accelerated Underwater Robot Perception Simulation Framework | IROS · Simulation | [Paper](https://arxiv.org/abs/2503.01074) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246878) | needs-review |
 | 2024 | Learning Robotic Locomotion Affordances and Photorealistic Simulators from Human-Captured Data | CoRL · Locomotion | [Paper](https://www.semanticscholar.org/paper/c54b83c72057fc59dc86edafaceb9a315622f5f1) · [Index](https://dblp.org/rec/conf/corl/EscontrelaKSA24) | needs-review |
@@ -51,10 +54,13 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | HandoverSim: A Simulation Framework and Benchmark for Human-to-Robot Object Handovers | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2205.09747) · [Index](https://dblp.org/rec/journals/corr/abs-2205-09747) | needs-review |
 | 2022 | HoloOcean: An Underwater Robotics Simulator | ICRA · Simulator | [Paper](https://doi.org/10.1109/icra46639.2022.9812353) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812353) | needs-review |
 
-## Recent arXiv papers (142)
+## Recent arXiv papers (144)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Simulator-Based Machine Learning for Picking Up and Manipulating Tangled Wires | Masataka Goto, Thanisorn Oon pitipongsa, Nima Asgharbeygi, Jad Tarifi | [Abstract](https://arxiv.org/abs/2612.16904) · [PDF](https://arxiv.org/pdf/2612.16904) | needs-review |
+| 2026-12-09 | CARLAcoustics: An Open-Source, Modular Approach to Dynamic Acoustic Generation for the CARLA Simulator | Patrick Rebling, Lino Merz, Philipp Nenninger, Reiner Kriesten | [Abstract](https://arxiv.org/abs/2612.14923) · [PDF](https://arxiv.org/pdf/2612.14923) | needs-review |
+| 2026-12-08 | Scalable Rollout Generation for Generative Driving Simulators | Shashanka Venkataramanan, Davide Abati, Fatih Porikli, Amirhossein Habibian | [Abstract](https://arxiv.org/abs/2612.13933) · [PDF](https://arxiv.org/pdf/2612.13933) | needs-review |
 | 2026-12-01 | Touch Before You Harvest: A Simulator for Tactile Ripeness Grading in Robotic Tomato Harvesting | Rajmeet Singh, Manveen Kaur, Appaso Gadade, Shahpour Alirezaee | [Abstract](https://arxiv.org/abs/2612.01556) · [PDF](https://arxiv.org/pdf/2612.01556) | needs-review |
 | 2026-12-01 | AV-Sim: a fully customizable Audio-Visual Simulator | Alberto Dionigi, Katerina Vinciguerra, Letizia Marchegiani, Gabriele Costante | [Abstract](https://arxiv.org/abs/2612.01479) · [PDF](https://arxiv.org/pdf/2612.01479) | needs-review |
 | 2026-11-30 | DiffNeuSim: A Differentiable Neuromechanical Simulator for Full-Body Musculoskeletal Motion | Hyoungseo Son, Seungmoon Song | [Abstract](https://arxiv.org/abs/2611.41579) · [PDF](https://arxiv.org/pdf/2611.41579) | needs-review |
@@ -67,7 +73,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-30 | When Does Test-Time Search Help World Action Models? An Empirical Audit of Candidate Selection and Simulator Integrity | Jun Liu, Dajie Sun, Zhenglun Kong, Zhenjiang Fan et al. | [Abstract](https://arxiv.org/abs/2610.41970) · [PDF](https://arxiv.org/pdf/2610.41970) | needs-review |
 | 2026-10-24 | Learning Dexterous Manipulation: Hands, Simulators, Training, and Evaluation | Luai Abuelsamen | [Abstract](https://arxiv.org/abs/2610.33486) · [PDF](https://arxiv.org/pdf/2610.33486) | needs-review |
 | 2026-10-21 | SimPT: An Automated Simulation Framework for Intervention-Based VLA Post-Training | Caicheng Wang, Zipeng Ye, Zhexuan Zhou, Zilong Huang et al. | [Abstract](https://arxiv.org/abs/2610.29161) · [PDF](https://arxiv.org/pdf/2610.29161) | needs-review |
-| 2026-10-20 | MARE: An Open-Source Lunar Rover Simulator with Shadow Ground Truth for Perception and Autonomy | Raúl Castilla-Arquillo, Miguel Olivares-Mendez | [Abstract](https://arxiv.org/abs/2610.28465) · [PDF](https://arxiv.org/pdf/2610.28465) | needs-review |
 | 2026-10-13 | WoVR+: World Model as Reliable Simulator for Versatile VLA Policy Optimization with RL | Shangqing Zhou, Zhennan Jiang, Ning Ma, Xin Fu et al. | [Abstract](https://arxiv.org/abs/2610.17922) · [PDF](https://arxiv.org/pdf/2610.17922) | needs-review |
 | 2026-10-10 | C2Flight: A Closed-Loop Co-Simulation Framework for Early-Stage Evaluation of Heterogeneous UAV Computing Systems | Xizhu Chen, Shuyuan Zhang, Yixuan Li, Huazhong Yang et al. | [Abstract](https://arxiv.org/abs/2610.14715) · [PDF](https://arxiv.org/pdf/2610.14715) | needs-review |
 | 2026-10-02 | RoboChemGym: A Protocol-Driven Generative Simulation Framework for Long-Horizon Chemical Manipulation | Chenxi Li, Haiyuan Wan, Rui Li, Jingyuan Li et al. | [Abstract](https://arxiv.org/abs/2610.02708) · [PDF](https://arxiv.org/pdf/2610.02708) | needs-review |
@@ -79,7 +84,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-05 | FALCON-S: Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Learning Suite | Matteo El Hariry, Pedro Lima, Andrej Orsula, Matthieu Geist et al. | [Abstract](https://arxiv.org/abs/2609.06046) · [PDF](https://arxiv.org/pdf/2609.06046) | needs-review |
 | 2026-08-27 | CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators | Kechen Liu, Ola Shorinwa | [Abstract](https://arxiv.org/abs/2608.27406) · [PDF](https://arxiv.org/pdf/2608.27406) | needs-review |
 | 2026-08-23 | BehaviorWorldGen: Closing the Loop between Action Models and World Simulators via Controllable Behavior-Aware Structured World Generation | Jiaqi Wang, Zhuo Zhang, Haining Guan, Tingguang Zhou et al. | [Abstract](https://arxiv.org/abs/2608.22187) · [PDF](https://arxiv.org/pdf/2608.22187) | needs-review |
-| 2026-08-10 | WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation | Peterson Co, Sicheng Hu, Chunxuan Jiao, Hongyang Cheng et al. | [Abstract](https://arxiv.org/abs/2608.09298) · [PDF](https://arxiv.org/pdf/2608.09298) | needs-review |
+| 2026-08-10 | WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation | Peterson Co, Sicheng Hu, Chunxuan Jiao, Ning Chen et al. | [Abstract](https://arxiv.org/abs/2608.09298) · [PDF](https://arxiv.org/pdf/2608.09298) | needs-review |
 | 2026-07-31 | BWM: A Low-Cost High-Fidelity World Simulator for Robot Learning | BWM Team | [Abstract](https://arxiv.org/abs/2607.29302) · [PDF](https://arxiv.org/pdf/2607.29302) | needs-review |
 | 2026-07-21 | How defensive driving enhances driving safety: A driving simulator study on drivers' defensive driving behaviors | Xinzheng Wu, Junyi Chen, Shaolingfeng Ye, Yong Shen | [Abstract](https://arxiv.org/abs/2607.18663) · [PDF](https://arxiv.org/pdf/2607.18663) | needs-review |
 | 2026-07-08 | Validate the Dream Before You Trust Its Verdict: Admissibility for World-Model Simulators | Christian Oefinger, Finn Rasmus Schäfer, Korbinian Moller, Mattia Piccinini et al. | [Abstract](https://arxiv.org/abs/2607.07196) · [PDF](https://arxiv.org/pdf/2607.07196) | needs-review |

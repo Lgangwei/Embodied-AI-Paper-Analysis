@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Contact-rich%20Manipulation&specialty=Pending%20specialty%20review#research-workbench)
 
-> 23 conference papers · 83 recent arXiv papers
+> 26 conference papers · 90 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (23)
+## Conference papers (26)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -30,6 +30,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | HMC: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2511.14756) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697254) | needs-review |
 | 2026 | ShapeForce: Low-Cost Soft Robotic Wrist for Contact-Rich Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2511.19955) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697322) | needs-review |
 | 2026 | TacUMI: A Multi-Modal Universal Manipulation Interface for Contact-Rich Tasks | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2601.14550) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695727) | needs-review |
+| 2026 | Bi-HIL: Bilateral Control-Based Multimodal Hierarchical Imitation Learning via Subtask-Level Progress Rate and Keyframe Memory for Long-Horizon Contact-Rich Robotic Manipulation | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2603.13315) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11775917) | needs-review |
+| 2026 | FILIC: Dual-Loop Force-Guided Imitation Learning with Impedance Torque Control for Contact-Rich Manipulation Tasks | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2509.17053) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777365) | needs-review |
+| 2026 | PhaForce: Phase-Scheduled Visual–Force Policy Learning with Slow Planning and Fast Correction for Contact-Rich Manipulation | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2603.08342) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776715) | needs-review |
 | 2025 | ForceMimic: Force-Centric Imitation Learning with Force-Motion Capture System for Contact-Rich Manipulation | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2410.07554) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128061) | needs-review |
 | 2025 | Hierarchical Contact-Rich Trajectory Optimization for Multi-Modal Manipulation Using Tight Convex Relaxations | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2503.07963) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127667) | needs-review |
 | 2025 | LEMMo-Plan: LLM-Enhanced Learning from Multi-Modal Demonstration for Planning Sequential Contact-Rich Manipulation Tasks | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2409.11863) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127842) | needs-review |
@@ -48,10 +51,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Maximal Manipulation Framework using Quadratic Programming for a Teleoperated Robotic System with Articulated bodies | ICRA · Manipulation | [Paper](https://doi.org/10.1109/icra46639.2022.9811602) · [Publisher](https://doi.org/10.1109/icra46639.2022.9811602) | needs-review |
 | 2022 | A Contact-Safe Reinforcement Learning Framework for Contact-Rich Robot Manipulation | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2207.13438) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981185) | needs-review |
 
-## Recent arXiv papers (83)
+## Recent arXiv papers (90)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-09 | Analytic policy gradients for contact-rich loco-manipulation in soft robots | Luke Strgar, Sam Kriegman | [Abstract](https://arxiv.org/abs/2612.15864) · [PDF](https://arxiv.org/pdf/2612.15864) | needs-review |
+| 2026-12-08 | Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation | Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang et al. | [Abstract](https://arxiv.org/abs/2612.13532) · [PDF](https://arxiv.org/pdf/2612.13532) | needs-review |
+| 2026-12-08 | Fast and Intersection-free Simulation by Minimal-Coordinate Preconditioning for Articulated Manipulation | Chun Yuan, Yunuo Chen, Fanlian Zeng, Yumeng He et al. | [Abstract](https://arxiv.org/abs/2612.12431) · [PDF](https://arxiv.org/pdf/2612.12431) | needs-review |
+| 2026-12-08 | Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation | Chenxi Liu, Haorun Jia, Guoshai Yang, Feng Wang et al. | [Abstract](https://arxiv.org/abs/2612.13510) · [PDF](https://arxiv.org/pdf/2612.13510) | needs-review |
+| 2026-12-07 | RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation | Ziyao Zeng, Xinlei Yu, Yipeng Gao, Zeqing Wang et al. | [Abstract](https://arxiv.org/abs/2612.10470) · [PDF](https://arxiv.org/pdf/2612.10470) | needs-review |
+| 2026-12-07 | Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation | Zhiyuan Xu, Yaosheng Liu | [Abstract](https://arxiv.org/abs/2612.10228) · [PDF](https://arxiv.org/pdf/2612.10228) | needs-review |
 | 2026-12-03 | SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation | Zhiyuan Zhang, Md Rakibul Islam Prince, Katherine Pesetski, Davood Soleymanzadeh et al. | [Abstract](https://arxiv.org/abs/2612.06044) · [PDF](https://arxiv.org/pdf/2612.06044) | needs-review |
 | 2026-12-01 | Replay and Reinforce: Reusing One Demonstration to Learn Cross-Object Contact-Rich Manipulation | Chengyandan Shen, Wilbert Peter Empleo, Iñigo Iturrate | [Abstract](https://arxiv.org/abs/2612.02847) · [PDF](https://arxiv.org/pdf/2612.02847) | needs-review |
 | 2026-12-01 | CoRe: Cooperative Refresh Games for Contact-Rich Visual Manipulation | Mingyu Ma, Zejian Kang, Xiangru Huang, Wenzhong Li | [Abstract](https://arxiv.org/abs/2612.01459) · [PDF](https://arxiv.org/pdf/2612.01459) | needs-review |
@@ -76,6 +85,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-26 | VISTA: Visually Inferred Spatial ConTact Attention for Contact-Rich Manipulation | Jiayi Chen, Wenlong Dong, Yan Huang, Xianglin Chen et al. | [Abstract](https://arxiv.org/abs/2608.25872) · [PDF](https://arxiv.org/pdf/2608.25872) | needs-review |
 | 2026-08-26 | Leveraging Inter-object Affordances for Efficient Planning in Contact-rich Tasks | Pouya P. Niaz, Justus Piater, Alejandro Agostini | [Abstract](https://arxiv.org/abs/2608.25641) · [PDF](https://arxiv.org/pdf/2608.25641) | needs-review |
 | 2026-08-25 | One-Shot Learning from Demonstration of Contact-Rich Robotic Manipulation by Identifying Physical Interactions | A. H. G. Overbeek, H. van der Kooij, M. Vlutters | [Abstract](https://arxiv.org/abs/2608.24741) · [PDF](https://arxiv.org/pdf/2608.24741) | needs-review |
+| 2026-08-18 | VERAGMIL: A Virtual Environment for Robot Learning of Contact-Rich Granular Material Manipulation | Amanuel Ergogo, Diego Dall'Alba, Przemyslaw Korzeniowski | [Abstract](https://arxiv.org/abs/2608.18258) · [PDF](https://arxiv.org/pdf/2608.18258) | needs-review |
 | 2026-08-03 | TWINS: A Tactile Wearable Isomorphic Arm Networked System for Contact-Rich Manipulation Learning | Takahide Kitamura, Masaki Murooka, Natsuki Yamanobe, Yukiyasu Domae | [Abstract](https://arxiv.org/abs/2608.01733) · [PDF](https://arxiv.org/pdf/2608.01733) | needs-review |
 | 2026-08-02 | CAAT: Contact-Aware Attention Scaling and Tactile Masking for Data-Efficient Contact-Rich Manipulation | Jiaming Jiang, Yuzhe Huang, Hao Liang, Pei Lin et al. | [Abstract](https://arxiv.org/abs/2608.01102) · [PDF](https://arxiv.org/pdf/2608.01102) | needs-review |
 | 2026-07-31 | TRACT: Temporally Routed Action Chunks with Chronological Phase Authority for Contact-Rich Manipulation | Jiahao Liu, Kento Kawaharazuka, Tasuku Makabe, Kei Okada | [Abstract](https://arxiv.org/abs/2607.29285) · [PDF](https://arxiv.org/pdf/2607.29285) | needs-review |

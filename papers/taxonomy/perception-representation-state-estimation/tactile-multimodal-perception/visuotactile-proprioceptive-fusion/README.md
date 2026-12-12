@@ -1,12 +1,12 @@
 # Visuotactile & Proprioceptive Fusion · 视觉触觉与本体感知融合
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Perception%2C%20Representation%20%26%20State%20Estimation&subcategory=Tactile%20%26%20Multimodal%20Perception&specialty=Visuotactile%20%26%20Proprioceptive%20Fusion#research-workbench)
 
-> 22 conference papers · 161 recent arXiv papers
+> 23 conference papers · 163 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (22)
+## Conference papers (23)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -32,6 +32,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Towards Versatile Opti-Acoustic Sensor Fusion and Volumetric Mapping for Safe Underwater Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2603.14457) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696254) | rule-assigned |
 | 2026 | ViTac-Tracing: Visual-Tactile Imitation Learning of Deformable Object Tracing | ICRA · Imitation Learning | [Paper](https://kclpure.kcl.ac.uk/portal/en/publications/8988765e-25f9-4aad-add9-4ee50d6fdf56) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695932) | rule-assigned |
 | 2026 | ViTaS: Visual Tactile Soft Fusion Contrastive Learning for Visuomotor Learning | ICRA · Visuomotor | [Paper](https://arxiv.org/pdf/2602.11643) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697386) | rule-assigned |
+| 2026 | Scalable Open-Source Visuotactile Sensor for 6-Axis Contact Wrench Estimation in Tensegrity Robots | IROS · Tactile | [Paper](https://arxiv.org/pdf/2607.15633) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777361) | rule-assigned |
 | 2025 | High-Precision Object Pose Estimation Using Visual-Tactile Information for Dynamic Interactions in Robotic Grasping | ICRA · Tactile | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128649) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128649) | rule-assigned |
 | 2025 | Optimizing Underwater Robot Navigation: A Study of DRL Algorithms and Multi-Modal Sensor Fusion | ICRA · Navigation | [Paper](https://hal.science/hal-05004039v1/document) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127836) | rule-assigned |
 | 2025 | Tool-Mediated Robot Perception of Granular Substances Using Multiple Sensory Modalities | ICRA · Robot Perception | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127366) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127366) | rule-assigned |
@@ -43,14 +44,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Raising Body Ownership in End-to-End Visuomotor Policy Learning via Robot-Centric Pooling | IROS · Visuomotor | [Paper](https://arxiv.org/pdf/2411.04331) · [Publisher](https://doi.org/10.1109/IROS58592.2024.10802462) | rule-assigned |
 | 2023 | Chat with the Environment: Interactive Multimodal Perception Using Large Language Models | IROS · Large Language Model | [Paper](https://arxiv.org/pdf/2303.08268) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342363) | rule-assigned |
 | 2023 | Visuotactile Sensor Enabled Pneumatic Device Towards Compliant Oropharyngeal Swab Sampling | IROS · Tactile | [Paper](https://arxiv.org/pdf/2305.06537) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342266) | rule-assigned |
-| 2022 | SpecTac: A Visual-Tactile Dual-Modality Sensor Using UV Illumination | ICRA · Tactile | [Paper](https://doi.org/10.1109/icra46639.2022.9812348) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812348) | rule-assigned |
+| 2022 | SpecTac: A Visual-Tactile Dual-Modality Sensor Using UV Illumination | ICRA · Tactile | [Paper](https://repository.hkust.edu.hk/ir/bitstream/1783.1-118728/1/118728-1.pdf) · [Publisher](https://doi.org/10.1109/icra46639.2022.9812348) | rule-assigned |
 | 2022 | Learning-based Six-axis Force/Torque Estimation Using GelStereo Fingertip Visuotactile Sensing | IROS · Tactile | [Paper](https://doi.org/10.1109/IROS47612.2022.9981100) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981100) | rule-assigned |
 | 2022 | Visual-Tactile Multimodality for Following Deformable Linear Objects Using Reinforcement Learning | IROS · Tactile | [Paper](https://arxiv.org/pdf/2204.00117) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982218) | rule-assigned |
 
-## Recent arXiv papers (161)
+## Recent arXiv papers (163)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-06 | StateWAM: Persistent World State for World Action Models | Guiyu Zhao, Longteng Guo, Jun Fu, Bin Cao et al. | [Abstract](https://arxiv.org/abs/2612.11841) · [PDF](https://arxiv.org/pdf/2612.11841) | rule-assigned |
+| 2026-12-04 | The Robot Itself as the Correction Interface: Uncertainty-Aware Motion Redirection from Brief Physical Contact | Jiurun Song, Minghui Zheng, Xiao Liang | [Abstract](https://arxiv.org/abs/2612.08235) · [PDF](https://arxiv.org/pdf/2612.08235) | rule-assigned |
 | 2026-12-02 | EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying | Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu et al. | [Abstract](https://arxiv.org/abs/2612.04361) · [PDF](https://arxiv.org/pdf/2612.04361) | rule-assigned |
 | 2026-11-26 | Real-Time Arm Posture Estimation for Robot-Aided Physiotherapy via RGB-D--Robot Sensor Fusion | Yuxuan Hu, Aditya Srivastava, Luka Peternel, Laura Marchal-Crespo et al. | [Abstract](https://arxiv.org/abs/2611.36118) · [PDF](https://arxiv.org/pdf/2611.36118) | rule-assigned |
 | 2026-11-07 | Tactile Sensors Are an Effective Substitute for Wrist Cameras in Contact-Rich or Occluded Manipulation | Aijia Yang, Arsh Tangri, Sergey Zakharov, Krishna Murthy Jatavallabhula | [Abstract](https://arxiv.org/abs/2611.10490) · [PDF](https://arxiv.org/pdf/2611.10490) | reviewed |

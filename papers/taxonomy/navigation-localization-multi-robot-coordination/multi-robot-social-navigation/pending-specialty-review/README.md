@@ -1,12 +1,12 @@
 # Pending specialty review · 待审专题
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Multi-robot%20%26%20Social%20Navigation&specialty=Pending%20specialty%20review#research-workbench)
 
-> 0 conference papers · 4 recent arXiv papers
+> 0 conference papers · 5 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -24,10 +24,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 
 No conference papers currently map to this specialty.
 
-## Recent arXiv papers (4)
+## Recent arXiv papers (5)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-06 | Communication-Free Formation-Aware Safe Navigation for Leader-Follower Formations | Henry Chang, Navneet Kaur, Santosh Devasia | [Abstract](https://arxiv.org/abs/2612.10048) · [PDF](https://arxiv.org/pdf/2612.10048) | needs-review |
 | 2026-09-20 | Conflicting Pattern Formation by Teams of Anonymous, Fully Disoriented Robots | Animesh Maiti, Prakhar Shukla, Subhash Bhagat | [Abstract](https://arxiv.org/abs/2609.23454) · [PDF](https://arxiv.org/pdf/2609.23454) | needs-review |
 | 2025-11-14 | Dynamic Reconfiguration of Robotic Swarms: Coordination and Control for Precise Shape Formation | Prab Prasertying, Paulo Garcia, Warisa Sritriratanarak | [Abstract](https://arxiv.org/abs/2511.10989) · [PDF](https://arxiv.org/pdf/2511.10989) | needs-review |
 | 2024-07-24 | Sampling-Based Hierarchical Trajectory Planning for Formation Flight | Qingzhao Liu, Bailing Tian, Xuewei Zhang, Junjie Lu et al. | [Abstract](https://arxiv.org/abs/2407.17392) · [PDF](https://arxiv.org/pdf/2407.17392) | needs-review |

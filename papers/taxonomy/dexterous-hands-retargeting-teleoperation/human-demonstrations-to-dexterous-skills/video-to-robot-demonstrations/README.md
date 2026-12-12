@@ -1,12 +1,12 @@
 # Video-to-robot Demonstrations · 视频到机器人示教
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Human%20Demonstrations%20to%20Dexterous%20Skills&specialty=Video-to-robot%20Demonstrations#research-workbench)
 
-> 24 conference papers · 168 recent arXiv papers
+> 27 conference papers · 171 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (24)
+## Conference papers (27)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -30,6 +30,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Generative adversarial imitation learning for robot swarms: Learning from human demonstrations and trained policies | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2603.02783) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696594) | rule-assigned |
 | 2026 | LLM Trainer: Automated Robotic Data Generating via Demonstration Augmentation using LLMs | ICRA · Llm | [Paper](https://arxiv.org/pdf/2509.20070) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696363) | rule-assigned |
 | 2026 | Scaling Single Human Demonstrations for Imitation Learning using Generative Foundational Models | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2602.12734) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697256) | rule-assigned |
+| 2026 | FSAG: Enhancing Human-to-Dexterous-Hand Finger-Specific Affordance Grounding via Diffusion Models | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2601.08246) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776748) | rule-assigned |
+| 2026 | Lidea: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2604.10677) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776435) | rule-assigned |
+| 2026 | UniPrototype: Human-Robot Skill Learning with Uniform Prototypes | IROS · Skill Learning | [Paper](https://doi.org/10.1109/IROS61738.2026.11777423) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777423) | rule-assigned |
 | 2025 | Robotic Mushroom Harvesting with Real2Sim2Real and Model Predictive Path Integral (MPPI) Based Planning | ICRA · Sim2Real | [Paper](https://repository.essex.ac.uk/40176/1/Robotic%20Mushroom%20Harvesting%20with%20Real2Sim2Real%20and%20Model%20Predictive%20Path%20Integral%20based%20Planning.pdf) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127567) | rule-assigned |
 | 2025 | VTAO-BiManip: Masked Visual-Tactile-Action Pre-training with Object Understanding for Bimanual Dexterous Manipulation | IROS · Dexterous | [Paper](https://arxiv.org/pdf/2501.03606) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246950) | rule-assigned |
 | 2025 | Scaffolding Dexterous Manipulation with Vision-Language Models | NeurIPS · Language Model | [Paper](https://arxiv.org/abs/2506.19212) · [Index](https://dblp.org/rec/conf/nips/BakkerHLCTBNBS25) | rule-assigned |
@@ -49,10 +52,15 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Human-to-Robot Imitation in the Wild | RSS · Learning from human video | [Paper](https://www.roboticsproceedings.org/rss18/p026.pdf) · [Official](https://www.roboticsproceedings.org/rss18/p026.html) | rule-assigned |
 | 2022 | Robotic Telekinesis: Learning a Robotic Hand Imitator by Watching Humans on Youtube | RSS · Robotic Hand | [Paper](https://arxiv.org/abs/2202.10448) · [Index](https://dblp.org/rec/conf/rss/SivakumarSP22) | rule-assigned |
 
-## Recent arXiv papers (168)
+## Recent arXiv papers (171)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-10 | Diagnose Before You Distill: Few-Step World-Action Models Without Training | Zihan Su | [Abstract](https://arxiv.org/abs/2612.17052) · [PDF](https://arxiv.org/pdf/2612.17052) | rule-assigned |
+| 2026-12-09 | Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato | Minzhe Guo, Yubei Chen, Junshan Zhang | [Abstract](https://arxiv.org/abs/2612.15903) · [PDF](https://arxiv.org/pdf/2612.15903) | rule-assigned |
+| 2026-12-07 | Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models | Haoyu Zhao, Shanrui Xie, Xingyao Lin, Pin Tang et al. | [Abstract](https://arxiv.org/abs/2612.11911) · [PDF](https://arxiv.org/pdf/2612.11911) | rule-assigned |
+| 2026-12-07 | DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies | Changchuan Yang, Haoxuan Xu, Tianfu Li, Ziyu Jian et al. | [Abstract](https://arxiv.org/abs/2612.10186) · [PDF](https://arxiv.org/pdf/2612.10186) | rule-assigned |
+| 2026-12-06 | DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data | Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu et al. | [Abstract](https://arxiv.org/abs/2612.09718) · [PDF](https://arxiv.org/pdf/2612.09718) | rule-assigned |
 | 2026-12-02 | EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos | Andrew Sangwoo Ye, Jiaqi Chen, Marc Pollefeys, Taein Kwon | [Abstract](https://arxiv.org/abs/2612.04728) · [PDF](https://arxiv.org/pdf/2612.04728) | rule-assigned |
 | 2026-12-01 | DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification | Ruitong Tian, Xianyao Li, David Safin, Fang Xu et al. | [Abstract](https://arxiv.org/abs/2612.01407) · [PDF](https://arxiv.org/pdf/2612.01407) | reviewed |
 | 2026-12-01 | CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts | Zeyu Guo, Cong Wan, Zhihui Cai, Jingzhou You et al. | [Abstract](https://arxiv.org/abs/2612.01901) · [PDF](https://arxiv.org/pdf/2612.01901) | rule-assigned |
@@ -106,7 +114,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-06 | Robot Learning from Human Demonstrations: Handwritten Alphabet Trajectories and Human-Likeness Evaluation | Alperen Kenan, Paul Bremner, Manuel Giuliani | [Abstract](https://arxiv.org/abs/2608.06221) · [PDF](https://arxiv.org/pdf/2608.06221) | rule-assigned |
 | 2026-08-01 | DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation | Xiaoyang Chen, Shengcheng Luo, Haoran Guo, Jiaming Jiang et al. | [Abstract](https://arxiv.org/abs/2608.00554) · [PDF](https://arxiv.org/pdf/2608.00554) | rule-assigned |
 | 2026-07-29 | Practice Makes Policies: Bootstrapping and Consolidating Robotic Capabilities from Zero Human Demonstrations | Jialiang Li, Yuhan Wang, Haojun Li, Gaojing Zhang et al. | [Abstract](https://arxiv.org/abs/2607.26809) · [PDF](https://arxiv.org/pdf/2607.26809) | rule-assigned |
-| 2026-07-29 | ContactFlow: A video action conditioning that transfers across embodiments | Sami Azirar, Enrico Pallotta, Jan Nogga, Jürgen Gall et al. | [Abstract](https://arxiv.org/abs/2607.26579) · [PDF](https://arxiv.org/pdf/2607.26579) | rule-assigned |
 | 2026-07-08 | WAM-TTT: Steering World-Action Models by Watching Human Play at Test Time | Yusen Feng, Bingchen Han, Jiangran Lyu, Kai Liu et al. | [Abstract](https://arxiv.org/abs/2607.06988) · [PDF](https://arxiv.org/pdf/2607.06988) | rule-assigned |
 | 2026-07-08 | EgoWAM: World Action Models Beyond Pixels with In-the-Wild Egocentric Human Data | Baoyu Li, Xinchen Yin, Mengying Lin, Yixin Zhang et al. | [Abstract](https://arxiv.org/abs/2607.08436) · [PDF](https://arxiv.org/pdf/2607.08436) | rule-assigned |
 | 2026-07-01 | Human-Centric Transferable Tactile Pre-Training for Dexterous Robotic Manipulation | Chi Zhang, Penglin Cai, Ziheng Xi, Haoqi Yuan et al. | [Abstract](https://arxiv.org/abs/2607.01067) · [PDF](https://arxiv.org/pdf/2607.01067) | rule-assigned |
@@ -220,7 +227,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-02-22 | CyberDemo: Augmenting Simulated Human Demonstration for Real-World Dexterous Manipulation | Jun Wang, Yuzhe Qin, Kaiming Kuang, Yigit Korkmaz et al. | [Abstract](https://arxiv.org/abs/2402.14795) · [PDF](https://arxiv.org/pdf/2402.14795) | rule-assigned |
 | 2023-12-31 | Effect of Optimizer, Initializer, and Architecture of Hypernetworks on Continual Learning from Demonstration | Sayantan Auddy, Sebastian Bergner, Justus Piater | [Abstract](https://arxiv.org/abs/2401.00524) · [PDF](https://arxiv.org/pdf/2401.00524) | rule-assigned |
 | 2023-12-18 | Aligning Human Intent from Imperfect Demonstrations with Confidence-based Inverse soft-Q Learning | Xizhou Bu, Wenjuan Li, Zhengxiong Liu, Zhiqiang Ma et al. | [Abstract](https://arxiv.org/abs/2312.11194) · [PDF](https://arxiv.org/pdf/2312.11194) | rule-assigned |
-| 2023-12-05 | Human Demonstrations are Generalizable Knowledge for Robots | Te Cui, Tianxing Zhou, Zicai Peng, Mengxiao Hu et al. | [Abstract](https://arxiv.org/abs/2312.02419) · [PDF](https://arxiv.org/pdf/2312.02419) | rule-assigned |
 
 ---
 

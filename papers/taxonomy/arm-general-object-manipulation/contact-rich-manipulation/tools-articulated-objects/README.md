@@ -1,12 +1,12 @@
 # Tools & Articulated Objects · 工具与关节物体操作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Contact-rich%20Manipulation&specialty=Tools%20%26%20Articulated%20Objects#research-workbench)
 
-> 37 conference papers · 124 recent arXiv papers
+> 43 conference papers · 126 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (37)
+## Conference papers (43)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -29,6 +29,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Planning Using Belief Summaries for Goal-Directed Manipulation of Articulated Objects with Force and Proprioception | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11695821) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695821) | rule-assigned |
 | 2026 | Robustness-Aware Tool Selection and Manipulation Planning with Learned Energy-Informed Guidance | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2506.03362) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695929) | rule-assigned |
 | 2026 | Vi-TacMan: Articulated Object Manipulation via Vision and Touch | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.06339) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697058) | rule-assigned |
+| 2026 | A Perception-Manipulation Robotics System for Food Cutting | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2607.04367) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776124) | rule-assigned |
+| 2026 | Geometric Constraints as General Interfaces for Robot Manipulation | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2501.09783) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776412) | rule-assigned |
+| 2026 | Incentivizing Multimodal Reasoning in Large Models for Direct Robot Manipulation | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2505.12744) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776607) | rule-assigned |
+| 2026 | KEJP-CL: Keypoint-Enhanced Joint Prompting with Closed-Loop Segmentation and Recovery for Articulated Manipulation | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776549) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776549) | rule-assigned |
+| 2026 | Physics-Conditioned Grasping for Stable Tool Use | IROS · Grasp | [Paper](https://arxiv.org/pdf/2505.01399) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777616) | rule-assigned |
+| 2026 | Zero-Shot Affordance and Trajectory Extraction from Video Demonstrations for Articulated Object Manipulation | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776651) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776651) | rule-assigned |
 | 2025 | Physically Ground Commonsense Knowledge for Articulated Object Manipulation with Analytic Concepts | CVPR · Manipulation | [Paper](https://arxiv.org/abs/2503.23348) · [Index](https://dblp.org/rec/journals/corr/abs-2503-23348) | rule-assigned |
 | 2025 | Adaptive Articulated Object Manipulation on the Fly with Foundation Model Reasoning and Part Grounding | ICCV · Foundation Model | [Paper](https://arxiv.org/pdf/2507.18276) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01211) | rule-assigned |
 | 2025 | Learning Precise Affordances From Egocentric Videos for Robotic Manipulation | ICCV · Manipulation | [Paper](https://arxiv.org/pdf/2408.10123) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.00985) | rule-assigned |
@@ -62,14 +68,17 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Sim2Real2: Actively Building Explicit Physics Model for Precise Articulated Object Manipulation | ICRA · Sim2Real | [Paper](https://arxiv.org/abs/2302.10693) · [Publisher](https://doi.org/10.1109/ICRA48891.2023.10160370) | rule-assigned |
 | 2023 | Learning Environment-Aware Affordance for 3D Articulated Object Manipulation under Occlusions | NeurIPS · Manipulation | [Paper](https://arxiv.org/pdf/2309.07510) · [Index](https://dblp.org/rec/journals/corr/abs-2309-07510) | rule-assigned |
 
-## Recent arXiv papers (124)
+## Recent arXiv papers (126)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-05 | Rigging Verified Rigid Units via Latent Motion-Grounded Kinematics for Single-Image Articulated Object Generation | Suin Lee, Jiho Choi, Seojeong Park, Inha Kang et al. | [Abstract](https://arxiv.org/abs/2612.08693) · [PDF](https://arxiv.org/pdf/2612.08693) | rule-assigned |
+| 2026-12-04 | DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation | Haoyue Zhang, Xuanzhi Feng, Hanyong Wang, Ruolan Jiao et al. | [Abstract](https://arxiv.org/abs/2612.06747) · [PDF](https://arxiv.org/pdf/2612.06747) | rule-assigned |
 | 2026-12-03 | ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use | Priyanka Mandikal, Shivin Dass, Roberto Martín-Martín, Kristen Grauman | [Abstract](https://arxiv.org/abs/2612.04995) · [PDF](https://arxiv.org/pdf/2612.04995) | rule-assigned |
 | 2026-11-30 | Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence | Mohsen Kaboli | [Abstract](https://arxiv.org/abs/2612.00432) · [PDF](https://arxiv.org/pdf/2612.00432) | rule-assigned |
 | 2026-11-30 | HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction | Tiantian Wei, Junsheng Ding, Luca Collorone, Weihang Li et al. | [Abstract](https://arxiv.org/abs/2611.41593) · [PDF](https://arxiv.org/pdf/2611.41593) | rule-assigned |
 | 2026-11-29 | Pre-Execution Robot Energy Prediction in Milling via a Jacobian-Aware Current-First Cascade | Yecheng Jiao, Chenglin Li, Kai Ren, Yunfeng Zhang | [Abstract](https://arxiv.org/abs/2611.39433) · [PDF](https://arxiv.org/pdf/2611.39433) | rule-assigned |
+| 2026-11-21 | ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data | Biwen Yang, Zonglu Hu, Zhehao Zhang, Kaizheng Chen et al. | [Abstract](https://arxiv.org/abs/2612.11780) · [PDF](https://arxiv.org/pdf/2612.11780) | rule-assigned |
 | 2026-11-20 | EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection | Yingting Zhou, Yuyin Zhou, Yongliang Wang, Haoran Li et al. | [Abstract](https://arxiv.org/abs/2611.27797) · [PDF](https://arxiv.org/pdf/2611.27797) | rule-assigned |
 | 2026-11-17 | InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation | Chen Zhao, Zipeng Ye, Shifeng Bao, Yihan Lin et al. | [Abstract](https://arxiv.org/abs/2611.22584) · [PDF](https://arxiv.org/pdf/2611.22584) | rule-assigned |
 | 2026-11-09 | Flip Anything with Agentic Robotics Self-Learning | Shuangyu Xie, Kaiyuan Chen, Ken Goldberg | [Abstract](https://arxiv.org/abs/2611.11941) · [PDF](https://arxiv.org/pdf/2611.11941) | rule-assigned |
@@ -80,7 +89,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-10-12 | Constraint-Decomposed Impedance Control from Generative Policy for Articulated Object Manipulation | Kyungseo Park, Byeongdo Lim, Jungbin Lim, Minseok Choi et al. | [Abstract](https://arxiv.org/abs/2610.16316) · [PDF](https://arxiv.org/pdf/2610.16316) | rule-assigned |
 | 2026-10-09 | Towards a Unified Taxonomy of Agricultural Harvesting Technologies: Linking Physical Interaction, Automation, and Selectivity | Renato Cristiano Torres, Fabiano Mariath D Oliveira, Claudio Gottschalg Duque | [Abstract](https://arxiv.org/abs/2610.13688) · [PDF](https://arxiv.org/pdf/2610.13688) | rule-assigned |
 | 2026-10-06 | SMART: Zero-Shot Sim-to-Real Articulated Object Manipulation via Large-Scale Synthetic Pretraining | Jicong Ao, Shuhan Jiang, Yuling Zhong, Yanwen Liu et al. | [Abstract](https://arxiv.org/abs/2610.07652) · [PDF](https://arxiv.org/pdf/2610.07652) | rule-assigned |
-| 2026-09-30 | Spatial Strategies, Not Actions: Vector-Quantized Geodesics as Tools for LLM-Driven Agents | Gabriel Turinici | [Abstract](https://arxiv.org/abs/2610.00613) · [PDF](https://arxiv.org/pdf/2610.00613) | rule-assigned |
 | 2026-09-29 | Learning to Explore Hidden Kinematics for Articulated Object Manipulation | Ruiyao Liu, Boshu Lei, Zhuoyang Pan, Kostas Daniilidis | [Abstract](https://arxiv.org/abs/2609.36553) · [PDF](https://arxiv.org/pdf/2609.36553) | rule-assigned |
 | 2026-09-28 | From Pixel to Poses: Object-centric Tool Manipulation Learning from Human Demonstrations | Bangjun Wang, Longyan Wu, Yukun Wei, Shenghe Shao et al. | [Abstract](https://arxiv.org/abs/2609.35375) · [PDF](https://arxiv.org/pdf/2609.35375) | rule-assigned |
 | 2026-09-23 | TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulation | Zhaofeng Luo, Xinyu Lu, Jaehoon Choi, Zhehuan Chen et al. | [Abstract](https://arxiv.org/abs/2609.28766) · [PDF](https://arxiv.org/pdf/2609.28766) | rule-assigned |

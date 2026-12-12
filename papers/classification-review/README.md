@@ -1,7 +1,7 @@
 # Classification review queue · 分类待审清单
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [Classification guide](../../docs/taxonomy-guide.md) · [Taxonomy](../taxonomy/README.md)
@@ -11,7 +11,7 @@ Rule assignments are suggestions, not full-paper reviews. Pending lists preserve
 
 ## conference
 
-Status counts: {'rule-assigned': 3070, 'needs-review': 1456, 'reviewed': 9}
+Status counts: {'rule-assigned': 3492, 'needs-review': 1621, 'reviewed': 11}
 
 - [Records 1–200](conference-001.md)
 - [Records 201–400](conference-002.md)
@@ -20,11 +20,12 @@ Status counts: {'rule-assigned': 3070, 'needs-review': 1456, 'reviewed': 9}
 - [Records 801–1000](conference-005.md)
 - [Records 1001–1200](conference-006.md)
 - [Records 1201–1400](conference-007.md)
-- [Records 1401–1456](conference-008.md)
+- [Records 1401–1600](conference-008.md)
+- [Records 1601–1621](conference-009.md)
 
 ## arxiv
 
-Status counts: {'needs-review': 5892, 'rule-assigned': 22305, 'reviewed': 129}
+Status counts: {'needs-review': 5956, 'rule-assigned': 22661, 'reviewed': 131}
 
 - [Records 1–200](arxiv-001.md)
 - [Records 201–400](arxiv-002.md)
@@ -55,4 +56,4 @@ Status counts: {'needs-review': 5892, 'rule-assigned': 22305, 'reviewed': 129}
 - [Records 5201–5400](arxiv-027.md)
 - [Records 5401–5600](arxiv-028.md)
 - [Records 5601–5800](arxiv-029.md)
-- [Records 5801–5892](arxiv-030.md)
+- [Records 5801–5956](arxiv-030.md)

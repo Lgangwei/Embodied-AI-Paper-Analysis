@@ -1,12 +1,12 @@
 # Kinematic & Pose Retargeting · 运动学与姿态重定向
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation&subcategory=Dexterous%20Hand%20Retargeting&specialty=Kinematic%20%26%20Pose%20Retargeting#research-workbench)
 
-> 3 conference papers · 7 recent arXiv papers
+> 3 conference papers · 8 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -28,10 +28,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | Pose Retargeting from a Single RGB Camera: Optimization-Based Hand Pose Retargeting and Wrist Pose Estimation | ICRA · Retargeting | [Paper](https://eprints.whiterose.ac.uk/id/eprint/238695/1/ICRA26_0903_FI.pdf) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697437) | reviewed |
 | 2025 | Geometric Retargeting: A Principled, Ultrafast Neural Hand Retargeting Algorithm | IROS · Retargeting | [Paper](https://arxiv.org/abs/2503.07541) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247700) | reviewed |
 
-## Recent arXiv papers (7)
+## Recent arXiv papers (8)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-04 | TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining | Junhao Gong, Jiawei Lin, Chenze Yu, Chuqiao Lyu et al. | [Abstract](https://arxiv.org/abs/2612.07347) · [PDF](https://arxiv.org/pdf/2612.07347) | rule-assigned |
 | 2026-07-09 | AnyDexRT: Calibration-Efficient Dexterous Hand Retargeting with Few-Shot Human Guidance | Chenxi Wang, Ying Feng, Hongjie Fang, Shangning Xia et al. | [Abstract](https://arxiv.org/abs/2607.08341) · [PDF](https://arxiv.org/pdf/2607.08341) | reviewed |
 | 2026-07-08 | Smooth Operator: A Real-Time Sampling-Based Algorithm for Kinematic Hand Retargeting | Robert Jomar Malate, Erik Bauer, Norica Bacuieti, Stefanos Charalambous et al. | [Abstract](https://arxiv.org/abs/2607.07491) · [PDF](https://arxiv.org/pdf/2607.07491) | reviewed |
 | 2026-07-07 | DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control | Yuanchuan Lai, Qing Gao, Ziyan Liang, Xianfeng Cheng et al. | [Abstract](https://arxiv.org/abs/2607.05883) · [PDF](https://arxiv.org/pdf/2607.05883) | reviewed |

@@ -1,12 +1,12 @@
 # Language-model Planning · 语言模型辅助规划
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning&subcategory=Task%20Reasoning%20%26%20Planning&specialty=Language-model%20Planning#research-workbench)
 
-> 4 conference papers · 41 recent arXiv papers
+> 4 conference papers · 42 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -29,10 +29,11 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Code-as-Symbolic-Planner: Foundation Model-Based Robot Planning via Symbolic Code Generation | IROS · Foundation Model | [Paper](https://arxiv.org/pdf/2503.01700) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247174) | rule-assigned |
 | 2024 | Trust the PRoC3S: Solving Long-Horizon Robotics Problems with LLMs and Constraint Satisfaction | CoRL · Llm | [Paper](https://arxiv.org/abs/2406.05572) · [Index](https://dblp.org/rec/journals/corr/abs-2406-05572) | rule-assigned |
 
-## Recent arXiv papers (41)
+## Recent arXiv papers (42)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-07 | R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents | Honglin Zhang, Xvyuan Liu, Zhaolu Wang, Wentao Jiang et al. | [Abstract](https://arxiv.org/abs/2612.11024) · [PDF](https://arxiv.org/pdf/2612.11024) | rule-assigned |
 | 2026-11-29 | STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World | Zhi Cao, Zesen Zhao, Zixuan Lu, Yining Hong et al. | [Abstract](https://arxiv.org/abs/2611.39251) · [PDF](https://arxiv.org/pdf/2611.39251) | rule-assigned |
 | 2026-11-01 | Democratizing Robot-Use Agents: A Unified Harness with Open Models | Jiarui Yuan, Yuxin Zuo, Xiaoyu Huang, Wenbo Zhang et al. | [Abstract](https://arxiv.org/abs/2611.01560) · [PDF](https://arxiv.org/pdf/2611.01560) | rule-assigned |
 | 2026-10-23 | UAV-SwarmAgent: Scalable Multi-UAV Reconnaissance and Task Allocation via Code Generation and Vision-Language Reasoning | Oleg Sautenkov, Yasheerah Yaqoot, Muhammad Ahsan Mustafa, Grigorii Kalinin et al. | [Abstract](https://arxiv.org/abs/2610.32559) · [PDF](https://arxiv.org/pdf/2610.32559) | rule-assigned |

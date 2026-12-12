@@ -1,12 +1,12 @@
 # Safety Tests & Constraint Verification · 安全测试与约束验证
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Data%2C%20Simulation%20%26%20Evaluation&subcategory=Safety%20%26%20Reliability%20Evaluation&specialty=Safety%20Tests%20%26%20Constraint%20Verification#research-workbench)
 
-> 2 conference papers · 82 recent arXiv papers
+> 3 conference papers · 83 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,17 +20,19 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (2)
+## Conference papers (3)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | As You Wish: Mission Planning with Formal Verification using LLMs in Precision Agriculture | ICRA · Llm | [Paper](https://arxiv.org/pdf/2606.18519) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697380) | rule-assigned |
+| 2026 | OGM-CBF: Occupancy Grid Map-based Control Barrier Function for Safe Mobile Robot Control with Memory of out of View Obstacles | IROS · Mobile Robot | [Paper](https://arxiv.org/pdf/2405.10703) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776689) | rule-assigned |
 | 2024 | Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents | ICRA · Llm | [Paper](https://arxiv.org/pdf/2309.09919) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611447) | rule-assigned |
 
-## Recent arXiv papers (82)
+## Recent arXiv papers (83)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-05 | High-Order Control Barrier Function Adaptation in SE(3) | Nicholas Mohammad, Nicola Bezzo | [Abstract](https://arxiv.org/abs/2612.09062) · [PDF](https://arxiv.org/pdf/2612.09062) | rule-assigned |
 | 2026-12-02 | Prediction-Conditioned Reach-Avoid Control Barrier Value Functions | Hyeontae Sung, Zeyuan Feng, Somil Bansal, Jason J. Choi | [Abstract](https://arxiv.org/abs/2612.03432) · [PDF](https://arxiv.org/pdf/2612.03432) | rule-assigned |
 | 2026-11-30 | ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions | Tzu-Yuan Huang, Yi Yue, Dai-Jie Wu, Stefan Sosnowski et al. | [Abstract](https://arxiv.org/abs/2611.41794) · [PDF](https://arxiv.org/pdf/2611.41794) | rule-assigned |
 | 2026-11-28 | RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis, Alan John Varghese, Shanqing Liu, Paris Perdikaris et al. | [Abstract](https://arxiv.org/abs/2611.38428) · [PDF](https://arxiv.org/pdf/2611.38428) | rule-assigned |

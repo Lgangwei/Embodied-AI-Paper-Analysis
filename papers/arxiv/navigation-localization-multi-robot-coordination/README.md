@@ -1,12 +1,12 @@
 # Navigation, Localization & Multi-robot Coordination · 导航、定位与多机器人协作 · Recent arXiv
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Direction conference catalog](../../tracks/navigation-localization-multi-robot-coordination.md) · [All directions](../../README.md)
 
-> 6,734 arXiv papers · 2023-12-04–2026-12-04 · frozen 2026-12-04
+> 6,769 arXiv papers · 2023-12-12–2026-12-12 · frozen 2026-12-12
 
 What is the primary contribution to navigation, localization & multi-robot coordination?
 
@@ -16,24 +16,24 @@ What is the primary contribution to navigation, localization & multi-robot coord
 
 | Level-2 subfield | Papers | Level-3 leaf catalogs |
 |---|---:|---|
-| [Localization & Mapping · 定位与建图](../../../?corpus=arxiv&track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Localization%20%26%20Mapping#research-workbench) | 3,027 | [Visual, LiDAR & Multisensor SLAM · 视觉／激光／多传感器 SLAM](../../taxonomy/navigation-localization-multi-robot-coordination/localization-mapping/visual-lidar-multisensor-slam/README.md) — C 14 · A 577<br>[Odometry & Relocalization · 里程计与重定位](../../taxonomy/navigation-localization-multi-robot-coordination/localization-mapping/odometry-relocalization/README.md) — C 57 · A 1,094<br>[Semantic & Neural Maps · 语义与神经地图](../../taxonomy/navigation-localization-multi-robot-coordination/localization-mapping/semantic-neural-maps/README.md) — C 47 · A 371<br>[Pending specialty review · 待审专题](../../taxonomy/navigation-localization-multi-robot-coordination/localization-mapping/pending-specialty-review/README.md) — C 196 · A 985 |
-| [Goal & Language Navigation · 目标与语言导航](../../../?corpus=arxiv&track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation#research-workbench) | 540 | [Point-goal & Image-goal Navigation · 点目标与图像目标导航](../../taxonomy/navigation-localization-multi-robot-coordination/goal-language-navigation/point-goal-image-goal-navigation/README.md) — C 27 · A 129<br>[Object-goal & Semantic Navigation · 物体目标与语义导航](../../taxonomy/navigation-localization-multi-robot-coordination/goal-language-navigation/object-goal-semantic-navigation/README.md) — C 27 · A 112<br>[Vision-Language Navigation · 视觉语言导航](../../taxonomy/navigation-localization-multi-robot-coordination/goal-language-navigation/vision-language-navigation/README.md) — C 37 · A 299<br>[Pending specialty review · 待审专题](../../taxonomy/navigation-localization-multi-robot-coordination/goal-language-navigation/pending-specialty-review/README.md) — C 0 · A 0 |
-| [Motion Planning & Exploration · 运动规划与探索](../../../?corpus=arxiv&track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Motion%20Planning%20%26%20Exploration#research-workbench) | 2,458 | [Global Path Planning · 全局路径规划](../../taxonomy/navigation-localization-multi-robot-coordination/motion-planning-exploration/global-path-planning/README.md) — C 180 · A 1,307<br>[Local Avoidance & Trajectory Optimization · 局部避障与轨迹优化](../../taxonomy/navigation-localization-multi-robot-coordination/motion-planning-exploration/local-avoidance-trajectory-optimization/README.md) — C 36 · A 519<br>[Active Exploration & Information Gain · 主动探索与信息增益](../../taxonomy/navigation-localization-multi-robot-coordination/motion-planning-exploration/active-exploration-information-gain/README.md) — C 155 · A 632<br>[Pending specialty review · 待审专题](../../taxonomy/navigation-localization-multi-robot-coordination/motion-planning-exploration/pending-specialty-review/README.md) — C 0 · A 0 |
-| [Multi-robot & Social Navigation · 多机器人与社会导航](../../../?corpus=arxiv&track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Multi-robot%20%26%20Social%20Navigation#research-workbench) | 709 | [Multi-robot Coordination · 多机器人协调](../../taxonomy/navigation-localization-multi-robot-coordination/multi-robot-social-navigation/multi-robot-coordination/README.md) — C 67 · A 400<br>[Swarms & Formation · 群体与编队](../../taxonomy/navigation-localization-multi-robot-coordination/multi-robot-social-navigation/swarms-formation/README.md) — C 11 · A 124<br>[Human-aware & Social Navigation · 人群交互与社会规范导航](../../taxonomy/navigation-localization-multi-robot-coordination/multi-robot-social-navigation/human-aware-social-navigation/README.md) — C 56 · A 181<br>[Pending specialty review · 待审专题](../../taxonomy/navigation-localization-multi-robot-coordination/multi-robot-social-navigation/pending-specialty-review/README.md) — C 0 · A 4 |
+| [Localization & Mapping · 定位与建图](../../../?corpus=arxiv&track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Localization%20%26%20Mapping#research-workbench) | 3,040 | [Visual, LiDAR & Multisensor SLAM · 视觉／激光／多传感器 SLAM](../../taxonomy/navigation-localization-multi-robot-coordination/localization-mapping/visual-lidar-multisensor-slam/README.md) — C 15 · A 577<br>[Odometry & Relocalization · 里程计与重定位](../../taxonomy/navigation-localization-multi-robot-coordination/localization-mapping/odometry-relocalization/README.md) — C 66 · A 1,099<br>[Semantic & Neural Maps · 语义与神经地图](../../taxonomy/navigation-localization-multi-robot-coordination/localization-mapping/semantic-neural-maps/README.md) — C 50 · A 375<br>[Pending specialty review · 待审专题](../../taxonomy/navigation-localization-multi-robot-coordination/localization-mapping/pending-specialty-review/README.md) — C 217 · A 989 |
+| [Goal & Language Navigation · 目标与语言导航](../../../?corpus=arxiv&track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Goal%20%26%20Language%20Navigation#research-workbench) | 550 | [Point-goal & Image-goal Navigation · 点目标与图像目标导航](../../taxonomy/navigation-localization-multi-robot-coordination/goal-language-navigation/point-goal-image-goal-navigation/README.md) — C 36 · A 130<br>[Object-goal & Semantic Navigation · 物体目标与语义导航](../../taxonomy/navigation-localization-multi-robot-coordination/goal-language-navigation/object-goal-semantic-navigation/README.md) — C 30 · A 113<br>[Vision-Language Navigation · 视觉语言导航](../../taxonomy/navigation-localization-multi-robot-coordination/goal-language-navigation/vision-language-navigation/README.md) — C 45 · A 307<br>[Pending specialty review · 待审专题](../../taxonomy/navigation-localization-multi-robot-coordination/goal-language-navigation/pending-specialty-review/README.md) — C 0 · A 0 |
+| [Motion Planning & Exploration · 运动规划与探索](../../../?corpus=arxiv&track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Motion%20Planning%20%26%20Exploration#research-workbench) | 2,467 | [Global Path Planning · 全局路径规划](../../taxonomy/navigation-localization-multi-robot-coordination/motion-planning-exploration/global-path-planning/README.md) — C 191 · A 1,308<br>[Local Avoidance & Trajectory Optimization · 局部避障与轨迹优化](../../taxonomy/navigation-localization-multi-robot-coordination/motion-planning-exploration/local-avoidance-trajectory-optimization/README.md) — C 42 · A 521<br>[Active Exploration & Information Gain · 主动探索与信息增益](../../taxonomy/navigation-localization-multi-robot-coordination/motion-planning-exploration/active-exploration-information-gain/README.md) — C 174 · A 638<br>[Pending specialty review · 待审专题](../../taxonomy/navigation-localization-multi-robot-coordination/motion-planning-exploration/pending-specialty-review/README.md) — C 0 · A 0 |
+| [Multi-robot & Social Navigation · 多机器人与社会导航](../../../?corpus=arxiv&track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Multi-robot%20%26%20Social%20Navigation#research-workbench) | 712 | [Multi-robot Coordination · 多机器人协调](../../taxonomy/navigation-localization-multi-robot-coordination/multi-robot-social-navigation/multi-robot-coordination/README.md) — C 74 · A 401<br>[Swarms & Formation · 群体与编队](../../taxonomy/navigation-localization-multi-robot-coordination/multi-robot-social-navigation/swarms-formation/README.md) — C 13 · A 124<br>[Human-aware & Social Navigation · 人群交互与社会规范导航](../../taxonomy/navigation-localization-multi-robot-coordination/multi-robot-social-navigation/human-aware-social-navigation/README.md) — C 63 · A 182<br>[Pending specialty review · 待审专题](../../taxonomy/navigation-localization-multi-robot-coordination/multi-robot-social-navigation/pending-specialty-review/README.md) — C 0 · A 5 |
 
 ## Year indexes · 年份索引
 
 | Year | Papers | Complete list |
 |---:|---:|---|
-| 2026 | 2,642 | [Open](./2026.md) |
-| 2025 | 2,097 | [Open](./2025.md) |
-| 2024 | 1,905 | [Open](./2024.md) |
-| 2023 | 90 | [Open](./2023.md) |
+| 2026 | 2,712 | [Open](./2026.md) |
+| 2025 | 2,098 | [Open](./2025.md) |
+| 2024 | 1,906 | [Open](./2024.md) |
+| 2023 | 53 | [Open](./2023.md) |
 
 ## Scope · 范围
 
-This direction is the deterministic subset of the 36,002-record arXiv cs.RO census submitted between 2023-12-04 and 2026-12-04. It is a preprint index, not a conference-acceptance list.
+This direction is the deterministic subset of the 36,469-record arXiv cs.RO census submitted between 2023-12-12 and 2026-12-12. It is a preprint index, not a conference-acceptance list.
 
-本方向来自 arXiv cs.RO 近三年 36,002 条候选的确定性分类结果；这是预印本索引，不代表顶会录用。
+本方向来自 arXiv cs.RO 近三年 36,469 条候选的确定性分类结果；这是预印本索引，不代表顶会录用。
 
 Generated from [`data/arxiv_recent.json`](../../../data/arxiv_recent.json) with [`scripts/sync_arxiv_recent.py`](../../../scripts/sync_arxiv_recent.py).

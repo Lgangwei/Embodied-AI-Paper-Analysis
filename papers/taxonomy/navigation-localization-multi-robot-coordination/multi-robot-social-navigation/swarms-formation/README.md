@@ -1,12 +1,12 @@
 # Swarms & Formation · 群体与编队
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Multi-robot%20%26%20Social%20Navigation&specialty=Swarms%20%26%20Formation#research-workbench)
 
-> 11 conference papers · 124 recent arXiv papers
+> 13 conference papers · 124 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,11 +20,13 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (11)
+## Conference papers (13)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | SwarmNav: Swarm Robotics Navigation in Dynamic and Dense Environments via Reinforcement Learning | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696841) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696841) | rule-assigned |
+| 2026 | DALEC: Efficient Distributed State Estimation for Swarm Robotics in Space and GPS-Denied Environments* | IROS · State Estimation | [Paper](https://doi.org/10.1109/IROS61738.2026.11777160) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777160) | rule-assigned |
+| 2026 | Split-it: Efficient Multi-Swarm Navigation via Context-Aware Hierarchical Formation Switching in Constrained Environments | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776917) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776917) | rule-assigned |
 | 2025 | Real-Time Grasp Quality in Boundary-Constrained Granular Swarm Robots | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA55743.2025.11128071) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128071) | rule-assigned |
 | 2025 | Bio-inspired Shape Self-Assembly in Large-Scale Swarm Robots Under Information Asymmetry * | IROS · Assembly | [Paper](https://doi.org/10.1109/IROS60139.2025.11246356) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246356) | rule-assigned |
 | 2025 | Exploring Spontaneous Social Interaction Swarm Robotics Powered by Large Language Models | IROS · Large Language Model | [Paper](https://doi.org/10.1109/IROS60139.2025.11246362) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246362) | rule-assigned |

@@ -1,12 +1,12 @@
 # Interactive Imitation & Correction · 交互式模仿与纠错
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=Imitation%20Learning&specialty=Interactive%20Imitation%20%26%20Correction#research-workbench)
 
-> 2 conference papers · 21 recent arXiv papers
+> 3 conference papers · 22 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,17 +20,19 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (2)
+## Conference papers (3)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
+| 2026 | CubeDAgger: Interactive Imitation Learning for Dynamic Systems with Efficient yet Low-risk Interaction | IROS · Imitation Learning | [Paper](https://arxiv.org/pdf/2505.04897) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776309) | rule-assigned |
 | 2024 | Model-Based Runtime Monitoring with Interactive Imitation Learning | ICRA · Imitation Learning | [Paper](https://arxiv.org/pdf/2310.17552) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611038) | rule-assigned |
 | 2022 | Eliciting Compatible Demonstrations for Multi-Human Imitation Learning | CoRL · Imitation Learning | [Paper](https://arxiv.org/abs/2210.08073) · [Index](https://dblp.org/rec/journals/corr/abs-2210-08073) | rule-assigned |
 
-## Recent arXiv papers (21)
+## Recent arXiv papers (22)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-07 | Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding | Shunkai Zhou, Puzhen Yuan, Yanjiang Guo, Yingdian Cao et al. | [Abstract](https://arxiv.org/abs/2612.10332) · [PDF](https://arxiv.org/pdf/2612.10332) | rule-assigned |
 | 2026-11-18 | Old Experience, New Lessons: Relabeling Autonomous Robot Rollouts in Interactive Imitation Learning | Zhaoting Li, Cosimo Della Santina, Jens Kober | [Abstract](https://arxiv.org/abs/2611.24273) · [PDF](https://arxiv.org/pdf/2611.24273) | rule-assigned |
 | 2026-11-18 | From Self-Play RL to Constrained Control: Distilling DiffMPC Students with DAgger | Luca M. Hartmann, Parinaz Naghizadeh | [Abstract](https://arxiv.org/abs/2611.25197) · [PDF](https://arxiv.org/pdf/2611.25197) | rule-assigned |
 | 2026-10-02 | Reward-DAgger: Robot-Gated Interactive Imitation Learning with General-Purpose Progress-Based Reward Models | Ryan Li, Yigit Korkmaz, Erdem Bıyık | [Abstract](https://arxiv.org/abs/2610.04054) · [PDF](https://arxiv.org/pdf/2610.04054) | rule-assigned |

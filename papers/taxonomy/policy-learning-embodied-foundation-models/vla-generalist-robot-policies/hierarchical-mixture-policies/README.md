@@ -1,12 +1,12 @@
 # Hierarchical & Mixture Policies · 分层策略与专家混合
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models&subcategory=VLA%20%26%20Generalist%20Robot%20Policies&specialty=Hierarchical%20%26%20Mixture%20Policies#research-workbench)
 
-> 1 conference papers · 42 recent arXiv papers
+> 2 conference papers · 43 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,16 +20,18 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (1)
+## Conference papers (2)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
 | 2026 | AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots | CVPR · Vla | [Paper](https://arxiv.org/abs/2603.07648) · [Index](https://dblp.org/rec/conf/cvpr/ZhangTZCCHZXXWL26) | rule-assigned |
+| 2026 | Training Fast Robot Policies with Slow Foundation Models | IROS · Foundation Model | [Paper](https://arxiv.org/pdf/2406.05881) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776734) | rule-assigned |
 
-## Recent arXiv papers (42)
+## Recent arXiv papers (43)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-04 | From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies | Linghan Chen, Yudong Gao, SiYuan Ma, Wenhan Wu et al. | [Abstract](https://arxiv.org/abs/2612.07000) · [PDF](https://arxiv.org/pdf/2612.07000) | rule-assigned |
 | 2026-11-30 | HoloMotion-2 Technical Report | Liu Liu, Xihan Ma, Lulu Cao, Xuyuan Miao et al. | [Abstract](https://arxiv.org/abs/2611.41643) · [PDF](https://arxiv.org/pdf/2611.41643) | rule-assigned |
 | 2026-11-29 | SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs | Zhenlin He, Haoming Xu, Mingyue Li, Lei Lei et al. | [Abstract](https://arxiv.org/abs/2611.39458) · [PDF](https://arxiv.org/pdf/2611.39458) | rule-assigned |
 | 2026-11-26 | SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice | Yu Liu, Jialiang Zhang, Haitao Lin, Ziyi Cai et al. | [Abstract](https://arxiv.org/abs/2611.35609) · [PDF](https://arxiv.org/pdf/2611.35609) | rule-assigned |
@@ -51,7 +53,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-04-06 | AnyUser: Translating Sketched User Intent into Domestic Robots | Songyuan Yang, Huibin Tan, Kailun Yang, Wenjing Yang et al. | [Abstract](https://arxiv.org/abs/2604.04811) · [PDF](https://arxiv.org/pdf/2604.04811) | rule-assigned |
 | 2026-03-13 | CarPLAN: Context-Adaptive and Robust Planning with Dynamic Scene Awareness for Autonomous Driving | Junyong Yun, Jungho Kim, ByungHyun Lee, Dongyoung Lee et al. | [Abstract](https://arxiv.org/abs/2603.12607) · [PDF](https://arxiv.org/pdf/2603.12607) | rule-assigned |
 | 2026-03-08 | AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots | Likui Zhang, Tao Tang, Zhihao Zhan, Xiuwei Chen et al. | [Abstract](https://arxiv.org/abs/2603.07648) · [PDF](https://arxiv.org/pdf/2603.07648) | rule-assigned |
-| 2026-01-18 | Learning Diverse Skills for Behavior Models with Mixture of Experts | Wangtian Shen, Jinming Ma, Mingliang Zhou, Ziyang Meng | [Abstract](https://arxiv.org/abs/2601.12397) · [PDF](https://arxiv.org/pdf/2601.12397) | rule-assigned |
+| 2026-01-18 | Di-BM: Distribution-Guided Expert Specialization for Multi-Task Behavior Models | Wangtian Shen, Jinming Ma, Mingliang Zhou, Diyun Xiang et al. | [Abstract](https://arxiv.org/abs/2601.12397) · [PDF](https://arxiv.org/pdf/2601.12397) | rule-assigned |
 | 2025-12-16 | Expert Switching for Robust AAV Landing: A Dual-Detector Framework in Simulation | Humaira Tasnim, Ashik E Rasul, Bruce Jo, Hyung-Jin Yoon | [Abstract](https://arxiv.org/abs/2512.14054) · [PDF](https://arxiv.org/pdf/2512.14054) | rule-assigned |
 | 2025-12-07 | Statistic-Augmented, Decoupled MoE Routing and Aggregating in Autonomous Driving | Wei-Bin Kou, Guangxu Zhu, Jingreng Lei, Chen Zhang et al. | [Abstract](https://arxiv.org/abs/2512.06664) · [PDF](https://arxiv.org/pdf/2512.06664) | rule-assigned |
 | 2025-11-13 | ExpertAD: Enhancing Autonomous Driving Systems with Mixture of Experts | Haowen Jiang, Xinyu Huang, You Lu, Dingji Wang et al. | [Abstract](https://arxiv.org/abs/2511.11740) · [PDF](https://arxiv.org/pdf/2511.11740) | rule-assigned |

@@ -1,12 +1,12 @@
 # Dual-arm Collaboration · 双臂协作
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Coordinated%20%26%20Complex%20Manipulation&specialty=Dual-arm%20Collaboration#research-workbench)
 
-> 51 conference papers · 187 recent arXiv papers
+> 59 conference papers · 191 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (51)
+## Conference papers (59)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -31,12 +31,20 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | ActiveUMI: Robotic Manipulation with Active Perception from Robot-Free Human Demonstrations | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2510.01607) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696372) | rule-assigned |
 | 2026 | Adaptive Diffusion Constrained Sampling for Bimanual Robot Manipulation | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2505.13667) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696510) | rule-assigned |
 | 2026 | BiGraspFormer: End-to-End Bimanual Grasp Transformer | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2509.19142) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696482) | rule-assigned |
-| 2026 | GSWorld: Closed-Loop Photorealistic Simulation Suite for Robot Manipulation | ICRA · Simulation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11697084) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697084) | rule-assigned |
+| 2026 | GSWorld: Closed-Loop Photorealistic Simulation Suite for Robot Manipulation | ICRA · Simulation | [Paper](https://arxiv.org/pdf/2510.20813) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697084) | rule-assigned |
 | 2026 | MiniBEE: A New Form Factor for Compact Bimanual Dexterity | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2510.01603) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696911) | rule-assigned |
 | 2026 | MonoDuo: Using One Robot Arm to Learn Bimanual Policies | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2605.29298) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696275) | rule-assigned |
 | 2026 | PA-BiCoop: A Primary-Auxiliary Cooperative Framework for General Bimanual Manipulation | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2606.28192) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697181) | rule-assigned |
 | 2026 | RoTri-Diff: A Spatial Robot–Object Triadic Interaction-Guided Diffusion Model for Bimanual Manipulation | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2603.07165) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695867) | rule-assigned |
 | 2026 | TOCALib: Optimal control library with interpolation for bimanual manipulation and obstacles avoidance | ICRA · Bimanual | [Paper](https://arxiv.org/pdf/2504.07708) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697527) | rule-assigned |
+| 2026 | 3D FlowMatch Actor: Unified 3D Policy for Single- and Dual-Arm Manipulation | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2508.11002) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776177) | rule-assigned |
+| 2026 | BiGraspAfford: Collision-Aware Bimanual Grasp Affordance Learning for Dual-Arm Manipulation | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776165) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776165) | rule-assigned |
+| 2026 | DialogVLA: Bridging Reasoning Action in Bimanual Manipulation via Parallel Mixture-of-Experts | IROS · Bimanual | [Paper](https://doi.org/10.1109/IROS61738.2026.11777482) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777482) | rule-assigned |
+| 2026 | EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation | IROS · Bimanual | [Paper](https://arxiv.org/pdf/2603.08541) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776682) | rule-assigned |
+| 2026 | Learning Synergistic Multi-Skill Manipulation for a Real-World Dual-Arm Robot in Dense Clutter | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776706) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776706) | rule-assigned |
+| 2026 | Task-Oriented Dual-Arm Manipulation via Semantic-Physics Grasp Scoring and Kinematic Comfortability | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776544) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776544) | rule-assigned |
+| 2026 | Unified Learning of Temporal Task Structure and Action Timing for Bimanual Robot Manipulation | IROS · Bimanual | [Paper](https://arxiv.org/pdf/2603.06538) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777550) | rule-assigned |
+| 2026 | Unified Visuomotor Targets: Supervising VLAs Beyond Physical Actions | IROS · Vla | [Paper](https://arxiv.org/pdf/2608.03563) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777003) | rule-assigned |
 | 2025 | MobileH2R: Learning Generalizable Human to Mobile Robot Handover Exclusively from Scalable and Diverse Synthetic Data | CVPR · Robot Hand | [Paper](https://arxiv.org/pdf/2501.04595) · [Publisher](https://doi.org/10.1109/CVPR52734.2025.01614) | rule-assigned |
 | 2025 | Diffusion-Based Imaginative Coordination for Bimanual Manipulation | ICCV · Bimanual | [Paper](https://arxiv.org/pdf/2507.11296) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01067) | rule-assigned |
 | 2025 | Rethinking Bimanual Robotic Manipulation: Learning with Decoupled Interaction Framework | ICCV · Bimanual | [Paper](https://arxiv.org/pdf/2503.09186) · [Publisher](https://doi.org/10.1109/ICCV51701.2025.01155) | rule-assigned |
@@ -76,10 +84,14 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Learning Temporal Task Models from Human Bimanual Demonstrations | IROS · Bimanual | [Paper](https://doi.org/10.1109/IROS47612.2022.9981068) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981068) | rule-assigned |
 | 2022 | Nonlinear Model Predictive Control for Human-Robot Handover with Application to the Aerial Case | IROS · Robot Hand | [Paper](https://research.utwente.nl/files/313957388/Nonlinear_Model_Predictive_Control_for_Human_Robot_Handover_with_Application_to_the_Aerial_Case.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981045) | rule-assigned |
 
-## Recent arXiv papers (187)
+## Recent arXiv papers (191)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-07 | e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents | Bohua Zhang, Weimin Ouyang, Yi Zhang, Xiaobao Wei et al. | [Abstract](https://arxiv.org/abs/2612.10501) · [PDF](https://arxiv.org/pdf/2612.10501) | rule-assigned |
+| 2026-12-07 | DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation | Chanyoung Park, Andrew Jeong, Sebin Lee, Sung-eui Yoon | [Abstract](https://arxiv.org/abs/2612.10500) · [PDF](https://arxiv.org/pdf/2612.10500) | rule-assigned |
+| 2026-12-06 | RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench | Jia-Peng Zhang, Kui Huang, Kejin Wang, Dong Han et al. | [Abstract](https://arxiv.org/abs/2612.09980) · [PDF](https://arxiv.org/pdf/2612.09980) | rule-assigned |
+| 2026-12-05 | EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation | Dake Zhong, Choo Sin Wai, Jingye Zhang, Zirong Ding et al. | [Abstract](https://arxiv.org/abs/2612.08581) · [PDF](https://arxiv.org/pdf/2612.08581) | rule-assigned |
 | 2026-12-01 | KnowinAgent-for-RoboDojo Technical Report | Chunyang Zhang, Chenxu Wang, Yehang Zhang, Haojian Huang et al. | [Abstract](https://arxiv.org/abs/2612.01893) · [PDF](https://arxiv.org/pdf/2612.01893) | rule-assigned |
 | 2026-11-30 | UNMAKE: Language-Agent Planning over Structured World States for Adaptive Dual-arm Robotic Disassembly | Adip Das, David Neilan, Maria Koskinopoulou | [Abstract](https://arxiv.org/abs/2611.41012) · [PDF](https://arxiv.org/pdf/2611.41012) | rule-assigned |
 | 2026-11-30 | Push-and-Reach: Penetration-Bounded Dual-Arm Planning in Cluttered Canopies | Ege Gursoy, Robin Passama, Andrea Cherubini | [Abstract](https://arxiv.org/abs/2611.41169) · [PDF](https://arxiv.org/pdf/2611.41169) | rule-assigned |

@@ -1,7 +1,7 @@
 # Pending specialty review · 待审专题 · arXiv 2025
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Specialty index](README.md) · [Three-level taxonomy](../../../README.md)
@@ -131,7 +131,6 @@
 | 2025-10-02 | LangGrasp: Leveraging Fine-Tuned LLMs for Language Interactive Robot Grasping with Ambiguous Instructions | Yunhan Lin, Wenqi Wu, Zhijie Zhang, Huasong Min | [Abstract](https://arxiv.org/abs/2510.02104) · [PDF](https://arxiv.org/pdf/2510.02104) | needs-review |
 | 2025-10-01 | Shared Object Manipulation with a Team of Collaborative Quadrupeds | Shengzhi Wang, Niels Dehio, Xuanqi Zeng, Xian Yang et al. | [Abstract](https://arxiv.org/abs/2510.00682) · [PDF](https://arxiv.org/pdf/2510.00682) | needs-review |
 | 2025-10-01 | Differentiable Skill Optimisation for Powder Manipulation in Laboratory Automation | Minglun Wei, Xintong Yang, Yu-Kun Lai, Ze Ji | [Abstract](https://arxiv.org/abs/2510.01438) · [PDF](https://arxiv.org/pdf/2510.01438) | needs-review |
-| 2025-10-01 | CroSTAta: Cross-State Transition Attention Transformer for Robotic Manipulation | Giovanni Minelli, Giulio Turrisi, Victor Barasuol, Claudio Semini | [Abstract](https://arxiv.org/abs/2510.00726) · [PDF](https://arxiv.org/pdf/2510.00726) | needs-review |
 | 2025-10-01 | AFFORD2ACT: How Far Can Sparse Keypoints Go for Robot Manipulation? | Anukriti Singh, Kasra Torshizi, Khuzema Habib, Kelin Yu et al. | [Abstract](https://arxiv.org/abs/2510.01433) · [PDF](https://arxiv.org/pdf/2510.01433) | needs-review |
 | 2025-10-01 | A Robust Neural Control Design for Multi-drone Slung Payload Manipulation with Control Contraction Metrics | Xinyuan Liang, Longhao Qian, Yi Lok Lo, Hugh H. T. Liu | [Abstract](https://arxiv.org/abs/2510.01489) · [PDF](https://arxiv.org/pdf/2510.01489) | needs-review |
 | 2025-09-30 | TacRefineNet: Goal-Conditioned Tactile Grasp Refinement for Edge-Prominent Objects | Shuaijun Wang, Haoran Zhou, Diyun Xiang, Yangwei You | [Abstract](https://arxiv.org/abs/2509.25746) · [PDF](https://arxiv.org/pdf/2509.25746) | needs-review |
@@ -167,6 +166,7 @@
 | 2025-09-18 | COMPASS: Confined-space Manipulation Planning with Active Sensing Strategy | Qixuan Li, Chen Le, Dongyue Huang, Jincheng Yu et al. | [Abstract](https://arxiv.org/abs/2509.14787) · [PDF](https://arxiv.org/pdf/2509.14787) | needs-review |
 | 2025-09-17 | Shell-Type Soft Jig for Holding Objects during Disassembly | Takuya Kiyokawa, Ryunosuke Takebayashi, Kensuke Harada | [Abstract](https://arxiv.org/abs/2509.13802) · [PDF](https://arxiv.org/pdf/2509.13802) | needs-review |
 | 2025-09-17 | Pre-Manipulation Alignment Prediction with Parallel Deep State-Space and Transformer Models | Motonari Kambara, Komei Sugiura | [Abstract](https://arxiv.org/abs/2509.13839) · [PDF](https://arxiv.org/pdf/2509.13839) | needs-review |
+| 2025-09-17 | From Single-Stage to Long-Horizon: Completion-Aware VLAs for Sequential Manipulation | Ran Yang, Zijian An, Lifeng ZHou, Yiming Feng | [Abstract](https://arxiv.org/abs/2509.14138) · [PDF](https://arxiv.org/pdf/2509.14138) | needs-review |
 | 2025-09-16 | Hydrosoft: Non-Holonomic Hydroelastic Models for Compliant Tactile Manipulation | Miquel Oller, An Dang, Nima Fazeli | [Abstract](https://arxiv.org/abs/2509.13126) · [PDF](https://arxiv.org/pdf/2509.13126) | needs-review |
 | 2025-09-15 | Tenma: Robust Cross-Embodiment Robot Manipulation with Diffusion Transformer | Travis Davies, Yiqi Huang, Yunxin Liu, Xiang Chen et al. | [Abstract](https://arxiv.org/abs/2509.11865) · [PDF](https://arxiv.org/pdf/2509.11865) | needs-review |
 | 2025-09-15 | GBPP: Grasp-Aware Base Placement Prediction for Robots via Two-Stage Learning | Jizhuo Chen, Diwen Liu, Jiaming Wang, Harold Soh | [Abstract](https://arxiv.org/abs/2509.11594) · [PDF](https://arxiv.org/pdf/2509.11594) | needs-review |

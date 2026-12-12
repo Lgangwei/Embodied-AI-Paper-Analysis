@@ -1,12 +1,12 @@
 # Bio-inspired Robots · 仿生机器人
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Robot%20Hardware%20%26%20Systems&subcategory=Soft%20%26%20Specialized%20Robots&specialty=Bio-inspired%20Robots#research-workbench)
 
-> 9 conference papers · 80 recent arXiv papers
+> 9 conference papers · 81 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -34,7 +34,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024 | Pegasus: a Novel Bio-inspired Quadruped Robot with Underactuated Wheeled-Legged Mechanism * | ICRA · Legged | [Paper](https://doi.org/10.1109/ICRA57147.2024.10611633) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611633) | rule-assigned |
 | 2024 | ViTacTip: Design and Verification of a Novel Biomimetic Physical Vision-Tactile Fusion Sensor | ICRA · Tactile | [Paper](https://kclpure.kcl.ac.uk/ws/files/247441116/2024ICRA_ViTacTip.pdf) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611186) | rule-assigned |
 
-## Recent arXiv papers (80)
+## Recent arXiv papers (81)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-09-17 | Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative Multi-Agent Systems using Frequency Sweeps | Petras Swissler, Lindsay Burke, Julia Hyland Bruno | [Abstract](https://arxiv.org/abs/2609.26085) · [PDF](https://arxiv.org/pdf/2609.26085) | rule-assigned |
 | 2026-08-17 | Lambda-Hold Control: Human-Like Movement Emerges from a Minimal Task Reward in Predictive Musculoskeletal Simulation | Jun Hyuk Lee, Chihyeong Lee, Jooeun Ahn | [Abstract](https://arxiv.org/abs/2608.17030) · [PDF](https://arxiv.org/pdf/2608.17030) | rule-assigned |
 | 2026-08-17 | Adaptive Repulsive Pheromone Clustering for Foraging Robot Swarms | Carlos Pena-Caballero, Constantine Tarawneh, Qi Lu | [Abstract](https://arxiv.org/abs/2608.16822) · [PDF](https://arxiv.org/pdf/2608.16822) | rule-assigned |
+| 2026-08-13 | Effects of Biomimetic Fingertip Design on Vibrotactile Transparency of Remote Texture Sensing | Shuang Yang, Fuyuan Liu, Yitian Shao | [Abstract](https://arxiv.org/abs/2609.26256) · [PDF](https://arxiv.org/pdf/2609.26256) | rule-assigned |
 | 2026-08-07 | A Haptic Robot Finger Designed for Guqin Instrument Playing | Tianwei Zhang, Hanming Yan, Yang Yang. Ziya Wang | [Abstract](https://arxiv.org/abs/2608.07002) · [PDF](https://arxiv.org/pdf/2608.07002) | rule-assigned |
 | 2026-07-24 | Design and Human Evaluation of Tactile Withdrawal Reflexes for a Skin-Covered Robot Arm | Laura Babayeva, Lukas Rustler, Matej Hoffmann | [Abstract](https://arxiv.org/abs/2607.22249) · [PDF](https://arxiv.org/pdf/2607.22249) | rule-assigned |
 | 2026-07-24 | A Monolithic Hand with Asymmetric Origami Bending and Dual-chamber Actuators | Nan Huang, Yuming Zhu, Zicong Zhang, Jianhui Liu et al. | [Abstract](https://arxiv.org/abs/2607.22320) · [PDF](https://arxiv.org/pdf/2607.22320) | rule-assigned |

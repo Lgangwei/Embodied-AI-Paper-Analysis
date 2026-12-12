@@ -1,12 +1,12 @@
 # Pick-place & Rearrangement · 拾放与物体重排
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Arm%20%26%20General%20Object%20Manipulation&subcategory=Grasping%20%26%20Pick-place&specialty=Pick-place%20%26%20Rearrangement#research-workbench)
 
-> 94 conference papers · 211 recent arXiv papers
+> 104 conference papers · 208 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (94)
+## Conference papers (104)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -32,6 +32,16 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | MO-SeGMan: A Rearrangement Planning Framework for Multi-Objective Sequential and Guided Manipulation in Constrained Environments | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2511.01476) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11695987) | rule-assigned |
 | 2026 | Notes-to-Self: Scratchpad Augmented VLAs for Memory Dependent Manipulation Tasks | ICRA · Vla | [Paper](https://arxiv.org/pdf/2602.21013) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696758) | rule-assigned |
 | 2026 | Supportive Relationships-aware Hierarchical Reinforcement Learning for Efficient Ex-situ Object Rearrangement | ICRA · Object Rearrangement | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696422) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696422) | rule-assigned |
+| 2026 | A Robust Placeability Metric for Model-Free Unified Pick-and-Place Reasoning | IROS · Pick And Place | [Paper](https://arxiv.org/pdf/2510.14584) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776555) | rule-assigned |
+| 2026 | AERMANI-VLM: Structured Prompting and Reasoning for Aerial Manipulation with Vision Language Models | IROS · Language Model | [Paper](https://arxiv.org/pdf/2511.01472) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776870) | rule-assigned |
+| 2026 | FlowCorrect: Efficient Interactive Correction of Generative Flow Policies for Robotic Manipulation | IROS · Manipulation | [Paper](https://publikationen.bibliothek.kit.edu/1000191912/178087465) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776265) | rule-assigned |
+| 2026 | Intra-Rollout Self-Supervised Adaptation of Inverse Dynamics Models for Sub-Centimeter Precision Placement | IROS · Dynamics Model | [Paper](https://doi.org/10.1109/IROS61738.2026.11776114) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776114) | rule-assigned |
+| 2026 | Intuitive Tele-Manipulation of Objects with Continuum Robots via Affordance Primitives | IROS · Manipulation | [Paper](https://www.research.ed.ac.uk/en/publications/321c88ae-bcd1-45ff-9a01-8be6f002be61) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777321) | rule-assigned |
+| 2026 | Manipulation Planning for Construction Activities with Repetitive Tasks | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2605.13754) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776785) | rule-assigned |
+| 2026 | Test-Time Spatial Reasoning for Robot Manipulation Using Generative Real-to-Sim | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2609.33982) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776910) | rule-assigned |
+| 2026 | ToolFormer-Robo: Category-Level Tool Manipulation from Minimal Demonstrations | IROS · Manipulation | [Paper](https://doi.org/10.1109/IROS61738.2026.11776749) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776749) | rule-assigned |
+| 2026 | Towards Efficient Robot Packing: a Hierarchical Double-Pick-and-Place Strategy with Integrated Reinforcement Learning | IROS · Pick And Place | [Paper](https://doi.org/10.1109/IROS61738.2026.11776898) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776898) | rule-assigned |
+| 2026 | Two-Finger Soft Gripper with a Scaled-Pad Contact Interface for Dual-Mode Grasping and Surface Cleaning | IROS · Grasp | [Paper](https://doi.org/10.1109/IROS61738.2026.11776186) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776186) | rule-assigned |
 | 2025 | Hierarchical Visual Policy Learning for Long-Horizon Robot Manipulation in Densely Cluttered Scenes | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2312.02697) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128752) | rule-assigned |
 | 2025 | IntelliRMS: A Robotic Manipulation System for Domain-Specific Tasks Using Vision and Language Foundational Models | ICRA · Manipulation | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127298) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127298) | rule-assigned |
 | 2025 | Match Policy: A Simple Pipeline from Point Cloud Registration to Manipulation Policies | ICRA · Manipulation | [Paper](https://arxiv.org/pdf/2409.15517) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128725) | rule-assigned |
@@ -56,8 +66,8 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2025 | Region-Aware 6D Grasping for Industrial Bin-Picking: A Sim2Real Label Self-Generation and Hybrid Evaluation Framework | IROS · Sim2Real | [Paper](https://doi.org/10.1109/IROS60139.2025.11247129) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247129) | rule-assigned |
 | 2025 | Scalable Real2Sim: Physics-Aware Asset Generation Via Robotic Pick-and-Place Setups | IROS · Pick And Place | [Paper](https://arxiv.org/pdf/2503.00370) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11246653) | rule-assigned |
 | 2025 | Simultaneous Pick and Place Detection by Combining SE(3) Diffusion Models with Differential Kinematics | IROS · Pick And Place | [Paper](https://arxiv.org/pdf/2504.19502) · [Publisher](https://doi.org/10.1109/IROS60139.2025.11247030) | rule-assigned |
-| 2025 | Enhancing LLM Planning for Robotics Manipulation through Hierarchical Procedural Knowledge Graphs | NeurIPS · Llm | [Paper](https://doi.org/10.52202/085713-4246) · [Publisher](https://doi.org/10.52202/085713-4246) | rule-assigned |
-| 2024 | Imagination Policy: Using Generative Point Cloud Models for Learning Manipulation Policies | CoRL · Manipulation | [Paper](https://arxiv.org/abs/2406.11740) · [Index](https://dblp.org/rec/conf/corl/HuangS0BQLJ0024) | rule-assigned |
+| 2025 | Enhancing LLM Planning for Robotics Manipulation through Hierarchical Procedural Knowledge Graphs | NeurIPS · Llm | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/file/b94310e1c7ecb79f1a24adc757f1b89b-Paper-Conference.pdf) · [Publisher](https://doi.org/10.52202/085713-4246) | rule-assigned |
+| 2024 | Imagination Policy: Using Generative Point Cloud Models for Learning Manipulation Policies | CoRL · Manipulation | [Paper](https://arxiv.org/abs/2406.11740) · [Index](https://dblp.org/rec/journals/corr/abs-2406-11740) | rule-assigned |
 | 2024 | Fourier Transporter: Bi-Equivariant Robotic Manipulation in 3D | ICLR · Manipulation | [Paper](https://arxiv.org/abs/2401.12046) · [Index](https://dblp.org/rec/conf/iclr/HuangH0Z0024) | rule-assigned |
 | 2024 | Amortized Inference for Efficient Grasp Model Adaptation | ICRA · Grasp | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610789) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10610789) | rule-assigned |
 | 2024 | Dream2Real: Zero-Shot 3D Object Rearrangement with Vision-Language Models | ICRA · Language Model | [Paper](https://arxiv.org/pdf/2312.04533) · [Publisher](https://doi.org/10.1109/ICRA57147.2024.10611220) | rule-assigned |
@@ -119,10 +129,12 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2022 | Rearrangement-Based Manipulation via Kinodynamic Planning and Dynamic Planning Horizons | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2208.02312) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981599) | rule-assigned |
 | 2022 | Sequential Manipulation Planning on Scene Graph | IROS · Manipulation | [Paper](https://arxiv.org/pdf/2207.04364) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981735) | rule-assigned |
 
-## Recent arXiv papers (211)
+## Recent arXiv papers (208)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-07 | SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation | Bin Wang, Xinyi Chen, Mengchen Ma, Pingrui Zhang et al. | [Abstract](https://arxiv.org/abs/2612.11628) · [PDF](https://arxiv.org/pdf/2612.11628) | rule-assigned |
+| 2026-12-07 | Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation | Jiahui Zhao, Yueyao Si, Yeying Jin, Mengxuan Tian et al. | [Abstract](https://arxiv.org/abs/2612.10240) · [PDF](https://arxiv.org/pdf/2612.10240) | rule-assigned |
 | 2026-11-29 | VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies | A Adith | [Abstract](https://arxiv.org/abs/2611.39287) · [PDF](https://arxiv.org/pdf/2611.39287) | rule-assigned |
 | 2026-11-26 | Beyond Success: Quantifying Demonstration Quality in Learning from Demonstration | Muhammad Bilal, Nir Lipovetzky, Denny Oetomo, Wafa Johal | [Abstract](https://arxiv.org/abs/2611.35578) · [PDF](https://arxiv.org/pdf/2611.35578) | rule-assigned |
 | 2026-11-19 | JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own | Shibo Zhou, Tianqi Hong, Zheng Yan, He Yang | [Abstract](https://arxiv.org/abs/2611.26503) · [PDF](https://arxiv.org/pdf/2611.26503) | rule-assigned |
@@ -152,6 +164,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-08-28 | Picking Bins Empty: A Hierarchical Hybrid Approach with Online Self-Learning of Grasp Points for Reliable Industrial Bin-Picking | Florian Töper, Samarth Kishor Yelvande, Jan Niklas Ewertz, Rudolph Triebel et al. | [Abstract](https://arxiv.org/abs/2608.28175) · [PDF](https://arxiv.org/pdf/2608.28175) | rule-assigned |
 | 2026-08-27 | Embodied Scene Rearrangement Planning | Canzhi Chen, Zan Wang, Siqi Zhu, Qi Wu et al. | [Abstract](https://arxiv.org/abs/2608.27371) · [PDF](https://arxiv.org/pdf/2608.27371) | rule-assigned |
 | 2026-08-10 | Efficient Real-World Online Reinforcement Learning for Robot Manipulation via Centralized Training and Critic Decomposition | Changhao Li, Yifang Zhang, Heng Zhang, Davide Torielli et al. | [Abstract](https://arxiv.org/abs/2608.09762) · [PDF](https://arxiv.org/pdf/2608.09762) | rule-assigned |
+| 2026-07-31 | MDIR: Task-Preserving Compliance Through Single-Demonstration Impedance Retargeting | Liu Jiahao, Kento Kawaharazuka, Tasuku Makabe, Kei Okada | [Abstract](https://arxiv.org/abs/2607.29271) · [PDF](https://arxiv.org/pdf/2607.29271) | rule-assigned |
 | 2026-07-27 | NEO: NeRF It Once, Edit It Many Times for Continuous Object Manipulation | Mikołaj Zieliński, David Hall, Dominik Belter, Peyman Moghadam | [Abstract](https://arxiv.org/abs/2607.24538) · [PDF](https://arxiv.org/pdf/2607.24538) | rule-assigned |
 | 2026-07-20 | Seg2Grasp: A Robust Modular Suction Grasping in Bin Picking | Hye-Jung Yoon, Juno Kim, Yesol Park, Jun-Ki Lee et al. | [Abstract](https://arxiv.org/abs/2607.17757) · [PDF](https://arxiv.org/pdf/2607.17757) | rule-assigned |
 | 2026-07-14 | xperception -- Making Robotic Grasping Easier | Matteo Bortolon, Andrea Caraffa, Alice Fasoli, Fabio Poiesi | [Abstract](https://arxiv.org/abs/2607.16312) · [PDF](https://arxiv.org/pdf/2607.16312) | rule-assigned |
@@ -328,12 +341,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-08 | Language-Conditioned Robotic Manipulation with Fast and Slow Thinking | Minjie Zhu, Yichen Zhu, Jinming Li, Junjie Wen et al. | [Abstract](https://arxiv.org/abs/2401.04181) · [PDF](https://arxiv.org/pdf/2401.04181) | rule-assigned |
 | 2024-01-08 | Diegetic Graphical User Interfaces and Intuitive Control of Assistive Robots via Eye-gaze | Emanuel Nunez Sardinha, Marcela Munera, Nancy Zook, David Western et al. | [Abstract](https://arxiv.org/abs/2401.03944) · [PDF](https://arxiv.org/pdf/2401.03944) | rule-assigned |
 | 2024-01-05 | Object-Centric Instruction Augmentation for Robotic Manipulation | Junjie Wen, Yichen Zhu, Minjie Zhu, Jinming Li et al. | [Abstract](https://arxiv.org/abs/2401.02814) · [PDF](https://arxiv.org/pdf/2401.02814) | rule-assigned |
-| 2023-12-08 | AntGrip -- Boosting Parallel Plate Gripper Performance Inspired by the Internal Hairs of Ant Mandibles | Mohamed Sorour, Barbara Webb | [Abstract](https://arxiv.org/abs/2312.05364) · [PDF](https://arxiv.org/pdf/2312.05364) | rule-assigned |
-| 2023-12-07 | Dream2Real: Zero-Shot 3D Object Rearrangement with Vision-Language Models | Ivan Kapelyukh, Yifei Ren, Ignacio Alzugaray, Edward Johns | [Abstract](https://arxiv.org/abs/2312.04533) · [PDF](https://arxiv.org/pdf/2312.04533) | rule-assigned |
-| 2023-12-06 | Task-Parameterized Imitation Learning with Time-Sensitive Constraints | Julian Richter, João Oliveira, Christian Scheurer, Jochen Steil et al. | [Abstract](https://arxiv.org/abs/2312.03506) · [PDF](https://arxiv.org/pdf/2312.03506) | rule-assigned |
-| 2023-12-05 | Hierarchical Visual Policy Learning for Long-Horizon Robot Manipulation in Densely Cluttered Scenes | Hecheng Wang, Lizhe Qi, Bin Fang, Yunquan Sun | [Abstract](https://arxiv.org/abs/2312.02697) · [PDF](https://arxiv.org/pdf/2312.02697) | rule-assigned |
-| 2023-12-05 | Contact Energy Based Hindsight Experience Prioritization | Erdi Sayar, Zhenshan Bing, Carlo D'Eramo, Ozgur S. Oguz et al. | [Abstract](https://arxiv.org/abs/2312.02677) · [PDF](https://arxiv.org/pdf/2312.02677) | rule-assigned |
-| 2023-12-04 | Working Backwards: Learning to Place by Picking | Oliver Limoyo, Abhisek Konar, Trevor Ablett, Jonathan Kelly et al. | [Abstract](https://arxiv.org/abs/2312.02352) · [PDF](https://arxiv.org/pdf/2312.02352) | rule-assigned |
 
 ---
 

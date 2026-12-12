@@ -1,12 +1,12 @@
 # Semantic & Neural Maps · 语义与神经地图
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Three-level taxonomy](../../../README.md) · [Interactive workbench](../../../../../?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination&subcategory=Localization%20%26%20Mapping&specialty=Semantic%20%26%20Neural%20Maps#research-workbench)
 
-> 47 conference papers · 371 recent arXiv papers
+> 50 conference papers · 375 recent arXiv papers
 
 | Level | Classification |
 |---|---|
@@ -20,7 +20,7 @@ Conference records and arXiv preprints remain separate provenance layers. Every 
 Rule-derived assignments are not full-paper reviews. See the [classification guide](../../../../../docs/taxonomy-guide.md) and [review queue](../../../../classification-review/README.md).
 A pending entry with subcategory_status=provisional is only a storage location, not confirmed membership of this subfield. 二级暂定的待审记录只是暂挂入口，不代表已确认属于这个领域。
 
-## Conference papers (47)
+## Conference papers (50)
 
 | Year | Paper | Venue / topic | Online links | Review status |
 |---:|---|---|---|---|
@@ -28,6 +28,9 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026 | DreamFlow: Local Navigation Beyond Observation via Conditional Flow Matching in the Latent Space | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2603.02976) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11697330) | rule-assigned |
 | 2026 | Find Anything Like Humans: Online Semantic Mapping And Coarse-to-fine Navigation in Dynamic Environments | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696652) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696652) | rule-assigned |
 | 2026 | FineNav: A Versatile Framework Enhancing Ground Robot Navigation in Unstructured Environment | ICRA · Navigation | [Paper](https://doi.org/10.1109/ICRA57385.2026.11696015) · [Publisher](https://doi.org/10.1109/ICRA57385.2026.11696015) | rule-assigned |
+| 2026 | BCF-Map: Bidirectional Cross-Attention Fusion for Robust Multimodal Indoor Semantic Mapping | IROS · Semantic Mapping | [Paper](https://doi.org/10.1109/IROS61738.2026.11776792) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776792) | rule-assigned |
+| 2026 | Towards Automatic Open-Vocabulary 3D Semantic Mapping via Vocabulary-Expanded Query Generation | IROS · Semantic Mapping | [Paper](https://doi.org/10.1109/IROS61738.2026.11777023) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11777023) | rule-assigned |
+| 2026 | VinePT-Map: Pole-Trunk Semantic Mapping for Resilient Autonomous Robotics in Vineyards | IROS · Semantic Mapping | [Paper](https://arxiv.org/pdf/2603.05070) · [Publisher](https://doi.org/10.1109/IROS61738.2026.11776151) | rule-assigned |
 | 2025 | A Control Barrier Function for Safe Navigation with Online Gaussian Splatting Maps | ICRA · Navigation | [Paper](https://arxiv.org/abs/2409.09868) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128723) | rule-assigned |
 | 2025 | BoxMap: Efficient Structural Mapping and Navigation | ICRA · Navigation | [Paper](https://arxiv.org/pdf/2410.06263) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11127722) | rule-assigned |
 | 2025 | Graph2Nav: 3D Object-Relation Graph Generation to Robot Navigation | ICRA · Navigation | [Paper](https://arxiv.org/abs/2504.16782) · [Publisher](https://doi.org/10.1109/ICRA55743.2025.11128782) | rule-assigned |
@@ -67,15 +70,21 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2023 | Weakly Supervised Caveline Detection for AUV Navigation Inside Underwater Caves | IROS · Navigation | [Paper](https://arxiv.org/pdf/2303.03670) · [Publisher](https://doi.org/10.1109/IROS55552.2023.10342435) | rule-assigned |
 | 2022 | Is Mapping Necessary for Realistic PointGoal Navigation? | CVPR · Navigation | [Paper](https://arxiv.org/pdf/2206.00997) · [Publisher](https://doi.org/10.1109/CVPR52688.2022.01672) | rule-assigned |
 | 2022 | Efficient and Robust Semantic Mapping for Indoor Environments | ICRA · Semantic Mapping | [Paper](https://arxiv.org/abs/2203.05836) · [Index](https://dblp.org/rec/journals/corr/abs-2203-05836) | rule-assigned |
-| 2022 | Colonoscopy Navigation using End-to-End Deep Visuomotor Control: A User Study | IROS · Navigation | [Paper](https://hdl.handle.net/2117/383710) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981480) | rule-assigned |
+| 2022 | Colonoscopy Navigation using End-to-End Deep Visuomotor Control: A User Study | IROS · Navigation | [Paper](https://upcommons.upc.edu/bitstream/2117/383710/3/IROS_final_revised.pdf) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981480) | rule-assigned |
 | 2022 | Deep Reinforcement Learning based Robot Navigation in Dynamic Environments using Occupancy Values of Motion Primitives | IROS · Navigation | [Paper](https://arxiv.org/pdf/2208.08034) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9982133) | rule-assigned |
-| 2022 | Mapping of Spatiotemporal Scalar Fields by Mobile Robots using Gaussian Process Regression | IROS · Mobile Robot | [Paper](https://doi.org/10.1109/IROS47612.2022.9981548) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981548) | rule-assigned |
+| 2022 | Mapping of Spatiotemporal Scalar Fields by Mobile Robots using Gaussian Process Regression | IROS · Mobile Robot | [Paper](https://qspace.library.queensu.ca/bitstreams/7d722fc7-0c10-4699-80b8-acddfffe1727/download) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981548) | rule-assigned |
 | 2022 | Ranging-Aided Ground Robot Navigation Using UWB Nodes at Unknown Locations | IROS · Navigation | [Paper](https://doi.org/10.1109/IROS47612.2022.9981186) · [Publisher](https://doi.org/10.1109/IROS47612.2022.9981186) | rule-assigned |
 
-## Recent arXiv papers (371)
+## Recent arXiv papers (375)
 
 | Date | Paper | Authors | Online links | Review status |
 |---|---|---|---|---|
+| 2026-12-07 | StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry | Xinhao Liu, Yu Wang, Xiansheng Guo, Gordon Owusu Boateng et al. | [Abstract](https://arxiv.org/abs/2612.10577) · [PDF](https://arxiv.org/pdf/2612.10577) | rule-assigned |
+| 2026-12-07 | Keep the Geometry, Update the Certificate: Recoverable Free-Space Mapping under Relative Pose Uncertainty | Lingpeng Chen, Yuchen Zheng, Junfeng Wu | [Abstract](https://arxiv.org/abs/2612.10264) · [PDF](https://arxiv.org/pdf/2612.10264) | rule-assigned |
+| 2026-12-07 | From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots | Travimadox Webb, Paul Amayo, Talifhani Nemaangani | [Abstract](https://arxiv.org/abs/2612.11650) · [PDF](https://arxiv.org/pdf/2612.11650) | rule-assigned |
+| 2026-12-07 | D2-OGM: Dual-Domain Occupancy Grid Mapping | Yongsheng Han, Geert Leus, Raj Thilak Rajan | [Abstract](https://arxiv.org/abs/2612.10783) · [PDF](https://arxiv.org/pdf/2612.10783) | rule-assigned |
+| 2026-12-06 | Language-guided Ergodic Control for Precise Search Specifications | Emma Brown, Ahalya Prabhakar | [Abstract](https://arxiv.org/abs/2612.10000) · [PDF](https://arxiv.org/pdf/2612.10000) | rule-assigned |
+| 2026-12-06 | An Intention and Interaction-Driven Fast-Slow Decision-Making System for Autonomous Driving Under Human Uncertainty | Hai Lin, Shiyu Fang, Jiarui Zhang, Zhoudong Yan et al. | [Abstract](https://arxiv.org/abs/2612.09686) · [PDF](https://arxiv.org/pdf/2612.09686) | rule-assigned |
 | 2026-12-03 | FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation | Jialin Ying, Guohua Wu, Yihuan Liao | [Abstract](https://arxiv.org/abs/2612.05478) · [PDF](https://arxiv.org/pdf/2612.05478) | rule-assigned |
 | 2026-12-03 | FERN: Fourier Evidential Regression Network for Robotic Information Gathering | Sourav Raxit, Abdullah Al Redwan Newaz | [Abstract](https://arxiv.org/abs/2612.04879) · [PDF](https://arxiv.org/pdf/2612.04879) | rule-assigned |
 | 2026-12-01 | Bayesian Expandable Ambient Magnetic Mapping: Continual Learning with a Physics-Constrained Bayesian Neural Network | Aditya Penumarti, Nikhil Iyer, Jane Shin | [Abstract](https://arxiv.org/abs/2612.01925) · [PDF](https://arxiv.org/pdf/2612.01925) | rule-assigned |
@@ -83,6 +92,7 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2026-11-30 | Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot | Sung Yong Park, Minyu Huang, Atharva Naik, Hayoun Lee | [Abstract](https://arxiv.org/abs/2612.00384) · [PDF](https://arxiv.org/pdf/2612.00384) | rule-assigned |
 | 2026-11-29 | Proximal Soil Mapping in Precision Agriculture: Problem Formulation, Grand Architecture, and Open Research Questions | Yann-Méric Sossou, Kanji Tanaka | [Abstract](https://arxiv.org/abs/2611.39398) · [PDF](https://arxiv.org/pdf/2611.39398) | rule-assigned |
 | 2026-11-25 | Autonomous Ergodic Robotic Palpation for Elastic Mapping of Curved Soft Tissues | Luca Beber, Cem Bilaloglu, Edoardo Lamon, Matteo Saveriano et al. | [Abstract](https://arxiv.org/abs/2611.34670) · [PDF](https://arxiv.org/pdf/2611.34670) | rule-assigned |
+| 2026-11-22 | Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents | Munireach Nannory, Stephen Puplampu, Sheryl Sanchez, Oliver Winkler et al. | [Abstract](https://arxiv.org/abs/2612.11787) · [PDF](https://arxiv.org/pdf/2612.11787) | rule-assigned |
 | 2026-11-18 | Crisis Governance at the Joints. Mapping the Ethical and Societal Territory of Crisis Management Technologies: The Case of Human-Swarm Teaming | Anthony Longo | [Abstract](https://arxiv.org/abs/2611.25202) · [PDF](https://arxiv.org/pdf/2611.25202) | rule-assigned |
 | 2026-11-18 | BEV-Diffusion: Camera-Only Traversability Navigation with BEV Memory and Efficient Cross-Robot Adaptation | Iana Zhura, Timofei Kozlov, Dmitrii Plotnikov, Ivan Valuev et al. | [Abstract](https://arxiv.org/abs/2611.24155) · [PDF](https://arxiv.org/pdf/2611.24155) | rule-assigned |
 | 2026-11-17 | Network-Exposed Configuration Attacks on LLM-Controlled Social Robots | Stanley Akingbola, Ugbede Ibrahim, Yan Lin Aung, Quang Dan Le et al. | [Abstract](https://arxiv.org/abs/2611.22761) · [PDF](https://arxiv.org/pdf/2611.22761) | rule-assigned |
@@ -444,9 +454,6 @@ A pending entry with subcategory_status=provisional is only a storage location, 
 | 2024-01-07 | N$^{3}$-Mapping: Normal Guided Neural Non-Projective Signed Distance Fields for Large-scale 3D Mapping | Shuangfu Song, Junqiao Zhao, Kai Huang, Jiaye Lin et al. | [Abstract](https://arxiv.org/abs/2401.03412) · [PDF](https://arxiv.org/pdf/2401.03412) | rule-assigned |
 | 2023-12-18 | Multi-Goal Optimal Route Planning Using the Cell Mapping Technique | Athanasios Karagounis | [Abstract](https://arxiv.org/abs/2312.11025) · [PDF](https://arxiv.org/pdf/2312.11025) | rule-assigned |
 | 2023-12-12 | waveSLAM: Empowering Accurate Indoor Mapping Using Off-the-Shelf Millimeter-wave Self-sensing | Pablo Picazo, Milan Groshev, Alejandro Blanco, Claudio Fiandrino et al. | [Abstract](https://arxiv.org/abs/2312.07192) · [PDF](https://arxiv.org/pdf/2312.07192) | rule-assigned |
-| 2023-12-06 | Combating the effects of speed and delays in end-to-end self-driving | Ardi Tampuu, Ilmar Uduste, Kristjan Roosild | [Abstract](https://arxiv.org/abs/2312.06670) · [PDF](https://arxiv.org/pdf/2312.06670) | rule-assigned |
-| 2023-12-05 | Robust UAV Position and Attitude Estimation using Multiple GNSS Receivers for Laser-based 3D Mapping | Taro Suzuki, Daichi Inoue, Yoshiharu Amano | [Abstract](https://arxiv.org/abs/2312.02485) · [PDF](https://arxiv.org/pdf/2312.02485) | rule-assigned |
-| 2023-12-04 | Torso-Based Control Interface for Standing Mobility-Assistive Devices | Yang Chen, Diego Paez-Granados, Modar Hassan, Kenji Suzuki | [Abstract](https://arxiv.org/abs/2312.01543) · [PDF](https://arxiv.org/pdf/2312.01543) | rule-assigned |
 
 ---
 

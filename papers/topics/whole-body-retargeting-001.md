@@ -1,7 +1,7 @@
-# Whole-body Retargeting · 1–54
+# Whole-body Retargeting · 1–59
 
 <!-- catalog-freshness:start -->
-> 文档同步 / Docs synced: **2026-12-04** · 顶会快照 / Conference: **2026-11-22** · arXiv 快照: **2026-12-04** · Asia/Hong_Kong
+> 文档同步 / Docs synced: **2026-12-12** · 顶会快照 / Conference: **2026-12-12** · arXiv 快照: **2026-12-12** · Asia/Hong_Kong
 <!-- catalog-freshness:end -->
 
 [← Topic index](whole-body-retargeting.md)
@@ -9,7 +9,12 @@
 | Paper | Source layer | Primary path | Classification status |
 |---|---|---|---|
 | [OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction](https://arxiv.org/pdf/2509.26633) | conference · ICRA | Data, Simulation & Evaluation → Synthetic & Augmented Data → Generative Data Augmentation | rule-assigned |
+| [SPIDER: Scalable Physics-Informed DExterous Retargeting](https://arxiv.org/pdf/2511.09484) | conference · IROS | Dexterous Hands, Retargeting & Teleoperation → Dexterous Hand Retargeting → Physics & Dynamics Retargeting | reviewed |
 | [Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking](https://arxiv.org/pdf/2510.02252) | conference · ICRA | Legged Locomotion & Whole-body Control → Whole-body Motion Transfer → Human-to-robot Kinematic Retargeting | rule-assigned |
+| [Chasing Autonomy: Dynamic Retargeting and Control Guided RL for Performant and Controllable Humanoid Running](https://arxiv.org/pdf/2603.25902) | conference · IROS | Legged Locomotion & Whole-body Control → Bipedal & Humanoid Locomotion → Running, Jumping & Agile Motion | rule-assigned |
+| [From Sign Language Generation to Humanoid Execution: Vision–Language Guided Retargeting with Collision Mitigation](https://arxiv.org/pdf/2607.17769) | conference · IROS | Legged Locomotion & Whole-body Control → Bipedal & Humanoid Locomotion → Pending specialty review | needs-review |
+| [HM2O: Humanoid Motion Retargeting via Monolithic Optimization](https://doi.org/10.1109/IROS61738.2026.11776249) | conference · IROS | Legged Locomotion & Whole-body Control → Whole-body Motion Transfer → Human-to-robot Kinematic Retargeting | rule-assigned |
+| [SPARK: Skeleton-Parameter Aligned Retargeting on Humanoid Robots with Kinodynamic Trajectory Optimization](https://arxiv.org/pdf/2603.11480) | conference · IROS | Legged Locomotion & Whole-body Control → Whole-body Coordination & Balance → Whole-body Optimization & Control | rule-assigned |
 | [Robust and Expressive Humanoid Motion Retargeting via Optimization-Based Rig Unification](https://doi.org/10.1109/IROS60139.2025.11246607) | conference · IROS | Legged Locomotion & Whole-body Control → Whole-body Motion Transfer → Human-to-robot Kinematic Retargeting | rule-assigned |
 | [Towards Unifying Human Likeness: Evaluating Metrics for Human-Like Motion Retargeting on Bimanual Manipulation Tasks](https://doi.org/10.1109/ICRA57147.2024.10611024) | conference · ICRA | Legged Locomotion & Whole-body Control → Whole-body Motion Transfer → Human-to-robot Kinematic Retargeting | rule-assigned |
 | [Redefining Data Pairing for Motion Retargeting Leveraging a Human Body Prior](https://arxiv.org/pdf/2409.13208) | conference · IROS | Legged Locomotion & Whole-body Control → Whole-body Motion Transfer → Human-to-robot Kinematic Retargeting | rule-assigned |
