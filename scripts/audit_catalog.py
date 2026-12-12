@@ -331,7 +331,12 @@ def validate_catalog(catalog: dict) -> tuple[list[str], dict[str, object]]:
         "index.html": (
             "data/papers.json",
             "direction-grid",
-            "Research the field",
+            'id="hero-title" data-i18n="catalogTitle"',
+            'id="paper-search"',
+            'id="year-chart"',
+            'id="open-comparison"',
+            'src="assets/workbench.js"',
+            'src="assets/comparison.js"',
             "research-workbench",
             "corpus-filters",
             "source-filters",

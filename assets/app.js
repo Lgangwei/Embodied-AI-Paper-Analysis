@@ -1,21 +1,19 @@
 const I18N = {
   en: {
-    dexterityFocus: "Contact, dexterity & retargeting",
+    dexterityFocus: "Dexterity collection ↗", course: "Learning map ↗", search: "Search", hands: "Hand retargeting", contact: "Contact-rich", showResults: "Show results",
     skip: "Skip to research workbench", navWorkbench: "Workbench", navDirections: "Research map", navPolicy: "Method", readingList: "Reading list",
-    eyebrow: "Conference + arXiv census", heroLineOne: "Research the field.", heroLineTwo: "Not the feed.",
-    heroLead: "A bilingual, source-aware workbench connecting a five-year top-conference census with a systematic three-year arXiv layer and an auditable three-level research taxonomy.",
-    openWorkbench: "Open research workbench", browseMarkdown: "Browse Markdown index", heroNote: "Two explicit layers: formal conference provenance and recent arXiv preprints. Duplicate titles are resolved in the combined view, never used to imply acceptance.",
-    scope: "Research corpus", audited: "AUDITED", papers: "papers", researchRecords: "unique research records", conferencePapers: "conference papers", arxivPapers: "recent arXiv", arxivCandidates: "arXiv candidates audited", venues: "major venues", tracks: "research tracks", subfields: "level-2 subfields", specialties: "level-3 specialties", linked: "source linked",
-    workbenchKicker: "Research workbench", catalogTitle: "Move from a direction to its complete research layer.", catalogLead: "Enter any direction directly, switch between conference and arXiv evidence, save a reading list, and export the exact view you are using.",
+    eyebrow: "Conference + arXiv census",
+    scope: "Coverage", audited: "Sources", papers: "papers", researchRecords: "unique papers", conferencePapers: "conference papers", arxivPapers: "recent arXiv", arxivCandidates: "arXiv candidates audited", venues: "major venues", tracks: "research tracks", subfields: "level-2 subfields", specialties: "level-3 specialties", linked: "source linked",
+    catalogTitle: "Embodied AI papers",
     allPapers: "All papers", savedPapers: "Reading list", shareView: "Share view", filters: "Filters", reset: "Reset",
     corpus: "Research layer", combined: "Combined unique", conference: "Conference census", recentArxiv: "Recent arXiv", unique: "unique",
-    searchPlaceholder: "Search title, author, field, specialty, topic, venue", sort: "Sort order", sortLatest: "Latest first", sortOldest: "Oldest first", sortTitle: "Title A–Z",
+    searchPlaceholder: "Title, arXiv ID, author or topic", sort: "Sort order", sortLatest: "Latest first", sortOldest: "Oldest first", sortTitle: "Title A–Z",
     year: "Year", venue: "Venue", track: "Research track", subcategory: "Subfield · Level 2", specialty: "Specialty · Level 3", chooseTrack: "Select a research track to reveal its subfields.", chooseSubcategory: "Select a subfield to reveal its specialties.", sourceTier: "Source tier", all: "All", results: "matching papers", showing: "showing", loadMore: "Load 120 more",
     official: "Official", publisher: "Publisher", index: "Index", arxiv: "arXiv", paper: "Paper", abstract: "Abstract", source: "Source", pdf: "PDF", code: "Code", leafCatalog: "Leaf catalog", save: "Save paper", remove: "Remove from reading list",
     emptyTitle: "No papers match this view.", emptyLead: "Broaden the filters or return to the complete catalog.", exportNote: "Exports include authors when supplied by arXiv; unavailable conference-author metadata is never inferred.",
-    directionKicker: "Research map", directionTitle: "Nine directions. Contribution-oriented paper navigation.", directionLead: "Expand any level-2 subfield to inspect its level-3 specialties, then open the papers assigned to that exact taxonomy path.",
+    directionKicker: "Research map", directionTitle: "Explore nine research areas", directionLead: "Expand any level-2 subfield to inspect its level-3 specialties, then open the papers assigned to that exact taxonomy path.",
     pipeline: "Research pipeline", subfieldMap: "Level-2 → level-3 map", specialtyCount: "leaf catalogs", conferenceLayer: "Conference", arxivLayer: "arXiv 3 years", openConference: "Open conference papers", openArxiv: "Open recent arXiv",
-    policyKicker: "Census contract", policyTitle: "Transparent enough to inspect. Stable enough to reproduce.", policyLead: "Completeness is measured against published operational boundaries—not an undefined claim to every paper anyone might call Embodied AI.", readMethod: "Read the full methodology",
+    policyKicker: "Method", policyTitle: "Sources and coverage", policyLead: "The combined view groups normalized titles and prefers conference records. Check each source separately for publication evidence.", readMethod: "Read the full methodology",
     policyOneTitle: "Two explicit windows", policyOneBody: "A rolling five-year conference census and a rolling three-year arXiv window.",
     policyTwoTitle: "Reproducible discovery", policyTwoBody: "Ten conference indexes are paired with a complete arXiv cs.RO candidate harvest.",
     policyThreeTitle: "Deterministic classification", policyThreeBody: "Published rules assign one auditable direction → subfield → specialty path; unsupported fine-grained claims remain Pending specialty review.",
@@ -24,22 +22,20 @@ const I18N = {
     markdownExported: "Markdown exported", csvExported: "CSV exported", columnPaper: "Paper", columnYear: "Year", columnVenue: "Venue", columnSource: "Provenance", columnActions: "Links"
   },
   zh: {
-    dexterityFocus: "接触方法、灵巧操作与重定向",
+    dexterityFocus: "灵巧操作专题 ↗", course: "学习地图 ↗", search: "搜索", hands: "灵巧手重定向", contact: "接触密集型任务", showResults: "查看结果",
     skip: "跳转到科研工作台", navWorkbench: "科研工作台", navDirections: "研究地图", navPolicy: "方法", readingList: "阅读清单",
-    eyebrow: "顶会 + arXiv 系统普查", heroLineOne: "研究整个领域。", heroLineTwo: "不被信息流裹挟。",
-    heroLead: "面向科研工作者的双语、来源透明工作台，连接近五年顶会普查、近三年 arXiv 论文层与可审计的三级研究分类。",
-    openWorkbench: "进入科研工作台", browseMarkdown: "浏览 Markdown 索引", heroNote: "顶会录用来源与 arXiv 预印本严格分层；合并视图按标题去重，不会把预印本重复误写成录用证据。",
-    scope: "科研语料库", audited: "已审计", papers: "篇论文", researchRecords: "条去重研究记录", conferencePapers: "篇顶会论文", arxivPapers: "篇 arXiv 近三年论文", arxivCandidates: "条 arXiv 候选已审计", venues: "个主要顶会", tracks: "条一级方向", subfields: "个二级子领域", specialties: "个三级专题", linked: "来源已链接",
-    workbenchKicker: "科研工作台", catalogTitle: "从研究方向，直接进入完整论文层。", catalogLead: "直接打开任一方向，在顶会与 arXiv 证据间切换，保存阅读清单，并导出正在使用的精确视图。",
+    eyebrow: "顶会与 arXiv",
+    scope: "收录范围", audited: "来源分布", papers: "篇论文", researchRecords: "篇去重论文", conferencePapers: "篇顶会论文", arxivPapers: "篇 arXiv 近三年论文", arxivCandidates: "条 arXiv 候选已审计", venues: "个主要顶会", tracks: "条一级方向", subfields: "个二级子领域", specialties: "个三级专题", linked: "来源已链接",
+    catalogTitle: "具身智能论文库",
     allPapers: "全部论文", savedPapers: "阅读清单", shareView: "分享视图", filters: "筛选条件", reset: "重置",
     corpus: "研究层", combined: "合并去重", conference: "顶会普查", recentArxiv: "近三年 arXiv", unique: "条去重",
-    searchPlaceholder: "搜索标题、作者、方向、专题、主题或会议", sort: "排序方式", sortLatest: "最新优先", sortOldest: "最早优先", sortTitle: "标题 A–Z",
+    searchPlaceholder: "标题、arXiv 编号、作者或主题", sort: "排序方式", sortLatest: "最新优先", sortOldest: "最早优先", sortTitle: "标题 A–Z",
     year: "年份", venue: "会议", track: "一级研究方向", subcategory: "二级子领域", specialty: "三级研究专题", chooseTrack: "请先选择一级研究方向，再查看二级子领域。", chooseSubcategory: "请选择二级子领域，再查看三级专题。", sourceTier: "来源层级", all: "全部", results: "篇匹配论文", showing: "当前显示", loadMore: "再加载 120 篇",
     official: "官方", publisher: "出版社", index: "文献索引", arxiv: "arXiv", paper: "论文", abstract: "摘要页", source: "来源", pdf: "PDF", code: "代码", leafCatalog: "最细目录", save: "加入阅读清单", remove: "从阅读清单移除",
     emptyTitle: "当前视图没有匹配论文。", emptyLead: "请放宽筛选条件，或返回完整目录。", exportNote: "arXiv 提供作者时会随结果导出；顶会层缺失的作者信息不会被推测或补造。",
-    directionKicker: "研究地图", directionTitle: "九个一级方向，按研究问题逐级定位论文。", directionLead: "展开任一二级子领域即可查看三级专题，并直接打开精确归入该路径的论文。",
+    directionKicker: "研究地图", directionTitle: "按研究方向找论文", directionLead: "展开任一二级子领域即可查看三级专题，并直接打开精确归入该路径的论文。",
     pipeline: "研究流程", subfieldMap: "二级 → 三级分类图", specialtyCount: "个最细目录", conferenceLayer: "顶会", arxivLayer: "arXiv 近三年", openConference: "打开顶会论文", openArxiv: "打开近三年 arXiv",
-    policyKicker: "普查契约", policyTitle: "足够透明以供审查，足够稳定以便复现。", policyLead: "完整性以公开的操作性边界衡量，而不是声称覆盖所有人可能称为具身智能的论文。", readMethod: "阅读完整方法",
+    policyKicker: "索引方法", policyTitle: "来源与收录范围", policyLead: "合并视图按归一化标题去重，优先展示会议记录。需要核实录用信息时，请分别查看原始来源。", readMethod: "阅读完整方法",
     policyOneTitle: "两个明确窗口", policyOneBody: "滚动五年顶会普查，以及滚动三年 arXiv 日期窗口。",
     policyTwoTitle: "可复现发现", policyTwoBody: "十个固定顶会索引与 arXiv cs.RO 全部候选收集并行维护。",
     policyThreeTitle: "确定性分类", policyThreeBody: "公开规则为每篇论文分配“方向 → 子领域 → 专题”路径；证据不足时诚实保留为“待审专题”。",
@@ -49,6 +45,7 @@ const I18N = {
   }
 };
 
+let comparison;
 const PAGE_SIZE = 120;
 const STORAGE_KEY = "embodied-ai-reading-list-v1";
 const $ = (selector) => document.querySelector(selector);
@@ -58,9 +55,17 @@ const paperKey = (paper) => `${paper.year}::${paper.venue}::${paper.title}`;
 const normalizedTitle = (title) => String(title).toLocaleLowerCase().replaceAll("π", "pi").replace(/[^a-z0-9]+/g, " ").trim();
 const slugify = (value) => String(value).toLocaleLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
+function readSetting(key) {
+  try { return localStorage.getItem(key); } catch { return null; }
+}
+
+function saveSetting(key, value) {
+  try { localStorage.setItem(key, value); return true; } catch { return false; }
+}
+
 function loadSaved() {
   try {
-    const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    const stored = JSON.parse(readSetting(STORAGE_KEY) || "[]");
     return new Set(Array.isArray(stored) ? stored : []);
   } catch (_) {
     return new Set();
@@ -70,7 +75,7 @@ function loadSaved() {
 const state = {
   conferencePapers: [], arxivPapers: [], papers: [], catalog: null, arxivCatalog: null,
   freshness: null,
-  language: localStorage.getItem("language") || "en", corpus: "all",
+  language: readSetting("language") === "zh" ? "zh" : "en", corpus: "all",
   year: "all", venue: "all", track: "all", subcategory: "all", specialty: "all", source: "all", query: "", sort: "latest",
   view: "all", visible: PAGE_SIZE, saved: loadSaved()
 };
@@ -140,7 +145,7 @@ function taxonomyHref(paper, depth = 3) {
 }
 
 function leafCatalogHref(paper) {
-  return `papers/taxonomy/${slugify(paper.track)}/${slugify(paper.subcategory)}/${slugify(paper.specialty)}/`;
+  return `https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/tree/main/papers/taxonomy/${slugify(paper.track)}/${slugify(paper.subcategory)}/${slugify(paper.specialty)}/`;
 }
 
 function counts(items, field) {
@@ -158,6 +163,7 @@ function basePapers() {
 }
 
 function applyLanguage() {
+  comparison?.renderActions();
   document.documentElement.lang = state.language === "zh" ? "zh-CN" : "en";
   document.title = state.language === "zh" ? "具身智能 · 科研工作台" : "Embodied AI · Research Workbench";
   document.querySelectorAll("[data-i18n]").forEach((node) => { node.textContent = label(node.dataset.i18n); });
@@ -279,12 +285,25 @@ function renderFilters() {
   }).join("");
 }
 
+// Build bilingual search text only for rows that survive the active facets.
+const searchIndex = new WeakMap();
+const preprintIds = new Map();
+function searchText(paper) {
+  if (searchIndex.has(paper)) return searchIndex.get(paper);
+  const track = state.catalog.taxonomy.tracks[paper.track];
+  const sub = track?.subcategories[paper.subcategory];
+  const tags = TaxonomyFilters.fields.flatMap(field =>
+    (paper[field] || []).flatMap(tag => [tag, state.catalog.taxonomy.facets[field][tag]?.name_zh]));
+  const text = [paper.title, paper.arxiv_id, paper.corpus === "conference" ? preprintIds.get(normalizedTitle(paper.title)) : "", paper.paper_url, ...(paper.authors || []), paper.topic,
+    paper.track, state.catalog.track_meta[paper.track]?.name_zh, paper.subcategory, sub?.name_zh,
+    paper.specialty, sub?.specialties?.[paper.specialty]?.name_zh, paper.venue, ...tags].join(" ").toLowerCase();
+  searchIndex.set(paper, text);
+  return text;
+}
+
 function filteredPapers() {
-  const query = state.query.trim().toLocaleLowerCase();
+  const query = state.query.trim().toLowerCase();
   const items = basePapers().filter((paper) => {
-    const authors = (paper.authors || []).join(" ");
-    const tags = TaxonomyFilters.fields.flatMap((field) => (paper[field] || []).flatMap((tag) => [tag, facetName(field, tag)])).join(" ");
-    const haystack = `${paper.title} ${authors} ${paper.topic} ${paper.track} ${trackName(paper.track)} ${paper.subcategory} ${subcategoryName(paper.track, paper.subcategory)} ${paper.specialty} ${specialtyName(paper.track, paper.subcategory, paper.specialty)} ${paper.venue} ${tags}`.toLocaleLowerCase();
     return (state.view === "all" || state.saved.has(paperKey(paper))) &&
       (state.year === "all" || String(paper.year) === String(state.year)) &&
       (state.venue === "all" || paper.venue === state.venue) &&
@@ -293,13 +312,13 @@ function filteredPapers() {
       (state.specialty === "all" || paper.specialty === state.specialty) &&
       (state.source === "all" || paper.source_type === state.source) &&
       TaxonomyFilters.matches(paper, state) &&
-      (!query || haystack.includes(query));
+      (!query || searchText(paper).includes(query));
   });
   return items.sort((a, b) => {
     if (state.sort === "oldest") return a.year - b.year || a.title.localeCompare(b.title);
     if (state.sort === "title") return a.title.localeCompare(b.title);
-    const dateA = a.published || `${a.year}-12-31`;
-    const dateB = b.published || `${b.year}-12-31`;
+    const dateA = a.published || String(a.year);
+    const dateB = b.published || String(b.year);
     return dateB.localeCompare(dateA) || a.title.localeCompare(b.title);
   });
 }
@@ -329,15 +348,16 @@ function renderPapers() {
       ? `<a class="primary-link" href="${escapeHtml(paper.paper_url)}" target="_blank" rel="noopener">${label("abstract")} ↗</a><a href="${escapeHtml(paper.pdf_url)}" target="_blank" rel="noopener">${label("pdf")} ↗</a>`
       : `<a class="primary-link" href="${escapeHtml(paper.paper_url)}" target="_blank" rel="noopener">${label("paper")} ↗</a><a href="${escapeHtml(paper.official_url)}" target="_blank" rel="noopener">${label("source")} ↗</a>${code}`;
     return `<article class="paper-row" role="row">
-      <div role="cell"><button class="save-button" type="button" data-save-key="${escapeHtml(key)}" aria-pressed="${saved}" aria-label="${escapeHtml(saved ? label("remove") : label("save"))}" title="${escapeHtml(saved ? label("remove") : label("save"))}"><span aria-hidden="true">${saved ? "●" : "○"}</span></button></div>
+      <div role="cell"><button class="save-button" type="button" data-save-key="${escapeHtml(key)}" aria-pressed="${saved}" aria-label="${escapeHtml(saved ? label("remove") : label("save"))}" title="${escapeHtml(saved ? label("remove") : label("save"))}"><svg width="14" height="17" viewBox="0 0 16 20" aria-hidden="true"><path d="M2 2h12v16l-6-4-6 4Z" stroke="currentColor" fill="${saved ? "currentColor" : "none"}" stroke-width="1.6"/></svg></button></div>
       <div class="paper-identity" role="cell"><a href="${escapeHtml(paper.paper_url)}" target="_blank" rel="noopener"><strong>${escapeHtml(paper.title)}</strong></a><span class="paper-taxonomy">${taxonomy}</span><span class="paper-detail">${escapeHtml(paper.topic)}${authors}</span>${annotations}</div>
       <div class="paper-year" role="cell"><span class="mobile-label">${label("year")}</span>${paper.published || paper.year}</div>
       <div class="paper-venue" role="cell"><span class="mobile-label">${label("venue")}</span><strong>${escapeHtml(paper.venue)}</strong></div>
       <div class="paper-source" role="cell"><span class="mobile-label">${label("sourceTier")}</span><a href="${escapeHtml(paper.official_url)}" target="_blank" rel="noopener"><i class="tier-dot ${escapeHtml(paper.source_type)}"></i>${sourceName(paper.source_type)}</a></div>
-      <div class="paper-links" role="cell"><a href="${escapeHtml(leafCatalogHref(paper))}">${label("leafCatalog")} ↗</a>${links}</div>
+      <div class="paper-links" role="cell"><a href="${escapeHtml(leafCatalogHref(paper))}">${label("leafCatalog")} ↗</a>${links}${comparison?.rowButton(paper) || ""}</div>
     </article>`;
   }).join("");
   $("#paper-grid").innerHTML = header + rows;
+  window.WorkbenchUI?.render(items);
   renderSavedCounts();
 }
 
@@ -349,7 +369,7 @@ function renderAll() {
   renderPapers();
 }
 
-function updateUrl() {
+function viewUrl() {
   if (!state.catalog) return;
   const params = new URLSearchParams();
   if (state.corpus !== "all") params.set("corpus", state.corpus);
@@ -365,7 +385,13 @@ function updateUrl() {
   if (state.language !== "en") params.set("lang", state.language);
   for (const field of facetFields) if (state[field] !== "all") params.set(field, state[field]);
   const query = params.toString();
-  history.replaceState(null, "", `${location.pathname}${query ? `?${query}` : ""}${location.hash}`);
+  const base = location.protocol === "file:" ? "https://lgangwei.github.io/Embodied-AI-Paper-Analysis/" : location.pathname;
+  return `${base}${query ? `?${query}` : ""}${location.hash}`;
+}
+
+function updateUrl() {
+  if (!state.catalog || location.protocol === "file:") return;
+  history.replaceState(null, "", viewUrl());
 }
 
 function readUrlState() {
@@ -429,7 +455,7 @@ function toggleSaved(key) {
     state.saved.add(key);
     showToast(label("saved"));
   }
-  localStorage.setItem(STORAGE_KEY, JSON.stringify([...state.saved]));
+  saveSetting(STORAGE_KEY, JSON.stringify([...state.saved]));
   renderPapers();
 }
 
@@ -468,27 +494,32 @@ function exportCsv() {
 
 async function shareView() {
   updateUrl();
+  const url = location.protocol === "file:" ? viewUrl() : location.href;
   try {
-    await navigator.clipboard.writeText(location.href);
+    await navigator.clipboard.writeText(url);
   } catch (_) {
     const input = document.createElement("textarea");
-    input.value = location.href;
+    input.value = url;
     input.style.position = "fixed";
     input.style.opacity = "0";
     document.body.appendChild(input);
     input.select();
-    document.execCommand("copy");
+    const success = document.execCommand("copy");
     input.remove();
+    if (!success) { window.prompt(label("shareView"), url); return; }
   }
   showToast(label("copied"));
 }
 
 async function initialize() {
-  const storedTheme = localStorage.getItem("theme");
+  const storedTheme = readSetting("theme");
   const preferredDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
   document.documentElement.dataset.theme = storedTheme || (preferredDark ? "dark" : "light");
   try {
-    const [conferenceResponse, arxivResponse, freshnessResponse] = await Promise.all([fetch("data/papers.json"), fetch("data/arxiv_recent.json"), fetch("data/catalog_status.json")]);
+    const read = window.readCatalogFile || fetch;
+    const [conferenceResponse, arxivResponse, freshnessResponse] = await Promise.all([
+      read("data/papers.json"), read("data/arxiv_recent.json"), read("data/catalog_status.json")
+    ]);
     if (!conferenceResponse.ok || !arxivResponse.ok || !freshnessResponse.ok) throw new Error(`HTTP ${conferenceResponse.status}/${arxivResponse.status}/${freshnessResponse.status}`);
     state.catalog = await conferenceResponse.json();
     state.arxivCatalog = await arxivResponse.json();
@@ -501,16 +532,30 @@ async function initialize() {
     }
     state.conferencePapers = state.catalog.papers.map((paper) => ({ ...paper, corpus: "conference" }));
     state.arxivPapers = state.arxivCatalog.papers.map((paper) => ({ ...paper, corpus: "arxiv" }));
+    for (const paper of state.arxivPapers) {
+      const title = normalizedTitle(paper.title);
+      preprintIds.set(title, (preprintIds.get(title) || "") + " " + paper.arxiv_id);
+    }
     state.papers = combinedUniquePapers();
+    comparison = window.PaperComparison?.mount({
+      records: [...state.conferencePapers, ...state.arxivPapers],
+      language: () => state.language, updated: state.freshness.documents_updated_on,
+      fields: TaxonomyFilters.fields, label, facetName, trackName, subcategoryName, specialtyName,
+      sourceName, escapeHtml, readSetting, saveSetting, showToast, downloadFile,
+    });
     refreshSnapshotLabels();
     readUrlState();
+    window.WorkbenchUI?.init();
     applyLanguage();
   } catch (error) {
+    $("#load-status").hidden = false;
+    $("#load-status").textContent = "Catalog unavailable · 索引暂时无法加载";
     $("#paper-grid").innerHTML = `<div class="empty-state"><strong>Catalog unavailable</strong><p>${escapeHtml(error.message)}</p></div>`;
   }
 }
 
 document.addEventListener("click", (event) => {
+  if (!state.papers.length) return;
   const directionButton = event.target.closest("[data-direction]");
   if (directionButton) {
     resetFacets();
@@ -557,13 +602,16 @@ $("#header-saved").addEventListener("click", () => { setView("saved"); $("#resea
 $("#share-view").addEventListener("click", shareView);
 $("#export-markdown").addEventListener("click", exportMarkdown);
 $("#export-csv").addEventListener("click", exportCsv);
-$("#language-toggle").addEventListener("click", () => { state.language = state.language === "en" ? "zh" : "en"; localStorage.setItem("language", state.language); applyLanguage(); });
-$("#theme-toggle").addEventListener("click", () => { const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = next; localStorage.setItem("theme", next); });
+$("#language-toggle").addEventListener("click", () => { state.language = state.language === "en" ? "zh" : "en"; saveSetting("language", state.language); applyLanguage(); });
+$("#theme-toggle").addEventListener("click", () => { const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = next; saveSetting("theme", next); });
 document.addEventListener("keydown", (event) => {
+  if ($("#paper-comparison")?.open) return;
+  if (!state.papers.length) return;
   const isTyping = ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName);
   if (((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") || (event.key === "/" && !isTyping)) {
     event.preventDefault();
     $("#paper-search").focus();
+    $("#paper-search").scrollIntoView({ block: "center" });
   }
   if (event.key === "Escape" && document.activeElement === $("#paper-search")) {
     state.query = "";

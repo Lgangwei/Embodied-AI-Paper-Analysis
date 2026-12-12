@@ -15,7 +15,7 @@
 
 ## 快速入口
 
-在线入口需此仓库启用 GitHub Pages。也可在仓库根目录运行 `python3 -m http.server 8000`，再访问 `http://localhost:8000/?lang=zh`。
+**[打开论文工作台](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?lang=zh)** · [打开学习地图](https://lgangwei.github.io/Embodied-AI-Zero-to-Hero/index_cn/)。点击年份或专题筛选，跨搜索选择 2–4 篇论文，查看差异并导出比较表。
 
 | 目标 | 入口 |
 |---|---|
@@ -240,6 +240,10 @@
 - “完整”指覆盖公开、可复现的操作性边界，不声称具身智能存在无争议的语义全集。
 
 ## 科研工作台能力
+
+按标题、作者或 arXiv 编号检索。点论文旁的「+ 对比」，换一个搜索词继续添加，点「对比」查看来源、分类依据、标签和可用摘要。可只看不同项并导出 Markdown。对比与阅读清单仅保存在当前浏览器。
+
+在仓库根目录运行 `python3 scripts/build_offline.py`，打开 `dist/Embodied-AI-Papers.html` 即可离线检索和比较。论文全文、GitHub 目录和学习站仍需联网。也可运行 `python3 -m http.server 8000`，访问 `http://localhost:8000/?lang=zh`。
 
 - 9 个一级方向、42 个二级子领域和 168 个最细目录逐级导航；
 - 顶会、arXiv 与合并去重三种研究层切换；

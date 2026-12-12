@@ -116,3 +116,18 @@ test("freshness label separates document sync and source snapshot dates", async 
   assert(text.includes("arXiv 快照：" + arxiv.as_of));
   assert(text.includes("不代表全网所有论文"));
 });
+
+test("search locates an arXiv identifier and Chinese tags even on the English page", async () => {
+  const app = await workbench("?q=2612.14623");
+  assert(app.run('filteredPapers().some(p => p.title.includes("DexCoRe"))'));
+  app.run('state.query = "灵巧手重定向"');
+  assert(app.run('filteredPapers().some(p => p.title.includes("SPIDER"))'));
+  app.run('state.query = "Hand Retargeting"; state.language = "zh"');
+  assert(app.run('filteredPapers().some(p => p.title.includes("SPIDER"))'));
+});
+
+test("the offline workbench shares a public query URL without local file paths", async () => {
+  const app = await workbench("?q=DexCoRe&lang=zh");
+  app.run('location.protocol="file:"; location.pathname="/private/course.html"');
+  assert.equal(app.run("viewUrl()"),"https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?q=DexCoRe&lang=zh");
+});

@@ -15,6 +15,9 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/taxonomy-filters.js" defer></script>
+  <link rel="stylesheet" href="assets/comparison.css">
+  <script src="assets/comparison.js" defer></script>
+  <script src="assets/workbench.js" defer></script>
   <script src="assets/app.js" defer></script>
 </head>
 <body>
@@ -23,17 +26,18 @@
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#top" aria-label="Embodied AI Research Index home">
-        <span class="brand-signal" aria-hidden="true"></span>
+        <svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" class="index-mark"><path d="m3 22 15 8 15-8M3 16l15 8 15-8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m2 10 16-8 16 8-16 8z" fill="currentColor"/></svg>
         <span class="brand-copy"><strong>Embodied AI</strong><small>Research Index</small></span>
       </a>
       <nav class="primary-nav" aria-label="Primary navigation">
-        <a href="#research-workbench" data-i18n="navWorkbench">Workbench</a>
+        <a href="#top" data-i18n="navWorkbench">Workbench</a>
         <a href="#directions" data-i18n="navDirections">Research map</a>
         <a href="#policy" data-i18n="navPolicy">Method</a>
+        <a class="course-link" href="https://lgangwei.github.io/Embodied-AI-Zero-to-Hero/" data-i18n="course">Learning map ↗</a>
       </nav>
       <div class="header-actions">
         <button class="header-reading-list" id="header-saved" type="button">
-          <span aria-hidden="true">⌑</span><span data-i18n="readingList">Reading list</span><strong id="saved-count">0</strong>
+          <svg width="15" height="18" viewBox="0 0 16 20" aria-hidden="true"><path d="M2 2h12v16l-6-4-6 4Z" stroke="currentColor" fill="none" stroke-width="1.6"/></svg><span data-i18n="readingList">Reading list</span><strong id="saved-count">0</strong>
         </button>
         <a class="github-link" href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis" target="_blank" rel="noopener">GitHub ↗</a>
         <button class="icon-button language-button" id="language-toggle" type="button" aria-label="Switch language">中文</button>
@@ -43,74 +47,57 @@
   </header>
 
   <main id="top">
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span aria-hidden="true"></span><span data-i18n="eyebrow">Conference + arXiv census · index synced 2026-12-12</span></p>
-        <h1 id="hero-title"><span data-i18n="heroLineOne">Research the field.</span><em data-i18n="heroLineTwo">Not the feed.</em></h1>
-        <p class="hero-lead" data-i18n="heroLead">A bilingual, source-aware workbench for tracing the papers, pipelines, and research directions shaping embodied intelligence.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#research-workbench" data-i18n="openWorkbench">Open research workbench</a>
-          <a class="button" href="papers/README.md" data-i18n="browseMarkdown">Browse Markdown index</a>
-          <a class="button" href="dexterous-retargeting-contact.html" data-i18n="dexterityFocus">Contact, dexterity &amp; retargeting</a>
+    <section class="workbench shell" id="research-workbench" aria-labelledby="hero-title">
+      <div class="discovery">
+        <div class="search-intro">
+          <p class="eyebrow"><span aria-hidden="true"></span><span data-i18n="eyebrow">Conference + arXiv census · index synced 2026-12-12</span></p>
+          <h1 id="hero-title" data-i18n="catalogTitle">Embodied AI papers</h1>
+          <form inert class="search-box" id="paper-form" role="search">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input id="paper-search" disabled type="search" autocomplete="off" aria-label="Search papers" data-i18n-placeholder="searchPlaceholder" placeholder="Title, arXiv ID, author or topic">
+            <kbd>/</kbd>
+            <button type="submit" data-i18n="search">Search</button>
+          </form>
+          <div class="quick-topics">
+            <button type="button" data-quick="related_topics" data-value="Hand Retargeting" data-i18n="hands">Hand retargeting</button>
+            <button type="button" data-quick="related_topics" data-value="Contact-rich" data-i18n="contact">Contact-rich</button>
+            <button type="button" data-quick="method_tags" data-value="Flow Matching">Flow Matching</button>
+            <button type="button" data-quick="query" data-value="VLA">VLA</button>
+            <a href="dexterous-retargeting-contact.html" data-i18n="dexterityFocus">Dexterity collection ↗</a>
+          </div>
         </div>
-        <p class="hero-note"><span class="status-dot" aria-hidden="true"></span><span data-i18n="heroNote">Systematic census under an explicit, auditable boundary. Every record includes an online paper and provenance link.</span></p>
-        <p class="hero-note" id="freshness-note" aria-live="polite"></p>
-        <a href="docs/coverage-report.md" data-i18n="coverageReport">Freshness and coverage report</a>
+        <div class="year-panel">
+          <div class="year-copy">
+            <strong id="paper-count">31499</strong><span data-i18n="researchRecords">unique papers</span>
+            <a href="#policy" data-i18n="scope">Coverage ↓</a>
+          </div>
+          <div class="year-chart" id="year-chart" aria-label="Publication years"></div>
+        </div>
       </div>
-
-      <aside class="scope-panel" aria-label="Catalog scope">
-        <div class="scope-heading"><span data-i18n="scope">Research corpus</span><strong data-i18n="audited">AUDITED</strong></div>
-        <div class="scope-primary"><strong id="paper-count">31499</strong><span data-i18n="researchRecords">unique research records</span></div>
-        <div class="scope-grid">
-          <div><strong id="conference-count">5124</strong><span data-i18n="conferencePapers">conference papers</span></div>
-          <div><strong id="arxiv-count">28748</strong><span data-i18n="arxivPapers">recent arXiv</span></div>
-          <div><strong id="venue-count">10</strong><span data-i18n="venues">major venues</span></div>
-          <div><strong id="track-count">9</strong><span data-i18n="tracks">research tracks</span></div>
-          <div><strong id="subcategory-count">42</strong><span data-i18n="subfields">level-2 subfields</span></div>
-          <div><strong id="specialty-count">126</strong><span data-i18n="specialties">level-3 specialties</span></div>
-          <div><strong id="arxiv-candidate-count">36,469</strong><span data-i18n="arxivCandidates">arXiv candidates audited</span></div>
-          <div><strong>100%</strong><span data-i18n="linked">source linked</span></div>
-        </div>
-        <div class="scope-provenance" id="scope-provenance" aria-label="Source distribution"></div>
-      </aside>
-    </section>
-
-    <section class="signal-strip" aria-label="Research track summary">
-      <div class="shell track-ticker" id="track-ticker"></div>
-    </section>
-
-    <section class="workbench shell" id="research-workbench" aria-labelledby="catalog-title">
-      <div class="workbench-heading">
-        <div>
-          <p class="section-kicker" data-i18n="workbenchKicker">Research workbench</p>
-          <h2 id="catalog-title" data-i18n="catalogTitle">Move from discovery to a usable reading set.</h2>
-        </div>
-        <p data-i18n="catalogLead">Search the full corpus, inspect provenance, save a local reading list, and export the exact view you are using.</p>
-      </div>
-
-      <div class="workbench-toolbar" aria-label="Research utilities">
+      <div class="load-status" id="load-status" role="status">Loading the catalog… · 正在加载论文索引…</div>
+      <noscript><a href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/tree/main/papers">Browse on GitHub · 在 GitHub 阅读</a></noscript>
+      <div class="workbench-toolbar" inert aria-label="Research utilities">
         <div class="view-switch" role="group" aria-label="Catalog view">
           <button type="button" data-view="all" aria-pressed="true"><span data-i18n="allPapers">All papers</span></button>
           <button type="button" data-view="saved" aria-pressed="false"><span data-i18n="savedPapers">Reading list</span><strong id="toolbar-saved-count">0</strong></button>
         </div>
         <div class="utility-actions">
+          <button id="open-comparison" type="button" aria-haspopup="dialog" disabled>Compare</button>
           <button id="share-view" type="button"><span aria-hidden="true">↗</span><span data-i18n="shareView">Share view</span></button>
           <button id="export-markdown" type="button"><span aria-hidden="true">↓</span><span>Markdown</span></button>
           <button id="export-csv" type="button"><span aria-hidden="true">↓</span><span>CSV</span></button>
         </div>
       </div>
 
+      <div class="refinements">
+        <button type="button" id="mobile-filters" aria-controls="filter-panel" aria-expanded="false" data-i18n="filters">Filters</button>
+        <div id="active-filters"></div>
+      </div>
       <div class="workbench-layout">
-        <aside class="filter-panel" aria-label="Catalog filters">
+        <aside class="filter-panel" id="filter-panel" aria-label="Catalog filters">
           <div class="filter-panel-head"><strong data-i18n="filters">Filters</strong><button id="clear-filters" type="button" data-i18n="reset">Reset</button></div>
 
           <fieldset class="filter-group corpus-group"><legend data-i18n="corpus">Research layer</legend><div class="chip-list stacked" id="corpus-filters"></div></fieldset>
-
-          <label class="search-box" for="paper-search">
-            <span aria-hidden="true">⌕</span>
-            <input id="paper-search" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="Search title, topic, venue">
-            <kbd>/</kbd>
-          </label>
 
           <label class="sort-control" for="sort-select">
             <span data-i18n="sort">Sort order</span>
@@ -127,12 +114,13 @@
           <fieldset class="filter-group taxonomy-filter"><legend data-i18n="subcategory">Subfield · Level 2</legend><div class="chip-list stacked" id="subcategory-filters"></div></fieldset>
           <fieldset class="filter-group taxonomy-filter"><legend data-i18n="specialty">Specialty · Level 3</legend><div class="chip-list stacked" id="specialty-filters"></div></fieldset>
           <div id="facet-filters"></div>
-          <p class="filter-hint"><a href="docs/taxonomy-guide.md" data-i18n="taxonomyGuide">Classification guide</a> · <a href="papers/classification-review/README.md" data-i18n="reviewQueue">Review queue</a></p>
+          <p class="filter-hint"><a href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/blob/main/docs/taxonomy-guide.md" data-i18n="taxonomyGuide">Classification guide</a> · <a href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/blob/main/papers/classification-review/README.md" data-i18n="reviewQueue">Review queue</a></p>
           <fieldset class="filter-group" id="source-filters"><legend data-i18n="sourceTier">Source tier</legend><div class="chip-list stacked" id="source-type-filters"></div></fieldset>
+          <button id="close-filters" type="button" data-i18n="showResults">Show results</button>
         </aside>
 
         <div class="results-panel">
-          <div class="results-bar">
+          <div class="results-bar" id="results" tabindex="-1">
             <p aria-live="polite"><strong id="result-count">31499</strong> <span data-i18n="results">matching papers</span><span class="result-divider">·</span><span data-i18n="showing">showing</span> <strong id="showing-count">120</strong></p>
             <div class="source-legend" aria-label="Source tier legend">
               <span><i class="tier-dot official"></i><span data-i18n="official">Official</span></span>
@@ -162,6 +150,7 @@
           </div>
           <p data-i18n="directionLead">Use the map to move from a scientific question to the relevant five-year literature, with coverage visible before you open the catalog.</p>
         </div>
+        <div class="track-ticker" id="track-ticker"></div>
         <div class="direction-grid" id="direction-grid"></div>
       </div>
     </section>
@@ -169,23 +158,43 @@
     <section class="policy shell" id="policy" aria-labelledby="policy-title">
       <div class="policy-copy">
         <p class="section-kicker" data-i18n="policyKicker">Census contract</p>
-        <h2 id="policy-title" data-i18n="policyTitle">Transparent enough to inspect. Stable enough to reproduce.</h2>
-        <p data-i18n="policyLead">Completeness is measured against a published operational boundary—not an undefined claim to every paper anyone might call Embodied AI.</p>
-        <a href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis#census-policy--普查规则" target="_blank" rel="noopener"><span data-i18n="readMethod">Read the full methodology</span> ↗</a>
+        <h2 id="policy-title" data-i18n="policyTitle">Sources and coverage</h2>
+        <p data-i18n="policyLead">The combined view groups normalized titles and prefers conference records. Check each source separately for publication evidence.</p>
+        <p id="freshness-note" aria-live="polite"></p>
+        <a href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/blob/main/docs/coverage-report.md" data-i18n="coverageReport">Freshness and coverage report</a> ·
+        <a href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis#classification-and-completeness-boundary" target="_blank" rel="noopener"><span data-i18n="readMethod">Read the full methodology</span> ↗</a>
       </div>
+      <div>
+      <aside class="scope-panel" aria-label="Catalog scope">
+        <div class="scope-heading"><span data-i18n="scope">Research corpus</span><strong data-i18n="audited">AUDITED</strong></div>
+
+        <div class="scope-grid">
+          <div><strong id="conference-count">5124</strong><span data-i18n="conferencePapers">conference papers</span></div>
+          <div><strong id="arxiv-count">28748</strong><span data-i18n="arxivPapers">recent arXiv</span></div>
+          <div><strong id="venue-count">10</strong><span data-i18n="venues">major venues</span></div>
+          <div><strong id="track-count">9</strong><span data-i18n="tracks">research tracks</span></div>
+          <div><strong id="subcategory-count">42</strong><span data-i18n="subfields">level-2 subfields</span></div>
+          <div><strong id="specialty-count">126</strong><span data-i18n="specialties">level-3 specialties</span></div>
+          <div><strong id="arxiv-candidate-count">36,469</strong><span data-i18n="arxivCandidates">arXiv candidates audited</span></div>
+          <div><strong>100%</strong><span data-i18n="linked">source linked</span></div>
+        </div>
+        <div class="scope-provenance" id="scope-provenance" aria-label="Source distribution"></div>
+      </aside>
+
       <ol class="policy-list">
         <li><span>01</span><div><strong data-i18n="policyOneTitle">Rolling five-year window</strong><p data-i18n="policyOneBody">Conference years 2022 through 2026, inclusive.</p></div></li>
         <li><span>02</span><div><strong data-i18n="policyTwoTitle">Reproducible discovery</strong><p data-i18n="policyTwoBody">Ten fixed venues are searched through conference-indexed metadata with the query “robot”.</p></div></li>
         <li><span>03</span><div><strong data-i18n="policyThreeTitle">Deterministic admission</strong><p data-i18n="policyThreeBody">Title taxonomy, medical exclusions, normalized-title deduplication, and one primary direction per paper.</p></div></li>
         <li><span>04</span><div><strong data-i18n="policyFourTitle">Tiered provenance</strong><p data-i18n="policyFourBody">Every row links a paper plus an official, publisher, or bibliographic source whose tier is shown honestly.</p></div></li>
       </ol>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-inner">
       <p><strong>Embodied AI Research Index</strong><span data-i18n="footerLine">Open infrastructure for rigorous literature work.</span></p>
-      <div><a href="README.md">README</a><a href="CONTRIBUTING.md" data-i18n="contribute">Contribute</a><a href="data/papers.json">Conference JSON</a><a href="data/arxiv_recent.json">arXiv JSON</a><a href="mailto:Steven.LI@connect.hku.hk">Contact</a></div>
+      <div><a href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/blob/main/README.md">README</a><a href="https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/blob/main/CONTRIBUTING.md" data-i18n="contribute">Contribute</a><a href="data/papers.json">Conference JSON</a><a href="data/arxiv_recent.json">arXiv JSON</a><a href="mailto:Steven.LI@connect.hku.hk">Contact</a></div>
     </div>
   </footer>
 

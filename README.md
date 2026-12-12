@@ -15,7 +15,7 @@
 
 ## Start here
 
-Hosted links require GitHub Pages to be enabled for this repository. To use the workbench locally, run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`.
+**[Open the paper workbench](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/)** · [Learning map](https://lgangwei.github.io/Embodied-AI-Zero-to-Hero/). Pick a year or topic, select 2–4 papers across searches and export their differences.
 
 | Goal | Entry point |
 |---|---|
@@ -240,6 +240,10 @@ Every workbench paper row exposes a clickable taxonomy breadcrumb and a direct l
 - Completeness is relative to the published operational boundary, not an undefined universal ontology of Embodied AI.
 
 ## Research workbench capabilities
+
+Search by title, author or arXiv ID. Add papers across searches with Compare, then inspect source links, classification evidence, tags and available abstracts. Show only differences or export the comparison as Markdown. Selections and saved papers stay in your browser.
+
+Run `python3 scripts/build_offline.py` and open `dist/Embodied-AI-Papers.html` for offline search and comparison. Full papers, GitHub directories and the course require internet access. To serve locally, run `python3 -m http.server 8000` and open `http://localhost:8000/`.
 
 - Progressive navigation across 9 directions, 42 subfields, and 168 leaf catalogs;
 - conference, arXiv, and combined-unique research layers;
