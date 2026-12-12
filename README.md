@@ -15,14 +15,14 @@
 
 ## Start here
 
-**[Open the paper workbench](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/)** · [Learning map](https://lgangwei.github.io/Embodied-AI-Zero-to-Hero/). Pick a year or topic, select 2–4 papers across searches and export their differences.
+**[Browse the catalog](papers/taxonomy/README.md)** · [Learning map](https://lgangwei.github.io/Embodied-AI-Zero-to-Hero/) · [Download ZIP](https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/archive/refs/heads/main.zip). In the extracted project, run `python3 scripts/build_offline.py` and open `dist/Embodied-AI-Papers.html` to search and compare 2–4 papers.
 
 | Goal | Entry point |
 |---|---|
-| Search, filter, save, and export papers | [Interactive research workbench](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/#research-workbench) |
+| Search, filter, save, and export papers | [Workbench guide](#research-workbench-capabilities) |
 | Browse from nine directions to the finest specialty | [Three-level taxonomy](papers/taxonomy/README.md) |
 | Browse the five-year conference layer | [Conference paper overview](papers/README.md) |
-| Contact methods, dexterous manipulation, and retargeting | [Complete focused catalog](papers/focus/dexterous-retargeting-contact/README.md) · [Conference sources](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv sources](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [Interactive view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |
+| Contact methods, dexterous manipulation, and retargeting | [Complete focused catalog](papers/focus/dexterous-retargeting-contact/README.md) · [Conference sources](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv sources](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [CSV](data/dexterous-retargeting-contact.csv) |
 | Cross-topic retargeting, evidence and review | [Topic views](papers/topics/README.md) · [Classification guide](docs/taxonomy-guide.md) · [Review queue](papers/classification-review/README.md) |
 | Check changes, actual freshness, and coverage boundaries | [Latest update highlights](docs/catalog-refresh-2026-12-12-highlights.md) · [Freshness and coverage report](docs/coverage-report.md) |
 | Use machine-readable data | [`papers.json`](data/papers.json) · [`arxiv_recent.json`](data/arxiv_recent.json) |
@@ -52,7 +52,7 @@ What is the primary contribution to policy learning & embodied foundation models
 
 **Research pipeline:** Observations → Learning → Policy → Actions
 
-[Open combined paper view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Policy%20Learning%20%26%20Embodied%20Foundation%20Models#research-workbench) · [Conference catalog](papers/tracks/policy-learning-embodied-foundation-models.md) · [arXiv catalog](papers/arxiv/policy-learning-embodied-foundation-models/README.md)
+[Conference catalog](papers/tracks/policy-learning-embodied-foundation-models.md) · [arXiv catalog](papers/arxiv/policy-learning-embodied-foundation-models/README.md)
 
 | Level-2 subfield | Conference | arXiv | Level-3 specialty paper catalogs |
 |---|---:|---:|---|
@@ -71,7 +71,7 @@ What is the primary contribution to arm & general object manipulation?
 
 **Research pipeline:** Objects → Task constraints → Planning → Manipulation
 
-[Open combined paper view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Arm%20%26%20General%20Object%20Manipulation#research-workbench) · [Conference catalog](papers/tracks/arm-general-object-manipulation.md) · [arXiv catalog](papers/arxiv/arm-general-object-manipulation/README.md)
+[Conference catalog](papers/tracks/arm-general-object-manipulation.md) · [arXiv catalog](papers/arxiv/arm-general-object-manipulation/README.md)
 
 | Level-2 subfield | Conference | arXiv | Level-3 specialty paper catalogs |
 |---|---:|---:|---|
@@ -89,7 +89,7 @@ What is the primary contribution to dexterous hands, retargeting & teleoperation
 
 **Research pipeline:** Human or robot observations → Interaction representation → Hand mapping and control → Dexterous execution
 
-[Open combined paper view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Dexterous%20Hands%2C%20Retargeting%20%26%20Teleoperation#research-workbench) · [Conference catalog](papers/tracks/dexterous-hands-retargeting-teleoperation.md) · [arXiv catalog](papers/arxiv/dexterous-hands-retargeting-teleoperation/README.md)
+[Conference catalog](papers/tracks/dexterous-hands-retargeting-teleoperation.md) · [arXiv catalog](papers/arxiv/dexterous-hands-retargeting-teleoperation/README.md)
 
 | Level-2 subfield | Conference | arXiv | Level-3 specialty paper catalogs |
 |---|---:|---:|---|
@@ -108,7 +108,7 @@ What is the primary contribution to navigation, localization & multi-robot coord
 
 **Research pipeline:** Sensor data → Maps and goals → Planning → Navigation
 
-[Open combined paper view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Navigation%2C%20Localization%20%26%20Multi-robot%20Coordination#research-workbench) · [Conference catalog](papers/tracks/navigation-localization-multi-robot-coordination.md) · [arXiv catalog](papers/arxiv/navigation-localization-multi-robot-coordination/README.md)
+[Conference catalog](papers/tracks/navigation-localization-multi-robot-coordination.md) · [arXiv catalog](papers/arxiv/navigation-localization-multi-robot-coordination/README.md)
 
 | Level-2 subfield | Conference | arXiv | Level-3 specialty paper catalogs |
 |---|---:|---:|---|
@@ -126,7 +126,7 @@ What is the primary contribution to legged locomotion & whole-body control?
 
 **Research pipeline:** Motion references → Contact and terrain → Whole-body control → Locomotion
 
-[Open combined paper view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Legged%20Locomotion%20%26%20Whole-body%20Control#research-workbench) · [Conference catalog](papers/tracks/legged-locomotion-whole-body-control.md) · [arXiv catalog](papers/arxiv/legged-locomotion-whole-body-control/README.md)
+[Conference catalog](papers/tracks/legged-locomotion-whole-body-control.md) · [arXiv catalog](papers/arxiv/legged-locomotion-whole-body-control/README.md)
 
 | Level-2 subfield | Conference | arXiv | Level-3 specialty paper catalogs |
 |---|---:|---:|---|
@@ -145,7 +145,7 @@ What is the primary contribution to perception, representation & state estimatio
 
 **Research pipeline:** Sensor observations → Representations → State estimation → Task information
 
-[Open combined paper view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Perception%2C%20Representation%20%26%20State%20Estimation#research-workbench) · [Conference catalog](papers/tracks/perception-representation-state-estimation.md) · [arXiv catalog](papers/arxiv/perception-representation-state-estimation/README.md)
+[Conference catalog](papers/tracks/perception-representation-state-estimation.md) · [arXiv catalog](papers/arxiv/perception-representation-state-estimation/README.md)
 
 | Level-2 subfield | Conference | arXiv | Level-3 specialty paper catalogs |
 |---|---:|---:|---|
@@ -164,7 +164,7 @@ What is the primary contribution to world models, planning & embodied reasoning?
 
 **Research pipeline:** Experience → Predictive models and knowledge → Reasoning and planning → Closed-loop decisions
 
-[Open combined paper view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=World%20Models%2C%20Planning%20%26%20Embodied%20Reasoning#research-workbench) · [Conference catalog](papers/tracks/world-models-planning-embodied-reasoning.md) · [arXiv catalog](papers/arxiv/world-models-planning-embodied-reasoning/README.md)
+[Conference catalog](papers/tracks/world-models-planning-embodied-reasoning.md) · [arXiv catalog](papers/arxiv/world-models-planning-embodied-reasoning/README.md)
 
 | Level-2 subfield | Conference | arXiv | Level-3 specialty paper catalogs |
 |---|---:|---:|---|
@@ -182,7 +182,7 @@ What is the primary contribution to data, simulation & evaluation?
 
 **Research pipeline:** Data or environments → Generation and validation → Experiments → Evidence
 
-[Open combined paper view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Data%2C%20Simulation%20%26%20Evaluation#research-workbench) · [Conference catalog](papers/tracks/data-simulation-evaluation.md) · [arXiv catalog](papers/arxiv/data-simulation-evaluation/README.md)
+[Conference catalog](papers/tracks/data-simulation-evaluation.md) · [arXiv catalog](papers/arxiv/data-simulation-evaluation/README.md)
 
 | Level-2 subfield | Conference | arXiv | Level-3 specialty paper catalogs |
 |---|---:|---:|---|
@@ -202,7 +202,7 @@ What is the primary contribution to robot hardware & systems?
 
 **Research pipeline:** Hardware and software requirements → Design → Integration → Deployment
 
-[Open combined paper view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?track=Robot%20Hardware%20%26%20Systems#research-workbench) · [Conference catalog](papers/tracks/robot-hardware-systems.md) · [arXiv catalog](papers/arxiv/robot-hardware-systems/README.md)
+[Conference catalog](papers/tracks/robot-hardware-systems.md) · [arXiv catalog](papers/arxiv/robot-hardware-systems/README.md)
 
 | Level-2 subfield | Conference | arXiv | Level-3 specialty paper catalogs |
 |---|---:|---:|---|
@@ -243,7 +243,7 @@ Every workbench paper row exposes a clickable taxonomy breadcrumb and a direct l
 
 Search by title, author or arXiv ID. Add papers across searches with Compare, then inspect source links, classification evidence, tags and available abstracts. Show only differences or export the comparison as Markdown. Selections and saved papers stay in your browser.
 
-Run `python3 scripts/build_offline.py` and open `dist/Embodied-AI-Papers.html` for offline search and comparison. Full papers, GitHub directories and the course require internet access. To serve locally, run `python3 -m http.server 8000` and open `http://localhost:8000/`.
+The standalone file supports offline search and comparison. Full papers, GitHub directories and the course require internet access. For the interactive topic page, run `python3 -m http.server 8000` and open `http://localhost:8000/`.
 
 - Progressive navigation across 9 directions, 42 subfields, and 168 leaf catalogs;
 - conference, arXiv, and combined-unique research layers;

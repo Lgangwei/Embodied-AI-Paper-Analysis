@@ -385,7 +385,9 @@ function viewUrl() {
   if (state.language !== "en") params.set("lang", state.language);
   for (const field of facetFields) if (state[field] !== "all") params.set(field, state[field]);
   const query = params.toString();
-  const base = location.protocol === "file:" ? "https://lgangwei.github.io/Embodied-AI-Paper-Analysis/" : location.pathname;
+  // Share a portable filter string rather than the path of a local copy.
+  if (location.protocol === "file:") return "?" + query;
+  const base = location.pathname;
   return `${base}${query ? `?${query}` : ""}${location.hash}`;
 }
 
@@ -394,8 +396,8 @@ function updateUrl() {
   history.replaceState(null, "", viewUrl());
 }
 
-function readUrlState() {
-  const params = new URLSearchParams(location.search);
+function readUrlState(search = location.search) {
+  const params = new URLSearchParams(search);
   const validYears = new Set([...state.conferencePapers, ...state.arxivPapers].map((paper) => String(paper.year)));
   const corpus = params.get("corpus");
   const year = params.get("year");
@@ -508,7 +510,8 @@ async function shareView() {
     input.remove();
     if (!success) { window.prompt(label("shareView"), url); return; }
   }
-  showToast(label("copied"));
+  showToast(location.protocol === "file:" ? (state.language === "zh"
+    ? "已复制筛选条件，可粘贴到论文搜索框" : "Filters copied. Paste into paper search.") : label("copied"));
 }
 
 async function initialize() {
@@ -543,6 +546,10 @@ async function initialize() {
       fields: TaxonomyFilters.fields, label, facetName, trackName, subcategoryName, specialtyName,
       sourceName, escapeHtml, readSetting, saveSetting, showToast, downloadFile,
     });
+    if (location.protocol === "file:") {
+      I18N.zh.shareView = "复制筛选";
+      I18N.en.shareView = "Copy filters";
+    }
     refreshSnapshotLabels();
     readUrlState();
     window.WorkbenchUI?.init();
@@ -589,6 +596,16 @@ document.addEventListener("click", (event) => {
   if (viewButton) setView(viewButton.dataset.view);
 });
 
+$("#paper-search").addEventListener("paste", event => {
+  const input = event.clipboardData?.getData("text/plain").trim();
+  if (!input?.startsWith("?") || !state.catalog) return;
+  if (input !== "?" && ![...new URLSearchParams(input).keys()].some(key =>
+    ["q", "year", "track", "subcategory", "specialty", "corpus", "lang", "sort", "view", "venue", "source", ...facetFields].includes(key))) return;
+  event.preventDefault();
+  clearFilters();
+  readUrlState(input);
+  applyLanguage();
+});
 $("#paper-search").addEventListener("input", (event) => { state.query = event.target.value; state.visible = PAGE_SIZE; renderPapers(); updateUrl(); });
 $("#sort-select").addEventListener("change", (event) => { state.sort = event.target.value; state.visible = PAGE_SIZE; renderPapers(); updateUrl(); });
 $("#facet-filters").addEventListener("change", (event) => {

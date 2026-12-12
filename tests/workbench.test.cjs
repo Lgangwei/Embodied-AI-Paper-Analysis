@@ -126,8 +126,8 @@ test("search locates an arXiv identifier and Chinese tags even on the English pa
   assert(app.run('filteredPapers().some(p => p.title.includes("SPIDER"))'));
 });
 
-test("the offline workbench shares a public query URL without local file paths", async () => {
+test("the offline workbench shares portable filters without local file paths", async () => {
   const app = await workbench("?q=DexCoRe&lang=zh");
   app.run('location.protocol="file:"; location.pathname="/private/course.html"');
-  assert.equal(app.run("viewUrl()"),"https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?q=DexCoRe&lang=zh");
+  assert.equal(app.run("viewUrl()"),"?q=DexCoRe&lang=zh");
 });

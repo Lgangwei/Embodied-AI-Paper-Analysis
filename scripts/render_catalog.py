@@ -24,7 +24,6 @@ TRACK_DIR = PAPERS_DIR / "tracks"
 ARXIV_DIR = PAPERS_DIR / "arxiv"
 TAXONOMY_DIR = PAPERS_DIR / "taxonomy"
 MAX_RENDER_BYTES = 390_000
-WORKBENCH_URL = "https://lgangwei.github.io/Embodied-AI-Paper-Analysis/"
 
 
 def slugify(value: str) -> str:
@@ -861,7 +860,6 @@ def render_root_taxonomy_sections(
         )
         question = meta["question_zh"] if is_zh else meta["question"]
         pipeline = meta["pipeline_zh"] if is_zh else meta["pipeline"]
-        combined_query = f"?track={quote(track)}#research-workbench"
         direction_slug = slugify(track)
         lines.extend([
             "<details>",
@@ -873,12 +871,10 @@ def render_root_taxonomy_sections(
             + " → ".join(pipeline),
             "",
             (
-                f"[打开合并论文视图]({WORKBENCH_URL}{combined_query}) · "
                 f"[顶会目录](papers/tracks/{direction_slug}.md) · "
                 f"[arXiv 目录](papers/arxiv/{direction_slug}/README.md)"
                 if is_zh
-                else f"[Open combined paper view]({WORKBENCH_URL}{combined_query}) · "
-                f"[Conference catalog](papers/tracks/{direction_slug}.md) · "
+                else f"[Conference catalog](papers/tracks/{direction_slug}.md) · "
                 f"[arXiv catalog](papers/arxiv/{direction_slug}/README.md)"
             ),
             "",
@@ -941,14 +937,14 @@ def render_root_readme(catalog: dict, arxiv: dict, language: str) -> str:
             "",
             "## 快速入口",
             "",
-            "**[打开论文工作台](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?lang=zh)** · [打开学习地图](https://lgangwei.github.io/Embodied-AI-Zero-to-Hero/index_cn/)。点击年份或专题筛选，跨搜索选择 2–4 篇论文，查看差异并导出比较表。",
+            "**[浏览论文分类](papers/taxonomy/README.md)** · [学习地图](https://lgangwei.github.io/Embodied-AI-Zero-to-Hero/index_cn/) · [下载仓库 ZIP](https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/archive/refs/heads/main.zip)。解压后在仓库根目录运行 `python3 scripts/build_offline.py`，双击 `dist/Embodied-AI-Papers.html` 即可搜索和对比 2–4 篇论文。",
             "",
             "| 目标 | 入口 |",
             "|---|---|",
-            "| 搜索、筛选、保存与导出论文 | [在线科研工作台](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/?lang=zh#research-workbench) |",
+            "| 搜索、筛选、保存与导出论文 | [工作台使用方法](#科研工作台能力) |",
             "| 从 9 个方向逐级浏览到最细专题 | [三级研究分类图](papers/taxonomy/README.md) |",
             "| 浏览近五年顶会层 | [顶会论文总览](papers/README.md) |",
-            "| 接触方法、灵巧操作与重定向文献 | [专题完整目录](papers/focus/dexterous-retargeting-contact/README.md) · [会议来源](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv 来源](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [在线筛选](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |",
+            "| 接触方法、灵巧操作与重定向文献 | [专题完整目录](papers/focus/dexterous-retargeting-contact/README.md) · [会议来源](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv 来源](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [CSV](data/dexterous-retargeting-contact.csv) |",
             "| 跨分类重定向检索、分类依据与待审 | [关联主题](papers/topics/README.md) · [分类说明](docs/taxonomy-guide.md) · [待审清单](papers/classification-review/README.md) |",
             f"| 查看更新内容、实际日期与完整性边界 | [最近更新重点]({latest_highlights}) · [更新日期与覆盖报告](docs/coverage-report.md) |",
             "| 使用机器可读数据 | [`papers.json`](data/papers.json) · [`arxiv_recent.json`](data/arxiv_recent.json) |",
@@ -1004,7 +1000,7 @@ def render_root_readme(catalog: dict, arxiv: dict, language: str) -> str:
             "",
             "按标题、作者或 arXiv 编号检索。点论文旁的「+ 对比」，换一个搜索词继续添加，点「对比」查看来源、分类依据、标签和可用摘要。可只看不同项并导出 Markdown。对比与阅读清单仅保存在当前浏览器。",
             "",
-            "在仓库根目录运行 `python3 scripts/build_offline.py`，打开 `dist/Embodied-AI-Papers.html` 即可离线检索和比较。论文全文、GitHub 目录和学习站仍需联网。也可运行 `python3 -m http.server 8000`，访问 `http://localhost:8000/?lang=zh`。",
+            "离线版检索和比较无需联网。访问论文原文、GitHub 目录和学习站需联网。使用专题筛选页面时，在项目根目录运行 `python3 -m http.server 8000`，访问 `http://localhost:8000/?lang=zh`。",
             "",
             "- 9 个一级方向、42 个二级子领域和 168 个最细目录逐级导航；",
             "- 顶会、arXiv 与合并去重三种研究层切换；",
@@ -1057,14 +1053,14 @@ def render_root_readme(catalog: dict, arxiv: dict, language: str) -> str:
             "",
             "## Start here",
             "",
-            "**[Open the paper workbench](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/)** · [Learning map](https://lgangwei.github.io/Embodied-AI-Zero-to-Hero/). Pick a year or topic, select 2–4 papers across searches and export their differences.",
+            "**[Browse the catalog](papers/taxonomy/README.md)** · [Learning map](https://lgangwei.github.io/Embodied-AI-Zero-to-Hero/) · [Download ZIP](https://github.com/Lgangwei/Embodied-AI-Paper-Analysis/archive/refs/heads/main.zip). In the extracted project, run `python3 scripts/build_offline.py` and open `dist/Embodied-AI-Papers.html` to search and compare 2–4 papers.",
             "",
             "| Goal | Entry point |",
             "|---|---|",
-            "| Search, filter, save, and export papers | [Interactive research workbench](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/#research-workbench) |",
+            "| Search, filter, save, and export papers | [Workbench guide](#research-workbench-capabilities) |",
             "| Browse from nine directions to the finest specialty | [Three-level taxonomy](papers/taxonomy/README.md) |",
             "| Browse the five-year conference layer | [Conference paper overview](papers/README.md) |",
-            "| Contact methods, dexterous manipulation, and retargeting | [Complete focused catalog](papers/focus/dexterous-retargeting-contact/README.md) · [Conference sources](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv sources](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [Interactive view](https://lgangwei.github.io/Embodied-AI-Paper-Analysis/dexterous-retargeting-contact.html) · [CSV](data/dexterous-retargeting-contact.csv) |",
+            "| Contact methods, dexterous manipulation, and retargeting | [Complete focused catalog](papers/focus/dexterous-retargeting-contact/README.md) · [Conference sources](papers/focus/dexterous-retargeting-contact/conference/README.md) · [arXiv sources](papers/focus/dexterous-retargeting-contact/arxiv/README.md) · [CSV](data/dexterous-retargeting-contact.csv) |",
             "| Cross-topic retargeting, evidence and review | [Topic views](papers/topics/README.md) · [Classification guide](docs/taxonomy-guide.md) · [Review queue](papers/classification-review/README.md) |",
             f"| Check changes, actual freshness, and coverage boundaries | [Latest update highlights]({latest_highlights}) · [Freshness and coverage report](docs/coverage-report.md) |",
             "| Use machine-readable data | [`papers.json`](data/papers.json) · [`arxiv_recent.json`](data/arxiv_recent.json) |",
@@ -1120,7 +1116,7 @@ def render_root_readme(catalog: dict, arxiv: dict, language: str) -> str:
             "",
             "Search by title, author or arXiv ID. Add papers across searches with Compare, then inspect source links, classification evidence, tags and available abstracts. Show only differences or export the comparison as Markdown. Selections and saved papers stay in your browser.",
             "",
-            "Run `python3 scripts/build_offline.py` and open `dist/Embodied-AI-Papers.html` for offline search and comparison. Full papers, GitHub directories and the course require internet access. To serve locally, run `python3 -m http.server 8000` and open `http://localhost:8000/`.",
+            "The standalone file supports offline search and comparison. Full papers, GitHub directories and the course require internet access. For the interactive topic page, run `python3 -m http.server 8000` and open `http://localhost:8000/`.",
             "",
             "- Progressive navigation across 9 directions, 42 subfields, and 168 leaf catalogs;",
             "- conference, arXiv, and combined-unique research layers;",
